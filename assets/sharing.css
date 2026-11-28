@@ -43,3 +43,26 @@
 .audience-line b{font-variant-numeric:tabular-nums;color:var(--ink-2)}.audience-presence{display:inline-flex;align-items:center;gap:6px}
 .audience-presence i{width:6px;height:6px;border-radius:50%;background:var(--verde)}
 .audience details{margin-top:10px;max-width:760px}.audience summary{cursor:pointer;width:fit-content}.audience details p{margin:10px 0;font-size:12px}.audience a{font-size:12px!important}
+.article-docs:not(:empty) { margin-block:var(--s4); }
+.article-docs .document-export { padding:var(--s3); border:1px solid var(--line); border-radius:8px; background:var(--surface); }
+.article-docs .document-export h3 { margin-top:0; }
+.document-export details { margin-top:12px; font-size:14px; }
+.document-export summary { cursor:pointer; }
+.document-export details ul { margin-top:8px; }
+.document-catalog-link { display:inline-block; font-size:14px; margin-top:12px; }
+.archive-origin { margin-top:var(--s2); }
+.archive-filters { display:grid; grid-template-columns:minmax(0,1fr) minmax(132px,190px); gap:16px; margin:var(--s3) 0 var(--s2); }
+.archive-filters label { display:grid; gap:6px; font-size:14px; font-weight:600; }
+.archive-filters input, .archive-filters select { width:100%; min-width:0; background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:10px 12px; }
+.archive-count { font-size:14px; margin-bottom:var(--s3); }
+.archive-results section { margin-bottom:var(--s4); }
+.archive-results h2 { font-size:clamp(21px,2.5vw,27px); }
+.archive-results ul { list-style:none; padding:0; border-top:1px solid var(--line); }
+.archive-results li { display:flex; align-items:center; justify-content:space-between; gap:16px; border-bottom:1px solid var(--line); padding:12px 0; }
+.archive-results li > div { min-width:0; overflow-wrap:anywhere; }
+.archive-results small { display:block; margin-top:2px; }
+.archive-results .btn { flex:none; white-space:nowrap; }
+@media(max-width:520px) {
+  .archive-filters { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .archive-results li { align-items:flex-start; flex-direction:column; gap:8px; }
+}

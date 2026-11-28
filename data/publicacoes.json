@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "publications": [
     {
       "id": "mcmv-40-familias",
@@ -7,10 +7,28 @@
       "title": "Seleção das 40 casas de Acopiara foi publicada sem as notas das famílias",
       "url": "https://acopiaratransparente.com.br/#/caso/mcmv-40-familias",
       "pdf": "publicacoes/caso-mcmv-40-familias.pdf",
-      "pages": 18,
-      "bytes": 6889134,
-      "sha256": "5bdb5cb68ee8ce0c4202f86d554e2aa11a168afbb4949ffd85ba059773611773",
-      "exported": "2026-11-27"
+      "pages": 21,
+      "bytes": 2917237,
+      "sha256": "38506a852d5a79686060e051e9802cbc330ad24338e46442ba099b06d30f3c7d",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-mcmv-40-familias-com-fontes.pdf",
+        "pages": 223,
+        "bytes": 6291905,
+        "sha256": "2cd449eb57cb4a25d4519d2ada8033ff3c04ef15174b27b120da0609a5fdcf1d",
+        "documents": [
+          {
+            "title": "Ministério das Cidades · Portaria MCID 892/2025, versão compilada",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Portaria_MCID_892_2025_MCMV_FNHIS_Sub50.pdf?download=1",
+            "pages": 95
+          },
+          {
+            "title": "Diário Oficial de 04/09/2026 · Portaria 0372 e composição do Conselho de Habitação",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/4B12981D",
+            "pages": 106
+          }
+        ]
+      }
     },
     {
       "id": "festeja-2025",
@@ -18,10 +36,23 @@
       "title": "Festeja de Acopiara: shows de R$ 865 mil foram contratados sem licitação",
       "url": "https://acopiaratransparente.com.br/#/caso/festeja-2025",
       "pdf": "publicacoes/caso-festeja-2025.pdf",
-      "pages": 9,
-      "bytes": 6058243,
-      "sha256": "bc5ffbc11b26a401661f65a1eff43d8bfca8321c0e76a14109acec6c2d3f3af5",
-      "exported": "2026-11-27"
+      "pages": 8,
+      "bytes": 1158474,
+      "sha256": "a0e12639926fd15a48c9efcfaccde3e331bca5590922c3e4dda00c9bd9cc82e4",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-festeja-2025-com-fontes.pdf",
+        "pages": 142,
+        "bytes": 2978074,
+        "sha256": "90521304bba19ada7b30c33499b951b830d127cec6eeeb02b7aae9a2c6b043b7",
+        "documents": [
+          {
+            "title": "Diário Oficial de 25/09/2025 · extratos da inexigibilidade IN-029/2025",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108956_2025-09-24_6c48cbdaf60a5b1f3f3f4af624497d76.pdf&m=sigpub.publicacao",
+            "pages": 133
+          }
+        ]
+      }
     },
     {
       "id": "festeja-2026-pop-som",
@@ -29,10 +60,23 @@
       "title": "Festeja 2026: duas empresas do mesmo dono contratadas sem licitação",
       "url": "https://acopiaratransparente.com.br/#/caso/festeja-2026-pop-som",
       "pdf": "publicacoes/caso-festeja-2026-pop-som.pdf",
-      "pages": 7,
-      "bytes": 2318075,
-      "sha256": "233ec1a2e9bceda7d4f8b6818bba2d31601eebc65944b8977f6d67a154647c86",
-      "exported": "2026-11-27"
+      "pages": 9,
+      "bytes": 1547412,
+      "sha256": "b87483999f8728cf46b59ee98ce9f00961331cdf0b03b24642fb269bb32783bd",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-festeja-2026-pop-som-com-fontes.pdf",
+        "pages": 135,
+        "bytes": 3201405,
+        "sha256": "a4b70435c656cae146824f7302281ef05ce63de00a6edc5673ce058f185383a0",
+        "documents": [
+          {
+            "title": "Diário Oficial de 03/07/2026 · extrato do contrato 2026.06.17.01 da Pop Som",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/71563BF5",
+            "pages": 125
+          }
+        ]
+      }
     },
     {
       "id": "transporte-escolar-aditivos",
@@ -40,10 +84,28 @@
       "title": "Transporte escolar de Acopiara: portal mostra valor quase 90% acima do contrato original",
       "url": "https://acopiaratransparente.com.br/#/caso/transporte-escolar-aditivos",
       "pdf": "publicacoes/caso-transporte-escolar-aditivos.pdf",
-      "pages": 22,
-      "bytes": 4100276,
-      "sha256": "421bc90eb6d0e6b3dbcc91052bf1eb6cf9bce9a51b4f71146d54b48a0fecc4eb",
-      "exported": "2026-11-27"
+      "pages": 18,
+      "bytes": 1368410,
+      "sha256": "c4d878fc6e3c657c4332ddc3d130ff816c63870f7afad864f2ad152f0fcd7a62",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-transporte-escolar-aditivos-com-fontes.pdf",
+        "pages": 263,
+        "bytes": 4982554,
+        "sha256": "09d61d0c774c94dd39231013787f22374c59669abc8294051ade4d836f649f57",
+        "documents": [
+          {
+            "title": "Diário Oficial de 18/03/2025 · extratos dos contratos 2025.01.29.01 e 2025.01.29.02",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108822_2025-03-17_04e938756dad0de7c9f79de7e2900be0.pdf&m=sigpub.publicacao",
+            "pages": 116
+          },
+          {
+            "title": "Diário Oficial de 13/03/2026 · extrato do terceiro aditivo do contrato 2025.01.29.01",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/C462F51F",
+            "pages": 128
+          }
+        ]
+      }
     },
     {
       "id": "creches-pro-infancia",
@@ -52,9 +114,22 @@
       "url": "https://acopiaratransparente.com.br/#/caso/creches-pro-infancia",
       "pdf": "publicacoes/caso-creches-pro-infancia.pdf",
       "pages": 10,
-      "bytes": 3465983,
-      "sha256": "45768d6fa92a158c77785f83f79b834481d724d1fb6f32a8297a0b6c5fa406f5",
-      "exported": "2026-11-27"
+      "bytes": 1836616,
+      "sha256": "9a2291a1a80968661dad9c7cc5d94488af6b4823905b9e65d96615f8b62e8442",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-creches-pro-infancia-com-fontes.pdf",
+        "pages": 155,
+        "bytes": 4010654,
+        "sha256": "52426cc59d38a4b2ec1084743e1d2694df03fa5d44d7022abe45cd71f5c34d7a",
+        "documents": [
+          {
+            "title": "Diário Oficial 3.892 · extrato do aditivo da creche de Moreiras",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116751_2026-01-26_5be7e518306c0992fdd7019f878a8434.pdf&m=sigpub.publicacao",
+            "pages": 144
+          }
+        ]
+      }
     },
     {
       "id": "agentes-comunitarios-saude",
@@ -62,10 +137,28 @@
       "title": "Dinheiro federal dos agentes de saúde foi pago a uma associação",
       "url": "https://acopiaratransparente.com.br/#/caso/agentes-comunitarios-saude",
       "pdf": "publicacoes/caso-agentes-comunitarios-saude.pdf",
-      "pages": 10,
-      "bytes": 4425517,
-      "sha256": "862961a7dc990df5fe6c40c2b5d1cd2261c33c70e5a9a2b9d488cdb03f1e4993",
-      "exported": "2026-11-27"
+      "pages": 7,
+      "bytes": 1359067,
+      "sha256": "ae8b8462e0f6392bf55a147343a53da9d4a8a8d4c0323eb30de21e68677b12af",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-agentes-comunitarios-saude-com-fontes.pdf",
+        "pages": 219,
+        "bytes": 4554692,
+        "sha256": "01314342053018a73531a6e15fba5a2ff1914d81a5781b00f0090511eb5d0757",
+        "documents": [
+          {
+            "title": "Diário Oficial de 04/06/2026 · Leis 2.305 e 2.306 sobre incentivos aos ACS",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/C63F7A69",
+            "pages": 140
+          },
+          {
+            "title": "Diário Oficial de 30/09/2026 · Lei 2.321 sobre o pagamento direto aos ACS",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/2D67CD43",
+            "pages": 71
+          }
+        ]
+      }
     },
     {
       "id": "plantoes-integra-med",
@@ -73,10 +166,33 @@
       "title": "Acopiara assinou contrato de plantões de R$ 11,1 milhões antes do fim do credenciamento",
       "url": "https://acopiaratransparente.com.br/#/caso/plantoes-integra-med",
       "pdf": "publicacoes/caso-plantoes-integra-med.pdf",
-      "pages": 19,
-      "bytes": 4316546,
-      "sha256": "cf23e194bbae6054914cf753c60f8b2c6a31dc8511478acfee2907b2290b6e90",
-      "exported": "2026-11-27"
+      "pages": 15,
+      "bytes": 1353865,
+      "sha256": "aa186d1ef7333493d25ab84cebec46bbf475d210fb43611a3b2a751561951183",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-plantoes-integra-med-com-fontes.pdf",
+        "pages": 208,
+        "bytes": 4405013,
+        "sha256": "ad77981156b1036a1dd3efb42cc0f5f8bdebd4847a9a9b0dbe5204231336f3e6",
+        "documents": [
+          {
+            "title": "3003696-53.2026.8.06.0029 - CP-002-2026 Organizacao Social saude (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3003696-53.2026.8.06.0029%20-%20CP-002-2026%20Organizacao%20Social%20saude%20%28acao%20popular%29.pdf?download=1",
+            "pages": 45
+          },
+          {
+            "title": "Diário Oficial de 10/11/2025 · habilitação da COPMS",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/4CAC8C67",
+            "pages": 68
+          },
+          {
+            "title": "Diário Oficial de 17/11/2025 · habilitação da COOPBRASIL",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108993_2025-11-14_8c00726317543c22a58b575813cdb740.pdf&m=sigpub.publicacao",
+            "pages": 79
+          }
+        ]
+      }
     },
     {
       "id": "ex-diretor-concorrencia",
@@ -84,10 +200,10 @@
       "title": "Ex-diretor da Prefeitura venceu a licitação de projetos que a própria Prefeitura abriu",
       "url": "https://acopiaratransparente.com.br/#/caso/ex-diretor-concorrencia",
       "pdf": "publicacoes/caso-ex-diretor-concorrencia.pdf",
-      "pages": 11,
-      "bytes": 4422608,
-      "sha256": "868d55a652a10b67c74d39a4f6e961684a6d36106b9a8468590cfe0e71975cc5",
-      "exported": "2026-11-27"
+      "pages": 9,
+      "bytes": 1281961,
+      "sha256": "061308bcf53195df179a42df1622d13f87bb1beb91c518e42c677905cad4baf0",
+      "exported": "2026-11-28"
     },
     {
       "id": "servidor-credenciado-veterinaria",
@@ -95,10 +211,10 @@
       "title": "Servidor temporário abriu empresa e foi credenciado pela própria secretaria",
       "url": "https://acopiaratransparente.com.br/#/caso/servidor-credenciado-veterinaria",
       "pdf": "publicacoes/caso-servidor-credenciado-veterinaria.pdf",
-      "pages": 8,
-      "bytes": 3542860,
-      "sha256": "bce3cb8d1294fbb778f5c424841d8e6ae2adb4cca192fdefe4393061aa75fc15",
-      "exported": "2026-11-27"
+      "pages": 7,
+      "bytes": 1219167,
+      "sha256": "49db194ee85b94d9c4d25cdf8283d8b8f98fab0195529a7d678738614dfdaa04",
+      "exported": "2026-11-28"
     },
     {
       "id": "terreno-alugado-duas-vezes",
@@ -107,9 +223,9 @@
       "url": "https://acopiaratransparente.com.br/#/caso/terreno-alugado-duas-vezes",
       "pdf": "publicacoes/caso-terreno-alugado-duas-vezes.pdf",
       "pages": 5,
-      "bytes": 2584001,
-      "sha256": "323142676137368cef270505224fee3bd8c557c1fc763bbc0bc3834080de1fe7",
-      "exported": "2026-11-27"
+      "bytes": 884135,
+      "sha256": "417cfdef755c833544718ea76dd5233ade963f1400e877c7b793ef15a82c1423",
+      "exported": "2026-11-28"
     },
     {
       "id": "material-didatico-multiplus",
@@ -118,9 +234,9 @@
       "url": "https://acopiaratransparente.com.br/#/caso/material-didatico-multiplus",
       "pdf": "publicacoes/caso-material-didatico-multiplus.pdf",
       "pages": 7,
-      "bytes": 3056772,
-      "sha256": "c7921b0bb2bdf232b3ad3765869c568ca307360708a5f35b272822b2aadc0f3a",
-      "exported": "2026-11-27"
+      "bytes": 1331112,
+      "sha256": "73ae7b74497c9953344ffc498727d5f9bc499302d76febfbc52b8efc001968bf",
+      "exported": "2026-11-28"
     },
     {
       "id": "contabilidade-meritus-metodo",
@@ -128,10 +244,10 @@
       "title": "Duas empresas da mesma sócia cuidam das contas da Prefeitura. Uma também atende a Câmara",
       "url": "https://acopiaratransparente.com.br/#/caso/contabilidade-meritus-metodo",
       "pdf": "publicacoes/caso-contabilidade-meritus-metodo.pdf",
-      "pages": 16,
-      "bytes": 3818612,
-      "sha256": "3dbdc9fe4e3f0d09a48d8fa5d1ecae8e80eb5920bdc053ad994c066e883f2c31",
-      "exported": "2026-11-27"
+      "pages": 12,
+      "bytes": 1382667,
+      "sha256": "ed35c34511b3eacc94ce39ac6544ee2ab05431cc3473d1bcf7f7adae4e2813b7",
+      "exported": "2026-11-28"
     },
     {
       "id": "dispensas-fracionadas",
@@ -139,10 +255,10 @@
       "title": "Compras separadas e contratos com textos iguais: a Prefeitura precisa explicar",
       "url": "https://acopiaratransparente.com.br/#/caso/dispensas-fracionadas",
       "pdf": "publicacoes/caso-dispensas-fracionadas.pdf",
-      "pages": 12,
-      "bytes": 3851515,
-      "sha256": "f017371ea9a4465b945ad1afb3a842a6044512e36d3248e61cca2c25c81f08c8",
-      "exported": "2026-11-27"
+      "pages": 8,
+      "bytes": 1412778,
+      "sha256": "b49e5d3e9868abf82ad8b3cf26912e0e055b6eae7e0c20b3036dfbb4fd140f23",
+      "exported": "2026-11-28"
     },
     {
       "id": "limpeza-urbana",
@@ -150,10 +266,23 @@
       "title": "Limpeza urbana: Tribunal de Contas barrou licitação de R$ 13,8 milhões",
       "url": "https://acopiaratransparente.com.br/#/caso/limpeza-urbana",
       "pdf": "publicacoes/caso-limpeza-urbana.pdf",
-      "pages": 8,
-      "bytes": 2636427,
-      "sha256": "358efeedbd3d72bb04f614bbcb80a767f8814b92e49ed4dbf371682a47285917",
-      "exported": "2026-11-27"
+      "pages": 9,
+      "bytes": 1279168,
+      "sha256": "7dc06eaaa29e438d64aea7b371e01cc36085f57f0f951f321729ebc83216bb8e",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-limpeza-urbana-com-fontes.pdf",
+        "pages": 53,
+        "bytes": 2853121,
+        "sha256": "5aa54ba96a215c3d0669b68245124e7524c21ebd18743beb7c84589af1ac606a",
+        "documents": [
+          {
+            "title": "3002663-62.2025.8.06.0029 - Limpeza urbana - Pre-qualificacao 003-2025 e cautelar do TCE (Agro Ambiental) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002663-62.2025.8.06.0029%20-%20Limpeza%20urbana%20-%20Pre-qualificacao%20003-2025%20e%20cautelar%20do%20TCE%20%28Agro%20Ambiental%29.pdf?download=1",
+            "pages": 43
+          }
+        ]
+      }
     },
     {
       "id": "outros-fatos",
@@ -161,10 +290,10 @@
       "title": "Outros gastos da Prefeitura: contratos e pagamentos que precisam de explicação",
       "url": "https://acopiaratransparente.com.br/#/caso/outros-fatos",
       "pdf": "publicacoes/caso-outros-fatos.pdf",
-      "pages": 7,
-      "bytes": 3451044,
-      "sha256": "df672d12f526d2aca04533a693b4f790e62915b2f74ae3a6c3404f4ae3a5516f",
-      "exported": "2026-11-27"
+      "pages": 4,
+      "bytes": 1018402,
+      "sha256": "b2dcc74ec8cfca27aabd8850c11ae843b91ceacbe54c344cceb8e50595b7f097",
+      "exported": "2026-11-28"
     },
     {
       "id": "so-no-papel",
@@ -173,9 +302,9 @@
       "url": "https://acopiaratransparente.com.br/#/caso/so-no-papel",
       "pdf": "publicacoes/caso-so-no-papel.pdf",
       "pages": 8,
-      "bytes": 3233573,
-      "sha256": "0191f7f9bec322fc4c7bb5db4f95dbe16c879b1eec23aefbf815a3a476998940",
-      "exported": "2026-11-27"
+      "bytes": 674711,
+      "sha256": "f4a62617c6b3bb04fee7456bf40ed61aeb05535f96dbf9a8c63b19f9850586ac",
+      "exported": "2026-11-28"
     },
     {
       "id": "pncp-publicidade",
@@ -183,10 +312,10 @@
       "title": "Consulta ao portal nacional não localizou publicações de contratos de Acopiara",
       "url": "https://acopiaratransparente.com.br/#/caso/pncp-publicidade",
       "pdf": "publicacoes/caso-pncp-publicidade.pdf",
-      "pages": 7,
-      "bytes": 3235218,
-      "sha256": "223c890d606dd89856a070c7a91b90c2346703c778afbdf351a3dff156e93711",
-      "exported": "2026-11-27"
+      "pages": 4,
+      "bytes": 855969,
+      "sha256": "b415bf256491f8821b16d3c64c807018162c8a7c41eaa15d083e86a26c5ebf15",
+      "exported": "2026-11-28"
     },
     {
       "id": "padroes-processos-judiciais",
@@ -194,10 +323,68 @@
       "title": "Dez processos judiciais sobre Acopiara mostram problemas que se repetem",
       "url": "https://acopiaratransparente.com.br/#/caso/padroes-processos-judiciais",
       "pdf": "publicacoes/caso-padroes-processos-judiciais.pdf",
-      "pages": 7,
-      "bytes": 3190135,
-      "sha256": "7f925157fc4ecd512923f85fb8d261def61a33794fb5813172eecf13d8316225",
-      "exported": "2026-11-27"
+      "pages": 4,
+      "bytes": 757465,
+      "sha256": "453de17de2a08998e10bf36cb6528a0564f2fb0aba6c3ac1c712e26d20feb3a0",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-padroes-processos-judiciais-com-fontes.pdf",
+        "pages": 554,
+        "bytes": 14754382,
+        "sha256": "6738e75c3935f858391407fb30c6675341ec78628cc90feb8f4bcb5720dd2458",
+        "documents": [
+          {
+            "title": "3000422-81.2026.8.06.0029 - Hospital Municipal - CREMEC (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000422-81.2026.8.06.0029%20-%20Hospital%20Municipal%20-%20CREMEC%20%28MPCE%29.pdf?download=1",
+            "pages": 22
+          },
+          {
+            "title": "3000715-85.2025.8.06.0029 - Salarios de dez-2024 e FUNDEB (Sindicato) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000715-85.2025.8.06.0029%20-%20Salarios%20de%20dez-2024%20e%20FUNDEB%20%28Sindicato%29.pdf?download=1",
+            "pages": 30
+          },
+          {
+            "title": "3000907-81.2026.8.06.0029 - Capacita+ FUNCEPE (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000907-81.2026.8.06.0029%20-%20Capacita%2B%20FUNCEPE%20%28acao%20popular%29.pdf?download=1",
+            "pages": 84
+          },
+          {
+            "title": "3001048-08.2023.8.06.0029 - Professores temporarios - acao de 2023 (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3001048-08.2023.8.06.0029%20-%20Professores%20temporarios%20-%20acao%20de%202023%20%28MPCE%29.pdf?download=1",
+            "pages": 81
+          },
+          {
+            "title": "3001589-70.2025.8.06.0029 - Professores temporarios - Edital 01-2025 (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3001589-70.2025.8.06.0029%20-%20Professores%20temporarios%20-%20Edital%2001-2025%20%28MPCE%29.pdf?download=1",
+            "pages": 81
+          },
+          {
+            "title": "3002583-64.2026.8.06.0029 - Pregao 017-2026 STDS cestas basicas (GBS) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002583-64.2026.8.06.0029%20-%20Pregao%20017-2026%20STDS%20cestas%20basicas%20%28GBS%29.pdf?download=1",
+            "pages": 53
+          },
+          {
+            "title": "3002615-06.2025.8.06.0029 - CP-001-2025 OSC saude (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002615-06.2025.8.06.0029%20-%20CP-001-2025%20OSC%20saude%20%28acao%20popular%29.pdf?download=1",
+            "pages": 79
+          },
+          {
+            "title": "3002663-62.2025.8.06.0029 - Limpeza urbana - Pre-qualificacao 003-2025 e cautelar do TCE (Agro Ambiental) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002663-62.2025.8.06.0029%20-%20Limpeza%20urbana%20-%20Pre-qualificacao%20003-2025%20e%20cautelar%20do%20TCE%20%28Agro%20Ambiental%29.pdf?download=1",
+            "pages": 43
+          },
+          {
+            "title": "3003696-53.2026.8.06.0029 - CP-002-2026 Organizacao Social saude (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3003696-53.2026.8.06.0029%20-%20CP-002-2026%20Organizacao%20Social%20saude%20%28acao%20popular%29.pdf?download=1",
+            "pages": 45
+          },
+          {
+            "title": "3005876-76.2025.8.06.0029 - Psicologos e assistentes sociais nas escolas (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3005876-76.2025.8.06.0029%20-%20Psicologos%20e%20assistentes%20sociais%20nas%20escolas%20%28MPCE%29.pdf?download=1",
+            "pages": 31
+          }
+        ]
+      }
     },
     {
       "id": "redes-sociais-oficiais",
@@ -205,10 +392,10 @@
       "title": "O que a gestão publica nas redes, e o que os documentos dizem",
       "url": "https://acopiaratransparente.com.br/#/caso/redes-sociais-oficiais",
       "pdf": "publicacoes/caso-redes-sociais-oficiais.pdf",
-      "pages": 11,
-      "bytes": 5873735,
-      "sha256": "60233fd600ce4c412c93bca0f99a45512fe031895a4c11a055bec4d49f05af69",
-      "exported": "2026-11-27"
+      "pages": 12,
+      "bytes": 1777999,
+      "sha256": "83fd3513d0477be330b690c48cca0220f8b144269a35b26aeb32f17c606c9fcf",
+      "exported": "2026-11-28"
     },
     {
       "id": "afirmacoes-confrontadas",
@@ -216,10 +403,10 @@
       "title": "Obras do Estado e da União apresentadas como da Prefeitura",
       "url": "https://acopiaratransparente.com.br/#/caso/afirmacoes-confrontadas",
       "pdf": "publicacoes/caso-afirmacoes-confrontadas.pdf",
-      "pages": 11,
-      "bytes": 3868541,
-      "sha256": "c3bbb30e42bf7b9e6196a516004feeb7642aedfc9466476abeec9c75575383a3",
-      "exported": "2026-11-27"
+      "pages": 13,
+      "bytes": 1449929,
+      "sha256": "4ab6fb2e03273df88615d407ac1e5ef4d1c6382c8e218a2ee2001a5cec06b30a",
+      "exported": "2026-11-28"
     },
     {
       "id": "turismo",
@@ -227,10 +414,10 @@
       "title": "Turismo: secretaria e fundo criados por lei, sem plano e sem dinheiro",
       "url": "https://acopiaratransparente.com.br/#/caso/turismo",
       "pdf": "publicacoes/caso-turismo.pdf",
-      "pages": 6,
-      "bytes": 4977443,
-      "sha256": "39b81fea77cc2ddcf1ff560b2a8ddd5efa4ccd9adf6e09eecc5e311e8d40c2cd",
-      "exported": "2026-11-27"
+      "pages": 5,
+      "bytes": 2758120,
+      "sha256": "e21016d8a607e605a97d27e0ca33e8f8ba0520fea3b63c5281dc0f999fb0146a",
+      "exported": "2026-11-28"
     },
     {
       "id": "familia-no-poder",
@@ -239,9 +426,27 @@
       "url": "https://acopiaratransparente.com.br/#/caso/familia-no-poder",
       "pdf": "publicacoes/caso-familia-no-poder.pdf",
       "pages": 12,
-      "bytes": 1227155,
-      "sha256": "5f4df112face92229b083ace9bc7891a2d2250690695423d5f160aa0fef5b531",
-      "exported": "2026-11-27"
+      "bytes": 1213915,
+      "sha256": "77bfa9e896a0a1e90c0eda7ff4e5ae75b02e5883f74a3ea1d3353a99ad93d981",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-familia-no-poder-com-fontes.pdf",
+        "pages": 95,
+        "bytes": 3018243,
+        "sha256": "76b06a911673c73b049aa0c305593eee2ed46b13896a906b63a5028d835f5680",
+        "documents": [
+          {
+            "title": "3002615-06.2025.8.06.0029 - CP-001-2025 OSC saude (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002615-06.2025.8.06.0029%20-%20CP-001-2025%20OSC%20saude%20%28acao%20popular%29.pdf?download=1",
+            "pages": 79
+          },
+          {
+            "title": "ALECE · Projeto de Lei 1.025/2023 com justificativa",
+            "url": "https://www2.al.ce.gov.br/legislativo/tramit2023/pl1025_23.pdf",
+            "pages": 3
+          }
+        ]
+      }
     },
     {
       "id": "quanto-veio-para-onde-foi",
@@ -249,10 +454,10 @@
       "title": "R$ 68,6 milhões da União; R$ 12 milhões sem gasto registrado",
       "url": "https://acopiaratransparente.com.br/#/caso/quanto-veio-para-onde-foi",
       "pdf": "publicacoes/caso-quanto-veio-para-onde-foi.pdf",
-      "pages": 7,
-      "bytes": 3974428,
-      "sha256": "f51714ff98467842d4f0165102e6a7840ebdae7c1d33779464f3a7857d16613c",
-      "exported": "2026-11-27"
+      "pages": 5,
+      "bytes": 976681,
+      "sha256": "8b94d9c39e2d9197e24f468d603a63703de4a8d80c3f42f3840dc782c065cd28",
+      "exported": "2026-11-28"
     },
     {
       "id": "jornadas-impossiveis",
@@ -260,10 +465,10 @@
       "title": "Saúde: cadastros declaram jornadas de até 207 horas por semana",
       "url": "https://acopiaratransparente.com.br/#/caso/jornadas-impossiveis",
       "pdf": "publicacoes/caso-jornadas-impossiveis.pdf",
-      "pages": 10,
-      "bytes": 4138457,
-      "sha256": "2bff17651fc300717b08be3d8d683c7c67554eae4990532ac426b4c1a469345c",
-      "exported": "2026-11-27"
+      "pages": 9,
+      "bytes": 1347684,
+      "sha256": "66941a2c62aee873dc0e53bb7b81058c3fac990bf5023389c8a66f4b385f6773",
+      "exported": "2026-11-28"
     },
     {
       "id": "desacato",
@@ -272,9 +477,9 @@
       "url": "https://acopiaratransparente.com.br/#/caso/desacato",
       "pdf": "publicacoes/caso-desacato.pdf",
       "pages": 4,
-      "bytes": 983673,
-      "sha256": "30c4952d2eed3f2b85cb58310732ceec99b102fe896beb6cc628dd78ed75e1a7",
-      "exported": "2026-11-27"
+      "bytes": 964703,
+      "sha256": "b4065e9e17bdb7a25005c44a2532a8b01fd79bde9ecfc6ed67a5f0ee6a15d2a7",
+      "exported": "2026-11-28"
     },
     {
       "id": "fantasmas-mp-sem-resposta",
@@ -282,10 +487,10 @@
       "title": "Suspeita de servidores fantasmas em Acopiara: duas secretarias não responderam ao Ministério Público",
       "url": "https://acopiaratransparente.com.br/#/caso/fantasmas-mp-sem-resposta",
       "pdf": "publicacoes/caso-fantasmas-mp-sem-resposta.pdf",
-      "pages": 8,
-      "bytes": 3383479,
-      "sha256": "129996c95bbea304a6cf158a7c2a740fd3ebb354a2d0303654482b7fbb683910",
-      "exported": "2026-11-27"
+      "pages": 7,
+      "bytes": 963161,
+      "sha256": "096256a6d4e0817fa21c066b3f89e5c4ec2f2ba54f11b1cfb4f1bd8931a8d6cf",
+      "exported": "2026-11-28"
     },
     {
       "id": "donos-das-clinicas",
@@ -293,10 +498,10 @@
       "title": "Clínica contratada por Acopiara tem sócio registrado como médico do Hospital Municipal",
       "url": "https://acopiaratransparente.com.br/#/caso/donos-das-clinicas",
       "pdf": "publicacoes/caso-donos-das-clinicas.pdf",
-      "pages": 15,
-      "bytes": 4159697,
-      "sha256": "dc35c25d2a435a23227466acca4f60d27c699ff3bb03d115d4e691f2964336b5",
-      "exported": "2026-11-27"
+      "pages": 12,
+      "bytes": 1214331,
+      "sha256": "abaa398344783978102eeb986a8edbd35a17a984a018c4876a95167c1985e067",
+      "exported": "2026-11-28"
     },
     {
       "id": "modo-de-operar",
@@ -304,10 +509,23 @@
       "title": "Seleções da Prefeitura repetem o mesmo problema: listas de aprovados sem notas",
       "url": "https://acopiaratransparente.com.br/#/caso/modo-de-operar",
       "pdf": "publicacoes/caso-modo-de-operar.pdf",
-      "pages": 8,
-      "bytes": 3481881,
-      "sha256": "95fb7e83f19561e82c1b057105d3b58e4cad6466fb3d7f8015941e7b3e9fff40",
-      "exported": "2026-11-27"
+      "pages": 6,
+      "bytes": 1060538,
+      "sha256": "0c7894bd6b80b2266d4e720aa82237af8a42d9a9f1bd31a2ef73aebaf3af4a64",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-modo-de-operar-com-fontes.pdf",
+        "pages": 91,
+        "bytes": 2780495,
+        "sha256": "3d93eaae1f107b56424096642784b64a07e95ae382a3c34f163c8a4eb02338f3",
+        "documents": [
+          {
+            "title": "3000907-81.2026.8.06.0029 - Capacita+ FUNCEPE (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000907-81.2026.8.06.0029%20-%20Capacita%2B%20FUNCEPE%20%28acao%20popular%29.pdf?download=1",
+            "pages": 84
+          }
+        ]
+      }
     },
     {
       "id": "exames-do-estado",
@@ -316,9 +534,22 @@
       "url": "https://acopiaratransparente.com.br/#/caso/exames-do-estado",
       "pdf": "publicacoes/caso-exames-do-estado.pdf",
       "pages": 8,
-      "bytes": 4034752,
-      "sha256": "1fd9735b65747dda3f9819cadd94dadda9a6e8c2ee86442c12d8a4efa8a76040",
-      "exported": "2026-11-27"
+      "bytes": 1023956,
+      "sha256": "3f9ee5e1ef29001d58e3fea34e5ed467312ed3f664df979c11867d466c6c2c7b",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/caso-exames-do-estado-com-fontes.pdf",
+        "pages": 25,
+        "bytes": 1485911,
+        "sha256": "25c9ceab82720a0c118e9ce8f8f92a33d7d052193c51f2e527fc57048bf235c0",
+        "documents": [
+          {
+            "title": "Ceará · Lei estadual 14.459/2009",
+            "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2009/lei14459msg7131.pdf",
+            "pages": 16
+          }
+        ]
+      }
     },
     {
       "id": "diesel-acima-do-mercado",
@@ -326,10 +557,10 @@
       "title": "Prefeitura pagou diesel mais caro que postos de Iguatu e registrou compras sem itens descritos",
       "url": "https://acopiaratransparente.com.br/#/caso/diesel-acima-do-mercado",
       "pdf": "publicacoes/caso-diesel-acima-do-mercado.pdf",
-      "pages": 26,
-      "bytes": 3665919,
-      "sha256": "800fd0c48ab4f591221b3862aa6502f124f71575df56d30cd360e36c000efff9",
-      "exported": "2026-11-27"
+      "pages": 22,
+      "bytes": 1228186,
+      "sha256": "e58ab28f95e9e83aaba963344e0a93d20258fe15e07e37bb8660609e6444fd97",
+      "exported": "2026-11-28"
     },
     {
       "id": "oncologia-cariri-2026",
@@ -338,9 +569,22 @@
       "url": "https://acopiaratransparente.com.br/#/noticia/oncologia-cariri-2026",
       "pdf": "publicacoes/noticia-oncologia-cariri-2026.pdf",
       "pages": 5,
-      "bytes": 2204322,
-      "sha256": "c3fca9ca88fa91495fdf08a2e381661945cee39d6bad7d0bf9b9dcbfda46e2cb",
-      "exported": "2026-11-27"
+      "bytes": 2482715,
+      "sha256": "27f6d32ce9b95ac418abfe29cdedc84f869250151c7c36dff070a8dd87ee6b99",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/noticia-oncologia-cariri-2026-com-fontes.pdf",
+        "pages": 54,
+        "bytes": 3019879,
+        "sha256": "88408995ec088816549c2e5134ee6cb21d31345c2ea6bf0ea2c200c5735538f1",
+        "documents": [
+          {
+            "title": "Edital 038/2026 · apoio a pacientes oncológicos no Cariri",
+            "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/105/arquivos/1",
+            "pages": 48
+          }
+        ]
+      }
     },
     {
       "id": "diesel-acima-da-bomba",
@@ -349,9 +593,9 @@
       "url": "https://acopiaratransparente.com.br/#/noticia/diesel-acima-da-bomba",
       "pdf": "publicacoes/noticia-diesel-acima-da-bomba.pdf",
       "pages": 6,
-      "bytes": 1080444,
-      "sha256": "586da5a2f9455a148926f07cc27f5fec92aaca1eb5673ce862b4c8bd50e61bd8",
-      "exported": "2026-11-27"
+      "bytes": 2102541,
+      "sha256": "2f650ab3e68302af9fb05b7351a0bb812cd9370db217c1adf7c7d824eae2482a",
+      "exported": "2026-11-28"
     },
     {
       "id": "mcmv-agendamento-2026",
@@ -359,10 +603,10 @@
       "title": "A Prefeitura anunciou a seleção das 40 casas. O resultado não mostrou o critério",
       "url": "https://acopiaratransparente.com.br/#/noticia/mcmv-agendamento-2026",
       "pdf": "publicacoes/noticia-mcmv-agendamento-2026.pdf",
-      "pages": 15,
-      "bytes": 3001486,
-      "sha256": "27cfc970dc777c61d30ba4ae2c457fbfef2923654072f51784db987df1c73b36",
-      "exported": "2026-11-27"
+      "pages": 14,
+      "bytes": 3659917,
+      "sha256": "4b8b5f0190ff5466d970f90dfa76c972a6666aeef4fe82fb9e928af7811dc8e9",
+      "exported": "2026-11-28"
     },
     {
       "id": "estado-saude-1-2mi-2026",
@@ -371,9 +615,9 @@
       "url": "https://acopiaratransparente.com.br/#/noticia/estado-saude-1-2mi-2026",
       "pdf": "publicacoes/noticia-estado-saude-1-2mi-2026.pdf",
       "pages": 6,
-      "bytes": 898825,
-      "sha256": "25a3225cc246353bb7b54da02609dbd6ee051957bb15197fb3880956f30158b3",
-      "exported": "2026-11-27"
+      "bytes": 1668675,
+      "sha256": "45bacbca3cc0518f6b94fa7205be83cdbf4b9f63bd1fb247a52404af716f8765",
+      "exported": "2026-11-28"
     },
     {
       "id": "agora-tem-especialistas-2026",
@@ -382,9 +626,22 @@
       "url": "https://acopiaratransparente.com.br/#/noticia/agora-tem-especialistas-2026",
       "pdf": "publicacoes/noticia-agora-tem-especialistas-2026.pdf",
       "pages": 6,
-      "bytes": 884250,
-      "sha256": "0cd52daf20261e66ab169d6e79edca03dd7c9757fefef604e8a714acb2239157",
-      "exported": "2026-11-27"
+      "bytes": 1333320,
+      "sha256": "db1ca682ecf0a56d4c1a81074c6a2c37a1df07294be268904e1c8e6f7832f350",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/noticia-agora-tem-especialistas-2026-com-fontes.pdf",
+        "pages": 23,
+        "bytes": 1795852,
+        "sha256": "8db033f70a226ce82cb2cddec5a1aafb529193fdbdb6dc1c75c02049caef3767",
+        "documents": [
+          {
+            "title": "Ceará · Lei estadual 14.459/2009",
+            "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2009/lei14459msg7131.pdf",
+            "pages": 16
+          }
+        ]
+      }
     },
     {
       "id": "vice-exonerada-2026",
@@ -392,10 +649,23 @@
       "title": "Vice-prefeita perde secretaria e aponta retaliação política; prefeito nega",
       "url": "https://acopiaratransparente.com.br/#/noticia/vice-exonerada-2026",
       "pdf": "publicacoes/noticia-vice-exonerada-2026.pdf",
-      "pages": 6,
-      "bytes": 832680,
-      "sha256": "67ffefe6883071089c75ea8e13f26ff77cb98f8640f2b2cb4639781201f490d0",
-      "exported": "2026-11-27"
+      "pages": 5,
+      "bytes": 1586914,
+      "sha256": "7e994a58062fab5ea3cedccf168575568b970452b6ca431f48d6d692c6e22f96",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/noticia-vice-exonerada-2026-com-fontes.pdf",
+        "pages": 137,
+        "bytes": 3315249,
+        "sha256": "f92fd655824b3a0d97e051bc47df84ff80193df65fe05a0f913af5ef48651c4f",
+        "documents": [
+          {
+            "title": "Diário Oficial · Portaria 0210/2026 e exoneração da secretária",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/698964F1",
+            "pages": 131
+          }
+        ]
+      }
     },
     {
       "id": "mp-anula-selecao-professores-2025",
@@ -404,9 +674,22 @@
       "url": "https://acopiaratransparente.com.br/#/noticia/mp-anula-selecao-professores-2025",
       "pdf": "publicacoes/noticia-mp-anula-selecao-professores-2025.pdf",
       "pages": 5,
-      "bytes": 1021703,
-      "sha256": "1cb09f784854d003ada0c69dd64d85716594224b9e3b7e01e3b1f44989e09375",
-      "exported": "2026-11-27"
+      "bytes": 1509516,
+      "sha256": "6d48ffac6591b21722615c1c4b71c21523503f5f08f2e83b54a768492e737ee9",
+      "exported": "2026-11-28",
+      "withSources": {
+        "pdf": "publicacoes/noticia-mp-anula-selecao-professores-2025-com-fontes.pdf",
+        "pages": 87,
+        "bytes": 3203550,
+        "sha256": "8b4564e551a3d425e442c974983cc69936f2c01fb4211002bf5fa793b306d4f1",
+        "documents": [
+          {
+            "title": "3001589-70.2025.8.06.0029 - Professores temporarios - Edital 01-2025 (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3001589-70.2025.8.06.0029%20-%20Professores%20temporarios%20-%20Edital%2001-2025%20%28MPCE%29.pdf?download=1",
+            "pages": 81
+          }
+        ]
+      }
     },
     {
       "id": "sessao-camara-mcmv-2026",
@@ -415,9 +698,9 @@
       "url": "https://acopiaratransparente.com.br/#/noticia/sessao-camara-mcmv-2026",
       "pdf": "publicacoes/noticia-sessao-camara-mcmv-2026.pdf",
       "pages": 11,
-      "bytes": 2433593,
-      "sha256": "9e11f8be8f0ec3ff38290d1770c8a470bb6805e7cfb49b1e1eccfc8aeb93214c",
-      "exported": "2026-11-27"
+      "bytes": 2825078,
+      "sha256": "a563125cf3ef460edc72ba529e9bf1fbbb772bec44fe19d3f90da902ac9d7bb6",
+      "exported": "2026-11-28"
     }
   ]
 }

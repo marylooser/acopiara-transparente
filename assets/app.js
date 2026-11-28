@@ -44,7 +44,7 @@
     });
     $$('.tabbar [data-r]').forEach(n => n.classList.toggle('on', n.dataset.r === p || (p === 'caso' && n.dataset.r === 'casos') || (p === 'noticia' && n.dataset.r === 'noticias')));
     closeLayer($('#sheet'), false); closeLayer($('#modal'), false); document.body.classList.remove('has-mbar');
-    const v = { '': home, casos, caso: () => caso(a), noticias, noticia: () => noticia(a), 'linha-do-tempo': tempo, dinheiro, pessoas, pessoa: () => pessoa(a), fiscalize, direitos, denuncie, sobre, processos, editorial, busca: () => { setTimeout(() => openSearch(new URLSearchParams(qs || '').get('q') || ''), 0); return home(); } }[p] || home;
+    const v = { '': home, casos, caso: () => caso(a), noticias, noticia: () => noticia(a), 'linha-do-tempo': tempo, dinheiro, pessoas, pessoa: () => pessoa(a), fiscalize, direitos, denuncie, sobre, processos, editorial, acervo, busca: () => { setTimeout(() => openSearch(new URLSearchParams(qs || '').get('q') || ''), 0); return home(); } }[p] || home;
     main.dataset.page = p || 'inicio';
     main.innerHTML = v(); if (keep !== true) { window.scrollTo({ top: 0, behavior: 'instant' }); main.focus({ preventScroll: true }); }
     after(p, a, qs); animate(main);
@@ -383,6 +383,7 @@
         ${relNot('caso', c.id)}
         ${conferirBloco(c)}
         ${relacionadosBloco(c)}
+        <div id="article-docs" class="article-docs"></div>
         <h2>Fontes</h2><ul class="src">${(c.fontes || []).map(f => `<li><span class="tag">${esc(f.tipo || '')}</span>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)} ↗</a>` : esc(f.titulo)}</li>`).join('')}</ul>
         <p class="note">Indício não é condenação. As pessoas citadas podem apresentar explicações ou documentos; veja <a href="#/sobre">como pedir correção</a> ou <a href="#/denuncie">envie uma informação</a>.</p>
         <div class="pager">${prev ? `<a href="#/caso/${prev.id}"><small>Caso anterior</small>${esc(prev.titulo)}</a>` : '<span></span>'}${next ? `<a href="#/caso/${next.id}"><small>Próximo caso</small>${esc(next.titulo)}</a>` : ''}</div></div>`;
@@ -426,12 +427,19 @@
       ${secao(9, 'Medidas já tomadas e medidas cabíveis', `${n.perguntas?.length ? `<h3>O que a Prefeitura precisa responder</h3><ul class="q">${n.perguntas.map(q => `<li>${esc(q)}</li>`).join('')}</ul>` : ''}${medidasBloco(m)}`)}
     ${secao(10, 'Conclusão crítica', `<div class="analise">${(n.analise || []).map(p => `<p>${esc(p)}</p>`).join('')}</div>${leituraEditorial(n)}`)}
       ${rel.length ? `<h2>Casos do dossiê ligados</h2>${list(rel, cardCaso, 'g2')}` : ''}
+      <div id="article-docs" class="article-docs"></div>
       ${n.documentos?.length ? `<h2>Documentos e onde conferir</h2><ul class="src">${n.documentos.map(d => `<li><a href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.t)} ↗</a></li>`).join('')}</ul>` : ''}
       <p class="note">Esta página separa o fato, atribuído à fonte, da nossa opinião. Se você é citado e quer se manifestar, veja <a href="#/sobre">como pedir correção</a>.</p></div>`;
     return `<header class="casehead"><div class="wrap">${M ? `<div class="heroimg">${SCENES.item(n, true)}</div>` : ''}<div class="row"><div class="c8">
       <div class="chips"><a class="chip" href="#/noticias">← Notícias</a><span class="chip">${esc(fmtData(n.data))}</span><span class="chip">${esc(n.veiculo)}</span></div>
       <h1>${esc(n.titulo)}</h1>${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(n, true)}</div>`}</div></div></header>
       <div class="wrap casebody"><div class="row"><article class="c8">${art}</article>${M ? '' : `<aside class="c4 aside">${E.box}<div class="box toc"><h4>Nesta página</h4><div id="toc"></div></div><div class="box"><h4>Fonte original</h4><a class="btn ghost block" href="${esc(n.url)}" target="_blank" rel="noopener">Abrir ${esc(n.veiculo)} ↗</a></div></aside>`}</div></div>${M ? E.bar : ''}`;
+  }
+
+  function acervo() {
+    return `<section class="block"><div class="wrap"><h1>Acervo documental</h1>
+      <p class="lead">Encontre os documentos do dossiê e baixe os arquivos diretamente pelo Internet Archive.</p>
+      <div id="archive-catalog" class="archive-catalog"><p role="status">Carregando arquivos…</p></div></div></section>`;
   }
 
   /* ---------- LINHA DO TEMPO ---------- */
@@ -935,6 +943,8 @@
   /* ---------- interações por página ---------- */
   function after(p, a, qs) {
     window.PUBLICATIONS?.dates(main,p+'/'+a);
+    window.PUBLICATIONS?.mount($('#article-docs', main), p+'/'+a, { inline: true });
+    if (p === 'acervo') window.PUBLICATIONS?.mountCatalog($('#archive-catalog', main));
     $$('[data-share-page]', main).forEach(b => b.onclick = () => openShare(pageShareItem(b.dataset.sharePage, b.dataset.shareSection)));
     if (p === 'direitos' || p === 'fiscalize') {
       const section = new URLSearchParams(qs || '').get('sec');

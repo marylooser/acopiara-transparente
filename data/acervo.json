@@ -1,0 +1,417 @@
+{
+  "archive": "https://archive.org/details/acopiara-transparente-acervo-documental-2026-20261127",
+  "totalPrepared": 113,
+  "files": [
+    {
+      "title": "Convenios Acopiara",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 57165,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Convenios_Acopiara.csv?download=1"
+    },
+    {
+      "title": "Emendas Convenios Acopiara",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 2163,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Emendas_Convenios_Acopiara.csv?download=1"
+    },
+    {
+      "title": "Emendas Detalhe Acao",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 8602,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Emendas_Detalhe_Acao.csv?download=1"
+    },
+    {
+      "title": "Emendas Parcerias Acopiara",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 4171,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Emendas_Parcerias_Acopiara.csv?download=1"
+    },
+    {
+      "title": "Emendas PlanodeTrabalhoParcerias Acopiara",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 48587,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Emendas_PlanodeTrabalhoParcerias_Acopiara.csv?download=1"
+    },
+    {
+      "title": "Emendas PlanodeTrabalhoTransferenciasEspeciais Acopiara",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 3396,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Emendas_PlanodeTrabalhoTransferenciasEspeciais_Acopiara.csv?download=1"
+    },
+    {
+      "title": "Emendas PorFavorecido Acopiara",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 21169,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Emendas_PorFavorecido_Acopiara.csv?download=1"
+    },
+    {
+      "title": "OrdensBancarias Acopiara 2025-2026",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 142417,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/OrdensBancarias_Acopiara_2025-2026.csv?download=1"
+    },
+    {
+      "title": "OrdensBancarias Convenios Acopiara",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 15294,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/OrdensBancarias_Convenios_Acopiara.csv?download=1"
+    },
+    {
+      "title": "SICONFI DCA 2025",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "JSON",
+      "bytes": 352131,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/SICONFI_DCA_2025.json?download=1"
+    },
+    {
+      "title": "SICONFI Extrato Entregas 2025",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "JSON",
+      "bytes": 11479,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/SICONFI_Extrato_Entregas_2025.json?download=1"
+    },
+    {
+      "title": "SICONFI Extrato Entregas 2026",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "JSON",
+      "bytes": 7814,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/SICONFI_Extrato_Entregas_2026.json?download=1"
+    },
+    {
+      "title": "SICONFI RREO 2025 6bim",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "JSON",
+      "bytes": 738456,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/SICONFI_RREO_2025_6bim.json?download=1"
+    },
+    {
+      "title": "SICONFI RREO 2026 4bim",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "JSON",
+      "bytes": 638126,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/SICONFI_RREO_2026_4bim.json?download=1"
+    },
+    {
+      "title": "Tesouro Constitucionais Acopiara",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 23828,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Tesouro_Constitucionais_Acopiara.csv?download=1"
+    },
+    {
+      "title": "Transferencias Acopiara 2025-2026",
+      "group": "Bases oficiais (dados brutos)",
+      "format": "CSV",
+      "bytes": 638467,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Transferencias_Acopiara_2025-2026.csv?download=1"
+    },
+    {
+      "title": "Portaria MCID 892 2025 MCMV FNHIS Sub50",
+      "group": "Documentos e normas",
+      "format": "PDF",
+      "bytes": 4746063,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Portaria_MCID_892_2025_MCMV_FNHIS_Sub50.pdf?download=1",
+      "pages": 95
+    },
+    {
+      "title": "Relatorio Verbas Federais Acopiara 2025-2026",
+      "group": "Planilhas e relatório",
+      "format": "DOCX",
+      "bytes": 38117,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Relatorio_Verbas_Federais_Acopiara_2025-2026.docx?download=1"
+    },
+    {
+      "title": "Relatorio Verbas Federais Acopiara 2025-2026",
+      "group": "Planilhas e relatório",
+      "format": "PDF",
+      "bytes": 310446,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Relatorio_Verbas_Federais_Acopiara_2025-2026.pdf?download=1",
+      "pages": 7
+    },
+    {
+      "title": "Verbas Federais Acopiara 2025-2026",
+      "group": "Planilhas e relatório",
+      "format": "XLSX",
+      "bytes": 148878,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Verbas_Federais_Acopiara_2025-2026.xlsx?download=1"
+    },
+    {
+      "title": "Caches artistas Ceara",
+      "group": "Verificação da aplicação",
+      "format": "CSV",
+      "bytes": 20045,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Caches_artistas_Ceara.csv?download=1"
+    },
+    {
+      "title": "Festeja empenhos",
+      "group": "Verificação da aplicação",
+      "format": "CSV",
+      "bytes": 5296,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Festeja_empenhos.csv?download=1"
+    },
+    {
+      "title": "Precos eventos municipios CE",
+      "group": "Verificação da aplicação",
+      "format": "CSV",
+      "bytes": 1231279,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Precos_eventos_municipios_CE.csv?download=1"
+    },
+    {
+      "title": "TCECE Acopiara gestores",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 25829,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_gestores.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara itens compoem bens servicos",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 3252912,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_itens_compoem_bens_servicos.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara itens notas fiscais",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 21407003,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_itens_notas_fiscais.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara licitantes fornecedores bens servicos",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 294339,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_licitantes_fornecedores_bens_servicos.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara notas empenhos",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 12405273,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_notas_empenhos.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara notas fiscais",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 6138880,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_notas_fiscais.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara notas pagamentos",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 10466721,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_notas_pagamentos.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara ordenadores despesas",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 29678,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_ordenadores_despesas.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara orgaos",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 11364,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_orgaos.json?download=1"
+    },
+    {
+      "title": "TCECE Acopiara processos administrativos contratacoes",
+      "group": "Verificação da aplicação",
+      "format": "JSON",
+      "bytes": 609862,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/TCECE_Acopiara_processos_administrativos_contratacoes.json?download=1"
+    },
+    {
+      "title": "Relatorio Indicios Acopiara Etapa2",
+      "group": "Verificação da aplicação",
+      "format": "DOCX",
+      "bytes": 24418,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Relatorio_Indicios_Acopiara_Etapa2.docx?download=1"
+    },
+    {
+      "title": "Verificacao Aplicacao Acopiara",
+      "group": "Verificação da aplicação",
+      "format": "XLSX",
+      "bytes": 51406,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Verificacao_Aplicacao_Acopiara.xlsx?download=1"
+    },
+    {
+      "title": "A - Festeja Acopiara 2025 e 2026 - publicacoes oficiais",
+      "group": "Documentação primária",
+      "format": "PDF",
+      "bytes": 98663,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/A%20-%20Festeja%20Acopiara%202025%20e%202026%20-%20publicacoes%20oficiais.pdf?download=1",
+      "pages": 14
+    },
+    {
+      "title": "B - Eventos Karine Pop Som - ARP e contratos",
+      "group": "Documentação primária",
+      "format": "PDF",
+      "bytes": 87681,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/B%20-%20Eventos%20Karine%20Pop%20Som%20-%20ARP%20e%20contratos.pdf?download=1",
+      "pages": 12
+    },
+    {
+      "title": "C - MCMV FNHIS Sub 50 - obra e selecao",
+      "group": "Documentação primária",
+      "format": "PDF",
+      "bytes": 175428,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/C%20-%20MCMV%20FNHIS%20Sub%2050%20-%20obra%20e%20selecao.pdf?download=1",
+      "pages": 38
+    },
+    {
+      "title": "D - ACS incentivos - leis municipais",
+      "group": "Documentação primária",
+      "format": "PDF",
+      "bytes": 74293,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/D%20-%20ACS%20incentivos%20-%20leis%20municipais.pdf?download=1",
+      "pages": 4
+    },
+    {
+      "title": "E - Creches Pro-Infancia - CE-020-2025",
+      "group": "Documentação primária",
+      "format": "PDF",
+      "bytes": 74816,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/E%20-%20Creches%20Pro-Infancia%20-%20CE-020-2025.pdf?download=1",
+      "pages": 4
+    },
+    {
+      "title": "F - Limpeza urbana - CE-019 e CE-024-2025",
+      "group": "Documentação primária",
+      "format": "PDF",
+      "bytes": 72972,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/F%20-%20Limpeza%20urbana%20-%20CE-019%20e%20CE-024-2025.pdf?download=1",
+      "pages": 4
+    },
+    {
+      "title": "G - Sessao da Camara 24-11-2026 - transcricao",
+      "group": "Documentação primária",
+      "format": "PDF",
+      "bytes": 136569,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/G%20-%20Sessao%20da%20Camara%2024-11-2026%20-%20transcricao.pdf?download=1",
+      "pages": 19
+    },
+    {
+      "title": "H - Contratos e aditivos de acrescimo (portal)",
+      "group": "Documentação primária",
+      "format": "XLSX",
+      "bytes": 28633,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/H%20-%20Contratos%20e%20aditivos%20de%20acrescimo%20%28portal%29.xlsx?download=1"
+    },
+    {
+      "title": "Relatorio Irregularidades Acopiara Etapa3",
+      "group": "Documentação primária",
+      "format": "DOCX",
+      "bytes": 38904,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Relatorio_Irregularidades_Acopiara_Etapa3.docx?download=1"
+    },
+    {
+      "title": "3000422-81.2026.8.06.0029 - Hospital Municipal - CREMEC (MPCE)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 709103,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000422-81.2026.8.06.0029%20-%20Hospital%20Municipal%20-%20CREMEC%20%28MPCE%29.pdf?download=1",
+      "pages": 22
+    },
+    {
+      "title": "3000715-85.2025.8.06.0029 - Salarios de dez-2024 e FUNDEB (Sindicato)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 999289,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000715-85.2025.8.06.0029%20-%20Salarios%20de%20dez-2024%20e%20FUNDEB%20%28Sindicato%29.pdf?download=1",
+      "pages": 30
+    },
+    {
+      "title": "3000907-81.2026.8.06.0029 - Capacita+ FUNCEPE (acao popular)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 1803793,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000907-81.2026.8.06.0029%20-%20Capacita%2B%20FUNCEPE%20%28acao%20popular%29.pdf?download=1",
+      "pages": 84
+    },
+    {
+      "title": "3001048-08.2023.8.06.0029 - Professores temporarios - acao de 2023 (MPCE)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 2472836,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3001048-08.2023.8.06.0029%20-%20Professores%20temporarios%20-%20acao%20de%202023%20%28MPCE%29.pdf?download=1",
+      "pages": 81
+    },
+    {
+      "title": "3001589-70.2025.8.06.0029 - Professores temporarios - Edital 01-2025 (MPCE)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 1868948,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3001589-70.2025.8.06.0029%20-%20Professores%20temporarios%20-%20Edital%2001-2025%20%28MPCE%29.pdf?download=1",
+      "pages": 81
+    },
+    {
+      "title": "3002583-64.2026.8.06.0029 - Pregao 017-2026 STDS cestas basicas (GBS)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 2977253,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002583-64.2026.8.06.0029%20-%20Pregao%20017-2026%20STDS%20cestas%20basicas%20%28GBS%29.pdf?download=1",
+      "pages": 53
+    },
+    {
+      "title": "3002615-06.2025.8.06.0029 - CP-001-2025 OSC saude (acao popular)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 1856600,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002615-06.2025.8.06.0029%20-%20CP-001-2025%20OSC%20saude%20%28acao%20popular%29.pdf?download=1",
+      "pages": 79
+    },
+    {
+      "title": "3002663-62.2025.8.06.0029 - Limpeza urbana - Pre-qualificacao 003-2025 e cautelar do TCE (Agro Ambiental)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 1621058,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002663-62.2025.8.06.0029%20-%20Limpeza%20urbana%20-%20Pre-qualificacao%20003-2025%20e%20cautelar%20do%20TCE%20%28Agro%20Ambiental%29.pdf?download=1",
+      "pages": 43
+    },
+    {
+      "title": "3003696-53.2026.8.06.0029 - CP-002-2026 Organizacao Social saude (acao popular)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 803788,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3003696-53.2026.8.06.0029%20-%20CP-002-2026%20Organizacao%20Social%20saude%20%28acao%20popular%29.pdf?download=1",
+      "pages": 45
+    },
+    {
+      "title": "3005876-76.2025.8.06.0029 - Psicologos e assistentes sociais nas escolas (MPCE)",
+      "group": "Processos judiciais (peças principais)",
+      "format": "PDF",
+      "bytes": 1079485,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3005876-76.2025.8.06.0029%20-%20Psicologos%20e%20assistentes%20sociais%20nas%20escolas%20%28MPCE%29.pdf?download=1",
+      "pages": 31
+    },
+    {
+      "title": "Fechamento Dossie Federal Acopiara",
+      "group": "Fechamento federal",
+      "format": "DOCX",
+      "bytes": 27108,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Fechamento_Dossie_Federal_Acopiara.docx?download=1"
+    },
+    {
+      "title": "Dossie Estadual Municipal Acopiara Relatorio Inicial",
+      "group": "Dossiê estadual e municipal",
+      "format": "DOCX",
+      "bytes": 21455,
+      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Dossie_Estadual_Municipal_Acopiara_Relatorio_Inicial.docx?download=1"
+    }
+  ]
+}
