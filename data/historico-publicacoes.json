@@ -4,8 +4,8 @@
   "entries": {
     "caso/mcmv-40-familias": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "29b81b90a4dabd663ca2086c0a5b6dd46d75861cb034543f6fea771286154585",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "94cfa40dabc038d7174ce0120d1e225bede2dcd4ae4d77b332ff97d3640fe198",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -18,6 +18,10 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
@@ -61,8 +65,8 @@
     },
     "caso/transporte-escolar-aditivos": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "2c436cf062d200b5b46601e5a1c557f5253da08322d60fb57cec77bc8396391b",
+      "updatedAt": "2026-11-28T17:38:02-03:00",
+      "contentHash": "95c889eac0dca7f32817c66a0d4bc74145f31c36224a16bdde32862dc3f46bce",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -75,13 +79,17 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:38:02-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
     "caso/creches-pro-infancia": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "b96a9ba0aa63f90d20503344b4ec6df495926d8c5c97b66acc1f7474d033a8a6",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "a46c807ef3009d408c70a237a3d0de69175a3be898920f8a86a4e6a73742da54",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -94,13 +102,17 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
     "caso/agentes-comunitarios-saude": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "249f34789dc744fb072042fc75a894204bb4f1a6c227f3bbcec3b2dd66363e4f",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "bd45062d7fafa22d63680d72684fbe34d86013360124b70bc6488bc3c99bd1a7",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -113,6 +125,10 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
@@ -255,8 +271,8 @@
     },
     "caso/limpeza-urbana": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "f2b2cb3722c296a1d355a17efb4031a5b0effa1d87452ae25f097d4f2ea84e23",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "89127942facb9cbd2e5ab31ea49fc6de90843b48307104bc3a9645f6d90b2778",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -269,6 +285,10 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
@@ -331,8 +351,8 @@
     },
     "caso/padroes-processos-judiciais": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "1c1609b81a8cc13466a09482a5284cc9d64d019df3af8f2b71dc066f9ab6c2d9",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "f5dfd8af29db21f6ba2bd70cc1d0c360718d50c717ccbd4c45d4d91b3b6f960f",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -345,6 +365,10 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
@@ -369,8 +393,8 @@
     },
     "caso/afirmacoes-confrontadas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "357ecb7dfdcc28177cd9de9a6fef5c70483b138bcdb0e124d3e8c261ba15d37d",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "a45b93f4d9db64c0e2b04fee2a96343c9810d05e8b6e6c3636e9119f99e08b2d",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -383,6 +407,10 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
@@ -529,8 +557,8 @@
     },
     "caso/modo-de-operar": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "bc218d85b9ba40e64ca5df1d34abb446cb15d758216e480a5d002ba3dcada716",
+      "updatedAt": "2026-11-28T17:38:02-03:00",
+      "contentHash": "87540a95882c6f4e68990ef17ae60738dc7f26e047f0f89c8fa82a83e51445ac",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -543,6 +571,10 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:38:02-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
@@ -624,8 +656,8 @@
     },
     "noticia/mcmv-agendamento-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "b922b669af2e5c62f81840ef09773b79865cd378ce5de623e38a9be2b6135f63",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "f68597edefc93bfc267d8ce5a5325968c7742832e55e04acc5d146adbff138cd",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -638,6 +670,10 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
         }
       ]
     },
@@ -719,8 +755,8 @@
     },
     "noticia/sessao-camara-mcmv-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "e9ad04e0673e86c6f48729c6ac69136183da8ab0960ca1145387153b3ee16e78",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "2aa241ff5a85f1eb707b93a6479612969fcc178b96d8c964df87a34f25b05d3e",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -733,6 +769,54 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
+        }
+      ]
+    },
+    "caso/quadra-ebron": {
+      "registeredAt": "2026-11-28T17:42:33-03:00",
+      "updatedAt": "2026-11-28T17:42:33-03:00",
+      "contentHash": "bccba96025914f4e5f3cbe6fca6e9563a9105298444bc65973800ff0832a5cc6",
+      "events": [
+        {
+          "at": "2026-11-28T17:42:33-03:00",
+          "description": "Primeiro registro preservado da publicação."
+        }
+      ]
+    },
+    "caso/psicologia-escolas": {
+      "registeredAt": "2026-11-28T17:34:45-03:00",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "f1a4fd0e3e83fa38864b459a9acc652b1d7d6daec864688cbd2ac4040ecb55e2",
+      "events": [
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Primeiro registro preservado da publicação."
+        }
+      ]
+    },
+    "noticia/conselho-habitacao-regimento-2026": {
+      "registeredAt": "2026-11-28T17:34:45-03:00",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "8447d9205a3c64ca4d7f1ba24e498efd3a14c4a251992d00d0914dc6b39ebf99",
+      "events": [
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Primeiro registro preservado da publicação."
+        }
+      ]
+    },
+    "noticia/ce-166-ebron-contrato-2026": {
+      "registeredAt": "2026-11-28T17:34:45-03:00",
+      "updatedAt": "2026-11-28T17:34:45-03:00",
+      "contentHash": "1276ded3116b8a1f5447083071684508caba4eb9438fdeca373cd45c52e166f0",
+      "events": [
+        {
+          "at": "2026-11-28T17:34:45-03:00",
+          "description": "Primeiro registro preservado da publicação."
         }
       ]
     }

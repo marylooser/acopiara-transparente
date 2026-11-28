@@ -4,18 +4,18 @@
     {
       "id": "mcmv-40-familias",
       "kind": "caso",
-      "title": "Seleção das 40 casas de Acopiara foi publicada sem as notas das famílias",
+      "title": "Prefeitura selecionou 40 famílias sem publicar as notas e usou teto de renda R$ 350 menor",
       "url": "https://acopiaratransparente.com.br/#/caso/mcmv-40-familias",
       "pdf": "publicacoes/caso-mcmv-40-familias.pdf",
-      "pages": 21,
-      "bytes": 2917237,
-      "sha256": "38506a852d5a79686060e051e9802cbc330ad24338e46442ba099b06d30f3c7d",
+      "pages": 23,
+      "bytes": 3612662,
+      "sha256": "a021ee6fcdb98827e3f92e90e35b22a8cfdf2239866b4a4ae83d1c83a91b5709",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-mcmv-40-familias-com-fontes.pdf",
-        "pages": 223,
-        "bytes": 6291905,
-        "sha256": "2cd449eb57cb4a25d4519d2ada8033ff3c04ef15174b27b120da0609a5fdcf1d",
+        "pages": 225,
+        "bytes": 6886686,
+        "sha256": "3ffc4c47041abf330e2399d6637add9ea80dd452d30e041dc833e0f4a38e97b9",
         "documents": [
           {
             "title": "Ministério das Cidades · Portaria MCID 892/2025, versão compilada",
@@ -81,18 +81,18 @@
     {
       "id": "transporte-escolar-aditivos",
       "kind": "caso",
-      "title": "Transporte escolar de Acopiara: portal mostra valor quase 90% acima do contrato original",
+      "title": "Transporte escolar teve aditivo de R$ 734 mil e contratos após aviso de revogação do pregão",
       "url": "https://acopiaratransparente.com.br/#/caso/transporte-escolar-aditivos",
       "pdf": "publicacoes/caso-transporte-escolar-aditivos.pdf",
-      "pages": 18,
-      "bytes": 1368410,
-      "sha256": "c4d878fc6e3c657c4332ddc3d130ff816c63870f7afad864f2ad152f0fcd7a62",
+      "pages": 42,
+      "bytes": 1656175,
+      "sha256": "75947924688a151ee8a50e087faf97057a38d44d70b7fd1406cfc48171a7a8e7",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-transporte-escolar-aditivos-com-fontes.pdf",
-        "pages": 263,
-        "bytes": 4982554,
-        "sha256": "09d61d0c774c94dd39231013787f22374c59669abc8294051ade4d836f649f57",
+        "pages": 287,
+        "bytes": 4970532,
+        "sha256": "fb4d4d6f30716a6bbc266cbd6b833dcf2e76d847780b24d80f7c292934908021",
         "documents": [
           {
             "title": "Diário Oficial de 18/03/2025 · extratos dos contratos 2025.01.29.01 e 2025.01.29.02",
@@ -113,15 +113,15 @@
       "title": "Creche de Moreiras: aditivo aumenta contrato em R$ 351,7 mil",
       "url": "https://acopiaratransparente.com.br/#/caso/creches-pro-infancia",
       "pdf": "publicacoes/caso-creches-pro-infancia.pdf",
-      "pages": 10,
-      "bytes": 1836616,
-      "sha256": "9a2291a1a80968661dad9c7cc5d94488af6b4823905b9e65d96615f8b62e8442",
+      "pages": 16,
+      "bytes": 1882500,
+      "sha256": "4675bc8f69f82af692f1b8cb09aa8d2b86d978136bbef580620701b633720125",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-creches-pro-infancia-com-fontes.pdf",
-        "pages": 155,
-        "bytes": 4010654,
-        "sha256": "52426cc59d38a4b2ec1084743e1d2694df03fa5d44d7022abe45cd71f5c34d7a",
+        "pages": 161,
+        "bytes": 3962924,
+        "sha256": "d1df95b18f7ef6cd7e05cf0bd9f86f0cf6ef3c994fd2486acf74b60bd5763153",
         "documents": [
           {
             "title": "Diário Oficial 3.892 · extrato do aditivo da creche de Moreiras",
@@ -134,18 +134,18 @@
     {
       "id": "agentes-comunitarios-saude",
       "kind": "caso",
-      "title": "Dinheiro federal dos agentes de saúde foi pago a uma associação",
+      "title": "Prefeitura pagou R$ 1,31 milhão à associação de agentes e precisa provar a destinação",
       "url": "https://acopiaratransparente.com.br/#/caso/agentes-comunitarios-saude",
       "pdf": "publicacoes/caso-agentes-comunitarios-saude.pdf",
-      "pages": 7,
-      "bytes": 1359067,
-      "sha256": "ae8b8462e0f6392bf55a147343a53da9d4a8a8d4c0323eb30de21e68677b12af",
+      "pages": 11,
+      "bytes": 1414859,
+      "sha256": "fafe022a72c0920778381d5173c7a6198dfbdd97781ed6ef9ee09f79634a2f38",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-agentes-comunitarios-saude-com-fontes.pdf",
-        "pages": 219,
-        "bytes": 4554692,
-        "sha256": "01314342053018a73531a6e15fba5a2ff1914d81a5781b00f0090511eb5d0757",
+        "pages": 223,
+        "bytes": 4537359,
+        "sha256": "c12d83a4918083db6eb20773ae53412b5264d9e3ac2b2eb51c08fb47e673284f",
         "documents": [
           {
             "title": "Diário Oficial de 04/06/2026 · Leis 2.305 e 2.306 sobre incentivos aos ACS",
@@ -263,18 +263,18 @@
     {
       "id": "limpeza-urbana",
       "kind": "caso",
-      "title": "Limpeza urbana: Tribunal de Contas barrou licitação de R$ 13,8 milhões",
+      "title": "Limpeza urbana teve licitação de R$ 13,8 milhões barrada e voltou à Câmara por cobrança de coleta",
       "url": "https://acopiaratransparente.com.br/#/caso/limpeza-urbana",
       "pdf": "publicacoes/caso-limpeza-urbana.pdf",
-      "pages": 9,
-      "bytes": 1279168,
-      "sha256": "7dc06eaaa29e438d64aea7b371e01cc36085f57f0f951f321729ebc83216bb8e",
+      "pages": 12,
+      "bytes": 1459475,
+      "sha256": "ccf0461cde26bf64a4b538ec087b61bf4b8e814114f166313a2c8572bd54df74",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-limpeza-urbana-com-fontes.pdf",
-        "pages": 53,
-        "bytes": 2853121,
-        "sha256": "5aa54ba96a215c3d0669b68245124e7524c21ebd18743beb7c84589af1ac606a",
+        "pages": 56,
+        "bytes": 2945273,
+        "sha256": "45e72d8474cefd703e57163df6b689efb178efa50edbed564ee1a3c604093868",
         "documents": [
           {
             "title": "3002663-62.2025.8.06.0029 - Limpeza urbana - Pre-qualificacao 003-2025 e cautelar do TCE (Agro Ambiental) · peças disponíveis no acervo",
@@ -323,15 +323,15 @@
       "title": "Dez processos judiciais sobre Acopiara mostram problemas que se repetem",
       "url": "https://acopiaratransparente.com.br/#/caso/padroes-processos-judiciais",
       "pdf": "publicacoes/caso-padroes-processos-judiciais.pdf",
-      "pages": 4,
-      "bytes": 757465,
-      "sha256": "453de17de2a08998e10bf36cb6528a0564f2fb0aba6c3ac1c712e26d20feb3a0",
+      "pages": 5,
+      "bytes": 797616,
+      "sha256": "95a351ad9f5e15b8be44a70fd6464cd229f33275781005b454f8dff32d8d9848",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-padroes-processos-judiciais-com-fontes.pdf",
-        "pages": 554,
-        "bytes": 14754382,
-        "sha256": "6738e75c3935f858391407fb30c6675341ec78628cc90feb8f4bcb5720dd2458",
+        "pages": 555,
+        "bytes": 14754009,
+        "sha256": "90617030383f5d9674e19c0cf86e773c8bee8dee2a3d622cda3bebaf9c87c748",
         "documents": [
           {
             "title": "3000422-81.2026.8.06.0029 - Hospital Municipal - CREMEC (MPCE) · peças disponíveis no acervo",
@@ -404,8 +404,8 @@
       "url": "https://acopiaratransparente.com.br/#/caso/afirmacoes-confrontadas",
       "pdf": "publicacoes/caso-afirmacoes-confrontadas.pdf",
       "pages": 13,
-      "bytes": 1449929,
-      "sha256": "4ab6fb2e03273df88615d407ac1e5ef4d1c6382c8e218a2ee2001a5cec06b30a",
+      "bytes": 1480483,
+      "sha256": "f570742b49efe6e89cf55d0d4e2cb71923ccce737a301161ce287f0471652257",
       "exported": "2026-11-28"
     },
     {
@@ -509,15 +509,15 @@
       "title": "Seleções da Prefeitura repetem o mesmo problema: listas de aprovados sem notas",
       "url": "https://acopiaratransparente.com.br/#/caso/modo-de-operar",
       "pdf": "publicacoes/caso-modo-de-operar.pdf",
-      "pages": 6,
-      "bytes": 1060538,
-      "sha256": "0c7894bd6b80b2266d4e720aa82237af8a42d9a9f1bd31a2ef73aebaf3af4a64",
+      "pages": 8,
+      "bytes": 1105494,
+      "sha256": "5265ffa1039e25b7bd6dda81941221b39ff11274cdc969ced7f0cb9b21271159",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-modo-de-operar-com-fontes.pdf",
-        "pages": 91,
-        "bytes": 2780495,
-        "sha256": "3d93eaae1f107b56424096642784b64a07e95ae382a3c34f163c8a4eb02338f3",
+        "pages": 93,
+        "bytes": 2776903,
+        "sha256": "49d0731a2e5b6f02972c1004c9662ee6e313ca2a3e29df7e57f9e8560f8af27e",
         "documents": [
           {
             "title": "3000907-81.2026.8.06.0029 - Capacita+ FUNCEPE (acao popular) · peças disponíveis no acervo",
@@ -563,6 +563,39 @@
       "exported": "2026-11-28"
     },
     {
+      "id": "quadra-ebron",
+      "kind": "caso",
+      "title": "Quadra do Ebron ficou inacabada e ganhou contrato de R$ 450 mil. Cadê a entrega?",
+      "url": "https://acopiaratransparente.com.br/#/caso/quadra-ebron",
+      "pdf": "publicacoes/caso-quadra-ebron.pdf",
+      "pages": 5,
+      "bytes": 793207,
+      "sha256": "8571f46baceb7d4c31dbcd33f70c4276940bec42c95e6b0ae20e045dca50d471",
+      "exported": "2026-11-28"
+    },
+    {
+      "id": "psicologia-escolas",
+      "kind": "caso",
+      "title": "MP cobra psicólogos e assistentes sociais nas escolas. Prefeitura alega restrição de orçamento.",
+      "url": "https://acopiaratransparente.com.br/#/caso/psicologia-escolas",
+      "pdf": "publicacoes/caso-psicologia-escolas.pdf",
+      "pages": 4,
+      "bytes": 610344,
+      "sha256": "dbd70e15620a5b556d1c87a282b1ff7584cf46f1abeb39bc2a92f3f8a96b3568",
+      "exported": "2026-11-28"
+    },
+    {
+      "id": "conselho-habitacao-regimento-2026",
+      "kind": "noticia",
+      "title": "Conselho de Habitação ganha regimento. Onde estão as notas das 40 casas?",
+      "url": "https://acopiaratransparente.com.br/#/noticia/conselho-habitacao-regimento-2026",
+      "pdf": "publicacoes/noticia-conselho-habitacao-regimento-2026.pdf",
+      "pages": 6,
+      "bytes": 981200,
+      "sha256": "b0f3a5455883ac31f08bacd364295ff9f9d909512d7bf6a08f39dcea85c2e544",
+      "exported": "2026-11-28"
+    },
+    {
       "id": "oncologia-cariri-2026",
       "kind": "noticia",
       "title": "Pacientes com câncer: Acopiara prevê apoio de R$ 172 mil e precisa publicar regras de acesso",
@@ -598,14 +631,25 @@
       "exported": "2026-11-28"
     },
     {
+      "id": "ce-166-ebron-contrato-2026",
+      "kind": "noticia",
+      "title": "CE-166 tem contrato estadual de R$ 21,46 milhões. Quanto já foi feito até o Ebron?",
+      "url": "https://acopiaratransparente.com.br/#/noticia/ce-166-ebron-contrato-2026",
+      "pdf": "publicacoes/noticia-ce-166-ebron-contrato-2026.pdf",
+      "pages": 4,
+      "bytes": 927107,
+      "sha256": "02818c22eb386da729acb470c44ee02acf8040d3379ceef31828b15190704aef",
+      "exported": "2026-11-28"
+    },
+    {
       "id": "mcmv-agendamento-2026",
       "kind": "noticia",
-      "title": "A Prefeitura anunciou a seleção das 40 casas. O resultado não mostrou o critério",
+      "title": "Prefeitura anunciou a seleção das 40 casas e publicou o resultado sem a classificação",
       "url": "https://acopiaratransparente.com.br/#/noticia/mcmv-agendamento-2026",
       "pdf": "publicacoes/noticia-mcmv-agendamento-2026.pdf",
-      "pages": 14,
-      "bytes": 3659917,
-      "sha256": "4b8b5f0190ff5466d970f90dfa76c972a6666aeef4fe82fb9e928af7811dc8e9",
+      "pages": 17,
+      "bytes": 3772510,
+      "sha256": "ede9f794454cc4e843dd557af394e41a2526eb461aca0862212386bc6b11259f",
       "exported": "2026-11-28"
     },
     {
@@ -694,12 +738,12 @@
     {
       "id": "sessao-camara-mcmv-2026",
       "kind": "noticia",
-      "title": "Na Câmara, secretário de Acopiara não apresentou as notas da seleção das 40 casas",
+      "title": "Secretário foi à Câmara explicar as 40 casas e saiu sem apresentar as notas",
       "url": "https://acopiaratransparente.com.br/#/noticia/sessao-camara-mcmv-2026",
       "pdf": "publicacoes/noticia-sessao-camara-mcmv-2026.pdf",
-      "pages": 11,
-      "bytes": 2825078,
-      "sha256": "a563125cf3ef460edc72ba529e9bf1fbbb772bec44fe19d3f90da902ac9d7bb6",
+      "pages": 13,
+      "bytes": 3191233,
+      "sha256": "1829022be28fa3c763b4a9af4a43117d460af9aa5634d511b34a887d418d7001",
       "exported": "2026-11-28"
     }
   ]

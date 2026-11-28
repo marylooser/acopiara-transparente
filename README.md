@@ -30,7 +30,7 @@ A pasta `api/` contém funções para outras possibilidades de backend. O GitHub
 
 ## Matérias em PDF
 
-As 30 matérias de casos e 8 notícias possuem versões completas em `publicacoes/`. O diálogo Compartilhar oferece download do documento e preparação para envio como arquivo PDF nos dispositivos compatíveis. A preparação ocorre sob demanda, sem transferir PDFs quando o visitante escolhe compartilhar somente uma imagem ou link. Onde o envio nativo não é suportado, o download continua disponível.
+As matérias de casos e notícias do portal possuem versões completas em `publicacoes/`. O diálogo Compartilhar oferece download do documento e preparação para envio como arquivo PDF nos dispositivos compatíveis. A preparação ocorre sob demanda, sem transferir PDFs quando o visitante escolhe compartilhar somente uma imagem ou link. Onde o envio nativo não é suportado, o download continua disponível.
 
 O manifesto `data/publicacoes.json` relaciona tipo, identificador, data da exportação, páginas, tamanho e SHA-256. O parâmetro de versão deriva do hash para impedir que um PDF antigo seja reutilizado depois de uma atualização. As versões contêm os textos das seções, tabelas, recortes e referências; tabelas largas usam páginas em paisagem. Arquivos não são pré-carregados pelo aplicativo.
 
