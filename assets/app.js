@@ -10,6 +10,7 @@
   const SITE = 'www.acopiaratransparente.com.br';
   const mq = matchMedia('(max-width: 760px)'); let M = mq.matches;
   let CASOS = [], X = {}, NOT = [], PERF = [], DIN = {}, PROC = [], HISTORICO = {};
+  let INDICADORES = [], EXECUCAO = null, DIARIAS_PAGAS = null;
   const stCls = s => s === 'comprovado' ? 'st-comprovado' : s === 'em juízo' ? 'st-juizo' : 'st-indicio';
   const stChip = s => `<span class="chip ${stCls(s)}">${esc(s || 'indício a apurar')}</span>`;
   const per = p => p ? CARDS.fmtPer(p) : '';
@@ -21,14 +22,19 @@
   const toast = t => { const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2600); };
 
   document.body.classList.toggle('m', M);
-  const j = u => fetch(u, { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).catch(() => []);
-  Promise.all([j('data/casos.json'), j('data/site.json'), j('data/noticias.json'), j('data/perfis.json'), j('data/dinheiro.json'), j('data/processos.json'), j('data/perfis-complementares.json'), PUBLICATIONS.loadHistory()]).then(([c, x, n, p, d, pr, profiles, history]) => {
+  const j = u => fetch(u, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  Promise.all([
+    j('data/casos.json'), j('data/site.json'), j('data/noticias.json'), j('data/perfis.json'),
+    j('data/dinheiro.json'), j('data/processos.json'), j('data/perfis-complementares.json'),
+    PUBLICATIONS.loadHistory(), j('data/execucao-dos-casos.json'), j('data/diarias-pagas.json')
+  ]).then(([c, x, n, p, d, pr, profiles, history, execution, diarias]) => {
     HISTORICO = history?.entries || {};
-    window.PROFILES?.set(profiles);
+    window.PROFILES?.set(profiles || []);
     DIN = d || {}; PROC = pr || [];
-    CASOS = c; X = x; NOT = (n || []).sort((a, b) => b.data.localeCompare(a.data)); PERF = p || [];
-    (X.numeros || []).forEach(n => { if (n.chave === 'casos') n.valor = String(CASOS.length); });
-    (X.balanco?.numeros || []).forEach(n => { if (n.chave === 'casos') n.n = CASOS.length; });
+    CASOS = c || []; X = x || {}; NOT = (n || []).sort((a, b) => b.data.localeCompare(a.data)); PERF = p || [];
+    EXECUCAO = resumirExecucao(execution, c);
+    DIARIAS_PAGAS = diarias;
+    INDICADORES = indicadoresInicio(c, n, pr, X.dinheiro);
     $('#footdoodle').innerHTML = SCENES.footer(); route(); animate($('.foot')); chrome();
   });
   window.addEventListener('hashchange', route);
@@ -37,7 +43,7 @@
   /* ---------- roteador ---------- */
   function route(keep) {
     const h = location.hash.replace(/^#\/?/, ''); const [path, qs] = h.split('?'); const [p, ...rest] = path.split('/'); const a = decodeURIComponent(rest.join('/') || '');
-    const current = p === 'caso' ? 'casos' : p === 'noticia' ? 'noticias' : p === 'pessoa' ? 'pessoas' : p;
+    const current = p === 'caso' ? 'casos' : p === 'noticia' ? 'noticias' : (p === 'pessoa' || p === 'diarias') ? 'pessoas' : p;
     $$('.nav a,.tabbar [data-r]').forEach(n => {
       const on = n.getAttribute('href') === '#/' + current;
       n.classList.toggle('on', on);
@@ -45,7 +51,7 @@
     });
     $$('.tabbar [data-r]').forEach(n => n.classList.toggle('on', n.dataset.r === p || (p === 'caso' && n.dataset.r === 'casos') || (p === 'noticia' && n.dataset.r === 'noticias')));
     closeLayer($('#sheet'), false); closeLayer($('#modal'), false); document.body.classList.remove('has-mbar');
-    const v = { '': home, casos, caso: () => caso(a), noticias, noticia: () => noticia(a), 'linha-do-tempo': tempo, dinheiro, pessoas, pessoa: () => pessoa(a), fiscalize, direitos, denuncie, sobre, processos, editorial, acervo, busca: () => { setTimeout(() => openSearch(new URLSearchParams(qs || '').get('q') || ''), 0); return home(); } }[p] || home;
+    const v = { '': home, casos, caso: () => caso(a), noticias, noticia: () => noticia(a), 'linha-do-tempo': tempo, dinheiro, pessoas, diarias: () => DIARIAS.render(DIARIAS_PAGAS), pessoa: () => pessoa(a), fiscalize, direitos, denuncie, sobre, processos, editorial, acervo, busca: () => { setTimeout(() => openSearch(new URLSearchParams(qs || '').get('q') || ''), 0); return home(); } }[p] || home;
     main.dataset.page = p || 'inicio';
     main.innerHTML = v(); if (keep !== true) { window.scrollTo({ top: 0, behavior: 'instant' }); main.focus({ preventScroll: true }); }
     after(p, a, qs); animate(main);
@@ -293,6 +299,51 @@
       }, 'g2')}
     </div></section>`;
   }
+  function resumirExecucao(base, casos) {
+    if (!base?.notas || !Array.isArray(casos)) return null;
+    const publicados = new Set(casos.map(c => c.id));
+    const vinculados = new Set();
+    let bruto = 0, anulado = 0, pago = 0, registros = 0;
+
+    for (const nota of Object.values(base.notas)) {
+      const ativos = nota.casos.filter(id => publicados.has(id));
+      if (!ativos.length) continue;
+      ativos.forEach(id => vinculados.add(id));
+      bruto += nota.bruto;
+      anulado += nota.anulado;
+      pago += nota.pago;
+      registros++;
+    }
+
+    return {
+      bruto: bruto / 100, anulado: anulado / 100, liquido: (bruto - anulado) / 100,
+      pago: pago / 100, registros, casos: vinculados.size,
+      periodo: `${fmtData(base.inicio.slice(0, 7))} a ${fmtData(base.corte.slice(0, 7))}`,
+      corte: base.corte, fonte: base.fonte
+    };
+  }
+  function somarProgramas(linhas) {
+    const totais = linhas.reduce((a, l) => ({
+      recebido: a.recebido + Math.round(l.recebido * 100),
+      pago: a.pago + Math.round(l.pago * 100)
+    }), { recebido: 0, pago: 0 });
+    return { r: totais.recebido / 100, p: totais.pago / 100, g: (totais.recebido - totais.pago) / 100 };
+  }
+  function indicadoresInicio(casos, noticias, processos, dinheiro) {
+    const contagem = itens => Array.isArray(itens) ? itens.length.toLocaleString('pt-BR') : '—';
+    const comparacao = dinheiro?.linhas?.length ? somarProgramas(dinheiro.linhas) : null;
+    return [
+      { valor: contagem(casos), rotulo: 'Casos publicados', link: '#/casos' },
+      { valor: contagem(noticias), rotulo: 'Notícias e análises publicadas', link: '#/noticias' },
+      { valor: contagem(processos), rotulo: 'Processos e procedimentos acompanhados', link: '#/processos' },
+      { valor: Number.isFinite(dinheiro?.universo?.total) ? fmtN(dinheiro.universo.total) : '—',
+        rotulo: 'Transferências federais identificadas', periodo: dinheiro?.universo?.periodo, link: '#/dinheiro?trecho=d-contexto' },
+      { valor: comparacao ? fmtN(comparacao.g) : '—', rotulo: 'Diferença entre repasses e pagamentos nos programas comparados',
+        periodo: dinheiro?.recorte, link: '#/dinheiro?trecho=d-uniao' },
+      { valor: EXECUCAO ? fmtN(EXECUCAO.pago) : '—', rotulo: 'Pagamentos nas notas dos casos',
+        periodo: EXECUCAO?.periodo, link: '#/dinheiro?trecho=d-empenhos-casos' }
+    ];
+  }
   function home() {
     const destaques = (X.destaques || []).map(id => CASOS.find(c => c.id === id)).filter(Boolean);
     const intro = String(X.intro || ''), split = intro.indexOf('. ');
@@ -304,7 +355,7 @@
       <div class="btns hero-actions"><a class="btn solid" href="#/casos">Explorar os casos <span aria-hidden="true">↗</span></a><a class="btn ghost" href="#/noticias">Notícias e análises</a><button class="btn ghost portal-share" data-share-page="inicio" data-share-section="">${ic('share')}Compartilhar portal</button></div>
       <a class="source-note" href="#/sobre">${ic('casos')}Documentos públicos. Fontes para conferir.<span aria-hidden="true">→</span></a>
       </div><div class="c5 heroart">${M ? '' : `<figure class="capa">${SCENES.cover()}<figcaption>Arco da Santa · entrada de Acopiara</figcaption></figure>`}</div></div>${M ? `<div class="heroart m"><figure class="capa">${SCENES.cover()}<figcaption>Arco da Santa · entrada de Acopiara</figcaption></figure></div>` : ''}
-      <div class="stats" aria-label="O dossiê em números">${(X.numeros || []).map(n => `<div class="stat"><b class="summary-value">${nb(summaryValue(n.valor))}</b><span>${esc(n.rotulo)}</span></div>`).join('')}</div>
+      <nav class="stats" aria-label="O dossiê em números">${INDICADORES.map(n => `<a class="stat" href="${esc(n.link)}"><b class="summary-value">${nb(summaryValue(n.valor))}</b><span>${esc(n.rotulo)}</span>${n.periodo ? `<small>${esc(n.periodo)}</small>` : ''}</a>`).join('')}</nav>
     </div></section>
     ${publicacoesRecentes()}
     <section class="block"><div class="wrap"><div class="sec-head"><div><div class="kicker">Comece por aqui</div><h2>Os casos que mais pesam no bolso de Acopiara</h2></div>${M ? '' : `<a class="btn ghost" href="#/casos">Todos os ${CASOS.length} casos</a>`}</div>
@@ -319,8 +370,9 @@
   function balanco() {
     const b = X.balanco || {};
     return `<section class="balanco"><div class="wrap"><div class="kicker">O balanço</div><h2 style="font-size:clamp(28px,4vw,44px)">${esc(b.titulo)}</h2><p class="lead">${esc(b.intro)}</p>
-      <div class="bigs">${(b.numeros || []).map(n => `<div><b class="summary-value" data-n="${n.n}" data-pre="${esc(n.pre || '')}" data-suf="${esc(n.suf || '')}" data-dec="${n.dec || 0}">${esc(n.pre || '')}0${esc(n.suf || '')}</b><span>${esc(n.rotulo)}</span></div>`).join('')}</div>
-      ${b.base_financeira ? `<p class="balance-method">Os ${b.base_financeira.casos} casos com notas de empenho reúnem ${b.base_financeira.registros_unicos} registros únicos: ${fmtN(b.base_financeira.bruto)} brutos, ${fmtN(b.base_financeira.anulado)} anulados, ${fmtN(b.base_financeira.liquido)} líquidos e ${fmtN(b.base_financeira.pago)} pagos. O total descreve o volume das notas desses casos, com corte em setembro de 2026; não é uma estimativa de prejuízo. <a href="#/dinheiro">Entenda os recortes e confira as contas →</a></p>` : ''}
+      ${EXECUCAO ? `<div class="bigs">
+        ${[['bruto','Empenhado bruto'],['anulado','Anulações'],['liquido','Empenhado após anulações'],['pago','Pago, com estornos excluídos']].map(([campo, rotulo]) => `<div><b class="summary-value">${nb(summaryValue(fmtN(EXECUCAO[campo])))}</b><span>${rotulo}</span></div>`).join('')}
+        </div><p class="balance-method">${EXECUCAO.registros.toLocaleString('pt-BR')} empenhos únicos ligados a ${EXECUCAO.casos} casos publicados, de ${esc(EXECUCAO.periodo)}. <a href="#/dinheiro?trecho=d-empenhos-casos">Confira os valores exatos e a base de cálculo →</a></p>` : ''}
       <h3 style="font-size:24px;margin-top:var(--s5)">O padrão que os documentos mostram</h3>
       <ol class="padrao">${(b.padrao || []).map(p => `<li><b>${esc(p.t)}</b><br>${esc(p.d)}${p.casos ? `<span class="plinks">${p.casos.map(id => { const c = CASOS.find(x => x.id === id); if (!c) return ''; const t = c.titulo.split(':')[0]; return `<a href="#/caso/${id}">${esc(t.length > 60 ? t.slice(0, t.lastIndexOf(' ', 58)) + '…' : t)} →</a>`; }).join('')}</span>` : ''}</li>`).join('')}</ol>
       <p class="quote" style="margin-top:var(--s5)">${esc(b.frase)}</p><p style="color:#C9C7BF;max-width:760px">${esc(b.fecho)}</p></div></section>`;
@@ -518,21 +570,28 @@
   }
   function dinheiro() {
     const d = X.dinheiro || { linhas: [] }, D = DIN || {};
-    const tot = d.linhas.reduce((a, l) => ({ r: a.r + l.recebido, p: a.p + l.pago, g: a.g + l.lacuna }), { r: 0, p: 0, g: 0 });
+    const tot = somarProgramas(d.linhas);
     const comb = (D.combustivel || []).filter(r => r.prod === 'DIESEL S10'), acima = comb.filter(r => r.dif > 0), excesso = acima.reduce((a, r) => a + r.dif, 0), abaixo = -comb.filter(r => r.dif < 0).reduce((a,r)=>a+r.dif,0), saldo = excesso - abaixo;
     const gen = Object.entries(D.genericos || {}), genTot = gen.reduce((a, g) => a + g[1].total, 0);
     const est = D.estado || [], estTot = est.reduce((a, e) => a + e.valor, 0);
-    const uniao = M ? `<div class="recs">${d.linhas.map(l => `<div class="rec"><div class="h">${esc(l.area)}</div><div class="muted" style="font-size:13px;margin-bottom:8px">${esc(l.recurso)}</div><dl><dt>Recebido</dt><dd>${brl(l.recebido)}</dd><dt>Pago</dt><dd>${brl(l.pago)}</dd><dt>Sem registro</dt><dd><b>${brl(l.lacuna)}</b></dd></dl>${l.equivale ? `<p style="font-size:14px;margin:10px 0 0">${esc(l.equivale)}</p>` : ''}</div>`).join('')}</div>`
+    const uniao = M ? `<div class="recs">${d.linhas.map(l => `<div class="rec"><div class="h">${esc(l.area)}</div><div class="muted" style="font-size:13px;margin-bottom:8px">${esc(l.recurso)}</div><dl><dt>Recebido</dt><dd>${brl(l.recebido)}</dd><dt>Pago</dt><dd>${brl(l.pago)}</dd><dt>Sem registro</dt><dd><b>${brl(somarProgramas([l]).g)}</b></dd></dl>${l.equivale ? `<p style="font-size:14px;margin:10px 0 0">${esc(l.equivale)}</p>` : ''}</div>`).join('')}</div>`
       : `<div class="tscroll"><table class="t"><thead><tr><th>Área e recurso</th><th class="num">Recebido</th><th class="num">Pago</th><th class="num">Sem registro de gasto</th><th style="min-width:160px">Proporção</th><th>Isso daria para…</th></tr></thead><tbody>
-      ${d.linhas.map(l => `<tr><td><b>${esc(l.area)}</b><br><span class="muted">${esc(l.recurso)}</span></td><td class="num">${brl(l.recebido)}</td><td class="num">${brl(l.pago)}</td><td class="num"><b>${brl(l.lacuna)}</b></td><td><div class="bar"><i style="width:${(100 * l.pago / l.recebido).toFixed(1)}%"></i></div><div class="muted" style="font-size:12px;margin-top:4px">${Math.round(100 * l.pago / l.recebido)}% aplicado</div></td><td>${esc(l.equivale || '')}</td></tr>`).join('')}</tbody></table></div>`;
+      ${d.linhas.map(l => `<tr><td><b>${esc(l.area)}</b><br><span class="muted">${esc(l.recurso)}</span></td><td class="num">${brl(l.recebido)}</td><td class="num">${brl(l.pago)}</td><td class="num"><b>${brl(somarProgramas([l]).g)}</b></td><td><div class="bar"><i style="width:${(100 * l.pago / l.recebido).toFixed(1)}%"></i></div><div class="muted" style="font-size:12px;margin-top:4px">${Math.round(100 * l.pago / l.recebido)}% aplicado</div></td><td>${esc(l.equivale || '')}</td></tr>`).join('')}</tbody></table></div>`;
     return `<section class="block"><div class="wrap"><div class="overview-intro"><div><div class="kicker">O dinheiro</div><h1>O que chega a Acopiara, e o que chega à população</h1>
       <p class="lead">A União e o Estado destinam recursos para saúde, educação, assistência e obras. Esta página confronta repasses com pagamentos identificados, compara o preço do diesel com uma referência regional e mostra compras sem descrição suficiente dos itens. Na consulta por fornecedor, distingue a reserva bruta, as anulações, o empenhado líquido e os pagamentos.</p></div><div class="overview-art">${SCENES.get('Dinheiro')}</div></div>
-      <div class="kpis" style="margin-top:var(--s4)"><div class="kpi"><b>${fmtN(tot.g)}</b><span>da União sem gasto registrado com a fonte correspondente (jan./2025 a set./2026)</span></div><div class="kpi"><b>${fmtN(saldo)}</b><span>saldo da comparação do diesel com a referência de Iguatu; ${acima.length} de ${comb.length} meses ficaram acima</span></div><div class="kpi"><b>${fmtN(genTot)}</b><span>em notas fiscais sem item identificado: remédios "de A a Z", peças e materiais "diversos"</span></div></div>
+      <div class="kpis" style="margin-top:var(--s4)"><div class="kpi"><b>${fmtN(tot.g)}</b><span>da União sem gasto registrado com a fonte correspondente (${esc(d.recorte)})</span></div><div class="kpi"><b>${fmtN(saldo)}</b><span>saldo da comparação do diesel com a referência de Iguatu; ${acima.length} de ${comb.length} meses ficaram acima</span></div><div class="kpi"><b>${fmtN(genTot)}</b><span>em notas fiscais sem item identificado: remédios "de A a Z", peças e materiais "diversos"</span></div></div>
       <nav class="chips" style="margin:var(--s2) 0 var(--s4)"><a class="chip" href="#/dinheiro" data-jump="d-uniao">1. União</a><a class="chip" href="#/dinheiro" data-jump="d-estado">2. Estado</a><a class="chip" href="#/dinheiro" data-jump="d-preco">3. Comparação do diesel</a><a class="chip" href="#/dinheiro" data-jump="d-gen">4. Compras sem item</a><a class="chip" href="#/dinheiro" data-jump="d-forn">5. Fornecedores e pagamentos</a></nav>
       <div class="prose" style="max-width:none">
       ${federalOverview(d)}
+      ${EXECUCAO ? `<section class="money-scope" aria-labelledby="d-empenhos-casos">
+        <h2 id="d-empenhos-casos">Empenhos e pagamentos documentados nos casos</h2>
+        <p>${EXECUCAO.registros.toLocaleString('pt-BR')} notas de ${EXECUCAO.casos} casos publicados, de ${esc(EXECUCAO.periodo)}, com corte em ${fmtData(EXECUCAO.corte)}. Cada empenho entra uma vez, mesmo quando citado em mais de um caso. A soma acompanha a execução das notas e exclui empenhos totalmente anulados e pagamentos estornados.</p>
+        ${financialSummary(EXECUCAO)}
+        <p>O recorte reúne as notas identificadas nos casos. Os valores de repasse, contrato e projeções aparecem nos seus próprios recortes.</p>
+        <p><a href="data/execucao-dos-casos.json" download>Baixar a base de cálculo por empenho</a> · <a href="${esc(EXECUCAO.fonte.url)}" target="_blank" rel="noopener">${esc(EXECUCAO.fonte.titulo)} ↗</a></p>
+      </section>` : ''}
       <h2 id="d-uniao">1. O que a União mandou e o que foi aplicado</h2><p>${esc(d.intro)}</p>
-      ${chartBars({ titulo: 'Recebido da União × pago com o mesmo recurso (R$, jan./2025 a set./2026)', dados: [['Recebido', tot.r], ['Pago com a fonte correspondente', tot.p], ['Sem gasto registrado', tot.g]] })}
+      ${chartBars({ titulo: `Recebido da União × pago com o mesmo recurso (R$, ${d.recorte})`, dados: [['Recebido', tot.r], ['Pago com a fonte correspondente', tot.p], ['Sem gasto registrado', tot.g]] })}
       ${uniao}<p class="note">${esc(d.nota)}</p>
       ${(d.textos || []).map(t => `<h3 style="margin-top:var(--s3)">${esc(t.titulo)}</h3>${t.paragrafos.map(p => `<p>${esc(p)}</p>`).join('')}`).join('')}
       <div class="concl"><span class="tag">Nossa leitura</span><p>A diferença de ${fmtN(tot.g)} entre repasses e pagamentos identificados exige conciliação por programa e fonte. Ela não é saldo bancário nem prova de desvio ou disponibilidade livre: pode envolver saldo anterior, prazo de execução, classificação ou relançamento. Extratos, restos a pagar e registros da execução devem mostrar o destino de cada recurso.</p></div>
@@ -606,6 +665,7 @@
       : `<div class="tscroll"><table class="t" id="pt"><thead><tr><th>Nome</th><th>Papel nos documentos</th><th>Casos</th></tr></thead><tbody>${P.map(p => `<tr data-t="${esc(norm(p.nome + ' ' + [...p.papeis].join(' ')))}" data-qtd="${p.casos.length}"><td><div class="person-list-identity">${avatar(p)}<a href="#/pessoa/${encodeURIComponent(p.nome)}"><b>${esc(p.nome)}</b></a></div></td><td>${esc([...p.papeis].filter(Boolean).join('; '))}</td><td>${p.casos.map(c => `<a href="#/caso/${c.id}">${esc(c.titulo)}</a>`).join('<br>')}</td></tr>`).join('')}</tbody></table></div>`;
     return `<section class="block"><div class="wrap"><div class="kicker">Pessoas</div><h1>Quem aparece nos documentos</h1>
       <p class="lead">Agentes públicos, empresas e pessoas citadas nos atos oficiais, com os casos em que aparecem. Aparecer aqui não significa culpa.</p>
+      <p><a class="btn ghost" href="#/diarias">Consultar diárias pagas por pessoa e ano ↗</a></p>
       ${PERF.length ? `<h2 style="margin-top:var(--s5)">Quem decide</h2><div class="grid people-directory ${M ? '' : 'g3'}" style="margin-bottom:var(--s5)">${PERF.map(p => `<a class="card" href="#/pessoa/${encodeURIComponent(p.nome)}"><div class="body"><div class="perfil">${avatar(p)}<div><h3 style="font-size:17px">${esc(p.nome)}</h3><div class="meta" style="margin-top:6px">${esc(PROFILES.role(p))}</div></div></div><p class="profile-summary">${esc(PROFILES.summary(p.nome) || (p.bio.length > 160 ? p.bio.slice(0, p.bio.lastIndexOf(' ', 150)) + '…' : p.bio))}</p></div></a>`).join('')}</div>` : ''}
       <h2>Todos os citados</h2>
       <div class="filters" style="grid-template-columns:2fr 1fr"><input id="pq" type="search" placeholder="Buscar por nome ou cargo…"><select id="pc"><option value="">Todos</option><option value="1">Com mais de um caso</option></select></div>
@@ -691,6 +751,10 @@
   function index() {
     if (IDX) return IDX;
     const it = [];
+    it.push({
+      tipo: 'Consulta', titulo: 'Diárias pagas em Acopiara', sub: 'Beneficiários, valores por ano, destinos e motivos',
+      href: '#/diarias', t: 'diarias viagens pagamento servidor vereador beneficiario', tt: 'diarias pagas em acopiara'
+    });
     CASOS.forEach(c => it.push({ tipo: 'Caso', titulo: c.titulo, sub: c.resumo, href: '#/caso/' + c.id, area: c.area, ano: c.periodo?.inicio?.slice(0, 4), fim: (c.periodo?.fim || c.periodo?.inicio || '').slice(0, 4), status: c.status, t: norm([c.titulo, c.resumo, c.area, c.secretaria, (c.o_que_aconteceu || []).join(' '), JSON.stringify(c.tabelas || []), (c.pessoas || []).map(p => p.nome + ' ' + p.papel).join(' ')].join(' ')), tt: norm(c.titulo) }));
     NOT.forEach(n => it.push({ tipo: 'Notícia', titulo: n.titulo, sub: n.veiculo + ' · ' + fmtData(n.data), href: '#/noticia/' + n.id, area: (n.tags || [])[0], ano: n.data.slice(0, 4), fim: n.data.slice(0, 4), t: norm([n.titulo, n.fato, n.analise.join(' '), n.veiculo, (n.tags || []).join(' ')].join(' ')), tt: norm(n.titulo) }));
     todasPessoas().forEach(p => { const profile = PROFILES.get(p.nome); it.push({ tipo: 'Pessoa', titulo: p.nome, sub: PROFILES.summary(p.nome) || [...p.papeis].filter(Boolean).join('; '), href: '#/pessoa/' + encodeURIComponent(p.nome), t: norm([p.nome, ...p.papeis, profile?.resumo || '', ...(profile?.trajetoria || []).map(t => t.titulo + ' ' + t.texto), ...(profile?.conferencia || []).map(t => t.titulo + ' ' + t.texto)].join(' ')), tt: norm(p.nome) }); });
@@ -1000,10 +1064,11 @@
     if (p === 'denuncie') bindDen();
     if (p === 'processos') { const run = () => { const t = norm($('#prq').value), s = $('#prs').value; $$('#prl .proc').forEach(e => e.hidden = !((!t || e.dataset.t.includes(t)) && (!s || e.dataset.s === s))); }; $('#prq').oninput = run; $('#prs').oninput = run; }
     if (p === 'dinheiro') bindDin();
+    if (p === 'diarias') DIARIAS.bind(main, DIARIAS_PAGAS, qs);
     if (p === 'caso' || p === 'noticia') { const t = $('#toc'); if (t) { const hs = $$('.prose h2', main); hs.forEach((h, i) => h.id = h.id || 'sec' + i); t.innerHTML = hs.map(h => { const sn = h.querySelector('.sn'); const tx = sn ? sn.textContent + '. ' + h.textContent.slice(sn.textContent.length) : h.textContent; return `<a href="#${location.hash.slice(1)}" data-to="${h.id}">${esc(tx)}</a>`; }).join(''); $$('a', t).forEach(l => l.onclick = e => { e.preventDefault(); const el = document.getElementById(l.dataset.to); window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' }); }); } }
     if (p === 'caso') { const c = CASOS.find(x => x.id === a); if (c) bindEngage('caso/' + a, c); const eq = $('#eq'); if (eq) eq.oninput = () => { const t = norm(eq.value); $$('#etb tbody tr, #etb .rec').forEach(r => r.hidden = !!t && !(r.dataset.t || '').includes(t)); const sc = $('#el .tscroll'); if (sc && t) sc.classList.add('aberta'); }; }
     if (p === 'noticia') { const n = NOT.find(x => x.id === a); if (n) bindEngage('noticia/' + a, n); }
-    if (p === '' || p === 'casos' || p === 'noticias' || p === 'fiscalize' || p === 'direitos' || p === 'dinheiro' || p === 'pessoas' || p === 'linha-do-tempo' || p === 'sobre' || p === 'denuncie' || p === 'pessoa') API.hit(p || 'inicio');
+    if (p === '' || p === 'casos' || p === 'noticias' || p === 'fiscalize' || p === 'direitos' || p === 'dinheiro' || p === 'pessoas' || p === 'linha-do-tempo' || p === 'sobre' || p === 'denuncie' || p === 'pessoa' || p === 'diarias') API.hit(p || 'inicio');
     bindContextSharing(p, a, qs);
     $$('[data-zoom]', main).forEach(im => im.onclick = () => { const m = $('#modal'); m.innerHTML = `<div class="in"><div class="mh"><h3>Documento</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><img class="zoom" src="${im.dataset.zoom}" alt=""></div></div>`; openLayer(m); closeable(m); });
   }

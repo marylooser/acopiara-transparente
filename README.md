@@ -45,3 +45,15 @@ Os pacotes de matéria com documentos só são oferecidos quando houver uma URL 
 O hash de conteúdo se refere ao objeto editorial da publicação, com chaves ordenadas. A cada revisão editorial, confira esse hash, mantenha a data de registro e acrescente o evento e o horário real de revisão. Alterações somente de interface não mudam a data editorial. Regerar um PDF também não deve, isoladamente, alterar o histórico da matéria.
 
 No mapa de vínculos familiares, cargos e formas de ingresso são conferidos separadamente do parentesco. Informações fornecidas ao portal são identificadas como tal quando não houver comprovação documental independente anexada. Não se equiparam mandato, concurso, contrato temporário e cargo comissionado.
+
+## Indicadores da página inicial
+
+A abertura e o balanço são calculados no navegador a partir dos dados publicados. As contagens vêm dos catálogos de casos, notícias e processos. As transferências federais usam o universo informado em `data/site.json`, e a diferença dos programas comparados é a soma dos repasses menos a soma dos pagamentos do mesmo recorte. Ao publicar um recorte atualizado, confira o resumo federal com o CSV respectivo e informe o período da comparação.
+
+A execução financeira dos casos usa `data/execucao-dos-casos.json`. Cada chave combina exercício, órgão, unidade, data de emissão e número do empenho, nessa ordem, separados por barras. Registre os valores de bruto, anulado e pago em centavos e relacione os identificadores dos casos publicados. Um empenho em vários casos continua com uma só chave. O líquido é calculado do bruto menos as anulações. Inclua os pagamentos válidos e exclua notas integralmente anuladas. Atualize o corte da base apenas para um recorte reconciliado. Os campos de texto das matérias podem apresentar outros períodos e projeções com identificação própria.
+
+A página O dinheiro mostra os valores exatos, a data de corte, a fonte e a base por empenho. Os totais da página inicial decorrem dessas mesmas fontes e dispensam edição manual do quadro.
+
+## Consulta de diárias
+
+A seção Pessoas dá acesso a `#/diarias`. A base `data/diarias-pagas.json` registra pagamentos validados por data, beneficiário e poder, com valor em centavos. Atualize os registros efetivamente pagos, seus links oficiais e os limites de cobertura na mesma edição. Preserve a referência a empenho, nota de pagamento e ato. Exclua duplicações e estornos identificados. A totalização anual e o CSV filtrado são gerados da mesma base. Indique separadamente a finalidade declarada, a ocorrência do evento e a comprovação da presença individual.

@@ -1,0 +1,3610 @@
+{
+  "inicio": "2025-01-01",
+  "corte": "2026-09-30",
+  "fonte": {
+    "titulo": "TCE-CE · Sistema de Informações Municipais",
+    "url": "https://api-dados-abertos.tce.ce.gov.br/sim/"
+  },
+  "notas": {
+    "202500/01/01/2025-01-02/02010010": {
+      "bruto": 14400000,
+      "anulado": 0,
+      "pago": 14400000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/01/01/2025-03-06/06030001": {
+      "bruto": 180000,
+      "anulado": 0,
+      "pago": 180000,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202500/01/01/2025-08-01/01080003": {
+      "bruto": 820000,
+      "anulado": 160000,
+      "pago": 660000,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202500/02/01/2025-01-02/02010098": {
+      "bruto": 9757824,
+      "anulado": 0,
+      "pago": 9757824,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/02/01/2025-01-15/15010005": {
+      "bruto": 6000000,
+      "anulado": 0,
+      "pago": 5500000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/02/01/2025-01-27/27010006": {
+      "bruto": 399812,
+      "anulado": 0,
+      "pago": 399812,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-02-13/13020003": {
+      "bruto": 1200000,
+      "anulado": 0,
+      "pago": 1200000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-02-13/13020004": {
+      "bruto": 350000,
+      "anulado": 0,
+      "pago": 350000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-02-14/14020001": {
+      "bruto": 883177,
+      "anulado": 0,
+      "pago": 883177,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-02-14/14020002": {
+      "bruto": 484284,
+      "anulado": 0,
+      "pago": 484284,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-03-03/03030018": {
+      "bruto": 932864,
+      "anulado": 0,
+      "pago": 932864,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-04-01/01040076": {
+      "bruto": 1943441,
+      "anulado": 0,
+      "pago": 1943441,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/02/01/2025-04-15/15040002": {
+      "bruto": 147284,
+      "anulado": 0,
+      "pago": 147284,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-04-30/30040008": {
+      "bruto": 208760,
+      "anulado": 0,
+      "pago": 208760,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-04-30/30040009": {
+      "bruto": 505343,
+      "anulado": 0,
+      "pago": 505343,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-05-05/05050021": {
+      "bruto": 1943441,
+      "anulado": 0,
+      "pago": 1943441,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/02/01/2025-06-02/02060008": {
+      "bruto": 405441,
+      "anulado": 0,
+      "pago": 405441,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-06-02/02060010": {
+      "bruto": 330000,
+      "anulado": 0,
+      "pago": 330000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-06-02/02060020": {
+      "bruto": 5638,
+      "anulado": 0,
+      "pago": 5638,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-06-30/30060008": {
+      "bruto": 206317,
+      "anulado": 0,
+      "pago": 206317,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-06-30/30060009": {
+      "bruto": 234492,
+      "anulado": 0,
+      "pago": 234492,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-07-31/31070009": {
+      "bruto": 693665,
+      "anulado": 0,
+      "pago": 693665,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-09-01/01090018": {
+      "bruto": 215856,
+      "anulado": 0,
+      "pago": 215856,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-09-29/29090004": {
+      "bruto": 615231,
+      "anulado": 0,
+      "pago": 615231,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/02/01/2025-09-30/30090006": {
+      "bruto": 737793,
+      "anulado": 0,
+      "pago": 737793,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-01-02/02010099": {
+      "bruto": 1502589,
+      "anulado": 0,
+      "pago": 1502589,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/05/01/2025-01-15/15010006": {
+      "bruto": 18400000,
+      "anulado": 4000000,
+      "pago": 13200000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/05/01/2025-01-27/27010008": {
+      "bruto": 253109,
+      "anulado": 0,
+      "pago": 253109,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-04-01/01040075": {
+      "bruto": 500863,
+      "anulado": 0,
+      "pago": 500863,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/05/01/2025-04-02/02040001": {
+      "bruto": 14400000,
+      "anulado": 4800000,
+      "pago": 9600000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/05/01/2025-04-30/30040010": {
+      "bruto": 81026,
+      "anulado": 0,
+      "pago": 81026,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-05-05/05050022": {
+      "bruto": 500863,
+      "anulado": 0,
+      "pago": 500863,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/05/01/2025-05-07/07050013": {
+      "bruto": 3400000,
+      "anulado": 0,
+      "pago": 2975000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/05/01/2025-06-02/02060015": {
+      "bruto": 170949,
+      "anulado": 0,
+      "pago": 170949,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-06-30/30060007": {
+      "bruto": 5962,
+      "anulado": 0,
+      "pago": 5962,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-07-31/31070010": {
+      "bruto": 16848,
+      "anulado": 0,
+      "pago": 16848,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-09-01/01090015": {
+      "bruto": 33489,
+      "anulado": 0,
+      "pago": 33489,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-09-30/30090004": {
+      "bruto": 22933,
+      "anulado": 0,
+      "pago": 22933,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-10-28/28100007": {
+      "bruto": 1213331,
+      "anulado": 0,
+      "pago": 1213331,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202500/05/01/2025-12-01/01120181": {
+      "bruto": 1200000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/06/02/2025-01-02/02010085": {
+      "bruto": 20000000,
+      "anulado": 0,
+      "pago": 20000000,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202500/06/02/2025-01-02/02010265": {
+      "bruto": 71000000,
+      "anulado": 231527,
+      "pago": 70768473,
+      "casos": [
+        "exames-do-estado"
+      ]
+    },
+    "202500/06/02/2025-01-02/02010266": {
+      "bruto": 19000000,
+      "anulado": 331885,
+      "pago": 18668115,
+      "casos": [
+        "exames-do-estado"
+      ]
+    },
+    "202500/06/02/2025-01-15/15010004": {
+      "bruto": 12000000,
+      "anulado": 0,
+      "pago": 11000000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/06/02/2025-01-27/27010001": {
+      "bruto": 2268560,
+      "anulado": 0,
+      "pago": 2268560,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-01-27/27010003": {
+      "bruto": 3969959,
+      "anulado": 0,
+      "pago": 3969959,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-02-13/13020002": {
+      "bruto": 3300000,
+      "anulado": 0,
+      "pago": 3300000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-02-14/14020005": {
+      "bruto": 2000199,
+      "anulado": 0,
+      "pago": 2000199,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-02-14/14020006": {
+      "bruto": 1429884,
+      "anulado": 0,
+      "pago": 1429884,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-02-17/17020001": {
+      "bruto": 1250000,
+      "anulado": 0,
+      "pago": 1250000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-03-06/06030036": {
+      "bruto": 1000000,
+      "anulado": 0,
+      "pago": 1000000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/06/02/2025-03-12/12030005": {
+      "bruto": 35425380,
+      "anulado": 5904230,
+      "pago": 26569035,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202500/06/02/2025-03-18/18030001": {
+      "bruto": 1363125,
+      "anulado": 0,
+      "pago": 1363125,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-03-20/20030006": {
+      "bruto": 1769524,
+      "anulado": 0,
+      "pago": 1769524,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-03-20/20030007": {
+      "bruto": 2423756,
+      "anulado": 0,
+      "pago": 2423756,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-04-02/02040003": {
+      "bruto": 10800000,
+      "anulado": 3600000,
+      "pago": 7200000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/06/02/2025-04-14/14040003": {
+      "bruto": 1520123,
+      "anulado": 0,
+      "pago": 1520123,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-04-14/14040004": {
+      "bruto": 1841279,
+      "anulado": 0,
+      "pago": 1841279,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-04-14/14040005": {
+      "bruto": 538015,
+      "anulado": 0,
+      "pago": 538015,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-04-30/30040002": {
+      "bruto": 734359,
+      "anulado": 0,
+      "pago": 734359,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-04-30/30040004": {
+      "bruto": 1686242,
+      "anulado": 0,
+      "pago": 1686242,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-04-30/30040005": {
+      "bruto": 1634572,
+      "anulado": 0,
+      "pago": 1634572,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-04-30/30040006": {
+      "bruto": 1577705,
+      "anulado": 0,
+      "pago": 1577705,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-05-12/12050002": {
+      "bruto": 1850000,
+      "anulado": 0,
+      "pago": 1850000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-02/02060012": {
+      "bruto": 2800047,
+      "anulado": 0,
+      "pago": 2800047,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-02/02060013": {
+      "bruto": 1392273,
+      "anulado": 0,
+      "pago": 1392273,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-02/02060019": {
+      "bruto": 2591320,
+      "anulado": 0,
+      "pago": 2591320,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-02/02060021": {
+      "bruto": 20000000,
+      "anulado": 0,
+      "pago": 20000000,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202500/06/02/2025-06-06/06060007": {
+      "bruto": 1753312,
+      "anulado": 0,
+      "pago": 1753312,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-30/30060003": {
+      "bruto": 2031543,
+      "anulado": 0,
+      "pago": 2031543,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-30/30060011": {
+      "bruto": 2817783,
+      "anulado": 0,
+      "pago": 2817783,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-30/30060012": {
+      "bruto": 2108061,
+      "anulado": 0,
+      "pago": 2108061,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-30/30060013": {
+      "bruto": 1292138,
+      "anulado": 0,
+      "pago": 1292138,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-30/30060014": {
+      "bruto": 1802717,
+      "anulado": 0,
+      "pago": 1802717,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-07-02/02070011": {
+      "bruto": 3559200,
+      "anulado": 0,
+      "pago": 3559200,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202500/06/02/2025-07-07/07070010": {
+      "bruto": 2394000,
+      "anulado": 0,
+      "pago": 1995000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/06/02/2025-07-18/18070001": {
+      "bruto": 1700000,
+      "anulado": 0,
+      "pago": 1700000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-07-31/31070014": {
+      "bruto": 1238112,
+      "anulado": 0,
+      "pago": 1238112,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-07-31/31070015": {
+      "bruto": 2469191,
+      "anulado": 0,
+      "pago": 2469191,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-07-31/31070016": {
+      "bruto": 3359802,
+      "anulado": 0,
+      "pago": 3359802,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-08-01/01080050": {
+      "bruto": 3907700,
+      "anulado": 0,
+      "pago": 3907700,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202500/06/02/2025-08-08/08080014": {
+      "bruto": 1818664,
+      "anulado": 0,
+      "pago": 1818664,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-08-08/08080015": {
+      "bruto": 4109380,
+      "anulado": 0,
+      "pago": 4109380,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202500/06/02/2025-08-15/15080005": {
+      "bruto": 500000,
+      "anulado": 0,
+      "pago": 500000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-08-15/15080006": {
+      "bruto": 915000,
+      "anulado": 0,
+      "pago": 915000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-01/01090012": {
+      "bruto": 3956455,
+      "anulado": 0,
+      "pago": 3956455,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-01/01090013": {
+      "bruto": 2859825,
+      "anulado": 0,
+      "pago": 2859825,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-01/01090014": {
+      "bruto": 931481,
+      "anulado": 0,
+      "pago": 931481,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-02/02090056": {
+      "bruto": 2081765,
+      "anulado": 0,
+      "pago": 2081765,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-08/08090002": {
+      "bruto": 299215,
+      "anulado": 0,
+      "pago": 299215,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-15/15090005": {
+      "bruto": 955000,
+      "anulado": 0,
+      "pago": 955000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-15/15090006": {
+      "bruto": 520000,
+      "anulado": 0,
+      "pago": 520000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-30/30090018": {
+      "bruto": 4634918,
+      "anulado": 0,
+      "pago": 4634918,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-09-30/30090019": {
+      "bruto": 4395922,
+      "anulado": 0,
+      "pago": 4395922,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-11-03/03110024": {
+      "bruto": 4491880,
+      "anulado": 0,
+      "pago": 4491880,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202500/06/02/2025-11-03/03110079": {
+      "bruto": 6000000,
+      "anulado": 0,
+      "pago": 2650000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202500/06/02/2025-11-03/03110080": {
+      "bruto": 7750000,
+      "anulado": 40000,
+      "pago": 3855000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202500/06/02/2025-11-03/03110081": {
+      "bruto": 34100000,
+      "anulado": 14950541,
+      "pago": 17019459,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202500/06/02/2025-11-03/03110082": {
+      "bruto": 52500000,
+      "anulado": 0,
+      "pago": 26271077,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202500/06/02/2025-11-24/24110002": {
+      "bruto": 4400000,
+      "anulado": 500,
+      "pago": 4399500,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202500/06/02/2025-12-01/01120185": {
+      "bruto": 19555005,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202500/06/02/2025-12-01/01120186": {
+      "bruto": 1501793,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202500/06/02/2025-12-01/01120189": {
+      "bruto": 900000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/06/02/2025-12-01/01120200": {
+      "bruto": 4022700,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202500/06/02/2025-12-03/03120007": {
+      "bruto": 1088145,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202500/06/02/2025-12-04/04120007": {
+      "bruto": 3522100,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202500/06/02/2025-12-12/12120015": {
+      "bruto": 950940,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202500/06/02/2025-12-19/19120002": {
+      "bruto": 31878000,
+      "anulado": 0,
+      "pago": 31878000,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202500/07/01/2025-01-15/15010002": {
+      "bruto": 9600000,
+      "anulado": 0,
+      "pago": 8800000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/07/01/2025-01-27/27010004": {
+      "bruto": 818182,
+      "anulado": 0,
+      "pago": 818182,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-02-13/13020001": {
+      "bruto": 400000,
+      "anulado": 0,
+      "pago": 400000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-02-14/14020004": {
+      "bruto": 1717013,
+      "anulado": 0,
+      "pago": 1717013,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-03-20/20030005": {
+      "bruto": 1572192,
+      "anulado": 0,
+      "pago": 1572192,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-04-02/02040004": {
+      "bruto": 6000000,
+      "anulado": 3500000,
+      "pago": 2500000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/07/01/2025-05-09/09050013": {
+      "bruto": 1399680,
+      "anulado": 0,
+      "pago": 1399680,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-06-02/02060017": {
+      "bruto": 2244481,
+      "anulado": 0,
+      "pago": 2244481,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-06-30/30060016": {
+      "bruto": 1497638,
+      "anulado": 0,
+      "pago": 1497638,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-07-18/18070002": {
+      "bruto": 300000,
+      "anulado": 0,
+      "pago": 300000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-08-01/01080044": {
+      "bruto": 2359148,
+      "anulado": 0,
+      "pago": 2359148,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-08-15/15080004": {
+      "bruto": 900000,
+      "anulado": 0,
+      "pago": 900000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-09-01/01090019": {
+      "bruto": 855639,
+      "anulado": 0,
+      "pago": 855639,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-09-10/10090014": {
+      "bruto": 1356964,
+      "anulado": 0,
+      "pago": 1356964,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-09-15/15090004": {
+      "bruto": 800000,
+      "anulado": 0,
+      "pago": 800000,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-10-01/01100021": {
+      "bruto": 1500000,
+      "anulado": 0,
+      "pago": 1500000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/07/01/2025-12-01/01120105": {
+      "bruto": 500000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/07/02/2025-09-30/30090005": {
+      "bruto": 582202,
+      "anulado": 0,
+      "pago": 582202,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/02/2025-11-17/17110003": {
+      "bruto": 4283600,
+      "anulado": 0,
+      "pago": 4283600,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/07/02/2025-12-12/12120002": {
+      "bruto": 4116500,
+      "anulado": 0,
+      "pago": 4116500,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/08/01/2025-01-02/02010103": {
+      "bruto": 25065216,
+      "anulado": 0,
+      "pago": 25065216,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-01-15/15010001": {
+      "bruto": 14400000,
+      "anulado": 0,
+      "pago": 14400000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/08/01/2025-01-27/27010002": {
+      "bruto": 671047,
+      "anulado": 0,
+      "pago": 671047,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-02-18/18020002": {
+      "bruto": 2812286,
+      "anulado": 0,
+      "pago": 2812286,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-03-03/03030044": {
+      "bruto": 26620889,
+      "anulado": 0,
+      "pago": 26620889,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-03-03/03030045": {
+      "bruto": 32545080,
+      "anulado": 0,
+      "pago": 32545080,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-03-04/04030001": {
+      "bruto": 1000000,
+      "anulado": 0,
+      "pago": 1000000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/08/01/2025-03-06/06030026": {
+      "bruto": 13232994,
+      "anulado": 0,
+      "pago": 13232994,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-03-06/06030027": {
+      "bruto": 27992354,
+      "anulado": 0,
+      "pago": 27992354,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-03-06/06030028": {
+      "bruto": 8475180,
+      "anulado": 0,
+      "pago": 8475180,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-03-06/06030029": {
+      "bruto": 8072060,
+      "anulado": 0,
+      "pago": 8072060,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-03-06/06030030": {
+      "bruto": 12602852,
+      "anulado": 0,
+      "pago": 12602852,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-03-06/06030031": {
+      "bruto": 34170108,
+      "anulado": 0,
+      "pago": 34170108,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-03-12/12030003": {
+      "bruto": 35425380,
+      "anulado": 5904230,
+      "pago": 26569035,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202500/08/01/2025-03-20/20030004": {
+      "bruto": 2244067,
+      "anulado": 0,
+      "pago": 2244067,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-04-01/01040048": {
+      "bruto": 32429370,
+      "anulado": 0,
+      "pago": 32429370,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-04-01/01040049": {
+      "bruto": 12602853,
+      "anulado": 0,
+      "pago": 12602853,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-04-01/01040050": {
+      "bruto": 26233003,
+      "anulado": 0,
+      "pago": 26233003,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-04-01/01040052": {
+      "bruto": 8072060,
+      "anulado": 0,
+      "pago": 8072060,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-04-02/02040002": {
+      "bruto": 10800000,
+      "anulado": 3600000,
+      "pago": 7200000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/08/01/2025-04-03/03040002": {
+      "bruto": 4493756,
+      "anulado": 0,
+      "pago": 4493756,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-04-30/30040007": {
+      "bruto": 6909421,
+      "anulado": 0,
+      "pago": 6909421,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-05-02/02050003": {
+      "bruto": 8355072,
+      "anulado": 0,
+      "pago": 8355072,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-05-05/05050024": {
+      "bruto": 8355072,
+      "anulado": 0,
+      "pago": 8355072,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-05-05/05050035": {
+      "bruto": 33664767,
+      "anulado": 0,
+      "pago": 33664767,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-05-05/05050036": {
+      "bruto": 27932739,
+      "anulado": 0,
+      "pago": 27932739,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-05-05/05050037": {
+      "bruto": 13232994,
+      "anulado": 0,
+      "pago": 13232994,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-05-05/05050038": {
+      "bruto": 8475663,
+      "anulado": 0,
+      "pago": 8475663,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-06-02/02060014": {
+      "bruto": 5333539,
+      "anulado": 0,
+      "pago": 5333539,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-06-02/02060065": {
+      "bruto": 7668457,
+      "anulado": 0,
+      "pago": 7668457,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-06-02/02060066": {
+      "bruto": 11972708,
+      "anulado": 0,
+      "pago": 11972708,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-06-02/02060067": {
+      "bruto": 30683993,
+      "anulado": 0,
+      "pago": 30683993,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-06-02/02060068": {
+      "bruto": 25326417,
+      "anulado": 0,
+      "pago": 25326417,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-06-03/03060012": {
+      "bruto": 2695000,
+      "anulado": 0,
+      "pago": 2695000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/08/01/2025-06-30/30060010": {
+      "bruto": 4443666,
+      "anulado": 0,
+      "pago": 4443666,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-07-31/31070011": {
+      "bruto": 1262550,
+      "anulado": 0,
+      "pago": 1262550,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-08-01/01080057": {
+      "bruto": 13232994,
+      "anulado": 0,
+      "pago": 13232994,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-08-01/01080059": {
+      "bruto": 10540027,
+      "anulado": 0,
+      "pago": 10540027,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-08-01/01080060": {
+      "bruto": 34169667,
+      "anulado": 0,
+      "pago": 34169667,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-08-01/01080061": {
+      "bruto": 8475663,
+      "anulado": 0,
+      "pago": 8475663,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-08-01/01080073": {
+      "bruto": 17452328,
+      "anulado": 0,
+      "pago": 17452328,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-09-01/01090020": {
+      "bruto": 8646031,
+      "anulado": 0,
+      "pago": 8646031,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-09-01/01090104": {
+      "bruto": 14493280,
+      "anulado": 0,
+      "pago": 14493280,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-09-01/01090105": {
+      "bruto": 6955657,
+      "anulado": 0,
+      "pago": 6955657,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-09-01/01090106": {
+      "bruto": 30658290,
+      "anulado": 0,
+      "pago": 30658290,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-09-01/01090107": {
+      "bruto": 37423921,
+      "anulado": 0,
+      "pago": 37423921,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-09-01/01090126": {
+      "bruto": 2327212,
+      "anulado": 0,
+      "pago": 2327212,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-09-26/26090002": {
+      "bruto": 387504,
+      "anulado": 0,
+      "pago": 387504,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-09-30/30090007": {
+      "bruto": 8827756,
+      "anulado": 0,
+      "pago": 8827756,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-09-30/30090020": {
+      "bruto": 939525,
+      "anulado": 0,
+      "pago": 939525,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-10-01/01100056": {
+      "bruto": 16082272,
+      "anulado": 0,
+      "pago": 16082272,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-10-01/01100057": {
+      "bruto": 8475663,
+      "anulado": 0,
+      "pago": 8475663,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-10-01/01100058": {
+      "bruto": 34169667,
+      "anulado": 0,
+      "pago": 34169667,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-10-01/01100059": {
+      "bruto": 33654916,
+      "anulado": 0,
+      "pago": 33654916,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-11-03/03110060": {
+      "bruto": 14550624,
+      "anulado": 0,
+      "pago": 14550624,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-11-03/03110061": {
+      "bruto": 7076987,
+      "anulado": 0,
+      "pago": 7076987,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-11-03/03110062": {
+      "bruto": 30915413,
+      "anulado": 0,
+      "pago": 30915413,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-11-03/03110063": {
+      "bruto": 30449684,
+      "anulado": 0,
+      "pago": 30449684,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-11-03/03110072": {
+      "bruto": 591470,
+      "anulado": 0,
+      "pago": 591470,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-11-28/28110021": {
+      "bruto": 13392171,
+      "anulado": 0,
+      "pago": 13392171,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202500/08/01/2025-12-01/01120026": {
+      "bruto": 27661159,
+      "anulado": 0,
+      "pago": 27661159,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-12-01/01120027": {
+      "bruto": 27244456,
+      "anulado": 0,
+      "pago": 27244456,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-12-01/01120031": {
+      "bruto": 6861251,
+      "anulado": 0,
+      "pago": 6861251,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-12-01/01120032": {
+      "bruto": 1725310,
+      "anulado": 0,
+      "pago": 1725310,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-12-01/01120033": {
+      "bruto": 11293672,
+      "anulado": 0,
+      "pago": 11293672,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-12-01/01120053": {
+      "bruto": 900000,
+      "anulado": 0,
+      "pago": 900000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/08/01/2025-12-18/18120011": {
+      "bruto": 13612083,
+      "anulado": 0,
+      "pago": 13612083,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202500/08/01/2025-12-30/30120001": {
+      "bruto": 82692031,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202500/08/01/2025-12-30/30120002": {
+      "bruto": 21751167,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202500/08/01/2025-12-30/30120003": {
+      "bruto": 104475557,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202500/09/01/2025-01-02/02010100": {
+      "bruto": 2825145,
+      "anulado": 0,
+      "pago": 2825145,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/09/01/2025-01-02/02010101": {
+      "bruto": 18810252,
+      "anulado": 0,
+      "pago": 18810252,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/09/01/2025-01-15/15010003": {
+      "bruto": 10800000,
+      "anulado": 0,
+      "pago": 9900000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/09/01/2025-01-27/27010007": {
+      "bruto": 830207,
+      "anulado": 0,
+      "pago": 830207,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-02-14/14020003": {
+      "bruto": 2854107,
+      "anulado": 0,
+      "pago": 2854107,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-03-03/03030019": {
+      "bruto": 2625374,
+      "anulado": 0,
+      "pago": 2625374,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-03-12/12030004": {
+      "bruto": 33149232,
+      "anulado": 5524872,
+      "pago": 24861924,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202500/09/01/2025-04-01/01040073": {
+      "bruto": 941715,
+      "anulado": 0,
+      "pago": 941715,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/09/01/2025-04-04/04040002": {
+      "bruto": 3502336,
+      "anulado": 0,
+      "pago": 3502336,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-04-22/22040007": {
+      "bruto": 6270084,
+      "anulado": 0,
+      "pago": 6270084,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/09/01/2025-04-30/30040003": {
+      "bruto": 7144978,
+      "anulado": 0,
+      "pago": 7144978,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-05-05/05050023": {
+      "bruto": 941715,
+      "anulado": 0,
+      "pago": 941715,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/09/01/2025-05-19/19050002": {
+      "bruto": 6270084,
+      "anulado": 0,
+      "pago": 6270084,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/09/01/2025-06-02/02060011": {
+      "bruto": 7256557,
+      "anulado": 0,
+      "pago": 7256557,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-06-30/30060006": {
+      "bruto": 8017963,
+      "anulado": 0,
+      "pago": 8017963,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-07-01/01070016": {
+      "bruto": 6270084,
+      "anulado": 0,
+      "pago": 6270084,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/09/01/2025-08-01/01080004": {
+      "bruto": 9685261,
+      "anulado": 0,
+      "pago": 9685261,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-09-01/01090016": {
+      "bruto": 9134370,
+      "anulado": 0,
+      "pago": 9134370,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-09-30/30090002": {
+      "bruto": 8058249,
+      "anulado": 0,
+      "pago": 8058249,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/09/01/2025-11-10/10110012": {
+      "bruto": 900000,
+      "anulado": 0,
+      "pago": 450000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/10/01/2025-01-27/27010005": {
+      "bruto": 1201656,
+      "anulado": 0,
+      "pago": 1201656,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/10/01/2025-05-05/05050008": {
+      "bruto": 717213,
+      "anulado": 0,
+      "pago": 717213,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/10/01/2025-06-02/02060018": {
+      "bruto": 466236,
+      "anulado": 0,
+      "pago": 466236,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/10/01/2025-06-30/30060015": {
+      "bruto": 762876,
+      "anulado": 0,
+      "pago": 762876,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/10/01/2025-08-01/01080045": {
+      "bruto": 1329100,
+      "anulado": 0,
+      "pago": 1329100,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/10/01/2025-09-01/01090023": {
+      "bruto": 1379385,
+      "anulado": 0,
+      "pago": 1379385,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/10/01/2025-09-29/29090003": {
+      "bruto": 1860460,
+      "anulado": 0,
+      "pago": 1860460,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/10/01/2025-09-30/30090014": {
+      "bruto": 297873,
+      "anulado": 0,
+      "pago": 297873,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/11/02/2025-01-02/02010097": {
+      "bruto": 1502589,
+      "anulado": 0,
+      "pago": 1502589,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/11/02/2025-04-01/01040074": {
+      "bruto": 500863,
+      "anulado": 0,
+      "pago": 500863,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/11/02/2025-05-05/05050031": {
+      "bruto": 500863,
+      "anulado": 0,
+      "pago": 500863,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/11/02/2025-12-01/01120040": {
+      "bruto": 30000000,
+      "anulado": 0,
+      "pago": 30000000,
+      "casos": [
+        "festeja-2025"
+      ]
+    },
+    "202500/11/02/2025-12-01/01120041": {
+      "bruto": 25900000,
+      "anulado": 0,
+      "pago": 25900000,
+      "casos": [
+        "festeja-2025"
+      ]
+    },
+    "202500/11/02/2025-12-01/01120047": {
+      "bruto": 600000,
+      "anulado": 0,
+      "pago": 600000,
+      "casos": [
+        "festeja-2025"
+      ]
+    },
+    "202500/11/02/2025-12-15/15120015": {
+      "bruto": 30000000,
+      "anulado": 0,
+      "pago": 30000000,
+      "casos": [
+        "festeja-2025"
+      ]
+    },
+    "202500/11/02/2025-12-19/19120001": {
+      "bruto": 5378600,
+      "anulado": 0,
+      "pago": 5378600,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202500/12/01/2025-01-02/02010102": {
+      "bruto": 1502589,
+      "anulado": 1001726,
+      "pago": 500863,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/12/01/2025-03-03/03030020": {
+      "bruto": 1001726,
+      "anulado": 0,
+      "pago": 1001726,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/12/01/2025-03-28/28030002": {
+      "bruto": 67768740,
+      "anulado": 4610882,
+      "pago": 56098035,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202500/12/01/2025-04-01/01040071": {
+      "bruto": 500863,
+      "anulado": 0,
+      "pago": 500863,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/12/01/2025-05-05/05050026": {
+      "bruto": 500863,
+      "anulado": 0,
+      "pago": 500863,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/12/02/2025-01-02/02010024": {
+      "bruto": 5134242,
+      "anulado": 0,
+      "pago": 5134242,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202500/12/02/2025-02-25/25020003": {
+      "bruto": 5134242,
+      "anulado": 0,
+      "pago": 5134242,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202500/12/02/2025-03-03/03030049": {
+      "bruto": 5134242,
+      "anulado": 0,
+      "pago": 5134242,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202500/14/01/2025-03-20/20030003": {
+      "bruto": 318263,
+      "anulado": 0,
+      "pago": 318263,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-04-15/15040001": {
+      "bruto": 176988,
+      "anulado": 0,
+      "pago": 176988,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-04-30/30040011": {
+      "bruto": 770511,
+      "anulado": 0,
+      "pago": 770511,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-06-02/02060016": {
+      "bruto": 578799,
+      "anulado": 0,
+      "pago": 578799,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-06-30/30060005": {
+      "bruto": 414526,
+      "anulado": 0,
+      "pago": 414526,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-07-31/31070012": {
+      "bruto": 606282,
+      "anulado": 0,
+      "pago": 606282,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-08-01/01080034": {
+      "bruto": 4536,
+      "anulado": 0,
+      "pago": 4536,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-09-01/01090017": {
+      "bruto": 424706,
+      "anulado": 0,
+      "pago": 424706,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-09-12/12090008": {
+      "bruto": 392889,
+      "anulado": 0,
+      "pago": 392889,
+      "casos": [
+        "diesel-acima-do-mercado"
+      ]
+    },
+    "202600/01/01/2026-01-05/05010013": {
+      "bruto": 14400000,
+      "anulado": 0,
+      "pago": 10800000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/02/01/2026-01-15/15010007": {
+      "bruto": 3000000,
+      "anulado": 0,
+      "pago": 3000000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/02/01/2026-07-01/01070086": {
+      "bruto": 3000000,
+      "anulado": 0,
+      "pago": 1000000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/03/01/2026-09-01/01090031": {
+      "bruto": 800000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/04/01/2026-09-01/01090038": {
+      "bruto": 800000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/05/01/2026-01-02/02010124": {
+      "bruto": 4000000,
+      "anulado": 0,
+      "pago": 4000000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/05/01/2026-01-02/02010159": {
+      "bruto": 1700000,
+      "anulado": 0,
+      "pago": 1700000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/05/01/2026-01-02/02010239": {
+      "bruto": 3600000,
+      "anulado": 0,
+      "pago": 3600000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/05/01/2026-01-15/15010001": {
+      "bruto": 7200000,
+      "anulado": 0,
+      "pago": 7200000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/05/01/2026-04-02/02040002": {
+      "bruto": 10800000,
+      "anulado": 0,
+      "pago": 6000000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/05/01/2026-05-07/07050008": {
+      "bruto": 3540760,
+      "anulado": 0,
+      "pago": 1770380,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/05/01/2026-07-01/01070076": {
+      "bruto": 7200000,
+      "anulado": 0,
+      "pago": 2400000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/06/02/2026-01-02/02010160": {
+      "bruto": 12000000,
+      "anulado": 10000000,
+      "pago": 2000000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/06/02/2026-01-02/02010163": {
+      "bruto": 2394000,
+      "anulado": 0,
+      "pago": 2394000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/06/02/2026-01-02/02010233": {
+      "bruto": 5904230,
+      "anulado": 0,
+      "pago": 5904230,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202600/06/02/2026-01-02/02010237": {
+      "bruto": 2700000,
+      "anulado": 0,
+      "pago": 2700000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/06/02/2026-01-02/02010331": {
+      "bruto": 20000000,
+      "anulado": 1082236,
+      "pago": 18917764,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202600/06/02/2026-01-02/02010414": {
+      "bruto": 70800000,
+      "anulado": 53119257,
+      "pago": 17680743,
+      "casos": [
+        "exames-do-estado"
+      ]
+    },
+    "202600/06/02/2026-01-02/02010415": {
+      "bruto": 18700000,
+      "anulado": 14035972,
+      "pago": 4664028,
+      "casos": [
+        "exames-do-estado"
+      ]
+    },
+    "202600/06/02/2026-01-05/05010008": {
+      "bruto": 23130000,
+      "anulado": 0,
+      "pago": 23130000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-01-05/05010019": {
+      "bruto": 50000000,
+      "anulado": 867990,
+      "pago": 49132010,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-01-05/05010020": {
+      "bruto": 30000000,
+      "anulado": 19553950,
+      "pago": 10446050,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-01-07/07010003": {
+      "bruto": 963260,
+      "anulado": 0,
+      "pago": 963260,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-01-08/08010004": {
+      "bruto": 10749160,
+      "anulado": 0,
+      "pago": 10749160,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-02-02/02020064": {
+      "bruto": 50000000,
+      "anulado": 36178542,
+      "pago": 13821458,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-02-02/02020065": {
+      "bruto": 50000000,
+      "anulado": 21250500,
+      "pago": 759614,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-03-02/02030041": {
+      "bruto": 10000000,
+      "anulado": 0,
+      "pago": 6000000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/06/02/2026-03-02/02030057": {
+      "bruto": 5709111,
+      "anulado": 0,
+      "pago": 5709111,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-03-02/02030058": {
+      "bruto": 43491000,
+      "anulado": 0,
+      "pago": 43491000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-03-02/02030062": {
+      "bruto": 9403600,
+      "anulado": 0,
+      "pago": 9403600,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-03-02/02030071": {
+      "bruto": 1080000,
+      "anulado": 0,
+      "pago": 1080000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-03-06/06030004": {
+      "bruto": 16630650,
+      "anulado": 0,
+      "pago": 16630650,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-03-06/06030006": {
+      "bruto": 21220500,
+      "anulado": 0,
+      "pago": 21220500,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-03-12/12030009": {
+      "bruto": 29521150,
+      "anulado": 0,
+      "pago": 17712690,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202600/06/02/2026-03-27/27030004": {
+      "bruto": 5102430,
+      "anulado": 0,
+      "pago": 5102430,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-04-01/01040031": {
+      "bruto": 2812325,
+      "anulado": 0,
+      "pago": 2812325,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202600/06/02/2026-04-01/01040047": {
+      "bruto": 21127500,
+      "anulado": 0,
+      "pago": 21127500,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-04-01/01040049": {
+      "bruto": 21182500,
+      "anulado": 0,
+      "pago": 21182500,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-04-01/01040050": {
+      "bruto": 6073341,
+      "anulado": 0,
+      "pago": 6073341,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-04-01/01040051": {
+      "bruto": 2775489,
+      "anulado": 0,
+      "pago": 2775489,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-04-01/01040053": {
+      "bruto": 2080000,
+      "anulado": 0,
+      "pago": 2080000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-04-01/01040097": {
+      "bruto": 11219599,
+      "anulado": 0,
+      "pago": 11219599,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-04-02/02040003": {
+      "bruto": 8100000,
+      "anulado": 0,
+      "pago": 4500000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/06/02/2026-04-03/03040001": {
+      "bruto": 1882400,
+      "anulado": 0,
+      "pago": 1882400,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-04-03/03040002": {
+      "bruto": 862900,
+      "anulado": 0,
+      "pago": 862900,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-04-06/06040003": {
+      "bruto": 1204200,
+      "anulado": 0,
+      "pago": 1204200,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-04-06/06040009": {
+      "bruto": 2223450,
+      "anulado": 0,
+      "pago": 2223450,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-04-06/06040010": {
+      "bruto": 5113000,
+      "anulado": 0,
+      "pago": 5113000,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-04-16/16040001": {
+      "bruto": 30000000,
+      "anulado": 0,
+      "pago": 30000000,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202600/06/02/2026-04-28/28040012": {
+      "bruto": 56358368,
+      "anulado": 0,
+      "pago": 42268776,
+      "casos": [
+        "exames-do-estado"
+      ]
+    },
+    "202600/06/02/2026-04-28/28040013": {
+      "bruto": 14866856,
+      "anulado": 0,
+      "pago": 11150142,
+      "casos": [
+        "exames-do-estado"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050062": {
+      "bruto": 1285000,
+      "anulado": 0,
+      "pago": 1285000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050063": {
+      "bruto": 18576000,
+      "anulado": 0,
+      "pago": 18576000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050065": {
+      "bruto": 3173829,
+      "anulado": 0,
+      "pago": 3173829,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050066": {
+      "bruto": 5397840,
+      "anulado": 0,
+      "pago": 5397840,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050067": {
+      "bruto": 18884500,
+      "anulado": 0,
+      "pago": 18884500,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050068": {
+      "bruto": 3238500,
+      "anulado": 0,
+      "pago": 3238500,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050069": {
+      "bruto": 2130000,
+      "anulado": 0,
+      "pago": 2130000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050086": {
+      "bruto": 10844537,
+      "anulado": 0,
+      "pago": 10844537,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-04/04050091": {
+      "bruto": 4860000,
+      "anulado": 0,
+      "pago": 4860000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-05-11/11050016": {
+      "bruto": 11379405,
+      "anulado": 0,
+      "pago": 11379405,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-05-11/11050020": {
+      "bruto": 527725,
+      "anulado": 0,
+      "pago": 527725,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-05-15/15050004": {
+      "bruto": 4990890,
+      "anulado": 0,
+      "pago": 4990890,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-05-20/20050008": {
+      "bruto": 1449705,
+      "anulado": 0,
+      "pago": 1449705,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060014": {
+      "bruto": 8183750,
+      "anulado": 0,
+      "pago": 8183750,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060016": {
+      "bruto": 2867950,
+      "anulado": 0,
+      "pago": 2867950,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060017": {
+      "bruto": 362000,
+      "anulado": 0,
+      "pago": 362000,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060101": {
+      "bruto": 22781250,
+      "anulado": 0,
+      "pago": 22781250,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060102": {
+      "bruto": 2210115,
+      "anulado": 0,
+      "pago": 2210115,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060103": {
+      "bruto": 3543143,
+      "anulado": 0,
+      "pago": 3543143,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060104": {
+      "bruto": 5140000,
+      "anulado": 0,
+      "pago": 5140000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060105": {
+      "bruto": 2080000,
+      "anulado": 0,
+      "pago": 2080000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060106": {
+      "bruto": 9298260,
+      "anulado": 0,
+      "pago": 9298260,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060107": {
+      "bruto": 20392000,
+      "anulado": 0,
+      "pago": 20392000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060117": {
+      "bruto": 3080000,
+      "anulado": 0,
+      "pago": 3080000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070114": {
+      "bruto": 5140000,
+      "anulado": 0,
+      "pago": 5140000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070115": {
+      "bruto": 2544584,
+      "anulado": 0,
+      "pago": 2544584,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070116": {
+      "bruto": 3415912,
+      "anulado": 0,
+      "pago": 3415912,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070117": {
+      "bruto": 270000,
+      "anulado": 0,
+      "pago": 270000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070118": {
+      "bruto": 22936500,
+      "anulado": 0,
+      "pago": 22936500,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070119": {
+      "bruto": 8102764,
+      "anulado": 0,
+      "pago": 8102764,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070121": {
+      "bruto": 2126598,
+      "anulado": 0,
+      "pago": 2126598,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070126": {
+      "bruto": 24373000,
+      "anulado": 0,
+      "pago": 24373000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070127": {
+      "bruto": 2580000,
+      "anulado": 0,
+      "pago": 2580000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070137": {
+      "bruto": 4889670,
+      "anulado": 0,
+      "pago": 4889670,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-07-02/02070002": {
+      "bruto": 1078650,
+      "anulado": 0,
+      "pago": 1078650,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-07-02/02070003": {
+      "bruto": 3282050,
+      "anulado": 0,
+      "pago": 3282050,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-07-02/02070004": {
+      "bruto": 8316500,
+      "anulado": 0,
+      "pago": 8316500,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-07-06/06070011": {
+      "bruto": 1991185,
+      "anulado": 0,
+      "pago": 1991185,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-07-07/07070005": {
+      "bruto": 2493108,
+      "anulado": 0,
+      "pago": 831036,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/06/02/2026-08-03/03080013": {
+      "bruto": 2487300,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-08-03/03080014": {
+      "bruto": 8087400,
+      "anulado": 0,
+      "pago": 8087400,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-08-03/03080015": {
+      "bruto": 2129150,
+      "anulado": 0,
+      "pago": 2129150,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-08-03/03080023": {
+      "bruto": 477495,
+      "anulado": 0,
+      "pago": 477495,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-08-03/03080103": {
+      "bruto": 422801,
+      "anulado": 0,
+      "pago": 422801,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-05/05080004": {
+      "bruto": 5140000,
+      "anulado": 0,
+      "pago": 5140000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-05/05080005": {
+      "bruto": 2500000,
+      "anulado": 0,
+      "pago": 2500000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-05/05080006": {
+      "bruto": 2130000,
+      "anulado": 0,
+      "pago": 2130000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-05/05080007": {
+      "bruto": 4176033,
+      "anulado": 0,
+      "pago": 4176033,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-05/05080008": {
+      "bruto": 22713750,
+      "anulado": 0,
+      "pago": 22713750,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-05/05080009": {
+      "bruto": 4503640,
+      "anulado": 0,
+      "pago": 4503640,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-05/05080010": {
+      "bruto": 25173000,
+      "anulado": 0,
+      "pago": 25173000,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-05/05080011": {
+      "bruto": 8102764,
+      "anulado": 0,
+      "pago": 8102764,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-08-10/10080003": {
+      "bruto": 30000000,
+      "anulado": 0,
+      "pago": 3076780,
+      "casos": [
+        "agentes-comunitarios-saude"
+      ]
+    },
+    "202600/06/02/2026-08-10/10080005": {
+      "bruto": 2260985,
+      "anulado": 0,
+      "pago": 2260985,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090063": {
+      "bruto": 5140000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090064": {
+      "bruto": 24792000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090065": {
+      "bruto": 2080000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090066": {
+      "bruto": 5174801,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090067": {
+      "bruto": 285960,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090068": {
+      "bruto": 3803475,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090069": {
+      "bruto": 5772739,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090070": {
+      "bruto": 4943987,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090071": {
+      "bruto": 21120750,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-01/01090101": {
+      "bruto": 1080000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-09-03/03090006": {
+      "bruto": 3387400,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-09-03/03090007": {
+      "bruto": 5476150,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-09-11/11090003": {
+      "bruto": 2999650,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-09-11/11090004": {
+      "bruto": 973750,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "donos-das-clinicas"
+      ]
+    },
+    "202600/07/01/2026-01-02/02010236": {
+      "bruto": 1500000,
+      "anulado": 0,
+      "pago": 1500000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/07/01/2026-01-15/15010006": {
+      "bruto": 4800000,
+      "anulado": 0,
+      "pago": 4800000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/07/01/2026-02-12/12020003": {
+      "bruto": 1884500,
+      "anulado": 0,
+      "pago": 1884500,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/07/01/2026-04-02/02040001": {
+      "bruto": 4500000,
+      "anulado": 0,
+      "pago": 2500000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/07/01/2026-07-01/01070085": {
+      "bruto": 4800000,
+      "anulado": 0,
+      "pago": 1600000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/08/01/2026-01-02/02010161": {
+      "bruto": 1925000,
+      "anulado": 0,
+      "pago": 1925000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/08/01/2026-01-02/02010182": {
+      "bruto": 5904230,
+      "anulado": 0,
+      "pago": 5904230,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202600/08/01/2026-01-02/02010238": {
+      "bruto": 2700000,
+      "anulado": 0,
+      "pago": 2700000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/08/01/2026-01-15/15010003": {
+      "bruto": 7200000,
+      "anulado": 0,
+      "pago": 7200000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/08/01/2026-01-30/30010001": {
+      "bruto": 19165579,
+      "anulado": 0,
+      "pago": 19165579,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-01-30/30010002": {
+      "bruto": 18356661,
+      "anulado": 0,
+      "pago": 18356661,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-02-02/02020043": {
+      "bruto": 25641841,
+      "anulado": 0,
+      "pago": 25641841,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-02-23/23020005": {
+      "bruto": 31920329,
+      "anulado": 30320329,
+      "pago": 1600000,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030002": {
+      "bruto": 22527373,
+      "anulado": 0,
+      "pago": 22527373,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030017": {
+      "bruto": 30320329,
+      "anulado": 0,
+      "pago": 30320329,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030018": {
+      "bruto": 7754519,
+      "anulado": 0,
+      "pago": 7754519,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030019": {
+      "bruto": 12253160,
+      "anulado": 0,
+      "pago": 12253160,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030022": {
+      "bruto": 32032784,
+      "anulado": 0,
+      "pago": 32032784,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030042": {
+      "bruto": 33654916,
+      "anulado": 0,
+      "pago": 33654916,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030043": {
+      "bruto": 16082272,
+      "anulado": 2,
+      "pago": 16082270,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030044": {
+      "bruto": 10177806,
+      "anulado": 0,
+      "pago": 10177806,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-03-02/02030045": {
+      "bruto": 42043028,
+      "anulado": 0,
+      "pago": 42043028,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-03-12/12030011": {
+      "bruto": 23616920,
+      "anulado": 0,
+      "pago": 17712690,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202600/08/01/2026-04-01/01040032": {
+      "bruto": 42043028,
+      "anulado": 0,
+      "pago": 42043028,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-04-01/01040034": {
+      "bruto": 10177806,
+      "anulado": 0,
+      "pago": 10177806,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-04-01/01040035": {
+      "bruto": 16082270,
+      "anulado": 0,
+      "pago": 16082270,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-04-01/01040036": {
+      "bruto": 33654916,
+      "anulado": 0,
+      "pago": 33654916,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-05-04/04050053": {
+      "bruto": 9693148,
+      "anulado": 0,
+      "pago": 9693148,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-05-04/04050054": {
+      "bruto": 40040976,
+      "anulado": 0,
+      "pago": 40040976,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-05-04/04050058": {
+      "bruto": 32052300,
+      "anulado": 0,
+      "pago": 32052300,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-05-04/04050059": {
+      "bruto": 15316448,
+      "anulado": 0,
+      "pago": 15316448,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-05-07/07050005": {
+      "bruto": 8100000,
+      "anulado": 0,
+      "pago": 4500000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/08/01/2026-06-01/01060010": {
+      "bruto": 35790000,
+      "anulado": 0,
+      "pago": 35790000,
+      "casos": [
+        "material-didatico-multiplus"
+      ]
+    },
+    "202600/08/01/2026-06-01/01060011": {
+      "bruto": 21235500,
+      "anulado": 0,
+      "pago": 21235500,
+      "casos": [
+        "material-didatico-multiplus"
+      ]
+    },
+    "202600/08/01/2026-06-01/01060052": {
+      "bruto": 33654915,
+      "anulado": 0,
+      "pago": 33654915,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-06-01/01060053": {
+      "bruto": 16082270,
+      "anulado": 0,
+      "pago": 16082270,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-06-01/01060055": {
+      "bruto": 42043028,
+      "anulado": 0,
+      "pago": 42043028,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-06-01/01060057": {
+      "bruto": 5450021,
+      "anulado": 0,
+      "pago": 5450021,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-06-01/01060058": {
+      "bruto": 4727785,
+      "anulado": 0,
+      "pago": 4727785,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-06-03/03060031": {
+      "bruto": 2806573,
+      "anulado": 0,
+      "pago": 1202817,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/08/01/2026-07-01/01070087": {
+      "bruto": 7200000,
+      "anulado": 0,
+      "pago": 2400000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/08/01/2026-07-03/03070001": {
+      "bruto": 31474129,
+      "anulado": 0,
+      "pago": 31474129,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-07-22/22070014": {
+      "bruto": 47958583,
+      "anulado": 0,
+      "pago": 47958583,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-08-03/03080018": {
+      "bruto": 36860144,
+      "anulado": 0,
+      "pago": 36860144,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-08-03/03080024": {
+      "bruto": 17997293,
+      "anulado": 0,
+      "pago": 17997293,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-08-03/03080026": {
+      "bruto": 46047125,
+      "anulado": 0,
+      "pago": 46047125,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-08-03/03080039": {
+      "bruto": 17613914,
+      "anulado": 0,
+      "pago": 17613914,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-08-03/03080040": {
+      "bruto": 11147120,
+      "anulado": 0,
+      "pago": 11147120,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-08-20/20080007": {
+      "bruto": 87378800,
+      "anulado": 0,
+      "pago": 87378800,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-09-01/01090004": {
+      "bruto": 16000449,
+      "anulado": 0,
+      "pago": 16000449,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-09-01/01090042": {
+      "bruto": 44045070,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-09-01/01090046": {
+      "bruto": 16848093,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-09-01/01090047": {
+      "bruto": 4355925,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-09-01/01090048": {
+      "bruto": 6306538,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-09-01/01090049": {
+      "bruto": 9398577,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-09-01/01090050": {
+      "bruto": 25858953,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-09-01/01090057": {
+      "bruto": 33631878,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-09-14/14090007": {
+      "bruto": 35152544,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-09-18/18090001": {
+      "bruto": 125144000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "material-didatico-multiplus"
+      ]
+    },
+    "202600/09/01/2026-01-02/02010170": {
+      "bruto": 2700000,
+      "anulado": 0,
+      "pago": 2700000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/09/01/2026-01-02/02010175": {
+      "bruto": 5524872,
+      "anulado": 0,
+      "pago": 5524872,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202600/09/01/2026-01-13/13010007": {
+      "bruto": 145295844,
+      "anulado": 29840591,
+      "pago": 115455253,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202600/09/01/2026-01-15/15010004": {
+      "bruto": 10800000,
+      "anulado": 0,
+      "pago": 7200000,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/09/01/2026-03-02/02030051": {
+      "bruto": 217943766,
+      "anulado": 7748393,
+      "pago": 210195373,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202600/09/01/2026-03-12/12030010": {
+      "bruto": 27624360,
+      "anulado": 0,
+      "pago": 16574616,
+      "casos": [
+        "ex-diretor-concorrencia"
+      ]
+    },
+    "202600/09/01/2026-06-01/01060079": {
+      "bruto": 217943766,
+      "anulado": 8123263,
+      "pago": 209820503,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202600/09/01/2026-06-01/01060085": {
+      "bruto": 40184182,
+      "anulado": 0,
+      "pago": 40184182,
+      "casos": [
+        "mcmv-40-familias"
+      ]
+    },
+    "202600/09/01/2026-07-01/01070090": {
+      "bruto": 1800000,
+      "anulado": 0,
+      "pago": 900000,
+      "casos": [
+        "dispensas-fracionadas"
+      ]
+    },
+    "202600/09/01/2026-07-02/02070005": {
+      "bruto": 42003320,
+      "anulado": 0,
+      "pago": 42003320,
+      "casos": [
+        "mcmv-40-familias"
+      ]
+    },
+    "202600/09/01/2026-09-01/01090052": {
+      "bruto": 72647922,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202600/10/01/2026-09-01/01090034": {
+      "bruto": 800000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/11/02/2026-09-01/01090032": {
+      "bruto": 800000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/11/02/2026-09-18/18090011": {
+      "bruto": 14000000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "festeja-2026-pop-som"
+      ]
+    },
+    "202600/11/02/2026-09-18/18090012": {
+      "bruto": 15000000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "festeja-2026-pop-som"
+      ]
+    },
+    "202600/12/01/2026-01-05/05010036": {
+      "bruto": 7019857,
+      "anulado": 0,
+      "pago": 7019857,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202600/12/01/2026-02-02/02020042": {
+      "bruto": 20180605,
+      "anulado": 6111351,
+      "pago": 14069254,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202600/12/01/2026-04-01/01040030": {
+      "bruto": 45150000,
+      "anulado": 0,
+      "pago": 35177001,
+      "casos": [
+        "limpeza-urbana"
+      ]
+    },
+    "202600/12/01/2026-09-01/01090033": {
+      "bruto": 800000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/14/01/2026-09-01/01090039": {
+      "bruto": 800000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/15/01/2026-09-01/01090035": {
+      "bruto": 800000,
+      "anulado": 0,
+      "pago": 0,
+      "casos": [
+        "contabilidade-meritus-metodo"
+      ]
+    }
+  }
+}
