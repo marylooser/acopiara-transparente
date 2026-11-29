@@ -955,6 +955,17 @@
           "description": "Acrescenta imagens e links para registros oficiais da Câmara."
         }
       ]
+    },
+    "noticia/contratos-acopiara-445-milhoes": {
+      "registeredAt": "2026-11-28T23:25:06-03:00",
+      "updatedAt": "2026-11-28T23:25:06-03:00",
+      "contentHash": "9d17688d2164d869c778c8f69d8af08176ebdacffb980a123ed94c1b16588e59",
+      "events": [
+        {
+          "at": "2026-11-28T23:25:06-03:00",
+          "description": "Primeiro registro preservado da publicação, com planilha analítica e recortes documentais."
+        }
+      ]
     }
   }
 }
