@@ -3,6 +3,7 @@
 O portal faz oposição fundamentada e escreve para o cidadão comum. Manter o tom direto, forte, crítico e analítico em títulos, aberturas, problemas, impactos e conclusões.
 
 - Apresentar primeiro o achado comprovado e o problema concreto. Explicar depois sua relevância, a inferência sustentada e a providência necessária.
+- Escrever manchetes que funcionem fora do portal. Nomear o assunto e trazer um achado ou uma pergunta concreta que os documentos sustentem. Variar o gancho entre matérias, usando palavras que o leitor reconheça. Apresentar siglas e nomes pouco conhecidos no texto, junto do papel que cumprem na história.
 - Usar linguagem clara. Identificar assunto, órgão e impacto; explicar siglas e evitar uma abertura composta apenas de ressalvas técnicas.
 - Sustentar suspeitas com atos, documentos, cronologia e relações demonstráveis. Distinguir hipótese, interpretação e conclusão das autoridades.
 - Fazer ressalvas específicas: qual prova falta, por que importa e qual conclusão depende dela. Preservar a afirmação sobre o que já está demonstrado.

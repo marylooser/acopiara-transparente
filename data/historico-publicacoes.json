@@ -4,8 +4,8 @@
   "entries": {
     "caso/mcmv-40-familias": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "6feb3a85849600c56dab7d4c1fa99a0669e04b790d67119fc5727f04b7885836",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "1f28c0ea7cdd5207291364c458b848961f3f5ca80d88686af3101e284f89f782",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -26,13 +26,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/festeja-2025": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "f88e4cab84f5c6b7978be74169b37a47a338be9e38214903b3fd34b3588d97c9",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "f4fa9c0ef570507fbeae48c218c5d4e0ba3c48abbae5bb79518ce0932305dc90",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -49,13 +53,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/festeja-2026-pop-som": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "e5e5387f554ae48fc3af22f9b8aa911976d65486ffe0c17c594b5a5183b114d5",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "3ef111c9fd00c6a0cb788b747ce4f5bc93369199a75bbdcd2b2a9cf7172a2870",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -72,13 +80,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/transporte-escolar-aditivos": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "f5335362227db1abfcd5d3c1cc065a8f31c1b599ab9562ad789e580e88e18b72",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "9680952837868d7926c2411b3577201cd14c88655e4230bb711a1481d250c036",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -99,13 +111,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/creches-pro-infancia": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "50cb038c6147ff03411c8b4a62cb39e3d530de55793ad3941fa918469c2d5d0c",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "2a7dc479581078d1e4976f6b4757f75ea9ed2385dd7b67367f7580aa79539597",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -126,13 +142,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/agentes-comunitarios-saude": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "9b9fe62c5e12a23f254dcb2a0fa17397ed1374d45fdf5acd17c82ad1818bf2ec",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "fb33a28fbae0050725c23fac5fc74fc13bd73a3be33abb83a5d88972d469d39a",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -153,13 +173,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/plantoes-integra-med": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "77b1f4213f824afbea847f022c70492e5c9b84ea2c870315a422bbc10aadaa16",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "727efebe5b0caf5f8347fdcb2dd25dd77b318adc42f93cf142f3d3f5a0187d0f",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -176,13 +200,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/ex-diretor-concorrencia": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "cf4fd3baac25ac18175d57b7f4d6b339492e40f520c40ed368a975eca688febf",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "0b33d2bdbec43c1ea4b11f6d46d9de7219de24d92b584fbcef9aeba54be4905c",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -199,13 +227,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/servidor-credenciado-veterinaria": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "a1f824df32736b7762e02fffe4e0adbb4ad9fed21a823cc096f1f092919b5384",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "e654974d2e7549cc15f83db6e2a40b8251db232371908635a48206492e696bdf",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -222,13 +254,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/terreno-alugado-duas-vezes": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "ce96d62c80ba61a1bdf74f5c5e99d5feb976f5397789dc7f65f1d4ebe36b6d02",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "092fc62114be18859aa14b6eb1efb16a1ca9f726a7c508e1c5a1960c5f73f861",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -245,13 +281,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/material-didatico-multiplus": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "201e267fdadea7f9d5341abc576cafee2914eec82ca251523792d9b87348e721",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "327e049c03322e02bfd9f618e3c4e1bf8c8b6efce17957b84714ab14cc8d3f22",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -268,13 +308,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/contabilidade-meritus-metodo": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "34a4a1c970580b56e896198b3ff59b8f72dd502baf6c759cb788aaf33e6b855c",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "2a076cd1cd0486fa3c3be5176408ac12bca86f869849cece0fbf5761b5a38ba4",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -295,13 +339,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/dispensas-fracionadas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "d3eecf03c06227ed41f886e03cc6e989fbf22fe5010ae3369fa509364a49a05a",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "e5c890bb82c6f3a899fe0bf52f305e7ec6747daebd9d27cd367592d8bf4c7f56",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -318,13 +366,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/limpeza-urbana": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "1386716cd674bed52ca84d80ec669f58e2465bb487190032f6e43c7d01f0ccf2",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "01b640534fcf7a296ac1a694124ff567af38376811f74094ca12cca99cde1115",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -345,13 +397,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/outros-fatos": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "10cfb35acede749510f73e2da5a802b1746fcd0076de02dc2e3fbf8747815834",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "54432c9deb90207f01d73c35876163aad6a4b00e75d7beb8bce480403633060b",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -368,13 +424,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/so-no-papel": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "8bc8b10bf4b0a4faa6f8bb5f2713285cfe0bf2d40ddc1172cc4db773611c5c77",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "aca3325c1434c73b22970f97050a5b0bbd142bc07b9f50a3ef8964d1e68913dc",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -391,13 +451,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/pncp-publicidade": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "e94a99893ec35324cb18cc1aa9eb83915aa845bd41bf1b2cc894b717d0a144f7",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "ce181d11cf6cb7dd0f1734ee5f18c618803e898303e1952d9c65e75c19d0b9c9",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -414,13 +478,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/padroes-processos-judiciais": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "c9327175c22dcd4e8cf2d8ea0111a7178c251462a15b5547b7c9f27baf42612b",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "85a336d86f249ce226bb88fd5e65f82ee35578eb7c8aedbe65a70280749c16ff",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -441,13 +509,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/redes-sociais-oficiais": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "38bd02e48690cb20e592965db37efc310ba471f70130633bd08f6cf9252d35f6",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "2d03a11a55c3c9e3f024c8d64e5a0558b06564247e996180d8d209c29991a76e",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -464,13 +536,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/afirmacoes-confrontadas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "f2e26ab1b3810cf691f04a050d7aa820aa536d75c6c9c40cd266df8f8ad66571",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "350735c00be186d3fc5bdf11c0c5934055f45a966e3a9d414d10c57d105c175e",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -491,13 +567,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/turismo": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "09ae83953c675287a93e3e366fe22449bd950fc04cc5bc7bfed3bbaaf4ee41d5",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "4ac3934a4e74d3e29054fc0a2f780d96c7df0980620c49a37e1f56c144212c8e",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -514,13 +594,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/familia-no-poder": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "57f37fb7b3ab9d20292f922407eea53c4fb2ad3366e7326621237c76d644534a",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "08b832e4f64fbf500ad04d5adab924c8f0cdb02bc8b88f7344d57c57b7de5190",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -541,13 +625,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/quanto-veio-para-onde-foi": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "3e0b2af9bb80c39af9bf64b59e4a6ada2d31f8d96cae49d90135ff466070048f",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "8b49989c61fda0373717278bf80c217be90b6deb03da651f8814c0b824a5649e",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -568,13 +656,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/jornadas-impossiveis": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "9817ea2f42ccb39ece4bca47e679397c77a76de60ea51545a3a9db0dce204058",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "9283d4dd6a7f20abcb6d6125a7b49dad6cdb6893f9441cdcb3b623cdf310b8d4",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -591,13 +683,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/desacato": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "405e78eed3cb0b592d3f9b6ae366074635aa7d067fe85372f26ee0d7beede653",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "4c2ffd7e81ac617cf911f57b8dd047537cb3cffa1a9e343e503e46fb993592aa",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -614,13 +710,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/fantasmas-mp-sem-resposta": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "82d9a8af02dcf0fec04cab42767cb4756f33365137569ca7ae02e29f57a0087a",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "7adb5dada0d24e5f7bb1cddefd2a1ac4be5155581bf8d769cdbc115a1a8fca17",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -637,13 +737,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/donos-das-clinicas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "d8ec7efbd4a77f0260eae78e340606910ded511112c6a4c0a8d6f7f5839dfe57",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "502001201948f20428f8b58cd1799458b1eda5c805a26d4e30f193a6541914b0",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -660,13 +764,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/modo-de-operar": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "dcc9e381c4cc5a9840edbb495d331d37e9fccf173027aa4f6bd6a2b0819d0a42",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "50e2575ee11ac8eacbc710a5b0c5b4ef223e9b0024c055f50cbb54d371304e72",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -687,13 +795,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/exames-do-estado": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "71f3ffa84fb22274b057f0c11c20bb38b92876f75bc766d2e6d61b26247ec680",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "4b21a4900e02db101779e9a34a51f6e1c8d710e213f4b2ad0c1f77236cbffdbb",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -710,13 +822,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/diesel-acima-do-mercado": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "cb8274e5269acc89c93580a35a7e7749c900032ab7b457c9b41a1ae2df5fa27b",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "deb6186fe541b3daa348fa19a20b093c0b821619e4cf553c5e7c75c8a7bc25d3",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -733,13 +849,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/oncologia-cariri-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "1d13ed4d7705b087b1879d49b8b6f29869d77a012994b123a774f91601ad8e9a",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "bdf18bfb4b672a7da966245e3ddfa9dc41502ab1f49411ce1cbc53109514c738",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -752,13 +872,17 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/diesel-acima-da-bomba": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "ee67656566d81e6d9c34bbe69c14d7b3320b972cef57b002241169486bb4f30c",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "2d7b85024cd0f83ba9bdd90d742178371b6b07234f5da6b5d381f28123b59a04",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -771,13 +895,17 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/mcmv-agendamento-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T17:34:45-03:00",
-      "contentHash": "f68597edefc93bfc267d8ce5a5325968c7742832e55e04acc5d146adbff138cd",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "253e72e4b995faa209fb1c28f13132708c235a28e381d6ff35c192c2c40752d3",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -794,13 +922,17 @@
         {
           "at": "2026-11-28T17:34:45-03:00",
           "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/estado-saude-1-2mi-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "c1b2b0b370ba07ea9510d93b71842e29d65fe2fea793ccddf268bbbf80585b6c",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "324ac723100b1176498a5db61f790234fd954b69852cee2ef4264be0e07a56c4",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -813,13 +945,17 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/agora-tem-especialistas-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "d8ded67c9eeb4ea651e9785b6517ed6b91d047c7088fc8bfd06c7ca6bd53f7be",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "22ac3158b6441647513e865d4d2430ef4320d85822bbb135af7bc5908eab2f0b",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -832,13 +968,17 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/vice-exonerada-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "9e2bb8b13a236b44a1fc3dae88738a8258aa7babc8b8bae927450baf5957c8a1",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "2a156741ee38c3ef69a240d47cee219d5cd66ac681a7a8bb5d9e614a3ab30efc",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -851,13 +991,17 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/mp-anula-selecao-professores-2025": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-27T18:04:53-03:00",
-      "contentHash": "d24d9357a0174a30f87323f3e533b5298de4e700087a5d7968cb8d1b2faabdaf",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "e179d91b87d181c47a5004683037435d41a9417a798e01d614fa70ef2f8c2264",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -870,13 +1014,17 @@
         {
           "at": "2026-11-27T18:04:53-03:00",
           "description": "Revisão do conteúdo e das informações da publicação."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/sessao-camara-mcmv-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T17:34:45-03:00",
-      "contentHash": "2aa241ff5a85f1eb707b93a6479612969fcc178b96d8c964df87a34f25b05d3e",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "fb61927e4ba98077791c1c76e6d3baa1aba81e2065a82755f9476de0bf26b10f",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -893,13 +1041,17 @@
         {
           "at": "2026-11-28T17:34:45-03:00",
           "description": "Revisão editorial após cotejo com atos oficiais e registros das sessões da Câmara."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/quadra-ebron": {
       "registeredAt": "2026-11-28T17:42:33-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "976842c5e798d057ad42c1220534ff515af2900646363056cacea63c62a74130",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "75042c23019edd7924011ffd33646f7c3d866b3b990ea2b834731ea8f771ef6b",
       "events": [
         {
           "at": "2026-11-28T17:42:33-03:00",
@@ -908,13 +1060,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "caso/psicologia-escolas": {
       "registeredAt": "2026-11-28T17:34:45-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "524ce598e152d8656bfbc0c465504f49dfc0572030fe5e5ed4cfda4d9c824588",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "6507e8d7de9c3eac9837514c29f3f7a146e70271c86ea76d68bb897281964903",
       "events": [
         {
           "at": "2026-11-28T17:34:45-03:00",
@@ -923,13 +1079,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Amplia a explicação das dez seções, a leitura da prova e os efeitos sobre a população e o patrimônio público."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/conselho-habitacao-regimento-2026": {
       "registeredAt": "2026-11-28T17:34:45-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "1bba706bacd3f9c28c09e09bdd3ed1cdf80df1c8af47958805fe2d715ef2150b",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "99879c824a0de4a00729a33b25e3ce2eb67a6ec5fe08d882c2c7ba08329474c0",
       "events": [
         {
           "at": "2026-11-28T17:34:45-03:00",
@@ -938,13 +1098,17 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Acrescenta imagens e links para registros oficiais da Câmara."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/ce-166-ebron-contrato-2026": {
       "registeredAt": "2026-11-28T17:34:45-03:00",
-      "updatedAt": "2026-11-28T22:38:06-03:00",
-      "contentHash": "8d94184e144ac51720df46d47476ea75c5c9fd14f4136d3c0a96518fcdcf0b27",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "f28867d05b24d77c7693cf8a869750ffed1c538e9856d62767eb74282fceab91",
       "events": [
         {
           "at": "2026-11-28T17:34:45-03:00",
@@ -953,17 +1117,25 @@
         {
           "at": "2026-11-28T22:38:06-03:00",
           "description": "Acrescenta imagens e links para registros oficiais da Câmara."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     },
     "noticia/contratos-acopiara-445-milhoes": {
       "registeredAt": "2026-11-28T23:25:06-03:00",
-      "updatedAt": "2026-11-28T23:25:06-03:00",
-      "contentHash": "9d17688d2164d869c778c8f69d8af08176ebdacffb980a123ed94c1b16588e59",
+      "updatedAt": "2026-11-28T23:34:54-03:00",
+      "contentHash": "6e7763189422a07871e6ac4f4a1b201127f7197b08243775caa26568531f150d",
       "events": [
         {
           "at": "2026-11-28T23:25:06-03:00",
           "description": "Primeiro registro preservado da publicação, com planilha analítica e recortes documentais."
+        },
+        {
+          "at": "2026-11-28T23:34:54-03:00",
+          "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
         }
       ]
     }
