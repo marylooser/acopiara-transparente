@@ -12728,5 +12728,497 @@
     "conferencia": [
       "O achado comprovado é a divergência na divulgação de julho. A realização do seminário foi confirmada. A presença individual e os relatórios de viagem seguem pendentes."
     ]
+  },
+  {
+    "id": "diarias-prefeitura-acopiara",
+    "secao": "Contas e transparência",
+    "titulo": "A Prefeitura de Acopiara pagou R$ 327 mil em diárias. Por que a lista oficial mostra zero?",
+    "area": "Administração",
+    "secretaria": "Prefeitura de Acopiara",
+    "periodo": {
+      "inicio": "2025-01",
+      "fim": "2026-11"
+    },
+    "status": "comprovado",
+    "resumo": "Foram localizados 461 pagamentos de diárias da Prefeitura em 2025 e até 18 de novembro de 2026. A lista específica do portal retorna zero nos dois exercícios. Veja quem mais recebeu, os motivos declarados e os pontos que ainda dependem de comprovantes.",
+    "valor": 327300.5,
+    "valor_rotulo": "pagamentos localizados em 2025 e até 18/11/2026",
+    "pessoas": [
+      {
+        "nome": "Claudenísia Félix da Silva do Vale",
+        "papel": "Secretária de Saúde à época e maior valor acumulado em 2025"
+      },
+      {
+        "nome": "Antônia Norma Teclane Marques Lima",
+        "papel": "Secretária de Saúde e maior valor acumulado até 18/11/2026"
+      }
+    ],
+    "materia": {
+      "intro": "A Prefeitura de Acopiara pagou R$ 327.300,50 em diárias de viagem entre janeiro de 2025 e 18 de novembro de 2026. A apuração encontrou 461 notas de pagamento. Na lista específica de diárias do portal municipal, a consulta por 2025 e por 2026 devolveu zero registros. Nos dois exercícios, o maior valor individual foi para quem comandava a Secretaria de Saúde.",
+      "problema": "O portal oferece uma página para o cidadão conferir quem viajou, a razão da viagem, o destino e quanto custou. A lista não trouxe nenhum registro dos dois exercícios quando foi consultada em 29 de novembro de 2026. Parte da documentação aparece no extrato de pagamentos da Prefeitura e outra parte nos dados remetidos ao Tribunal de Contas do Estado do Ceará. Os dois sistemas precisam ser cruzados para reconstruir os pagamentos.",
+      "responsabilidade": "A Prefeitura, seus fundos e secretarias respondem pelos registros que produzem e publicam. A lei municipal atribui à Secretaria de Administração e Finanças a avaliação dos meios usados para comprovar a viagem. Os nomes no ranking correspondem aos credores das notas, conforme o cadastro público.",
+      "direitos": [
+        {
+          "t": "Acesso às informações sobre cada viagem",
+          "d": "O art. 3º da Lei Municipal 2.099/2022 prevê divulgação do pagamento em até dez dias em veículos oficiais de transparência. A publicação deve permitir conferir, entre outros dados, o beneficiário, o cargo, a finalidade, o destino, o período, o transporte, a quantidade e os valores."
+        },
+        {
+          "t": "Comprovação e restituição",
+          "d": "O art. 4º prevê certidão dos dias no destino ou outro meio aceito pela autoridade competente para instruir o relatório. Também prevê restituição integral nos casos tratados no artigo, entre eles ausência de comprovação, cancelamento, retorno antecipado e crédito em excesso."
+        },
+        {
+          "t": "Justificativa da exceção",
+          "d": "O art. 5º fixa o limite ordinário de três diárias em 30 dias e exige justificativa expressa para concessões que o ultrapassem."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "Sem a lista nominal atualizada, um morador precisa saber em qual secretaria a despesa foi registrada, abrir a nota do empenho e procurar a finalidade no histórico. Para conferir a execução ainda precisa encontrar o ato e a prova da viagem. Isso dificulta avaliar, por exemplo, qual foi o resultado de um congresso para o atendimento da saúde ou de uma reunião para a seleção das 40 casas.",
+        "patrimonio": "O gasto no período comparável cresceu R$ 45.759,70. Em uma diária de valor ou quantidade divergente, a documentação permite conferir o que foi autorizado, o que saiu do caixa e se houve restituição. Nos registros examinados, a existência de pagamento e de motivo declarado está documentada. A regularidade da prestação de contas de cada viagem depende do processo correspondente."
+      },
+      "consequencias": "A consulta vazia da lista específica, a diferença de cobertura dos extratos e as divergências descritas nos registros estão documentadas. As fontes consultadas não informam a data de publicação de cada pagamento em todos os canais oficiais, por isso o prazo de dez dias precisa ser verificado por ato. A existência de justificativa, prova aceita pela Administração ou obrigação de restituição deve ser apurada nos processos individuais.",
+      "tomadas": [
+        "Foram conciliadas as notas municipais e do TCE-CE, com deduplicação pelo exercício, órgão, unidade, empenho, nota e data. A consulta aberta permite conferir e baixar os registros.",
+        "Foram arquivados os recortes do portal municipal, o texto da lei e os documentos usados nas verificações. Em três pagamentos das líderes anuais, a realização dos congressos foi confirmada em fontes externas."
+      ],
+      "cabiveis": [
+        "A Prefeitura pode disponibilizar a lista nominal completa e informar quando cada pagamento foi publicado e por que os extratos consultados têm coberturas diferentes.",
+        "Os processos de viagem podem esclarecer a quantidade em Fortaleza, a data da reunião regional de saúde e o sobrenome nos históricos. Para os seis pagamentos de quatro diárias, a Prefeitura pode apresentar as justificativas expressas, além da comprovação individual.",
+        "A apuração pode ser atualizada com relatórios de viagem, certificados, atas, listas de presença, justificativas, comprovantes de eventual restituição e registros posteriores a 18 de novembro."
+      ],
+      "conclusao": "A Prefeitura precisa explicar por que sua lista de diárias mostra zero para os dois exercícios e publicar os registros de forma que qualquer morador consiga ligá-los aos pagamentos. Nos congressos examinados, a auditoria confirmou o evento e identificou a despesa. Para fechar a conta, ainda é preciso confirmar a presença individual e obter as justificativas das concessões acima do limite ordinário.",
+      "leitura_editorial": {
+        "titulo": "A conta saiu do caixa. A Prefeitura ainda deve mostrar a viagem",
+        "paragrafos": [
+          "A Prefeitura precisa explicar por que sua lista de diárias mostra zero para os dois exercícios e publicar os registros de forma que qualquer morador consiga ligá-los aos pagamentos. Nos congressos examinados, a auditoria confirmou o evento e identificou a despesa. Para fechar a conta, ainda é preciso confirmar a presença individual e obter as justificativas das concessões acima do limite ordinário."
+        ]
+      }
+    },
+    "o_que_aconteceu": [
+      "a) Quanto o gasto cresceu",
+      "Em 2025 inteiro, foram R$ 148.504,20 em 205 pagamentos para 84 beneficiários. Até 18 de novembro de 2026, foram R$ 178.796,30 em 256 pagamentos para 108 beneficiários. Na comparação com o mesmo dia e mês de 2025, quando o total era R$ 133.036,60, a alta foi de 34,4%. O valor médio por pagamento caiu de R$ 747,40 para R$ 698,42, enquanto o número de notas subiu de 178 para 256. Uma nota pode pagar mais de uma diária.",
+      "O Anexo I da lei municipal usa percentuais do salário mínimo conforme o cargo. Para secretário municipal, prevê 50%. Esse parâmetro corresponde a R$ 759 por diária em 2025 e R$ 810,50 em 2026, alta de 6,8%, e coincide com o valor unitário declarado no TCE nas três viagens de congresso analisadas. A alta de 34,4% é do gasto agregado.",
+      "b) Quem recebeu mais e o que foi publicado",
+      "Claudenísia Félix da Silva do Vale liderou em 2025, com R$ 12.903 em 12 pagamentos. Antônia Norma Teclane Marques Lima liderou até 18 de novembro de 2026, com R$ 12.157,50 em oito. Com o mesmo corte nos dois anos, o Fundo de Previdência liderou em 2025 e dividiu a primeira posição com a Educação em 2026. As tabelas mostram o ranking por pessoa e os cinco órgãos com maiores valores no recorte.",
+      "Todos os 461 pagamentos têm uma finalidade registrada em fonte pública. Em 436, ela consta da base de diárias remetida ao TCE-CE. Nos outros 25, foi recuperada do histórico dos empenhos municipais. Há número de ato associado a 460 notas. O número citado permite pedir a portaria original, cuja publicação assinada e prazo precisam ser verificados separadamente.",
+      "O cruzamento encontrou 332 notas nas duas fontes e 104 notas do Tribunal, somando R$ 95.055,90, que não apareceram no extrato municipal filtrado pela rubrica. Alguns registros podem ser encontrados por consulta direta. Outras 25 notas foram validadas em páginas de empenho municipais por pagamento individual. Foram excluídas três notas que apareciam no extrato municipal e tinham estorno identificado no TCE.",
+      "c) O que conseguimos comprovar sobre as viagens",
+      "O Conasems registrou o encerramento do congresso de Belo Horizonte em 2025. O Governo do Ceará registrou a realização do congresso de Fortaleza em abril de 2026. O Conselho Nacional de Saúde registrou o congresso de Porto Alegre em julho. Os três registros confirmam as atividades que motivaram os pagamentos. Nas fontes públicas consultadas para essa amostra, não foram localizados documentos que comprovassem a presença das duas beneficiárias nas respectivas viagens.",
+      "O TCE registra quatro diárias em cada uma dessas três notas. Em Fortaleza, o pagamento foi de R$ 3.242, o equivalente a quatro vezes R$ 810,50, mas o histórico da Prefeitura menciona uma diária. Além das três notas das líderes anuais, outras três registram quatro diárias em um único pagamento. A apuração não localizou, para essas seis notas, a justificativa expressa prevista no art. 5º. A tabela traz as referências para conferir cada processo. O limite também pode ser alcançado pela soma de notas em 30 dias.",
+      "d) Divergências que a Prefeitura pode esclarecer",
+      "Na diária para a 4ª reunião regional de saúde do Cariri, a nota 08040006 registra pagamento de R$ 810,50 a Antônia Norma. O campo de deslocamento do TCE indica 8 de abril de 2026, e o histórico do empenho diz 8 de janeiro. A data correta e a participação dependem da portaria, da ata ou de outro comprovante.",
+      "Nos empenhos para o evento de cultura pop SANA e para a reunião sobre as 40 casas do Minha Casa, Minha Vida, o credor aparece como Antônio Leandro Florentino Brito, mas os históricos dizem Antônio Leandro Florentino Teixeira. Cada nota foi de R$ 810,50. Brito é o sobrenome usado na assinatura da errata oficial da seleção habitacional. O registro de outubro declara que a reunião seria com a Caixa em Juazeiro do Norte. A ata ou o registro da Caixa pode esclarecer se a reunião ocorreu e quem participou.",
+      "e) Como a Prefeitura se compara à Câmara",
+      "A Câmara teve nove pagamentos de diárias civis em 2025, totalizando R$ 9.411,60. As nove notas se referem ao seminário das escolas legislativas em Fortaleza. As declarações da Câmara atribuíram a falta de divulgação à ausência de registros. Na Prefeitura, a página de diárias também devolve zero para os anos pesquisados, apesar das notas que aparecem em outros registros oficiais. A consulta da Câmara em 2026 vai até outubro, sem pagamentos localizados na rubrica. Novembro retornou sem dados para o Legislativo.",
+      "f) Como a conta foi feita",
+      "A apuração usa pagamentos de diárias civis, elemento 3.3.90.14.00, pela data da nota. O corte de pesquisa foi 29 de novembro de 2026 e a última nota do Executivo localizada é de 18 de novembro. Passagens, inscrições, outras rubricas e despesas que não puderam ser conciliadas ficam fora destes totais. Na abertura do site, que mantém o corte comum de setembro de 2026, entram as 436 notas do TCE vinculadas ao caso, somando R$ 313.228,70, sem dupla contagem."
+    ],
+    "tabelas": [
+      [
+        [
+          "Período da Prefeitura",
+          "Pagamentos",
+          "Beneficiários",
+          "Total pago"
+        ],
+        [
+          "2025 inteiro",
+          "205",
+          "84",
+          "R$ 148.504,20"
+        ],
+        [
+          "Até 18/11/2025",
+          "178",
+          "75",
+          "R$ 133.036,60"
+        ],
+        [
+          "Até 18/11/2026",
+          "256",
+          "108",
+          "R$ 178.796,30"
+        ]
+      ],
+      [
+        [
+          "Maiores valores em 2025",
+          "Pagamentos",
+          "Total pago"
+        ],
+        [
+          "Claudenísia Félix da Silva do Vale",
+          "12",
+          "R$ 12.903,00"
+        ],
+        [
+          "Maria Ivânia de Araújo Ferreira",
+          "14",
+          "R$ 11.385,00"
+        ],
+        [
+          "Antônio Leandro Florentino Brito",
+          "10",
+          "R$ 10.626,00"
+        ],
+        [
+          "Silvana Maria da Silva Araújo",
+          "8",
+          "R$ 10.626,00"
+        ],
+        [
+          "Iolanda Alves de Almeida",
+          "9",
+          "R$ 9.715,20"
+        ]
+      ],
+      [
+        [
+          "Maiores valores até 18/11/2026",
+          "Pagamentos",
+          "Total pago"
+        ],
+        [
+          "Antônia Norma Teclane Marques Lima",
+          "8",
+          "R$ 12.157,50"
+        ],
+        [
+          "Antônio Leandro Florentino Brito",
+          "12",
+          "R$ 10.536,50"
+        ],
+        [
+          "Silvana Maria da Silva Araújo",
+          "8",
+          "R$ 10.536,50"
+        ],
+        [
+          "Maria Ivânia de Araújo Ferreira",
+          "10",
+          "R$ 9.726,00"
+        ],
+        [
+          "Rivaldo Freitas de Lima",
+          "12",
+          "R$ 9.726,00"
+        ]
+      ],
+      [
+        [
+          "Órgão até 18 de novembro",
+          "2025",
+          "2026"
+        ],
+        [
+          "Fundo de Previdência de Acopiara",
+          "R$ 37.342,80",
+          "R$ 35.175,70"
+        ],
+        [
+          "Trabalho e Desenvolvimento Social",
+          "R$ 25.906,80",
+          "R$ 31.123,20"
+        ],
+        [
+          "Saúde",
+          "R$ 23.212,40",
+          "R$ 31.447,40"
+        ],
+        [
+          "Educação",
+          "R$ 18.801,20",
+          "R$ 35.175,70"
+        ],
+        [
+          "Cultura, Esporte e Juventude",
+          "R$ 11.533,80",
+          "R$ 17.668,90"
+        ]
+      ],
+      [
+        [
+          "Beneficiário e ato informado",
+          "Pagamento",
+          "Valor pago",
+          "Motivo informado"
+        ],
+        [
+          "Claudenísia Félix · 0271/2025",
+          "13/06/2025",
+          "R$ 3.036,00",
+          "Congresso nacional de saúde, Belo Horizonte, 15 a 18/06"
+        ],
+        [
+          "Antônia Norma Teclane · 180/2026",
+          "20/04/2026",
+          "R$ 3.242,00",
+          "Congresso cearense de saúde, Fortaleza, 18 a 21/04"
+        ],
+        [
+          "Antônia Norma Teclane · 298/2026",
+          "09/07/2026",
+          "R$ 3.242,00",
+          "Congresso nacional de saúde, Porto Alegre, 12 a 15/07"
+        ]
+      ],
+      [
+        [
+          "Registros de quatro diárias no TCE-CE",
+          "Pagamento",
+          "Portaria informada",
+          "Valor pago"
+        ],
+        [
+          "Claudenísia Félix da Silva do Vale",
+          "13/06/2025",
+          "Portaria 0271/2025",
+          "R$ 3.036,00"
+        ],
+        [
+          "Tuanny Martins Teixeira Florentino Dias",
+          "13/06/2025",
+          "Portaria 0270/2025",
+          "R$ 1.210,40"
+        ],
+        [
+          "Ana Patrícia Guedes Quixadá Chaves",
+          "20/04/2026",
+          "Portaria 179/2026",
+          "R$ 1.945,20"
+        ],
+        [
+          "Antônia Norma Teclane Marques Lima",
+          "20/04/2026",
+          "Portaria 180/2026",
+          "R$ 3.242,00"
+        ],
+        [
+          "Anna Regina Higino Alves",
+          "15/06/2026",
+          "Portaria 12060002",
+          "R$ 1.945,20"
+        ],
+        [
+          "Antônia Norma Teclane Marques Lima",
+          "09/07/2026",
+          "Portaria 298/2026",
+          "R$ 3.242,00"
+        ]
+      ],
+      [
+        [
+          "Poder e período disponível",
+          "Pagamentos",
+          "Total na rubrica"
+        ],
+        [
+          "Prefeitura · 2025 inteiro",
+          "205",
+          "R$ 148.504,20"
+        ],
+        [
+          "Câmara · 2025 inteiro",
+          "9",
+          "R$ 9.411,60"
+        ],
+        [
+          "Prefeitura · até 18/11/2026",
+          "256",
+          "R$ 178.796,30"
+        ],
+        [
+          "Câmara · janeiro a outubro de 2026",
+          "Nenhum localizado",
+          "Sem pagamentos localizados"
+        ]
+      ]
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/diarias-prefeitura-lista-2025.webp",
+        "legenda": "A consulta de 29/11/2026 para o exercício 2025 mostra zero registros na lista específica de diárias.",
+        "doc": "Portal da Prefeitura · lista de diárias de 2025",
+        "url": "https://www.acopiara.ce.gov.br/diariaslista.php?Exer=2025"
+      },
+      {
+        "img": "img/recortes/diarias-prefeitura-lista-2026.webp",
+        "legenda": "A consulta para 2026 também mostra zero registros. O cabeçalho informa atualização em 9 de julho de 2024.",
+        "doc": "Portal da Prefeitura · lista de diárias de 2026",
+        "url": "https://www.acopiara.ce.gov.br/diariaslista.php?Exer=2026"
+      },
+      {
+        "img": "img/recortes/diarias-prefeitura-lei-excecoes.webp",
+        "legenda": "Recortes das páginas 1 e 2. A lei pede prova da viagem e justificativa expressa para ultrapassar três diárias em 30 dias.",
+        "doc": "Lei Municipal 2.099/2022 · arts. 4º e 5º",
+        "url": "https://acopiaraprev.com.br/wp-content/uploads/2023/04/Lei-Municipal-2099-2022.pdf"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Lista de diárias da Prefeitura, exercício 2025",
+        "url": "https://www.acopiara.ce.gov.br/diariaslista.php?Exer=2025",
+        "tipo": "Portal municipal"
+      },
+      {
+        "titulo": "Lista de diárias da Prefeitura, exercício 2026",
+        "url": "https://www.acopiara.ce.gov.br/diariaslista.php?Exer=2026",
+        "tipo": "Portal municipal"
+      },
+      {
+        "titulo": "Lista geral e data de atualização informada pelo portal",
+        "url": "https://www.acopiara.ce.gov.br/diariaslista.php",
+        "tipo": "Portal municipal"
+      },
+      {
+        "titulo": "Extrato municipal de pagamentos de diárias civis de 2025",
+        "url": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2025&elemento=33901400",
+        "tipo": "Portal municipal"
+      },
+      {
+        "titulo": "Extrato municipal de pagamentos de diárias civis de 2026",
+        "url": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2026&elemento=33901400",
+        "tipo": "Portal municipal"
+      },
+      {
+        "titulo": "Lei Municipal 2.099/2022, arts. 3º a 5º e Anexo I",
+        "url": "https://acopiaraprev.com.br/wp-content/uploads/2023/04/Lei-Municipal-2099-2022.pdf",
+        "tipo": "Legislação"
+      },
+      {
+        "titulo": "Pagamento de Claudenísia Félix para o congresso de Belo Horizonte, nota 13060023",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2025&emp=12060003&org=06&uni=02",
+        "tipo": "Empenho municipal"
+      },
+      {
+        "titulo": "Pagamento de Antônia Norma para o congresso de Fortaleza, nota 20040041",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=17040002&org=06&uni=02",
+        "tipo": "Empenho municipal"
+      },
+      {
+        "titulo": "Pagamento de Antônia Norma para o congresso de Porto Alegre, nota 09070012",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=09070001&org=06&uni=02",
+        "tipo": "Empenho municipal"
+      },
+      {
+        "titulo": "Diária da reunião regional de saúde com datas divergentes, nota 08040006",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=07040001&org=06&uni=02",
+        "tipo": "Empenho municipal"
+      },
+      {
+        "titulo": "Diária para o SANA com sobrenomes divergentes, nota 28010002",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=27010002&org=11&uni=02",
+        "tipo": "Empenho municipal"
+      },
+      {
+        "titulo": "Diária para reunião sobre as 40 casas, nota 16100020",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=14100001&org=07&uni=01",
+        "tipo": "Empenho municipal"
+      },
+      {
+        "titulo": "Errata do programa habitacional assinada por Antônio Leandro Florentino Brito",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896",
+        "tipo": "Diário Oficial"
+      },
+      {
+        "titulo": "Nomeação de Antônia Norma Teclane para a Secretaria de Saúde",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/C62CD66A",
+        "tipo": "Diário Oficial"
+      },
+      {
+        "titulo": "Realização do congresso de Belo Horizonte, junho de 2025",
+        "url": "https://portal.conasems.org.br/congressos-conasems/68_xxxviii-congresso-encerramento",
+        "tipo": "Conasems"
+      },
+      {
+        "titulo": "Programação do congresso de Fortaleza, abril de 2026",
+        "url": "https://inscricao.congressocosemsce.com.br/",
+        "tipo": "Cosems-CE"
+      },
+      {
+        "titulo": "Realização do congresso de Fortaleza, abril de 2026",
+        "url": "https://www.cearasemfome.ce.gov.br/2026/04/21/ceara-sem-fome-participa-do-23o-congresso-do-cosems-com-oficina-sobre-seguranca-alimentar/",
+        "tipo": "Governo do Ceará"
+      },
+      {
+        "titulo": "Realização do congresso de Porto Alegre, julho de 2026",
+        "url": "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/eleicoes-2026/controle-social-fortalece-o-sus-no-xxxix-congresso-do-conasems",
+        "tipo": "Conselho Nacional de Saúde"
+      },
+      {
+        "titulo": "Salário mínimo de 2025, Decreto 12.342/2024",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12342.htm",
+        "tipo": "Planalto"
+      },
+      {
+        "titulo": "Salário mínimo de 2026, Decreto 12.797/2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm",
+        "tipo": "Planalto"
+      },
+      {
+        "titulo": "TCE-CE · concessões informadas no mês 06/2025, órgão 06",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=06&data_referencia_doc=202506",
+        "tipo": "TCE-CE"
+      },
+      {
+        "titulo": "TCE-CE · concessões informadas no mês 04/2026, órgão 06",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&data_referencia_doc=202604",
+        "tipo": "TCE-CE"
+      },
+      {
+        "titulo": "TCE-CE · concessões informadas no mês 06/2026, órgão 07",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=07&data_referencia_doc=202606",
+        "tipo": "TCE-CE"
+      },
+      {
+        "titulo": "TCE-CE · concessões informadas no mês 07/2026, órgão 06",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&data_referencia_doc=202607",
+        "tipo": "TCE-CE"
+      },
+      {
+        "titulo": "Sistema de Informações Municipais do TCE-CE",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/",
+        "tipo": "Base oficial"
+      },
+      {
+        "titulo": "Consulta das 461 notas da Prefeitura, com fontes por pagamento e download em CSV",
+        "url": "https://acopiaratransparente.com.br/#/diarias?poder=executivo",
+        "tipo": "Base aberta"
+      },
+      {
+        "titulo": "Caso das diárias da Câmara de Acopiara",
+        "url": "https://acopiaratransparente.com.br/#/caso/diarias-camara-acopiara",
+        "tipo": "Caso relacionado"
+      }
+    ],
+    "datas": [
+      {
+        "data": "2025-06-13",
+        "evento": "Pagamento de R$ 3.036 para o congresso de Belo Horizonte"
+      },
+      {
+        "data": "2026-04-20",
+        "evento": "Pagamento de R$ 3.242 para o congresso de Fortaleza"
+      },
+      {
+        "data": "2026-07-09",
+        "evento": "Pagamento de R$ 3.242 para o congresso de Porto Alegre"
+      },
+      {
+        "data": "2026-11-18",
+        "evento": "Último pagamento do Executivo localizado na apuração"
+      },
+      {
+        "data": "2026-11-29",
+        "evento": "Filtros de 2025 e 2026 da lista específica da Prefeitura retornam zero"
+      }
+    ],
+    "relacionados": [
+      "diarias-camara-acopiara",
+      "mcmv-40-familias",
+      "contabilidade-meritus-metodo"
+    ],
+    "conferencia": [
+      "O status comprovado se refere aos pagamentos, ao resultado da consulta municipal e às divergências registradas. A presença individual nos congressos examinados, a publicação de cada ato no prazo e a documentação das exceções seguem em apuração."
+    ]
   }
 ]

@@ -789,6 +789,17 @@
       "bytes": 678258,
       "sha256": "08182a95c6aaf59522b836181b5fda40a90aef2b642ea0b9e09858dd4e1a120b",
       "exported": "2026-11-29"
+    },
+    {
+      "id": "diarias-prefeitura-acopiara",
+      "kind": "caso",
+      "title": "A Prefeitura de Acopiara pagou R$ 327 mil em diárias. Por que a lista oficial mostra zero?",
+      "url": "https://acopiaratransparente.com.br/#/caso/diarias-prefeitura-acopiara",
+      "pdf": "publicacoes/caso-diarias-prefeitura-acopiara.pdf",
+      "pages": 9,
+      "bytes": 1089786,
+      "sha256": "23e404fa20f9f5578c3aa6b7f9f913560d591696546afdc70f09621d08a894e5",
+      "exported": "2026-11-29"
     }
   ]
 }

@@ -254,6 +254,14 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/02/01/2025-08-22/22080003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/02/01/2025-09-01/01090018": {
       "bruto": 215856,
       "anulado": 0,
@@ -318,6 +326,14 @@
         "contabilidade-meritus-metodo"
       ]
     },
+    "202500/05/01/2025-04-24/24040002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/05/01/2025-04-30/30040010": {
       "bruto": 81026,
       "anulado": 0,
@@ -342,6 +358,14 @@
         "dispensas-fracionadas"
       ]
     },
+    "202500/05/01/2025-05-14/14050002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/05/01/2025-06-02/02060015": {
       "bruto": 170949,
       "anulado": 0,
@@ -350,12 +374,28 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/05/01/2025-06-12/12060004": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/05/01/2025-06-30/30060007": {
       "bruto": 5962,
       "anulado": 0,
       "pago": 5962,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/05/01/2025-07-30/30070005": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/05/01/2025-07-31/31070010": {
@@ -382,12 +422,60 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/05/01/2025-10-17/17100006": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/05/01/2025-10-17/17100007": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/05/01/2025-10-28/28100007": {
       "bruto": 1213331,
       "anulado": 0,
       "pago": 1213331,
       "casos": [
         "ex-diretor-concorrencia"
+      ]
+    },
+    "202500/05/01/2025-11-05/05110001": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/05/01/2025-11-07/07110011": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/05/01/2025-11-25/25110014": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/05/01/2025-11-25/25110015": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/05/01/2025-12-01/01120181": {
@@ -486,6 +574,22 @@
         "dispensas-fracionadas"
       ]
     },
+    "202500/06/02/2025-03-12/12030001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-03-12/12030002": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/06/02/2025-03-12/12030005": {
       "bruto": 35425380,
       "anulado": 5904230,
@@ -500,6 +604,14 @@
       "pago": 1363125,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-03-20/20030001": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/06/02/2025-03-20/20030006": {
@@ -524,6 +636,14 @@
       "pago": 7200000,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/06/02/2025-04-08/08040001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/06/02/2025-04-14/14040003": {
@@ -582,12 +702,44 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/06/02/2025-05-07/07050001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-05-07/07050002": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-05-07/07050007": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/06/02/2025-05-12/12050002": {
       "bruto": 1850000,
       "anulado": 0,
       "pago": 1850000,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-05-26/26050001": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/06/02/2025-06-02/02060012": {
@@ -628,6 +780,22 @@
       "pago": 1753312,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-06-12/12060002": {
+      "bruto": 121040,
+      "anulado": 0,
+      "pago": 121040,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-06-12/12060003": {
+      "bruto": 303600,
+      "anulado": 0,
+      "pago": 303600,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/06/02/2025-06-30/30060003": {
@@ -686,12 +854,28 @@
         "dispensas-fracionadas"
       ]
     },
+    "202500/06/02/2025-07-08/08070003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/06/02/2025-07-18/18070001": {
       "bruto": 1700000,
       "anulado": 0,
       "pago": 1700000,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-07-23/23070003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/06/02/2025-07-31/31070014": {
@@ -758,6 +942,38 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/06/02/2025-08-20/20080002": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-08-21/21080004": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-08-22/22080002": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-09-01/01090002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/06/02/2025-09-01/01090012": {
       "bruto": 3956455,
       "anulado": 0,
@@ -814,6 +1030,38 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/06/02/2025-09-17/17090003": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-09-17/17090004": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-09-17/17090005": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-09-22/22090002": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/06/02/2025-09-30/30090018": {
       "bruto": 4634918,
       "anulado": 0,
@@ -828,6 +1076,46 @@
       "pago": 4395922,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/06/02/2025-10-02/02100004": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-10-20/20100002": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-10-22/22100005": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-10-22/22100006": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-10-30/30100001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/06/02/2025-11-03/03110024": {
@@ -870,12 +1158,60 @@
         "plantoes-integra-med"
       ]
     },
+    "202500/06/02/2025-11-05/05110002": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-11-07/07110001": {
+      "bruto": 90780,
+      "anulado": 0,
+      "pago": 90780,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-11-07/07110012": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-11-10/10110001": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/06/02/2025-11-14/14110006": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/06/02/2025-11-24/24110002": {
       "bruto": 4400000,
       "anulado": 500,
       "pago": 4399500,
       "casos": [
         "agentes-comunitarios-saude"
+      ]
+    },
+    "202500/06/02/2025-11-26/26110006": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/06/02/2025-12-01/01120185": {
@@ -974,6 +1310,14 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/07/01/2025-03-20/20030002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/07/01/2025-03-20/20030005": {
       "bruto": 1572192,
       "anulado": 0,
@@ -990,6 +1334,22 @@
         "contabilidade-meritus-metodo"
       ]
     },
+    "202500/07/01/2025-04-14/14040002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-05-05/05050001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/07/01/2025-05-09/09050013": {
       "bruto": 1399680,
       "anulado": 0,
@@ -998,12 +1358,92 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/07/01/2025-05-12/12050001": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-05-15/15050003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-05-21/21050003": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-05-22/22050001": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-05-28/28050001": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-06-02/02060002": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-06-02/02060003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/07/01/2025-06-02/02060017": {
       "bruto": 2244481,
       "anulado": 0,
       "pago": 2244481,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-06-16/16060001": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-06-16/16060002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-06-25/25060004": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/07/01/2025-06-30/30060016": {
@@ -1022,12 +1462,36 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/07/01/2025-07-21/21070001": {
+      "bruto": 90780,
+      "anulado": 0,
+      "pago": 90780,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-08-01/01080005": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/07/01/2025-08-01/01080044": {
       "bruto": 2359148,
       "anulado": 0,
       "pago": 2359148,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-08-08/08080001": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/07/01/2025-08-15/15080004": {
@@ -1038,12 +1502,44 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/07/01/2025-08-18/18080003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-08-20/20080003": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/07/01/2025-09-01/01090019": {
       "bruto": 855639,
       "anulado": 0,
       "pago": 855639,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/01/2025-09-10/10090002": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-09-10/10090003": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/07/01/2025-09-10/10090014": {
@@ -1062,12 +1558,220 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/07/01/2025-09-22/22090003": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-09-22/22090004": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-09-22/22090005": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-09-24/24090002": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-09-24/24090003": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/07/01/2025-10-01/01100021": {
       "bruto": 1500000,
       "anulado": 0,
       "pago": 1500000,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/07/01/2025-10-02/02100003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-10-06/06100001": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-10-07/07100002": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-10-10/10100002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-10-13/13100004": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-10-20/20100003": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-10-21/21100003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-10-21/21100008": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-03/03110001": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-03/03110002": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-07/07110002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-07/07110003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-07/07110004": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-07/07110013": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-07/07110014": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-11/11110004": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-11/11110005": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-17/17110004": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-25/25110006": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-25/25110007": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-11-25/25110012": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/07/01/2025-12-01/01120105": {
@@ -1078,12 +1782,68 @@
         "contabilidade-meritus-metodo"
       ]
     },
+    "202500/07/01/2025-12-02/02120002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-12-02/02120003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/01/2025-12-04/04120004": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/07/02/2025-09-30/30090005": {
       "bruto": 582202,
       "anulado": 0,
       "pago": 582202,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/07/02/2025-10-31/31100001": {
+      "bruto": 90780,
+      "anulado": 0,
+      "pago": 90780,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/02/2025-10-31/31100002": {
+      "bruto": 227700,
+      "anulado": 0,
+      "pago": 227700,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/02/2025-11-12/12110003": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/07/02/2025-11-12/12110004": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/07/02/2025-11-17/17110003": {
@@ -1270,6 +2030,30 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/08/01/2025-04-09/09040002": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-04-22/22040003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-04-22/22040004": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/08/01/2025-04-30/30040007": {
       "bruto": 6909421,
       "anulado": 0,
@@ -1326,6 +2110,46 @@
         "transporte-escolar-aditivos"
       ]
     },
+    "202500/08/01/2025-05-07/07050006": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-05-13/13050001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-05-13/13050002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-05-13/13050003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-05-27/27050001": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/08/01/2025-06-02/02060014": {
       "bruto": 5333539,
       "anulado": 0,
@@ -1374,12 +2198,52 @@
         "dispensas-fracionadas"
       ]
     },
+    "202500/08/01/2025-06-26/26060001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-06-27/27060007": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/08/01/2025-06-30/30060010": {
       "bruto": 4443666,
       "anulado": 0,
       "pago": 4443666,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-07-07/07070002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-07-07/07070003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-07-30/30070003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/08/01/2025-07-31/31070011": {
@@ -1430,6 +2294,102 @@
         "transporte-escolar-aditivos"
       ]
     },
+    "202500/08/01/2025-08-06/06080001": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-06/06080002": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-08/08080002": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-15/15080002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-15/15080003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-18/18080004": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-18/18080005": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-18/18080006": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-27/27080002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-27/27080003": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-27/27080004": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-08-27/27080006": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/08/01/2025-09-01/01090020": {
       "bruto": 8646031,
       "anulado": 0,
@@ -1478,12 +2438,52 @@
         "transporte-escolar-aditivos"
       ]
     },
+    "202500/08/01/2025-09-11/11090001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-09-11/11090002": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-09-11/11090003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-09-11/11090004": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/08/01/2025-09-26/26090002": {
       "bruto": 387504,
       "anulado": 0,
       "pago": 387504,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/08/01/2025-09-30/30090001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/08/01/2025-09-30/30090007": {
@@ -1534,6 +2534,30 @@
         "transporte-escolar-aditivos"
       ]
     },
+    "202500/08/01/2025-10-02/02100002": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-10-10/10100001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-10-30/30100002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/08/01/2025-11-03/03110060": {
       "bruto": 14550624,
       "anulado": 0,
@@ -1572,6 +2596,54 @@
       "pago": 591470,
       "casos": [
         "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/08/01/2025-11-07/07110005": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-11-07/07110010": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-11-12/12110005": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-11-25/25110011": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-11-25/25110013": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-11-26/26110003": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/08/01/2025-11-28/28110021": {
@@ -1628,6 +2700,46 @@
       "pago": 900000,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202500/08/01/2025-12-02/02120004": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-12-10/10120004": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-12-10/10120005": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-12-10/10120006": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/08/01/2025-12-10/10120012": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/08/01/2025-12-18/18120011": {
@@ -1846,6 +2958,14 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/10/01/2025-06-25/25060003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/10/01/2025-06-30/30060015": {
       "bruto": 762876,
       "anulado": 0,
@@ -1860,6 +2980,22 @@
       "pago": 1329100,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/10/01/2025-08-11/11080002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/10/01/2025-08-27/27080005": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/10/01/2025-09-01/01090023": {
@@ -1886,12 +3022,44 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/10/01/2025-10-29/29100001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/10/01/2025-12-05/05120003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/10/01/2025-12-11/11120001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/11/02/2025-01-02/02010097": {
       "bruto": 1502589,
       "anulado": 0,
       "pago": 1502589,
       "casos": [
         "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/11/02/2025-04-01/01040002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/11/02/2025-04-01/01040074": {
@@ -1902,12 +3070,116 @@
         "transporte-escolar-aditivos"
       ]
     },
+    "202500/11/02/2025-04-16/16040002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/11/02/2025-05-05/05050031": {
       "bruto": 500863,
       "anulado": 0,
       "pago": 500863,
       "casos": [
         "transporte-escolar-aditivos"
+      ]
+    },
+    "202500/11/02/2025-06-02/02060006": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-06-02/02060007": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-06-05/05060001": {
+      "bruto": 30260,
+      "anulado": 0,
+      "pago": 30260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-07-10/10070002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-08-04/04080002": {
+      "bruto": 60520,
+      "anulado": 0,
+      "pago": 60520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-08-04/04080003": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-09-12/12090001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-09-17/17090006": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-09-24/24090004": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-10-22/22100007": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-11-12/12110001": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/11/02/2025-11-26/26110002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/11/02/2025-12-01/01120040": {
@@ -1932,6 +3204,14 @@
       "pago": 600000,
       "casos": [
         "festeja-2025"
+      ]
+    },
+    "202500/11/02/2025-12-03/03120001": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/11/02/2025-12-15/15120015": {
@@ -1990,6 +3270,62 @@
         "transporte-escolar-aditivos"
       ]
     },
+    "202500/12/01/2025-05-07/07050010": {
+      "bruto": 136620,
+      "anulado": 0,
+      "pago": 136620,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/12/01/2025-05-21/21050001": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/12/01/2025-05-21/21050002": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/12/01/2025-08-01/01080003": {
+      "bruto": 91080,
+      "anulado": 0,
+      "pago": 91080,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/12/01/2025-11-26/26110001": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/12/01/2025-11-26/26110004": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/12/01/2025-12-09/09120002": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/12/02/2025-01-02/02010024": {
       "bruto": 5134242,
       "anulado": 0,
@@ -2014,6 +3350,262 @@
         "limpeza-urbana"
       ]
     },
+    "202500/13/01/2025-02-20/20020002": {
+      "bruto": 182160,
+      "anulado": 0,
+      "pago": 182160,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-02-20/20020003": {
+      "bruto": 182160,
+      "anulado": 0,
+      "pago": 182160,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-02-20/20020004": {
+      "bruto": 182160,
+      "anulado": 0,
+      "pago": 182160,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-02-20/20020006": {
+      "bruto": 227700,
+      "anulado": 0,
+      "pago": 227700,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-03-03/03030003": {
+      "bruto": 60720,
+      "anulado": 0,
+      "pago": 60720,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-04-24/24040001": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-04-24/24040002": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-04-24/24040003": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-04-24/24040004": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-05-20/20050001": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-05-20/20050002": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-05-20/20050003": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-05-20/20050004": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-06-12/12060001": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-06-12/12060002": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-06-12/12060003": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-06-12/12060004": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-07-01/01070003": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-07-01/01070004": {
+      "bruto": 60720,
+      "anulado": 0,
+      "pago": 60720,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-07-01/01070005": {
+      "bruto": 60720,
+      "anulado": 0,
+      "pago": 60720,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-08-15/15080001": {
+      "bruto": 151800,
+      "anulado": 0,
+      "pago": 151800,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-08-15/15080002": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-08-15/15080003": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-08-15/15080004": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-09-03/03090005": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-09-03/03090006": {
+      "bruto": 60720,
+      "anulado": 0,
+      "pago": 60720,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-09-03/03090007": {
+      "bruto": 60720,
+      "anulado": 0,
+      "pago": 60720,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-09-03/03090008": {
+      "bruto": 60720,
+      "anulado": 0,
+      "pago": 60720,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-09-22/22090001": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-09-22/22090002": {
+      "bruto": 121440,
+      "anulado": 0,
+      "pago": 121440,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-11-13/13110001": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/13/01/2025-11-13/13110002": {
+      "bruto": 60720,
+      "anulado": 0,
+      "pago": 60720,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202500/14/01/2025-03-20/20030003": {
       "bruto": 318263,
       "anulado": 0,
@@ -2036,6 +3628,30 @@
       "pago": 770511,
       "casos": [
         "diesel-acima-do-mercado"
+      ]
+    },
+    "202500/14/01/2025-05-09/09050002": {
+      "bruto": 75900,
+      "anulado": 0,
+      "pago": 75900,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/14/01/2025-05-09/09050003": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/14/01/2025-05-09/09050004": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202500/14/01/2025-06-02/02060016": {
@@ -2086,6 +3702,22 @@
         "diesel-acima-do-mercado"
       ]
     },
+    "202500/15/01/2025-06-26/26060002": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202500/15/01/2025-09-01/01090001": {
+      "bruto": 45540,
+      "anulado": 0,
+      "pago": 45540,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/01/01/2026-01-05/05010013": {
       "bruto": 14400000,
       "anulado": 0,
@@ -2100,6 +3732,102 @@
       "pago": 3000000,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/02/01/2026-01-20/20010001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-03-12/12030005": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-03-12/12030006": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-03-23/23030001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-03-23/23030002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-03-23/23030003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-03-23/23030004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-04-22/22040004": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-04-22/22040005": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-05-21/21050004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-05-21/21050005": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/02/01/2026-05-27/27050004": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/02/01/2026-07-01/01070086": {
@@ -2158,12 +3886,52 @@
         "contabilidade-meritus-metodo"
       ]
     },
+    "202600/05/01/2026-01-15/15010009": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/05/01/2026-01-15/15010010": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/05/01/2026-03-03/03030001": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/05/01/2026-04-02/02040002": {
       "bruto": 10800000,
       "anulado": 0,
       "pago": 6000000,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/05/01/2026-04-09/09040003": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/05/01/2026-04-29/29040005": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/05/01/2026-05-07/07050008": {
@@ -2174,12 +3942,28 @@
         "dispensas-fracionadas"
       ]
     },
+    "202600/05/01/2026-06-12/12060001": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/05/01/2026-07-01/01070076": {
       "bruto": 7200000,
       "anulado": 0,
       "pago": 2400000,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/05/01/2026-07-29/29070007": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/06/02/2026-01-02/02010160": {
@@ -2278,6 +4062,54 @@
         "donos-das-clinicas"
       ]
     },
+    "202600/06/02/2026-01-13/13010001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-01-13/13010002": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-01-13/13010003": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-01-19/19010007": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-01-20/20010002": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-01-20/20010003": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/06/02/2026-02-02/02020064": {
       "bruto": 50000000,
       "anulado": 36178542,
@@ -2292,6 +4124,22 @@
       "pago": 759614,
       "casos": [
         "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-02-23/23020001": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-03-02/02030001": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/06/02/2026-03-02/02030041": {
@@ -2348,6 +4196,22 @@
       "pago": 21220500,
       "casos": [
         "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-03-09/09030003": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-03-09/09030007": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/06/02/2026-03-12/12030009": {
@@ -2446,6 +4310,14 @@
         "donos-das-clinicas"
       ]
     },
+    "202600/06/02/2026-04-06/06040002": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/06/02/2026-04-06/06040003": {
       "bruto": 1204200,
       "anulado": 0,
@@ -2470,12 +4342,68 @@
         "donos-das-clinicas"
       ]
     },
+    "202600/06/02/2026-04-07/07040001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-04-07/07040002": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/06/02/2026-04-16/16040001": {
       "bruto": 30000000,
       "anulado": 0,
       "pago": 30000000,
       "casos": [
         "agentes-comunitarios-saude"
+      ]
+    },
+    "202600/06/02/2026-04-17/17040001": {
+      "bruto": 194520,
+      "anulado": 0,
+      "pago": 194520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-04-17/17040002": {
+      "bruto": 324200,
+      "anulado": 0,
+      "pago": 324200,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-04-22/22040006": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-04-22/22040007": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-04-27/27040001": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/06/02/2026-04-28/28040012": {
@@ -2582,6 +4510,14 @@
         "donos-das-clinicas"
       ]
     },
+    "202600/06/02/2026-05-12/12050008": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/06/02/2026-05-15/15050004": {
       "bruto": 4990890,
       "anulado": 0,
@@ -2598,12 +4534,52 @@
         "donos-das-clinicas"
       ]
     },
+    "202600/06/02/2026-05-21/21050009": {
+      "bruto": 145890,
+      "anulado": 0,
+      "pago": 145890,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-05-27/27050005": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060012": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060013": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/06/02/2026-06-01/01060014": {
       "bruto": 8183750,
       "anulado": 0,
       "pago": 8183750,
       "casos": [
         "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-06-01/01060015": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/06/02/2026-06-01/01060016": {
@@ -2684,6 +4660,94 @@
       "pago": 3080000,
       "casos": [
         "plantoes-integra-med"
+      ]
+    },
+    "202600/06/02/2026-06-08/08060001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-12/12060003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-16/16060002": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-16/16060003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-16/16060004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-19/19060002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-19/19060003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-19/19060004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-19/19060005": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-06-29/29060006": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-07-01/01070003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/06/02/2026-07-01/01070114": {
@@ -2790,6 +4854,22 @@
         "donos-das-clinicas"
       ]
     },
+    "202600/06/02/2026-07-06/06070003": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-07-06/06070004": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/06/02/2026-07-06/06070011": {
       "bruto": 1991185,
       "anulado": 0,
@@ -2804,6 +4884,22 @@
       "pago": 831036,
       "casos": [
         "dispensas-fracionadas"
+      ]
+    },
+    "202600/06/02/2026-07-09/09070001": {
+      "bruto": 324200,
+      "anulado": 0,
+      "pago": 324200,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-07-09/09070002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/06/02/2026-08-03/03080013": {
@@ -2924,6 +5020,30 @@
       "pago": 2260985,
       "casos": [
         "donos-das-clinicas"
+      ]
+    },
+    "202600/06/02/2026-08-19/19080001": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-08-19/19080002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/06/02/2026-08-21/21080002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/06/02/2026-09-01/01090063": {
@@ -3054,12 +5174,52 @@
         "contabilidade-meritus-metodo"
       ]
     },
+    "202600/07/01/2026-01-19/19010003": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-01-19/19010004": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/07/01/2026-02-12/12020003": {
       "bruto": 1884500,
       "anulado": 0,
       "pago": 1884500,
       "casos": [
         "dispensas-fracionadas"
+      ]
+    },
+    "202600/07/01/2026-02-24/24020002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-03-26/26030002": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-03-26/26030004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/07/01/2026-04-02/02040001": {
@@ -3070,12 +5230,372 @@
         "contabilidade-meritus-metodo"
       ]
     },
+    "202600/07/01/2026-04-22/22040009": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-04/04050001": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-04/04050002": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-04/04050003": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-06/06050005": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-12/12050002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-12/12050003": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-20/20050001": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-26/26050001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-05-26/26050002": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-06-01/01060001": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-06-10/10060003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-06-12/12060004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-06-16/16060005": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-06-19/19060001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-06-23/23060003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-06-29/29060007": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-01/01070002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-01/01070004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/07/01/2026-07-01/01070085": {
       "bruto": 4800000,
       "anulado": 0,
       "pago": 1600000,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/07/01/2026-07-08/08070002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-08/08070003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-14/14070005": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-14/14070006": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-16/16070002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-21/21070003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-24/24070003": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-29/29070001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-29/29070003": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-07-29/29070004": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-08-05/05080001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-08-11/11080019": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-08-24/24080001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-08-24/24080002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/01/2026-09-16/16090001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-02-24/24020001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-03-09/09030001": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-03-09/09030002": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-03-26/26030003": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-03-26/26030005": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-05-11/11050001": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-05-11/11050002": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-06-12/12060002": {
+      "bruto": 194520,
+      "anulado": 0,
+      "pago": 194520,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-06-30/30060002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-07-29/29070002": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/07/02/2026-07-29/29070005": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/08/01/2026-01-02/02010161": {
@@ -3134,12 +5654,28 @@
         "transporte-escolar-aditivos"
       ]
     },
+    "202600/08/01/2026-02-10/10020004": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/08/01/2026-02-23/23020005": {
       "bruto": 31920329,
       "anulado": 30320329,
       "pago": 1600000,
       "casos": [
         "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-02-26/26020001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/08/01/2026-03-02/02030002": {
@@ -3222,6 +5758,38 @@
         "ex-diretor-concorrencia"
       ]
     },
+    "202600/08/01/2026-03-17/17030001": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-03-17/17030002": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-03-24/24030001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-03-26/26030006": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/08/01/2026-04-01/01040032": {
       "bruto": 42043028,
       "anulado": 0,
@@ -3252,6 +5820,126 @@
       "pago": 33654916,
       "casos": [
         "transporte-escolar-aditivos"
+      ]
+    },
+    "202600/08/01/2026-04-08/08040001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-08/08040002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040010": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040011": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040012": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040013": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040014": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040015": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040016": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040017": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040018": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-14/14040019": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-22/22040001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-22/22040002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-04-22/22040003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/08/01/2026-05-04/04050053": {
@@ -3292,6 +5980,14 @@
       "pago": 4500000,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/08/01/2026-05-19/19050001": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/08/01/2026-06-01/01060010": {
@@ -3358,6 +6054,134 @@
         "dispensas-fracionadas"
       ]
     },
+    "202600/08/01/2026-06-09/09060002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-09/09060003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-09/09060004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-09/09060005": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-09/09060006": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-09/09060007": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-09/09060008": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-10/10060002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-29/29060001": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-29/29060002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-29/29060003": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-29/29060004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-06-29/29060005": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-07-01/01070006": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-07-01/01070007": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-07-01/01070008": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/08/01/2026-07-01/01070087": {
       "bruto": 7200000,
       "anulado": 0,
@@ -3372,6 +6196,14 @@
       "pago": 31474129,
       "casos": [
         "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-07-21/21070001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/08/01/2026-07-22/22070014": {
@@ -3422,12 +6254,76 @@
         "transporte-escolar-aditivos"
       ]
     },
+    "202600/08/01/2026-08-04/04080001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-08-04/04080002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-08-04/04080003": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-08-06/06080001": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-08-11/11080016": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-08-11/11080017": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/08/01/2026-08-11/11080018": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/08/01/2026-08-20/20080007": {
       "bruto": 87378800,
       "anulado": 0,
       "pago": 87378800,
       "casos": [
         "creches-pro-infancia"
+      ]
+    },
+    "202600/08/01/2026-08-31/31080001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/08/01/2026-09-01/01090004": {
@@ -3508,6 +6404,14 @@
       "pago": 0,
       "casos": [
         "material-didatico-multiplus"
+      ]
+    },
+    "202600/08/01/2026-09-24/24090002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/09/01/2026-01-02/02010170": {
@@ -3598,6 +6502,102 @@
         "limpeza-urbana"
       ]
     },
+    "202600/10/01/2026-01-14/14010002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-01-26/26010001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-02-02/02020029": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-02-25/25020002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-03-12/12030001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-03-12/12030002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-03-23/23030005": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-03-31/31030001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-04-20/20040001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-04-29/29040004": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-07-20/20070002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/10/01/2026-08-04/04080004": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/10/01/2026-09-01/01090034": {
       "bruto": 800000,
       "anulado": 0,
@@ -3606,12 +6606,228 @@
         "contabilidade-meritus-metodo"
       ]
     },
+    "202600/10/01/2026-09-15/15090002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-01-06/06010001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-01-19/19010006": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-01-27/27010001": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-01-27/27010002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-01-27/27010003": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-01-27/27010004": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-02-09/09020002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-03-03/03030005": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-03-12/12030003": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-05-06/06050001": {
+      "bruto": 97260,
+      "anulado": 0,
+      "pago": 97260,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-05-06/06050002": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-05-12/12050004": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-05-12/12050005": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-05-27/27050002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-07-01/01070001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-07-08/08070004": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-07-08/08070005": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-07-08/08070006": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-07-08/08070007": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-08-11/11080008": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-08-11/11080009": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-08-11/11080010": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-08-18/18080002": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-08-18/18080003": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/11/02/2026-09-01/01090032": {
       "bruto": 800000,
       "anulado": 0,
       "pago": 0,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/11/02/2026-09-14/14090003": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/11/02/2026-09-14/14090004": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/11/02/2026-09-18/18090011": {
@@ -3654,6 +6870,14 @@
         "limpeza-urbana"
       ]
     },
+    "202600/12/01/2026-05-26/26050003": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/12/01/2026-09-01/01090033": {
       "bruto": 800000,
       "anulado": 0,
@@ -3662,12 +6886,276 @@
         "contabilidade-meritus-metodo"
       ]
     },
+    "202600/13/01/2026-01-15/15010001": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-01-15/15010002": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-03-02/02030005": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-03-02/02030006": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-03-02/02030007": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-03-23/23030001": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-03-23/23030002": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-03-23/23030003": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-03-23/23030004": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-04-01/01040004": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-04-01/01040005": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-04-20/20040001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-05-12/12050001": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-05-12/12050002": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-05-12/12050003": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-05-12/12050004": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-05-12/12050005": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-06-10/10060001": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-06-10/10060002": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-06-10/10060003": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-06-10/10060004": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-06-30/30060001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-06-30/30060002": {
+      "bruto": 64840,
+      "anulado": 0,
+      "pago": 64840,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-07-06/06070001": {
+      "bruto": 162100,
+      "anulado": 0,
+      "pago": 162100,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-07-06/06070002": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-08-25/25080002": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-08-25/25080003": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/13/01/2026-08-25/25080004": {
+      "bruto": 129680,
+      "anulado": 0,
+      "pago": 129680,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/14/01/2026-04-09/09040001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/14/01/2026-04-09/09040002": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
     "202600/14/01/2026-09-01/01090039": {
       "bruto": 800000,
       "anulado": 0,
       "pago": 0,
       "casos": [
         "contabilidade-meritus-metodo"
+      ]
+    },
+    "202600/14/01/2026-09-14/14090001": {
+      "bruto": 81050,
+      "anulado": 0,
+      "pago": 81050,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/14/01/2026-09-14/14090002": {
+      "bruto": 48630,
+      "anulado": 0,
+      "pago": 48630,
+      "casos": [
+        "diarias-prefeitura-acopiara"
+      ]
+    },
+    "202600/15/01/2026-06-29/29060008": {
+      "bruto": 32420,
+      "anulado": 0,
+      "pago": 32420,
+      "casos": [
+        "diarias-prefeitura-acopiara"
       ]
     },
     "202600/15/01/2026-09-01/01090035": {

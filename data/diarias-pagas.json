@@ -333,7 +333,7 @@
       "motivo": "CONSIDERANDO A NECESSIDADE PARA DESLOCAMENTO \"TENDO POR FINALIDADE A REALIZAÇÃO DE REUNIÃO INSTITUCIONAL COM A GERÊNCIA REGIONAL DA CAIXA ECONÔMICA FEDERAL EM JUAZEIRO DO NORTE, VISANDO TRATAR DE ASSUNTOS RELACIONADOS AO PROCESSO SELETIVO DAS FAMÍLIAS BENEFICIÁRIAS DAS 40 (QUARENTA) UNIDADES HABITACIONAIS DO PROGRAMA MINHA CASA, MINHA VIDA - FNHIS SUB 50, ATUALMENTE EM CONSTRUÇÃO NO MUNICIPIO DE ACOPIARA\", NO DIA 16 DE OUTUBRO DE 2026, EM JUAZEIRO DO NORTE-CE, DE RESPONSABILIDADE DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL, DESTE MUNICIPIO. CONFORME PORTARIA Nº 393/2026.",
       "fonte_pagamento": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=14100001&org=07&uni=01",
       "fonte_ato": null,
-      "verificacao": "Pagamento localizado no portal municipal. Realização da viagem ou presença individual a confirmar.",
+      "verificacao": "O cadastro do credor traz Brito e o histórico do empenho traz Teixeira. A publicação oficial da seleção habitacional usa Brito. A viagem e a correção do registro seguem a confirmar.",
       "fonte_verificacao": null
     },
     {
@@ -1533,8 +1533,8 @@
       "motivo": "CONSIDERANDO A NECESSIDADE DE PARTICIPAR DO XXXIX CONGRESSO DO CONSELHO NACIONAL DE SECRETARIAS MUNICIPAIS DE SAÚDE, NOS DE 12 A 15 DE",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&data_referencia_doc=202607",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&data_referencia_doc=202607",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "Realização do congresso em Porto Alegre confirmada pelo Conselho Nacional de Saúde. Presença individual a confirmar.",
+      "fonte_verificacao": "https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/2026/eleicoes-2026/controle-social-fortalece-o-sus-no-xxxix-congresso-do-conasems"
     },
     {
       "poder": "executivo",
@@ -3473,8 +3473,8 @@
       "motivo": "CONSIDERANDO A NECESSIDADE DE PARTICIPAR DO XXIII CONGRESSO SO COSEMS - DA PORTA DE ENTRADA AO CUIDADO INTEGRAL - NOVA ATENÇÃO SAÚDE, NOS DIAS 18 A 21 DE ABRIL DE 2026, EM FORTALEZACE, DE RESPONSABILIDADE DA SECRETARIA DE SAÚDE DESTE MUNICIPIO. PORTA",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&data_referencia_doc=202604",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&data_referencia_doc=202604",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "Realização do congresso em Fortaleza confirmada pelo Governo do Ceará. O TCE registra quatro diárias e o histórico municipal menciona uma. Presença individual a confirmar.",
+      "fonte_verificacao": "https://www.cearasemfome.ce.gov.br/2026/04/21/ceara-sem-fome-participa-do-23o-congresso-do-cosems-com-oficina-sobre-seguranca-alimentar/"
     },
     {
       "poder": "executivo",
@@ -3813,7 +3813,7 @@
       "motivo": "CONSIDERANDO A NECESSIDADE DE PARTICIPAR DA 4 REUNIÃO ORDINÁRIA DA CIR - CARIRI, NO DIA 08 DE JANEIRO DE 2026, EM JUAZEIRO DO NORTECE, D",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&data_referencia_doc=202604",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&data_referencia_doc=202604",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
+      "verificacao": "O TCE registra 08/04/2026 no campo de deslocamento e o histórico municipal informa 08/01/2026. Data e presença a confirmar.",
       "fonte_verificacao": null
     },
     {
@@ -4793,7 +4793,7 @@
       "motivo": "CONSESSÃO DE UMA 01 DIÁRIA PARA O SENHOR ANTONIO LEANDRO FLORENTINO TEIXEIRA, INSCRITO NO N , CONSIDERANDO O CONVITE PARA PARTICIPAÇÃO INSTITUCIONAL NO EVENTO SUPER AMOSTRA NACIONAL DE ANIMES - SANA, NO DIA 30 DE JANEIRO DE 2026, E",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
+      "verificacao": "O cadastro do credor traz Brito e o histórico do empenho traz Teixeira. A publicação oficial da seleção habitacional usa Brito. A viagem e a correção do registro seguem a confirmar.",
       "fonte_verificacao": null
     },
     {
@@ -8293,8 +8293,8 @@
       "motivo": "CONSIDERANDO A NECESSIDADE DE PARTICIPAR DO XXXVIII CONGRESSO DO CONASEMS, NOS DIAS 15 A 18 DE",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=06&data_referencia_doc=202506",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=06&data_referencia_doc=202506",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "Congresso realizado de 15 a 18/06 em Belo Horizonte, segundo o Conasems. Presença individual a confirmar.",
+      "fonte_verificacao": "https://portal.conasems.org.br/congressos-conasems/68_xxxviii-congresso-encerramento"
     },
     {
       "poder": "executivo",
@@ -9422,5 +9422,10 @@
     "declaracao": "https://camaraacopiara.ce.gov.br/buscar-declaracoes-assinadas/77823/",
     "contas": "https://camaraacopiara.ce.gov.br/transparencia/despesas-por-classificacao/?exercicio=2025&mes=12",
     "caso": "diarias-camara-acopiara"
+  },
+  "conferencia_executivo": {
+    "texto": "A lista específica da Prefeitura retornou zero em 2025 e 2026. O cruzamento da contabilidade municipal com os dados do TCE-CE permitiu reconstruir os pagamentos e comparar os motivos declarados com as fontes sobre as viagens.",
+    "caso": "diarias-prefeitura-acopiara",
+    "lista": "https://www.acopiara.ce.gov.br/diariaslista.php?Exer=2026"
   }
 }

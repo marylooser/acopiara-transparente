@@ -1203,6 +1203,17 @@
           "description": "Primeira publicação do caso com os nove beneficiários e os documentos de execução."
         }
       ]
+    },
+    "caso/diarias-prefeitura-acopiara": {
+      "registeredAt": "2026-11-29T20:28:13-03:00",
+      "updatedAt": "2026-11-29T20:28:13-03:00",
+      "contentHash": "0219a0ab66e853c8fccc90375100f1fa14d5c2a8bce38791b70cd7e79efa360d",
+      "events": [
+        {
+          "at": "2026-11-29T20:28:13-03:00",
+          "description": "Primeira publicação do comparativo das diárias da Prefeitura, com ranking, motivos, recortes e conciliação contábil."
+        }
+      ]
     }
   }
 }
