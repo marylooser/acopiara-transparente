@@ -444,8 +444,9 @@
     const E = engage('noticia/' + id), rel = (n.casos || []).map(i => CASOS.find(c => c.id === i)).filter(Boolean);
     const m = n.materia || {}, H3 = h => h.replace(/<h2([ >])/g, '<h3$1').replace(/<\/h2>/g, '</h3>');
     const sx = n.sessao ? (CASOS.find(c => c.sessao) || {}).sessao : null;
-    const fatos = H3(`${(m.fatos_editoriais || [n.fato, ...(n.contexto || [])]).map(p => `<p>${esc(p)}</p>`).join('')}<p class="muted" style="font-size:15px">Fonte: <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.veiculo)}, ${fmtData(n.data)} ↗</a></p>
+    const fatos = H3(`${(m.fatos_editoriais || [n.fato, ...(n.contexto || [])]).map(p => `<p>${esc(p)}</p>`).join('')}<p class="muted" style="font-size:15px">Fonte: <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.veiculo)}, ${fmtData(n.fonte_data || n.data)} ↗</a></p>
       ${n.grafico ? `<h2>Os números</h2>${chart(n.grafico)}` : ''}
+      ${n.quadro_impacto?.length ? `<h2>Quanto o reajuste acrescenta à folha</h2>${tabela(n.quadro_impacto)}<p class="muted">${esc(n.quadro_impacto_nota || "")}</p>` : ''}
       ${sessaoBloco(sx)}${registrosCamara(n.registros_camara)}
       ${n.cruzamentos?.length ? `<h2>O que os documentos oficiais mostram</h2><div class="xgrid">${n.cruzamentos.map((x, i) => `<div class="xcard"><span class="xn">${i + 1}</span><h4>${esc(x.t)}</h4><p>${esc(x.d)}</p><small>Fonte: ${esc(x.fonte)}</small></div>`).join('')}</div>` : ''}
       ${recortesBloco(n)}
@@ -459,7 +460,7 @@
       ${secao(6, 'O que isso causa à população', impactoEditorial(n, 'populacao'))}
       ${secao(7, 'O que isso causa ao patrimônio público', impactoEditorial(n, 'patrimonio'))}
       ${secao(8, 'Consequências administrativas e jurídicas', `<div class="lei"><p>${esc(m.consequencias || '')}</p></div>`)}
-      ${secao(9, 'Medidas já tomadas e medidas cabíveis', `${n.perguntas?.length ? `<h3>O que a Prefeitura precisa responder</h3><ul class="q">${n.perguntas.map(q => `<li>${esc(q)}</li>`).join('')}</ul>` : ''}${medidasBloco(m)}`)}
+      ${secao(9, 'Medidas já tomadas e medidas cabíveis', `${n.perguntas?.length ? `<h3>O que ${esc(n.orgao_cobrado || 'a Prefeitura')} precisa responder</h3><ul class="q">${n.perguntas.map(q => `<li>${esc(q)}</li>`).join('')}</ul>` : ''}${medidasBloco(m)}`)}
     ${secao(10, 'Conclusão crítica', `<div class="analise">${(n.analise || []).map(p => `<p>${esc(p)}</p>`).join('')}</div>${leituraEditorial(n)}`)}
       ${rel.length ? `<h2>Casos do dossiê ligados</h2>${list(rel, cardCaso, 'g2')}` : ''}
       <div id="article-docs" class="article-docs"></div>
