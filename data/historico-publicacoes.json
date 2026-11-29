@@ -1206,12 +1206,16 @@
     },
     "caso/diarias-prefeitura-acopiara": {
       "registeredAt": "2026-11-29T20:28:13-03:00",
-      "updatedAt": "2026-11-29T20:28:13-03:00",
-      "contentHash": "0219a0ab66e853c8fccc90375100f1fa14d5c2a8bce38791b70cd7e79efa360d",
+      "updatedAt": "2026-11-29T20:53:05-03:00",
+      "contentHash": "d70e99685c0017c52f315b574923475cb11b551e7696310e583ad0edf75e0d8f",
       "events": [
         {
           "at": "2026-11-29T20:28:13-03:00",
           "description": "Primeira publicação do comparativo das diárias da Prefeitura, com ranking, motivos, recortes e conciliação contábil."
+        },
+        {
+          "at": "2026-11-29T20:53:05-03:00",
+          "description": "Acrescenta os oito pagamentos para duas edições do Sana, outros eventos examinados e os recortes do portal municipal."
         }
       ]
     }

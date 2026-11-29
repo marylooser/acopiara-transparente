@@ -933,8 +933,8 @@
       "motivo": "PARA PARTICIPAR DA TERCEIRA EDIÇÃO DO FESTIVAL AGOSTO DA JUVENTUDE, NO DIA 12 DE A",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "Festival previsto na agenda oficial do Governo do Ceará. Presença, atividades e entregas individuais a confirmar.",
+      "fonte_verificacao": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
     },
     {
       "poder": "executivo",
@@ -953,8 +953,8 @@
       "motivo": "PARA PARTICIPAR DA TERCEIRA EDIÇÃO DO FESTIVAL AGOSTO",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "Festival previsto na agenda oficial do Governo do Ceará. Presença, atividades e entregas individuais a confirmar.",
+      "fonte_verificacao": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
     },
     {
       "poder": "executivo",
@@ -973,8 +973,8 @@
       "motivo": "PARA PARTICIPAR DA TERCEIRA EDIÇÃO DO FESTIVAL AGOSTO DA JUVENTUDE, NO DIA 12",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "Festival previsto na agenda oficial do Governo do Ceará. Presença, atividades e entregas individuais a confirmar.",
+      "fonte_verificacao": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
     },
     {
       "poder": "executivo",
@@ -1433,8 +1433,8 @@
       "motivo": "CONSIDERANDO A NECESSIDADE PARA PARTICIPAR DO FESTIVAL SANA 2026 - PARTE 2, NO DIA 10 DE JULHO DE 2026, EM FO",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202607",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202607",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "A edição do Sana foi localizada em fonte pública. Presença individual, atividade a serviço de Acopiara e resultado da viagem a confirmar.",
+      "fonte_verificacao": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/07/sana-comeca-em-fortaleza-sao-esperadas-130-mil-pessoas-no-evento-geek"
     },
     {
       "poder": "executivo",
@@ -1453,8 +1453,8 @@
       "motivo": "CONSIDERANDO A NECESSIDADE PARA PARTICIPAR DO FESTIVAL SANA 2026 - PARTE 2, NO DIA 10 DE JULHO DE 2026, EM",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202607",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202607",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "A edição do Sana foi localizada em fonte pública. Presença individual, atividade a serviço de Acopiara e resultado da viagem a confirmar.",
+      "fonte_verificacao": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/07/sana-comeca-em-fortaleza-sao-esperadas-130-mil-pessoas-no-evento-geek"
     },
     {
       "poder": "executivo",
@@ -1473,8 +1473,8 @@
       "motivo": "CONSIDERANDO A NECESSIDADE PARA PARTICIPAR DO FESTIVAL SANA 2026 - PARTE 2",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202607",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202607",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "A edição do Sana foi localizada em fonte pública. Presença individual, atividade a serviço de Acopiara e resultado da viagem a confirmar.",
+      "fonte_verificacao": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/07/sana-comeca-em-fortaleza-sao-esperadas-130-mil-pessoas-no-evento-geek"
     },
     {
       "poder": "executivo",
@@ -1493,8 +1493,8 @@
       "motivo": "CONSIDERANDO A NECESSIDADE PARA PARTICIPAR DO FESTIVAL SANA 2026 - PARTE 2, NO DIA 10 DE JULHO DE 20",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202607",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202607",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "A edição do Sana foi localizada em fonte pública. Presença individual, atividade a serviço de Acopiara e resultado da viagem a confirmar.",
+      "fonte_verificacao": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/07/sana-comeca-em-fortaleza-sao-esperadas-130-mil-pessoas-no-evento-geek"
     },
     {
       "poder": "executivo",
@@ -4733,8 +4733,8 @@
       "motivo": "CONSESSÃO DE UMA 01 DIÁRIA PARA O SENHOR VENICIUS ALVES TEIXEIRA, INSCRITO NO N , CONSIDERANDO O CONVITE PARA PARTICIPAÇÃO INSTITUCIONAL NO EVENTO SUPER AMOSTRA NACIONAL DE ANIMES - SANA, NO DIA 30 DE JANEIRO DE 2026, EM FORTALEZA-",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "A edição do Sana foi localizada em fonte pública. Presença individual, atividade a serviço de Acopiara e resultado da viagem a confirmar.",
+      "fonte_verificacao": "https://centrodeeventos.ce.gov.br/eventos/mes/2026-01/"
     },
     {
       "poder": "executivo",
@@ -4753,8 +4753,8 @@
       "motivo": "CONSESSÃO DE UMA 01 DIÁRIA PARA O SENHOR JHONY RAVNE BRAZ DA SILVA, INSCRITO NO N , CONSIDERANDO O CONVITE PARA PARTICIPAÇÃO INSTITUCIONAL NO EVENTO SUPER AMOSTRA NACIONAL DE ANIMES - SANA, NO DIA 30 DE JANEIRO DE 2026, EM FORTALEZ",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "A edição do Sana foi localizada em fonte pública. Presença individual, atividade a serviço de Acopiara e resultado da viagem a confirmar.",
+      "fonte_verificacao": "https://centrodeeventos.ce.gov.br/eventos/mes/2026-01/"
     },
     {
       "poder": "executivo",
@@ -4773,8 +4773,8 @@
       "motivo": "CONSESSÃO DE UMA 01 DIÁRIA PARA O SENHOR JAIR BRAZ GONÇALVES, INSCRITO NO N , CONSIDERANDO O CONVITE PARA PARTICIPAÇÃO INSTITUCIONAL NO EVENTO SUPER AMOSTRA NACIONAL DE ANIMES - SANA, NO DIA 30 DE JANEIRO DE 2026, EM FORTALEZA-CE",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "A edição do Sana foi localizada em fonte pública. Presença individual, atividade a serviço de Acopiara e resultado da viagem a confirmar.",
+      "fonte_verificacao": "https://centrodeeventos.ce.gov.br/eventos/mes/2026-01/"
     },
     {
       "poder": "executivo",
@@ -4793,8 +4793,8 @@
       "motivo": "CONSESSÃO DE UMA 01 DIÁRIA PARA O SENHOR ANTONIO LEANDRO FLORENTINO TEIXEIRA, INSCRITO NO N , CONSIDERANDO O CONVITE PARA PARTICIPAÇÃO INSTITUCIONAL NO EVENTO SUPER AMOSTRA NACIONAL DE ANIMES - SANA, NO DIA 30 DE JANEIRO DE 2026, E",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202601",
-      "verificacao": "O cadastro do credor traz Brito e o histórico do empenho traz Teixeira. A publicação oficial da seleção habitacional usa Brito. A viagem e a correção do registro seguem a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "A edição do Sana foi localizada em fonte pública. Presença individual, atividade a serviço de Acopiara e resultado da viagem a confirmar. O cadastro do credor identifica Brito e o histórico registra Teixeira.",
+      "fonte_verificacao": "https://centrodeeventos.ce.gov.br/eventos/mes/2026-01/"
     },
     {
       "poder": "executivo",
@@ -5333,8 +5333,8 @@
       "motivo": "PARA PARTICIPAR DO EVENTO MICBR MERCA",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=11&data_referencia_doc=202512",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=11&data_referencia_doc=202512",
-      "verificacao": "Realização da viagem ou presença individual a confirmar.",
-      "fonte_verificacao": null
+      "verificacao": "Realização do mercado criativo confirmada pelo Ministério da Cultura. Presença individual e resultado para Acopiara a confirmar. O empenho municipal cita Portaria 0500/2025.",
+      "fonte_verificacao": "https://www.gov.br/cultura/pt-br/assuntos/noticias/micbr-2025-encerra-edicao-historica-em-fortaleza-e-projeta-r-94-5-milhoes-em-novos-negocios"
     },
     {
       "poder": "executivo",
