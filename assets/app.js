@@ -9,7 +9,7 @@
   const ic = n => `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`;
   const SITE = 'www.acopiaratransparente.com.br';
   const mq = matchMedia('(max-width: 760px)'); let M = mq.matches;
-  let CASOS = [], X = {}, NOT = [], PERF = [], DIN = {}, PROC = [];
+  let CASOS = [], X = {}, NOT = [], PERF = [], DIN = {}, PROC = [], HISTORICO = {};
   const stCls = s => s === 'comprovado' ? 'st-comprovado' : s === 'em juízo' ? 'st-juizo' : 'st-indicio';
   const stChip = s => `<span class="chip ${stCls(s)}">${esc(s || 'indício a apurar')}</span>`;
   const per = p => p ? CARDS.fmtPer(p) : '';
@@ -22,7 +22,8 @@
 
   document.body.classList.toggle('m', M);
   const j = u => fetch(u, { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).catch(() => []);
-  Promise.all([j('data/casos.json'), j('data/site.json'), j('data/noticias.json'), j('data/perfis.json'), j('data/dinheiro.json'), j('data/processos.json'), j('data/perfis-complementares.json')]).then(([c, x, n, p, d, pr, profiles]) => {
+  Promise.all([j('data/casos.json'), j('data/site.json'), j('data/noticias.json'), j('data/perfis.json'), j('data/dinheiro.json'), j('data/processos.json'), j('data/perfis-complementares.json'), PUBLICATIONS.loadHistory()]).then(([c, x, n, p, d, pr, profiles, history]) => {
+    HISTORICO = history?.entries || {};
     window.PROFILES?.set(profiles);
     DIN = d || {}; PROC = pr || [];
     CASOS = c; X = x; NOT = (n || []).sort((a, b) => b.data.localeCompare(a.data)); PERF = p || [];
@@ -190,9 +191,11 @@
 
   /* ---------- estrutura editorial ---------- */
   function secao(n, t, html) { return html && String(html).replace(/<[^>]+>/g, '').trim() ? `<section class="sec"><h2><span class="sn">${n}</span>${esc(t)}</h2>${html}</section>` : ''; }
+  const paragraphs = value => Array.isArray(value) ? value : value ? [value] : [];
   function impactoEditorial(item, key) {
     const m = item.materia || {}, value = m.impactos_editoriais?.[key] || m[key === 'populacao' ? 'efeitos_coletivos' : 'efeitos_bem_publico'] || '';
-    return `<div class="impacto-editorial" data-impacto="${key}"><p>${esc(value)}</p></div>`;
+    const text = paragraphs(value).map(p => `<p>${esc(p)}</p>`).join('');
+    return `<div class="impacto-editorial" data-impacto="${key}">${text}</div>`;
   }
   function leituraEditorial(item) {
     const m = item.materia || {}, leitura = m.leitura_editorial;
@@ -203,7 +206,7 @@
   function direitosBloco(ds) { return (ds || []).length ? `<div class="dgrid">${ds.map(d => `<div class="dcard"><h4>${esc(d.t)}</h4><p>${esc(d.d)}</p></div>`).join('')}</div>` : ''; }
   function medidasBloco(m) {
     const t = m.tomadas || [], c = [...new Set(m.cabiveis || [])];
-    return `<div class="medidas"><div><h3>Já tomadas</h3>${t.length ? `<ul class="q ok">${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p class="muted">Não há, nos documentos públicos, medida conhecida contra este fato até a data da publicação. É aqui que a população pode agir.</p>'}</div>
+    return `<div class="medidas"><div><h3>Já tomadas</h3>${t.length ? `<ul class="q ok">${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p class="muted">${esc(m.situacao_das_medidas || 'O acervo consultado não registra medida específica.')}</p>`}</div>
       <div><h3>Cabíveis</h3><ul class="q">${c.map(x => `<li>${esc(x)}</li>`).join('')}</ul><a class="btn ghost" href="#/denuncie">Envie uma informação</a> <a class="btn ghost" href="#/fiscalize">Como pedir documentos</a></div></div>`;
   }
   function sessaoBloco(s) {
@@ -216,6 +219,16 @@
       <div class="concl"><span class="tag">Quem escolhe</span><p>${esc(s.leitura)}</p></div>
       ${s.circulando?.length ? `<h3>O que circula nas redes</h3><div class="frames two">${s.circulando.map(q => `<figure class="frame"><img loading="lazy" src="${esc(q.img)}" alt="${esc(q.leg)}" data-zoom="${esc(q.img)}"><figcaption>${esc(q.leg)}</figcaption></figure>`).join('')}</div><p class="muted" style="font-size:14px">${esc(s.nota_circulando)}</p>` : ''}
       <p><a class="btn" href="${esc(s.video)}" target="_blank" rel="noopener">Assistir à sessão completa ↗</a></p>`;
+  }
+  function registrosCamara(items) {
+    if (!items?.length) return '';
+    const figures = items.map(item => `<figure class="frame">
+      ${item.img ? `<img loading="lazy" src="${esc(item.img)}" alt="${esc(item.credito)}" data-zoom="${esc(item.img)}">` : ''}
+      <figcaption><strong>${esc(item.titulo)}</strong><br><span class="muted">${esc(fmtData(item.data))} · ${esc(item.credito)}</span>
+      <p>${esc(item.descricao)}</p><a href="${esc(item.url)}" target="_blank" rel="noopener">${item.url.includes('&t=') ? 'Assistir a partir do trecho ↗' : 'Assistir à gravação ↗'}</a>
+      ${item.fonte ? `<br><a href="${esc(item.fonte.url)}" target="_blank" rel="noopener">${esc(item.fonte.titulo)} ↗</a>` : ''}</figcaption>
+      </figure>`).join('');
+    return `<h2>Registros da Câmara</h2><div class="frames">${figures}</div>`;
   }
   function precedenteBloco(p) {
     if (!p) return '';
@@ -263,6 +276,23 @@
   }
 
   /* ---------- INÍCIO ---------- */
+  function publicacoesRecentes() {
+    const groups = [['caso', 'Casos', CASOS, '#/casos'], ['noticia', 'Notícias', NOT, '#/noticias']];
+    return `<section class="block" id="publicacoes-recentes"><div class="wrap">
+      <div class="sec-head"><h2>Publicações recentes</h2></div>
+      ${list(groups, ([kind, label, items, href]) => {
+        const registered = item => HISTORICO[kind + '/' + item.id]?.registeredAt || '';
+        const newest = items.filter(registered).sort((a, b) => registered(b).localeCompare(registered(a))).slice(0, 2);
+        const cards = (newest.length ? newest : items.slice(0, 2)).map(item => {
+          const date = registered(item).slice(0, 10);
+          return `<li><a href="#/${kind}/${esc(item.id)}">${esc(item.titulo)}</a>
+            ${date ? `<small class="muted"><time datetime="${esc(date)}">${esc(fmtData(date))}</time></small>` : ''}</li>`;
+        }).join('');
+        return `<div class="box recent-edition"><h3>${label}</h3>
+          <ul class="q">${cards}</ul><a href="${href}">Ver todos ${kind === 'caso' ? 'os casos' : 'as notícias'} ↗</a></div>`;
+      }, 'g2')}
+    </div></section>`;
+  }
   function home() {
     const destaques = (X.destaques || []).map(id => CASOS.find(c => c.id === id)).filter(Boolean);
     const intro = String(X.intro || ''), split = intro.indexOf('. ');
@@ -276,9 +306,9 @@
       </div><div class="c5 heroart">${M ? '' : `<figure class="capa">${SCENES.cover()}<figcaption>Arco da Santa · entrada de Acopiara</figcaption></figure>`}</div></div>${M ? `<div class="heroart m"><figure class="capa">${SCENES.cover()}<figcaption>Arco da Santa · entrada de Acopiara</figcaption></figure></div>` : ''}
       <div class="stats" aria-label="O dossiê em números">${(X.numeros || []).map(n => `<div class="stat"><b class="summary-value">${nb(summaryValue(n.valor))}</b><span>${esc(n.rotulo)}</span></div>`).join('')}</div>
     </div></section>
+    ${publicacoesRecentes()}
     <section class="block"><div class="wrap"><div class="sec-head"><div><div class="kicker">Comece por aqui</div><h2>Os casos que mais pesam no bolso de Acopiara</h2></div>${M ? '' : `<a class="btn ghost" href="#/casos">Todos os ${CASOS.length} casos</a>`}</div>
       ${list(destaques.slice(0, M ? 6 : 9), cardCaso)}${M ? `<p style="margin-top:16px"><a class="btn block" href="#/casos">Todos os ${CASOS.length} casos</a></p>` : ''}</div></section>
-    ${NOT.length ? `<section class="block"><div class="wrap"><div class="sec-head"><div><div class="kicker">Notícias</div><h2>O que saiu na imprensa, e o que os documentos dizem</h2></div>${M ? '' : `<a class="btn ghost" href="#/noticias">Todas as notícias</a>`}</div>${list(NOT.slice(0, 3), cardNot)}</div></section>` : ''}
     ${balanco()}
     <section class="block home-guide"><div class="wrap section-flow">
       <div class="reading-guide"><div class="sec-head"><div><div class="kicker">Como ler este site</div><h2>Comprovado, indício ou em juízo</h2></div></div><div class="reading-notes">${(X.como_ler || []).map((p, i) => `<div class="${i < 3 ? 'reading-note' : 'reading-source'}"><p>${p}</p></div>`).join('')}</div></div>
@@ -367,17 +397,17 @@
     const m = c.materia || {}, H3 = h => h.replace(/<h2([ >])/g, '<h3$1').replace(/<\/h2>/g, '</h3>');
     const fatos = H3(`${pratica}${(c.o_que_aconteceu || []).flatMap(chunk).map(p => /^[a-z]\) /.test(p) ? `<h4 class="sub">${esc(p)}</h4>` : `<p>${esc(p)}</p>`).join('')}
         ${(c.tabelas || []).map(t => `<div style="margin:var(--s3) 0">${tabela(t)}</div>`).join('')}
-        ${sessaoBloco(c.sessao)}${precedenteBloco(c.precedente)}
+        ${sessaoBloco(c.sessao)}${registrosCamara(c.registros_camara)}${precedenteBloco(c.precedente)}
         ${leituraBloco(c)}${serieCaso(c)}${empenhosBloco(c)}
         ${recortesBloco(c)}
         ${capturasBloco(c)}
         ${c.datas?.length ? `<h2>Linha do tempo do caso</h2><div class="tl">${c.datas.map(d => `<div class="ev"><time>${fmtData(d.data)}</time><span>${esc(d.evento)}</span></div>`).join('')}</div>` : ''}`);
-    const envolvidos = H3(`<p>Área: <b>${esc(c.area)}</b>. Unidade responsável: <b>${esc(c.secretaria || 'Prefeitura')}</b>.</p>${ps ? `<div class="people">${ps}</div>` : '<p class="muted">Os documentos não individualizam pessoas neste caso; a responsabilidade é da unidade citada e de quem a geria.</p>'}${ordenadoresBloco(c)}${sociosBloco(c)}`);
+    const envolvidos = H3(`<p>Área: <b>${esc(c.area)}</b>. Unidade responsável: <b>${esc(c.secretaria || 'Prefeitura')}</b>.</p>${m.responsabilidade ? `<p>${esc(m.responsabilidade)}</p>` : ''}${ps ? `<div class="people">${ps}</div>` : '<p class="muted">Os documentos não individualizam pessoas neste caso; a responsabilidade é da unidade citada e de quem a geria.</p>'}${ordenadoresBloco(c)}${sociosBloco(c)}`);
     const art = `<div class="prose materia">${M ? nums : ''}
         ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || c.resumo)}</p>`)}
         ${secao(2, 'O problema', `<p>${esc(m.problema || c.resumo)}</p>`)}
         ${secao(3, 'Quem está envolvido', envolvidos)}
-        ${secao(4, 'Os fatos', reviewNotes(c) + fatos)}
+        ${secao(4, 'Os fatos', (m.leitura_dos_registros ? `<p>${esc(m.leitura_dos_registros)}</p>` : '') + reviewNotes(c) + fatos)}
         ${secao(5, 'Os direitos atingidos', direitosBloco(m.direitos))}
         ${secao(6, 'O que isso causa à população', `${impactoEditorial(c, 'populacao')}${(c.por_que_importa || []).flatMap(chunk).map(p => `<p>${esc(p)}</p>`).join('')}`)}
         ${secao(7, 'O que isso causa ao patrimônio público', `${impactoEditorial(c, 'patrimonio')}${c.valor ? `<p>Valor envolvido: <span class="mk">${brl(c.valor)}</span>${c.valor_rotulo ? ' (' + esc(c.valor_rotulo) + ')' : ''}.</p>` : ''}`)}
@@ -416,7 +446,7 @@
     const sx = n.sessao ? (CASOS.find(c => c.sessao) || {}).sessao : null;
     const fatos = H3(`${(m.fatos_editoriais || [n.fato, ...(n.contexto || [])]).map(p => `<p>${esc(p)}</p>`).join('')}<p class="muted" style="font-size:15px">Fonte: <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.veiculo)}, ${fmtData(n.data)} ↗</a></p>
       ${n.grafico ? `<h2>Os números</h2>${chart(n.grafico)}` : ''}
-      ${sessaoBloco(sx)}
+      ${sessaoBloco(sx)}${registrosCamara(n.registros_camara)}
       ${n.cruzamentos?.length ? `<h2>O que os documentos oficiais mostram</h2><div class="xgrid">${n.cruzamentos.map((x, i) => `<div class="xcard"><span class="xn">${i + 1}</span><h4>${esc(x.t)}</h4><p>${esc(x.d)}</p><small>Fonte: ${esc(x.fonte)}</small></div>`).join('')}</div>` : ''}
       ${recortesBloco(n)}
       ${capturasBloco(n)}`);
@@ -836,7 +866,7 @@
       const status = shareStatus(x.status);
       if (x.valor) parts.push((x.valor_rotulo || 'Valor indicado nos documentos') + ': ' + brl(x.valor) + '.');
       if (status) parts.push('Situação: ' + status + '.');
-      if (m.impactos_editoriais?.populacao) parts.push('Por que importa: ' + trim(m.impactos_editoriais.populacao, 550));
+      if (m.impactos_editoriais?.populacao) parts.push('Por que importa: ' + trim(paragraphs(m.impactos_editoriais.populacao).join(' '), 550));
     }
     const ending = (x.id === 'portal' ? 'Conheça o portal e confira as fontes:\n' : 'Leia a publicação e confira as fontes:\n') + url + '\n\nAcopiara Transparente · Dossiê da Reconstrução';
     return trim(parts.filter(Boolean).join('\n\n'), 2150 - ending.length) + '\n\n' + ending;
@@ -872,7 +902,7 @@
     const pes = (x.pessoas || []).slice(0, 4).map(p => p.nome + (p.papel ? ' — ' + cut(p.papel, 70) : ''));
     if (pes.length) S.push({ secao: 'Quem está envolvido', titulo: 'Os responsáveis', lista: pes });
     if ((m.direitos || []).length) S.push({ secao: 'Direitos atingidos', titulo: 'O que a Constituição garante', lista: m.direitos.slice(0, 4).map(d => d.t) });
-    if (m.impactos_editoriais?.populacao || m.efeitos_coletivos) S.push({ secao: 'O que isso causa a você', titulo: 'O efeito na vida da população', texto: m.impactos_editoriais?.populacao || cut(m.efeitos_coletivos, 420) });
+    if (m.impactos_editoriais?.populacao || m.efeitos_coletivos) S.push({ secao: 'O que isso causa a você', titulo: 'O efeito na vida da população', texto: cut(paragraphs(m.impactos_editoriais?.populacao || m.efeitos_coletivos).join(' '), 420) });
     const cab = (m.cabiveis || []).slice(0, 3).map(t => cut(t, 120));
     if (cab.length) S.push({ secao: 'O que pode ser feito', titulo: 'Medidas cabíveis', lista: cab });
     if (m.leitura_editorial?.paragrafos?.length) {

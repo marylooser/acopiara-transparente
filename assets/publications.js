@@ -139,10 +139,13 @@ window.PUBLICATIONS = (() => {
     root.replaceChildren(reference,filters,count,results); render();
   }
   let history;
+  function loadHistory(){
+    history ||= fetch('data/historico-publicacoes.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>{history=null;return null;});
+    return history;
+  }
   async function dates(root,route){
     if(!/^(caso|noticia)\//.test(route||''))return;
-    history ||= fetch('data/historico-publicacoes.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>{history=null;return null;});
-    const data=await history,item=data?.entries?.[route],target=root.querySelector('.casebody article>.prose');
+    const data=await loadHistory(),item=data?.entries?.[route],target=root.querySelector('.casebody article>.prose');
     if(!item||!target||decodeURIComponent(location.hash.replace(/^#\/?/,'').split('?')[0])!==route)return;
     target.querySelector('.publication-history')?.remove();
     const date=s=>new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Fortaleza',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(s)).replace(',',' às');
@@ -153,5 +156,5 @@ window.PUBLICATIONS = (() => {
     for(const event of item.events){const li=document.createElement('li'),t=document.createElement('time');t.dateTime=event.at;t.textContent=date(event.at);li.append(t,' — '+event.description);list.append(li);}
     const note=document.createElement('p');note.textContent=data.basis+' Horários de Fortaleza (UTC−3).';details.append(summary,list,note);box.append(details);const pager=target.querySelector(':scope>.pager');if(pager)pager.before(box);else target.append(box);
   }
-  return {mount,mountCatalog,dates};
+  return {mount,mountCatalog,dates,loadHistory};
 })();
