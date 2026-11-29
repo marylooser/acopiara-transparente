@@ -1169,12 +1169,27 @@
     },
     "noticia/aumento-assessores-camara-acopiara-2027": {
       "registeredAt": "2026-11-29T12:29:31-03:00",
-      "updatedAt": "2026-11-29T12:29:31-03:00",
-      "contentHash": "3552c38789cb7ce080c43346ee7a5d73b89585dd7b12beab2d2f3f7a95cdfa57",
+      "updatedAt": "2026-11-29T13:33:27-03:00",
+      "contentHash": "cea65313eb8973a1dd354c495e8829388b6c13b0610872daaa8204c9e6c766a0",
       "events": [
         {
           "at": "2026-11-29T12:29:31-03:00",
           "description": "Primeira publicação com votação nominal, folhas de 2026, resolução e projeção do custo."
+        },
+        {
+          "at": "2026-11-29T13:33:27-03:00",
+          "description": "Inclui a data da eleição da Mesa Diretora, o intervalo de oito dias e o cruzamento entre as votações nominais."
+        }
+      ]
+    },
+    "noticia/eleicao-mesa-camara-acopiara-2027-2028": {
+      "registeredAt": "2026-11-29T13:35:39-03:00",
+      "updatedAt": "2026-11-29T13:35:39-03:00",
+      "contentHash": "99627096c7e3e6df08336511548770e0d05d1b5c9b092e9c61a4222cbe576278",
+      "events": [
+        {
+          "at": "2026-11-29T13:35:39-03:00",
+          "description": "Primeira publicação com a cronologia, as votações anteriores e a proclamação da chapa eleita."
         }
       ]
     }

@@ -763,9 +763,20 @@
       "title": "Câmara de Acopiara dá 50% de aumento a assessores. A conta passa de meio milhão por ano com 39 cargos",
       "url": "https://acopiaratransparente.com.br/#/noticia/aumento-assessores-camara-acopiara-2027",
       "pdf": "publicacoes/noticia-aumento-assessores-camara-acopiara-2027.pdf",
-      "pages": 8,
-      "bytes": 3216565,
-      "sha256": "5c6b47008354f8474bb242980f0027dc85fd4366b13289b528f7f8c7ef0576ec",
+      "pages": 11,
+      "bytes": 3911796,
+      "sha256": "25726f14e1f7f713da720ec0e7047f06ce3c3e57d893bd10efd1d7107d3fdfbb",
+      "exported": "2026-11-29"
+    },
+    {
+      "id": "eleicao-mesa-camara-acopiara-2027-2028",
+      "kind": "noticia",
+      "title": "Câmara de Acopiara mudou a regra. Oito dias depois, Maninho foi eleito presidente",
+      "url": "https://acopiaratransparente.com.br/#/noticia/eleicao-mesa-camara-acopiara-2027-2028",
+      "pdf": "publicacoes/noticia-eleicao-mesa-camara-acopiara-2027-2028.pdf",
+      "pages": 7,
+      "bytes": 1768799,
+      "sha256": "d4d85317e6a269a068de3795e318973198abf33858ab0e8b905ac70aac5bd2e3",
       "exported": "2026-11-29"
     }
   ]
