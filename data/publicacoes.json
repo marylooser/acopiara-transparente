@@ -4,18 +4,18 @@
     {
       "id": "mcmv-40-familias",
       "kind": "caso",
-      "title": "40 casas, 746 aptos e um teto de renda R$ 350 abaixo da regra federal",
+      "title": "Edital das 40 casas de Acopiara pode ter barrado famílias por renda que o programa federal aceitava",
       "url": "https://acopiaratransparente.com.br/#/caso/mcmv-40-familias",
       "pdf": "publicacoes/caso-mcmv-40-familias.pdf",
-      "pages": 23,
-      "bytes": 3618326,
-      "sha256": "7fac730c2f2a9d33a93aa7fbbb5e5394a39f4340b6fce21c20910ae7d71afc70",
+      "pages": 24,
+      "bytes": 3617383,
+      "sha256": "0cfa4d78bbb8eeac8f9680a3e7ab7efd711a507be51ec08d485db298ce9a73a0",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-mcmv-40-familias-com-fontes.pdf",
-        "pages": 225,
-        "bytes": 6889634,
-        "sha256": "eef4509ba0bc1177b94b0a6ea943bf9a5f659fea7cacd205c516f6fce752b0b5",
+        "pages": 226,
+        "bytes": 6889178,
+        "sha256": "dee2f2f2c1658646ae366cc4d8cf3d9f6291ee5396ff8f644185cfb5077f1a55",
         "documents": [
           {
             "title": "Ministério das Cidades · Portaria MCID 892/2025, versão compilada",
@@ -81,18 +81,18 @@
     {
       "id": "transporte-escolar-aditivos",
       "kind": "caso",
-      "title": "Aviso de revogação do pregão escolar veio antes dos contratos. Depois, o aditivo de R$ 734 mil",
+      "title": "Prefeitura assinou contratos de transporte escolar depois de publicar aviso de cancelamento da licitação",
       "url": "https://acopiaratransparente.com.br/#/caso/transporte-escolar-aditivos",
       "pdf": "publicacoes/caso-transporte-escolar-aditivos.pdf",
       "pages": 43,
-      "bytes": 1688496,
-      "sha256": "368f59cdb481efdb638a5d98f331f1891cbb99dc60644510fa7f5b5d5a09c03a",
+      "bytes": 1681674,
+      "sha256": "b50e4322c1462a0dae235159e07845ec2dd7bea91fea56649ea9c8e3620c862c",
       "exported": "2026-11-28",
       "withSources": {
         "pdf": "publicacoes/caso-transporte-escolar-aditivos-com-fontes.pdf",
         "pages": 288,
-        "bytes": 4997337,
-        "sha256": "c68dd95a2d10a031cc47f3afef6179d7b5bc10f983b48068c08b1ecf1f143908",
+        "bytes": 4990042,
+        "sha256": "8940442a0f3de192662391d47a963c8a5e0d608148753b831533e2d54221bdfb",
         "documents": [
           {
             "title": "Diário Oficial de 18/03/2025 · extratos dos contratos 2025.01.29.01 e 2025.01.29.02",
@@ -241,12 +241,12 @@
     {
       "id": "contabilidade-meritus-metodo",
       "kind": "caso",
-      "title": "Duas empresas da mesma sócia fazem as contas da Prefeitura. Uma também atende a Câmara",
+      "title": "Uma empresa faz a contabilidade da Prefeitura e da Câmara que julga as contas do prefeito",
       "url": "https://acopiaratransparente.com.br/#/caso/contabilidade-meritus-metodo",
       "pdf": "publicacoes/caso-contabilidade-meritus-metodo.pdf",
       "pages": 24,
-      "bytes": 1451637,
-      "sha256": "e79035fd65b45d1340a9acf220b9ea0fbce5184fe8a32bc293688361daec4aec",
+      "bytes": 1454029,
+      "sha256": "87b8f0ec966f9cb7abebc755ef5f4c1b0254b3150e05c5d0ac7e803bc352ec6a",
       "exported": "2026-11-28"
     },
     {
@@ -309,12 +309,12 @@
     {
       "id": "pncp-publicidade",
       "kind": "caso",
-      "title": "De shows a assessoria jurídica, as contratações que a busca no portal nacional não encontrou",
+      "title": "A busca no portal oficial de compras não encontrou os contratos de R$ 865 mil dos shows do Festeja 2025",
       "url": "https://acopiaratransparente.com.br/#/caso/pncp-publicidade",
       "pdf": "publicacoes/caso-pncp-publicidade.pdf",
       "pages": 4,
-      "bytes": 889735,
-      "sha256": "1e9e3cd0ddaf25a066dfe0fed65afbbbe39bfdea7f749931258c516167939c88",
+      "bytes": 889947,
+      "sha256": "1d128bcf9b1ec97371aad23cde19720d112ad29b43fde836493fee51ef32f8a9",
       "exported": "2026-11-28"
     },
     {
@@ -462,12 +462,12 @@
     {
       "id": "jornadas-impossiveis",
       "kind": "caso",
-      "title": "A semana tem 168 horas. Na saúde, a soma dos vínculos declarados chega a 207",
+      "title": "A semana tem 168 horas. Cadastros da saúde somam 207 horas de trabalho declaradas para um profissional",
       "url": "https://acopiaratransparente.com.br/#/caso/jornadas-impossiveis",
       "pdf": "publicacoes/caso-jornadas-impossiveis.pdf",
-      "pages": 10,
-      "bytes": 1377690,
-      "sha256": "a7c4abc88a81494b9ae3bb22c59bfb2a9313805d76c484f6de77b8c1078abe37",
+      "pages": 11,
+      "bytes": 1380110,
+      "sha256": "5b040220c1ca219afa318d28db61fbebd2861e6c84d47bd1c08448eaa0379e8d",
       "exported": "2026-11-28"
     },
     {
@@ -655,12 +655,12 @@
     {
       "id": "estado-saude-1-2mi-2026",
       "kind": "noticia",
-      "title": "Ceará e Acopiara firmaram convênio de R$ 1,2 milhão para a saúde. Cadê o plano de aplicação?",
+      "title": "Acordo prevê R$ 1,2 milhão para a saúde de Acopiara. Onde está o plano de gastos?",
       "url": "https://acopiaratransparente.com.br/#/noticia/estado-saude-1-2mi-2026",
       "pdf": "publicacoes/noticia-estado-saude-1-2mi-2026.pdf",
       "pages": 6,
-      "bytes": 1685026,
-      "sha256": "9858b0ae3f0e54ae0033c31ccdbe0491621e68127a6cb0f26be5f94bda7fa1f7",
+      "bytes": 1686421,
+      "sha256": "a50510b4f1a1d4d86b43f664f0106256d9831530461256d0e353e181659da802",
       "exported": "2026-11-28"
     },
     {
@@ -749,12 +749,12 @@
     {
       "id": "contratos-acopiara-445-milhoes",
       "kind": "noticia",
-      "title": "Oito contratos somam R$ 44,5 milhões. Na manutenção viária, quais passagens molhadas foram reparadas?",
+      "title": "Acopiara pagou R$ 30,8 mil num contrato de manutenção de ruas e estradas. Onde foi o serviço?",
       "url": "https://acopiaratransparente.com.br/#/noticia/contratos-acopiara-445-milhoes",
       "pdf": "publicacoes/noticia-contratos-acopiara-445-milhoes.pdf",
       "pages": 7,
-      "bytes": 2993593,
-      "sha256": "f9258cda9946edbd5d53e38f96e0bf9fe6d5cb1c854dc9416ecd9682b604242f",
+      "bytes": 2990727,
+      "sha256": "e4499b183944b27fbb15c864119ffc6dd8d2c7545d4d148a81cd8652bbe32e5a",
       "exported": "2026-11-28"
     }
   ]

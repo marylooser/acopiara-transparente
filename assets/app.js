@@ -467,7 +467,7 @@
       <p class="note">Esta página separa o fato, atribuído à fonte, da nossa opinião. Se você é citado e quer se manifestar, veja <a href="#/sobre">como pedir correção</a>.</p></div>`;
     return `<header class="casehead"><div class="wrap">${M ? `<div class="heroimg">${SCENES.item(n, true)}</div>` : ''}<div class="row"><div class="c8">
       <div class="chips"><a class="chip" href="#/noticias">← Notícias</a><span class="chip">${esc(fmtData(n.data))}</span><span class="chip">${esc(n.veiculo)}</span></div>
-      <h1>${esc(n.titulo)}</h1>${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(n, true)}</div>`}</div></div></header>
+      <h1>${esc(n.titulo)}</h1>${n.subtitulo ? `<p class="lead">${esc(n.subtitulo)}</p>` : ''}${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(n, true)}</div>`}</div></div></header>
       <div class="wrap casebody"><div class="row"><article class="c8">${art}</article>${M ? '' : `<aside class="c4 aside">${E.box}<div class="box toc"><h4>Nesta página</h4><div id="toc"></div></div><div class="box"><h4>Fonte original</h4><a class="btn ghost block" href="${esc(n.url)}" target="_blank" rel="noopener">Abrir ${esc(n.veiculo)} ↗</a></div></aside>`}</div></div>${M ? E.bar : ''}`;
   }
 

@@ -4,8 +4,8 @@
   "entries": {
     "caso/mcmv-40-familias": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "1f28c0ea7cdd5207291364c458b848961f3f5ca80d88686af3101e284f89f782",
+      "updatedAt": "2026-11-28T23:58:30-03:00",
+      "contentHash": "0616a06e269565a231fe580f46590d1047d13cf5dea2cd85778338cdc5162675",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -30,6 +30,10 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-28T23:58:30-03:00",
+          "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
         }
       ]
     },
@@ -89,8 +93,8 @@
     },
     "caso/transporte-escolar-aditivos": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "9680952837868d7926c2411b3577201cd14c88655e4230bb711a1481d250c036",
+      "updatedAt": "2026-11-28T23:58:30-03:00",
+      "contentHash": "f2b31b101f16d558eb3fbd2d8f7f097d539825ec478de2a6a8f96a6ce13e7e24",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -115,6 +119,10 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-28T23:58:30-03:00",
+          "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
         }
       ]
     },
@@ -317,8 +325,8 @@
     },
     "caso/contabilidade-meritus-metodo": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "2a076cd1cd0486fa3c3be5176408ac12bca86f869849cece0fbf5761b5a38ba4",
+      "updatedAt": "2026-11-28T23:58:30-03:00",
+      "contentHash": "c886f6da7270b9df7d7e0ab1e358580caf52eb5428a5cd808a01599a60ae3991",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -343,6 +351,10 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-28T23:58:30-03:00",
+          "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
         }
       ]
     },
@@ -460,8 +472,8 @@
     },
     "caso/pncp-publicidade": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "ce181d11cf6cb7dd0f1734ee5f18c618803e898303e1952d9c65e75c19d0b9c9",
+      "updatedAt": "2026-11-28T23:58:30-03:00",
+      "contentHash": "1bd6a8623a13d2175d08117e19f817caded7065eda6dc61d9de89ee7d44d50da",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -482,6 +494,10 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-28T23:58:30-03:00",
+          "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
         }
       ]
     },
@@ -665,8 +681,8 @@
     },
     "caso/jornadas-impossiveis": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "9283d4dd6a7f20abcb6d6125a7b49dad6cdb6893f9441cdcb3b623cdf310b8d4",
+      "updatedAt": "2026-11-28T23:58:30-03:00",
+      "contentHash": "7aa090dd4890031f44305b56833ff561904b56e372025327f19b81893c0f8f9d",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -687,6 +703,10 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-28T23:58:30-03:00",
+          "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
         }
       ]
     },
@@ -931,8 +951,8 @@
     },
     "noticia/estado-saude-1-2mi-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "324ac723100b1176498a5db61f790234fd954b69852cee2ef4264be0e07a56c4",
+      "updatedAt": "2026-11-28T23:58:30-03:00",
+      "contentHash": "463c31e3af4e277abde3405eeaeb28399506c597a3812ee38b943e6c9e1dacd3",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -949,6 +969,10 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-28T23:58:30-03:00",
+          "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
         }
       ]
     },
@@ -1126,8 +1150,8 @@
     },
     "noticia/contratos-acopiara-445-milhoes": {
       "registeredAt": "2026-11-28T23:25:06-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "6e7763189422a07871e6ac4f4a1b201127f7197b08243775caa26568531f150d",
+      "updatedAt": "2026-11-28T23:58:30-03:00",
+      "contentHash": "ce89e63784fe7966402d942e40ae16389e2b407a3cb5b3a2864a2805ad09938c",
       "events": [
         {
           "at": "2026-11-28T23:25:06-03:00",
@@ -1136,6 +1160,10 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-28T23:58:30-03:00",
+          "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
         }
       ]
     }
