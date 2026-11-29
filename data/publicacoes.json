@@ -778,6 +778,17 @@
       "bytes": 1768799,
       "sha256": "d4d85317e6a269a068de3795e318973198abf33858ab0e8b905ac70aac5bd2e3",
       "exported": "2026-11-29"
+    },
+    {
+      "id": "diarias-camara-acopiara",
+      "kind": "caso",
+      "title": "Farra das diárias na Câmara de Acopiara? Veja quem recebeu",
+      "url": "https://acopiaratransparente.com.br/#/caso/diarias-camara-acopiara",
+      "pdf": "publicacoes/caso-diarias-camara-acopiara.pdf",
+      "pages": 6,
+      "bytes": 678258,
+      "sha256": "08182a95c6aaf59522b836181b5fda40a90aef2b642ea0b9e09858dd4e1a120b",
+      "exported": "2026-11-29"
     }
   ]
 }

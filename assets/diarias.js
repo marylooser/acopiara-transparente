@@ -97,7 +97,7 @@
       <div class="diarias-cobertura">
         ${sources.map(s => `<div><strong>${esc(power[s.poder])}</strong><p>${esc(s.cobertura)}</p>${link(s.url, s.titulo)}</div>`).join('')}
       </div>
-      ${data.conferencia_legislativo ? `<details class="scope-details"><summary>O que encontramos nas diárias da Câmara</summary><p>${esc(data.conferencia_legislativo.texto)}</p><p>${link(data.conferencia_legislativo.declaracao, 'Declaração de julho')} · ${link(data.conferencia_legislativo.contas, 'Despesas de 2025')}</p></details>` : ''}
+      ${data.conferencia_legislativo ? `<details class="scope-details"><summary>O que encontramos nas diárias da Câmara</summary><p>${esc(data.conferencia_legislativo.texto)}</p><p>${link(data.conferencia_legislativo.declaracao, 'Declaração de julho')} · ${link(data.conferencia_legislativo.contas, 'Despesas de 2025')}</p>${data.conferencia_legislativo.caso ? `<p><a href="#/caso/${encodeURIComponent(data.conferencia_legislativo.caso)}">Leia o caso e veja quem recebeu →</a></p>` : ''}</details>` : ''}
       <form id="diarias-filtros" class="diarias-filtros">
         <label>Beneficiário<input name="nome" type="search" placeholder="Buscar pelo nome"></label>
         <label>Ano do pagamento<select name="ano"><option value="">Todos</option><option>2025</option><option>2026</option></select></label>
@@ -119,7 +119,9 @@
     const results = root.querySelector('#diarias-resultados');
     const count = root.querySelector('#diarias-contagem');
     const csv = root.querySelector('#diarias-baixar');
-    fields.nome.value = new URLSearchParams(query || '').get('nome') || '';
+    const params = new URLSearchParams(query || '');
+    fields.nome.value = params.get('nome') || '';
+    if (power[params.get('poder')]) fields.poder.value = params.get('poder');
 
     let filtered = [];
     function update() {

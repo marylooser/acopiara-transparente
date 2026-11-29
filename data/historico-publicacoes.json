@@ -1192,6 +1192,17 @@
           "description": "Primeira publicação com a cronologia, as votações anteriores e a proclamação da chapa eleita."
         }
       ]
+    },
+    "caso/diarias-camara-acopiara": {
+      "registeredAt": "2026-11-29T20:00:06-03:00",
+      "updatedAt": "2026-11-29T20:00:06-03:00",
+      "contentHash": "8e12616be6024bb333bd37d907796f6da58a9564941424c9bcc55f4280a21e17",
+      "events": [
+        {
+          "at": "2026-11-29T20:00:06-03:00",
+          "description": "Primeira publicação do caso com os nove beneficiários e os documentos de execução."
+        }
+      ]
     }
   }
 }

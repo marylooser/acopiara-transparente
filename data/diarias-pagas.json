@@ -9420,6 +9420,7 @@
   "conferencia_legislativo": {
     "texto": "Em julho de 2025, duas declarações da Câmara atribuíram a ausência da lista nominal à falta de registros. O SIM registra nove pagamentos que somam R$ 9.411,60. O seminário ocorreu e a presença de cada pessoa ainda requer comprovação.",
     "declaracao": "https://camaraacopiara.ce.gov.br/buscar-declaracoes-assinadas/77823/",
-    "contas": "https://camaraacopiara.ce.gov.br/transparencia/despesas-por-classificacao/?exercicio=2025&mes=12"
+    "contas": "https://camaraacopiara.ce.gov.br/transparencia/despesas-por-classificacao/?exercicio=2025&mes=12",
+    "caso": "diarias-camara-acopiara"
   }
 }
