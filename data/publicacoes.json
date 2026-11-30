@@ -805,22 +805,22 @@
       "id": "diarias-prefeitura-acopiara",
       "kind": "caso",
       "title": "A Prefeitura de Acopiara pagou R$ 327 mil em diárias. Por que a lista oficial mostra zero?",
-      "url": "https://acopiaratransparente.com.br/#/caso/diarias-prefeitura-acopiara",
+      "url": "https://acopiaratransparente.com.br/caso/diarias-prefeitura-acopiara/",
       "pdf": "publicacoes/caso-diarias-prefeitura-acopiara.pdf",
       "pages": 12,
-      "bytes": 1498634,
-      "sha256": "2d942d806aadc2ff78f1b2b357c3d0b0e1b808347ec633bffe54857c1b7fa92a",
+      "bytes": 1498938,
+      "sha256": "ff6deb65f49c80c5d526f822da72bd1d8d7ce0be8616ca7931a8b864052beafe",
       "exported": "2026-11-29"
     },
     {
       "id": "diarias-sana-festival-animes-acopiara",
       "kind": "noticia",
-      "title": "Acopiara pagou R$ 4 mil em diárias para festival de anime sem dizer que serviço a equipe faria",
-      "url": "https://acopiaratransparente.com.br/#/noticia/diarias-sana-festival-animes-acopiara",
+      "title": "Acopiara pagou R$ 4 mil em diárias para servidores irem a festival de anime e cultura geek em Fortaleza",
+      "url": "https://acopiaratransparente.com.br/noticia/diarias-sana-festival-animes-acopiara/",
       "pdf": "publicacoes/noticia-diarias-sana-festival-animes-acopiara.pdf",
       "pages": 7,
-      "bytes": 1658018,
-      "sha256": "674f5693741c5bb4bca65da4b5d773a76730d86c50f3e7a043d7f43f614171f9",
+      "bytes": 1667750,
+      "sha256": "b86c9bb0060ff9c1075cf07d4c18973554c08c0312847e0a8c493459ac972bd2",
       "exported": "2026-11-29"
     }
   ]

@@ -2,8 +2,8 @@
   {
     "id": "diarias-sana-festival-animes-acopiara",
     "data": "2026-11-29",
-    "titulo": "Acopiara pagou R$ 4 mil em diárias para festival de anime sem dizer que serviço a equipe faria",
-    "subtitulo": "Os oito empenhos citam o Sana. Os registros consultados deixam em aberto a tarefa de cada pessoa e a comprovação da presença.",
+    "titulo": "Acopiara pagou R$ 4 mil em diárias para servidores irem a festival de anime e cultura geek em Fortaleza",
+    "subtitulo": "Por que custear essas viagens se os registros públicos não mostram qual projeto cultural de Acopiara seria beneficiado nem o que a cidade ganhou com a participação?",
     "veiculo": "Portal da Prefeitura de Acopiara",
     "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?ANO=2026&historico=SANA&elemento=33901400",
     "cena": "Cultura e eventos",
@@ -12,7 +12,7 @@
       "Cultura",
       "Fiscalização"
     ],
-    "fato": "A Prefeitura de Acopiara pagou R$ 4.052,50 em oito diárias a seis pessoas para duas edições do Sana em Fortaleza, em janeiro e julho de 2026. O festival reúne animes, campeonatos de jogos, concursos de fantasia, música e oficinas. Os empenhos indicam o motivo, mas deixam em aberto qual trabalho cada pessoa foi designada para cumprir.",
+    "fato": "Acopiara pagou R$ 4.052,50 em oito diárias para servidores irem ao Sana, festival de anime, games e cultura pop em Fortaleza. A Secretaria de Cultura pagou as viagens de janeiro e julho de 2026. Nos registros públicos consultados, não aparece um projeto local ligado à ida da equipe nem o que a cidade teria recebido como resultado.",
     "casos": [
       "diarias-prefeitura-acopiara"
     ],
@@ -147,6 +147,26 @@
         "u": "https://portalsana.com.br/apresentacao/"
       },
       {
+        "t": "Fórum Municipal de Cultura de Acopiara, ações e participação de agentes locais",
+        "u": "https://www.acopiara.ce.gov.br/informa/681/f-rum-municipal-de-cultura-realizado-com-sucesso-e"
+      },
+      {
+        "t": "Secretaria de Cultura de Acopiara no Mapa Cultural do Ceará, editais e ações locais",
+        "u": "https://mapacultural.secult.ce.gov.br/agente/154156/"
+      },
+      {
+        "t": "Busca no portal de notícias de Acopiara por cultura geek",
+        "u": "https://www.acopiara.ce.gov.br/informa.php?descr=cultura+geek"
+      },
+      {
+        "t": "Fundação Sana, cobertura do primeiro dia da edição de julho",
+        "u": "https://portalsana.com.br/primeiro-dia-do-sana-2026-parte-2-reune-milhares-de-fas-e-confirma-fortaleza-como-capital-da-cultura-pop/"
+      },
+      {
+        "t": "Fundação Sana, vídeo oficial da edição de janeiro",
+        "u": "https://www.youtube.com/watch?v=6xL92hJajb4"
+      },
+      {
         "t": "Festival Agosto da Juventude, agenda estadual",
         "u": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
       },
@@ -244,15 +264,17 @@
     "perguntas": [
       "Quem convidou a Prefeitura, com qual finalidade e quais tarefas foram atribuídas a cada pessoa?",
       "Quais credenciais, relatórios ou registros comprovam quem esteve no Sana e no Festival Agosto da Juventude?",
-      "Que oficina, reunião, parceria ou projeto para Acopiara resultou de cada ida? Houve devolução de alguma diária?"
+      "Qual projeto ou grupo cultural de Acopiara a Prefeitura pretendia beneficiar? Que atividade, parceria ou resultado ela registrou após cada ida?",
+      "Se nenhuma atividade de trabalho foi comprovada, houve apuração ou restituição de alguma diária?"
     ],
     "materia": {
-      "intro": "A Prefeitura de Acopiara pagou R$ 4.052,50 em oito diárias a seis pessoas para duas edições do Sana em Fortaleza, em janeiro e julho de 2026. O festival reúne animes, campeonatos de jogos, concursos de fantasia, música e oficinas. Os empenhos indicam o motivo, mas deixam em aberto qual trabalho cada pessoa foi designada para cumprir.",
-      "problema": "Uma diária de viagem cobre despesas de deslocamento a serviço do município. Em janeiro, os históricos do Sana mencionam convite institucional. Em julho, dizem que o objetivo era participar do festival. Os oito pagamentos estão documentados. Nas fontes abertas examinadas, ainda faltam a atividade de cada pessoa, a comprovação da presença e o resultado para Acopiara.",
+      "intro": "Seis pessoas receberam oito diárias para duas edições do Sana em 2026. As notas de pagamento da Secretaria de Cultura, Esporte, Juventude e Turismo somam R$ 4.052,50. As notas indicam 30 de janeiro e 10 de julho como as datas das atividades previstas, na abertura das duas edições no Centro de Eventos do Ceará.",
+      "problema": "Por que a Prefeitura precisou pagar a ida de servidores a um festival em Fortaleza? Os empenhos de janeiro mencionam convite para participação institucional. Os de julho registram a ida para participar do Sana. As descrições deixam em aberto a tarefa de cada pessoa. A apuração buscou registros da presença, da atividade realizada e do retorno para Acopiara, sem localizar esses documentos nas fontes públicas consultadas.",
       "fatos_editoriais": [
-        "O Sana acontece no Centro de Eventos do Ceará. A programação combina cultura pop, competições de jogos, dublagem, cosplay, shows e atividades formativas. Na primeira edição, os pagamentos de 28 de janeiro foram destinados à programação de 30 de janeiro, quatro notas de R$ 1.945,20 ao todo. Para a edição de 10 de julho, foram quatro notas de R$ 2.107,30 ao todo. Jair Braz Gonçalves e Venicius Alves Teixeira aparecem nos dois grupos.",
-        "As notas e seus históricos vêm da Secretaria de Cultura, Esporte, Juventude e Turismo. Na nota 28010002, o cadastro do credor identifica Antônio Leandro Florentino Brito. O histórico do empenho usa o sobrenome Teixeira. A tabela reproduz o nome do credor cadastrado. A Prefeitura pode esclarecer a diferença com a portaria e o processo de viagem.",
-        "Em Fortaleza, a Prefeitura descreveu uma ação própria com estudantes e escolas da rede municipal nas duas edições. Em julho, anunciou a participação de cerca de oito mil alunos de 141 escolas. É um exemplo de vínculo que pode ser conferido entre uma programação cultural e uma política pública. A apuração em Acopiara não localizou uma atividade equivalente documentada para o grupo que recebeu as diárias.",
+        "O Sana reúne animes, dublagem, competições de jogos, concursos de fantasia, shows e oficinas. As quatro notas ligadas ao dia 30 de janeiro somam R$ 1.945,20. As quatro ligadas a 10 de julho somam R$ 2.107,30. Jair Braz Gonçalves e Venicius Alves Teixeira aparecem nos dois grupos. Em julho, os empenhos indicam funções ligadas à gestão da Secretaria, à juventude e ao esporte, sem descrever a tarefa de cada pessoa no festival.",
+        "Na nota 28010002, o cadastro do credor identifica Antônio Leandro Florentino Brito. O histórico do empenho usa o sobrenome Teixeira. A tabela reproduz o nome do credor cadastrado. A portaria e o processo de viagem podem esclarecer a divergência.",
+        "Em Fortaleza, a Prefeitura publicou uma ação própria com a rede de ensino. Na edição de julho, anunciou cerca de oito mil alunos de 141 escolas e descreveu como a visita se encaixava num projeto educacional. Em Acopiara, a pesquisa no portal municipal, no Mapa Cultural do Ceará e na cobertura do festival não encontrou um coletivo, evento local ou projeto de cultura geek ligado a essas viagens. A própria Prefeitura de Acopiara reúne artistas e produtores no Fórum Municipal de Cultura e divulga ações de fomento aos pontos de cultura. Nos registros consultados, falta identificar qual atividade ou grupo da cidade seria atendido pela ida ao Sana.",
+        "A busca pelos seis beneficiários nos resultados públicos de redes sociais e na cobertura oficial não encontrou postagem que registrasse a presença ou a atuação da equipe de Acopiara. Parte do histórico do Instagram e do Facebook ficou indisponível na consulta aberta. As notas comprovam o pagamento. A presença e a atividade realizada seguem pendentes de comprovação documental.",
         "A busca encontrou ainda três diárias para o Festival Agosto da Juventude, em 12 de agosto de 2026, pagas a Gleirton Dias Figueredo, Jair Braz Gonçalves e Genilson Pereira da Silva. Foram R$ 1.783,10. O organizador registrou programação gratuita no Teatro RioMar, com debates, oficinas de vídeo e forró, batalha de rima e show. O tema guarda relação com políticas para jovens. Falta demonstrar o papel dos três beneficiários e o que a cidade ganhou com a ida.",
         "A apuração cruzou os 461 pagamentos do Executivo, de janeiro de 2025 a 18 de novembro de 2026, com buscas pelos históricos de empenhos de diárias civis no portal. Termos como carnaval, quadrilha, festa junina, forró e show não revelaram outro pagamento identificável para viagem a festa ou festival nesse conjunto. Lançamentos com motivos genéricos ou abreviados podem escapar da busca. O levantamento abrange diárias de viagem. Cachês, estruturas e outras despesas de realização de festas têm rubricas próprias.",
         "As 11 notas dos dois festivais somam R$ 5.835,60. A planilha usa o valor das notas de pagamento e indica o empenho, o dia do evento e a fonte individual de cada linha."
@@ -264,20 +286,23 @@
         }
       ],
       "impactos_editoriais": {
-        "populacao": "A pergunta interessa a quem espera projetos para artistas, esporte e juventude em Acopiara. Saber que um festival aconteceu em Fortaleza esclarece o destino. Saber se a equipe participou de uma oficina, apresentou um projeto ou firmou parceria permite avaliar o benefício para a cidade.",
-        "patrimonio": "Os pagamentos saíram da rubrica de diárias civis. Se o deslocamento tiver se limitado a acompanhar atrações de lazer, o dinheiro público pode ter custeado um passeio. Para esclarecer o caso, a Prefeitura tem os processos de concessão e pode informar a missão, a presença e o que foi entregue."
+        "populacao": "O gasto só pode ser avaliado quando o morador consegue saber o que chegou à cidade. Nos registros públicos consultados, não aparece oficina oferecida a jovens de Acopiara, parceria firmada, projeto iniciado ou atividade repassada aos agentes culturais em decorrência das viagens. Sem indicar o público beneficiado e o que foi entregue, a Prefeitura deixa os moradores sem elementos para avaliar a prioridade do gasto.",
+        "patrimonio": "A diária sai do orçamento municipal para cobrir uma viagem a serviço. Se a ida se resumiu a acompanhar shows, jogos e outras atrações, os R$ 4.052,50 podem ter bancado lazer para servidores. Essa hipótese depende dos registros da viagem. As portarias, as credenciais e os relatórios podem indicar quais atividades de trabalho foram previstas e realizadas."
       },
       "consequencias": "A lei municipal 2.099/2022 prevê restituição nas hipóteses do art. 4º, entre elas ausência de comprovação da viagem. A documentação consultada registra o gasto e a finalidade declarada. A regularidade de cada diária depende da comprovação aceita no processo administrativo.",
       "tomadas": [
-        "Foram cruzadas oito notas do Sana e três do Festival Agosto da Juventude com os históricos de empenho e as fontes da programação."
+        "Foram cruzadas oito notas do Sana e três do Festival Agosto da Juventude com os históricos de empenho e as fontes da programação.",
+        "Foram consultados a agenda cultural municipal, o cadastro da Secretaria no Mapa Cultural, a cobertura oficial do Sana e os resultados públicos de redes sociais para as duas edições."
       ],
       "cabiveis": [
-        "Apresentar as portarias assinadas, os convites, as agendas e os comprovantes anexados a cada processo de viagem."
+        "Apresentar as portarias assinadas, os convites, as agendas e os comprovantes anexados a cada processo de viagem.",
+        "Informar se houve projeto, parceria, atividade ou repasse para artistas ou jovens de Acopiara e publicar os registros do que foi entregue."
       ],
       "leitura_editorial": {
-        "titulo": "O que Acopiara recebeu por essas viagens?",
+        "titulo": "Viagem a serviço ou lazer pago pela Prefeitura?",
         "paragrafos": [
-          "O festival tem programação cultural e interesse para seu público. O dinheiro é de Acopiara. Cabe à Prefeitura demonstrar qual missão deu a cada pessoa e que trabalho foi feito para a cidade."
+          "A Prefeitura pagou oito diárias para o Sana. Nos documentos abertos, a justificativa termina no convite ou na menção ao festival, sem indicar uma tarefa específica para a equipe. Se a Secretaria decidiu conhecer uma experiência que pretendia aplicar em Acopiara, tem como mostrar a agenda cumprida e o resultado para a cidade.",
+          "Se houve apenas acompanhamento das atrações, a despesa pode ter custeado lazer. A cobrança é por documentos de cada viagem, que mostrem quem foi, qual atividade de trabalho realizou e que retorno a Prefeitura registrou para Acopiara."
         ]
       }
     }
