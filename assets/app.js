@@ -44,6 +44,15 @@
     main.focus();
     main.scrollIntoView();
   });
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href]');
+    if (!link || link.target || link.hasAttribute('download') || link.origin !== location.origin) return;
+    if (!articleRoute.test(link.pathname.slice(1).replace(/\/$/, ''))) return;
+    event.preventDefault();
+    history.pushState(null, '', link.pathname + link.search + link.hash);
+    route();
+  });
   window.addEventListener('hashchange', route);
   window.addEventListener('popstate', route);
   mq.addEventListener ? mq.addEventListener('change', e => { M = e.matches; document.body.classList.toggle('m', M); route(true); }) : 0;
@@ -207,7 +216,7 @@
       <dl><dt>Quem propôs</dt><dd>${esc(p.autor)}</dd><dt>Contra quem</dt><dd>${esc(p.reus)}</dd></dl>
       ${p.sensivel ? `<p class="aviso">${esc(p.motivo)}</p>` : ''}
       ${p.marcos?.length ? `<div class="tl">${p.marcos.map(m => `<div class="ev"><time>${/^\d{4}-\d{2}-\d{2}$/.test(m[0]) ? fmtData(m[0]) : esc(m[0])}</time><span>${esc(m[1])}</span></div>`).join('')}</div>` : ''}
-      ${p.casos?.length ? `<p class="plinks">${p.casos.map(id => { const c = CASOS.find(x => x.id === id); return c ? `<a href="#/caso/${id}">${esc(c.titulo.split(':')[0])} →</a>` : ''; }).join('')}</p>` : ''}</article>`;
+      ${p.casos?.length ? `<p class="plinks">${p.casos.map(id => { const c = CASOS.find(x => x.id === id); return c ? `<a href="/caso/${id}/">${esc(c.titulo.split(':')[0])} →</a>` : ''; }).join('')}</p>` : ''}</article>`;
     return `<section class="block"><div class="wrap"><div class="kicker">Processos em andamento</div><h1>O que já está na Justiça, no Ministério Público e no Tribunal de Contas</h1>
       <p class="lead">${PROC.length} procedimentos sobre a gestão municipal, com a situação conhecida em ${fmtData('2026-11-26')}. Os marcados como sensíveis envolvem pessoas que merecem proteção especial ou decisões ainda não definitivas: neles, nenhum cidadão comum é identificado e vale a presunção de inocência.</p>
       <div class="filters"><input id="prq" type="search" placeholder="Filtrar por número, tema, órgão…" aria-label="Filtrar processos"><select id="prs" aria-label="Tipo"><option value="">Todos</option><option value="1">Só sensíveis (${s})</option><option value="0">Só não sensíveis</option></select></div>
@@ -268,13 +277,13 @@
   }
   /* ---------- peças comuns ---------- */
   function cardCaso(c) {
-    if (M) return `<a class="lrow" href="#/caso/${c.id}"><div class="th">${SCENES.item(c)}</div><div><div class="meta">${esc(c.area)} · ${esc(per(c.periodo))}</div><h3>${esc(c.titulo)}</h3><div class="sub">${c.valor ? `<span class="val">${brl(c.valor)}</span>` : ''}${stChip(c.status)}</div></div></a>`;
-    return `<a class="card" href="#/caso/${c.id}"><div class="media">${SCENES.item(c)}</div><div class="body"><div class="meta">${esc(c.area)} · ${esc(per(c.periodo))}</div><h3>${esc(c.titulo)}</h3><p>${esc(c.resumo)}</p>
+    if (M) return `<a class="lrow" href="/caso/${c.id}/"><div class="th">${SCENES.item(c)}</div><div><div class="meta">${esc(c.area)} · ${esc(per(c.periodo))}</div><h3>${esc(c.titulo)}</h3><div class="sub">${c.valor ? `<span class="val">${brl(c.valor)}</span>` : ''}${stChip(c.status)}</div></div></a>`;
+    return `<a class="card" href="/caso/${c.id}/"><div class="media">${SCENES.item(c)}</div><div class="body"><div class="meta">${esc(c.area)} · ${esc(per(c.periodo))}</div><h3>${esc(c.titulo)}</h3><p>${esc(c.resumo)}</p>
       <div class="cfoot">${c.valor ? `<span class="val">${brl(c.valor)}</span>` : '<span></span>'}${stChip(c.status)}</div></div></a>`;
   }
   function cardNot(n) {
-    if (M) return `<a class="lrow" href="#/noticia/${n.id}"><div class="th">${SCENES.item(n)}</div><div><div class="meta">${esc(fmtData(n.data))} · ${esc(n.veiculo)}</div><h3>${esc(n.titulo)}</h3><div class="sub">${(n.tags || []).map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></div></a>`;
-    return `<a class="card ncard" href="#/noticia/${n.id}"><div class="media">${SCENES.item(n)}</div><div class="body"><div class="meta">${esc(fmtData(n.data))} · ${esc(n.veiculo)}</div><h3>${esc(n.titulo)}</h3><p>${esc(n.fato.length > 220 ? n.fato.slice(0, n.fato.lastIndexOf(' ', 210)) + '…' : n.fato)}</p>
+    if (M) return `<a class="lrow" href="/noticia/${n.id}/"><div class="th">${SCENES.item(n)}</div><div><div class="meta">${esc(fmtData(n.data))} · ${esc(n.veiculo)}</div><h3>${esc(n.titulo)}</h3><div class="sub">${(n.tags || []).map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></div></a>`;
+    return `<a class="card ncard" href="/noticia/${n.id}/"><div class="media">${SCENES.item(n)}</div><div class="body"><div class="meta">${esc(fmtData(n.data))} · ${esc(n.veiculo)}</div><h3>${esc(n.titulo)}</h3><p>${esc(n.fato.length > 220 ? n.fato.slice(0, n.fato.lastIndexOf(' ', 210)) + '…' : n.fato)}</p>
       <div class="cfoot"><span class="chips">${(n.tags || []).map(t => `<span class="chip">${esc(t)}</span>`).join('')}</span><span class="muted" style="font-size:13px">Nossa análise →</span></div></div></a>`;
   }
   const list = (arr, fn, cls) => M ? `<div>${arr.map(fn).join('')}</div>` : `<div class="grid ${cls || 'g3'}">${arr.map(fn).join('')}</div>`;
@@ -317,7 +326,7 @@
         const newest = items.filter(registered).sort((a, b) => registered(b).localeCompare(registered(a))).slice(0, 2);
         const cards = (newest.length ? newest : items.slice(0, 2)).map(item => {
           const date = registered(item).slice(0, 10);
-          return `<li><a href="#/${kind}/${esc(item.id)}">${esc(item.titulo)}</a>
+          return `<li><a href="/${kind}/${esc(item.id)}/">${esc(item.titulo)}</a>
             ${date ? `<small class="muted"><time datetime="${esc(date)}">${esc(fmtData(date))}</time></small>` : ''}</li>`;
         }).join('');
         return `<div class="box recent-edition"><h3>${label}</h3>
@@ -400,7 +409,7 @@
         ${[['bruto','Empenhado bruto'],['anulado','Anulações'],['liquido','Empenhado após anulações'],['pago','Pago, com estornos excluídos']].map(([campo, rotulo]) => `<div><b class="summary-value">${nb(summaryValue(fmtN(EXECUCAO[campo])))}</b><span>${rotulo}</span></div>`).join('')}
         </div><p class="balance-method">${EXECUCAO.registros.toLocaleString('pt-BR')} empenhos únicos ligados a ${EXECUCAO.casos} casos publicados, de ${esc(EXECUCAO.periodo)}. <a href="#/dinheiro?trecho=d-empenhos-casos">Confira os valores exatos e a base de cálculo →</a></p>` : ''}
       <h3 style="font-size:24px;margin-top:var(--s5)">O padrão que os documentos mostram</h3>
-      <ol class="padrao">${(b.padrao || []).map(p => `<li><b>${esc(p.t)}</b><br>${esc(p.d)}${p.casos ? `<span class="plinks">${p.casos.map(id => { const c = CASOS.find(x => x.id === id); if (!c) return ''; const t = c.titulo.split(':')[0]; return `<a href="#/caso/${id}">${esc(t.length > 60 ? t.slice(0, t.lastIndexOf(' ', 58)) + '…' : t)} →</a>`; }).join('')}</span>` : ''}</li>`).join('')}</ol>
+      <ol class="padrao">${(b.padrao || []).map(p => `<li><b>${esc(p.t)}</b><br>${esc(p.d)}${p.casos ? `<span class="plinks">${p.casos.map(id => { const c = CASOS.find(x => x.id === id); if (!c) return ''; const t = c.titulo.split(':')[0]; return `<a href="/caso/${id}/">${esc(t.length > 60 ? t.slice(0, t.lastIndexOf(' ', 58)) + '…' : t)} →</a>`; }).join('')}</span>` : ''}</li>`).join('')}</ol>
       <p class="quote" style="margin-top:var(--s5)">${esc(b.frase)}</p><p style="color:#C9C7BF;max-width:760px">${esc(b.fecho)}</p></div></section>`;
   }
   function chamada() {
@@ -413,7 +422,7 @@
     const d = X.direitos || {};
     return `<section class="block"><div class="wrap"><div class="row"><div class="c8"><div class="kicker">Seus direitos</div><h1>Questionar não é crime</h1>${pageShareButton('direitos', '', 'Compartilhar seus direitos')}<div class="heroimg">${SCENES.get('Direitos do cidadão')}</div>
       <div class="prose">${(d.secoes || []).map((s, i) => `<section id="direito-${i}" class="rights-section"><h2>${esc(s.titulo)}</h2>${s.paragrafos.map(p => `<p>${esc(p)}</p>`).join('')}${s.lista ? `<ul class="q">${s.lista.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${pageShareButton('direitos', i, 'Compartilhar este trecho')}</section>`).join('')}</div>
-      <div class="btns" style="margin-top:var(--s3)"><a class="btn" href="#/caso/desacato">Ver os números de Acopiara</a><a class="btn solid" href="#/denuncie">Relatar um caso</a></div></div></div></div></section>`;
+      <div class="btns" style="margin-top:var(--s3)"><a class="btn" href="/caso/desacato/">Ver os números de Acopiara</a><a class="btn solid" href="#/denuncie">Relatar um caso</a></div></div></div></div></section>`;
   }
   function civicIcon(title) {
     const label = norm(title);
@@ -498,7 +507,7 @@
         <div id="article-docs" class="article-docs"></div>
         <h2>Fontes</h2><ul class="src">${(c.fontes || []).map(f => `<li><span class="tag">${esc(f.tipo || '')}</span>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)} ↗</a>` : esc(f.titulo)}</li>`).join('')}</ul>
         <p class="note">Indício não é condenação. As pessoas citadas podem apresentar explicações ou documentos; veja <a href="#/sobre">como pedir correção</a> ou <a href="#/denuncie">envie uma informação</a>.</p>
-        <div class="pager">${prev ? `<a href="#/caso/${prev.id}"><small>Caso anterior</small>${esc(prev.titulo)}</a>` : '<span></span>'}${next ? `<a href="#/caso/${next.id}"><small>Próximo caso</small>${esc(next.titulo)}</a>` : ''}</div></div>`;
+        <div class="pager">${prev ? `<a href="/caso/${prev.id}/"><small>Caso anterior</small>${esc(prev.titulo)}</a>` : '<span></span>'}${next ? `<a href="/caso/${next.id}/"><small>Próximo caso</small>${esc(next.titulo)}</a>` : ''}</div></div>`;
     return `<header class="casehead"><div class="wrap">${M ? `<div class="heroimg">${SCENES.item(c, true)}</div>` : ''}<div class="row"><div class="c8">
       <div class="chips"><a class="chip" href="#/casos">← Casos</a><span class="chip">${esc(c.area)}</span>${M ? '' : `<span class="chip">${esc(c.secretaria || '')}</span>`}<span class="chip">${esc(per(c.periodo))}</span>${stChip(c.status)}</div>
       <h1>${esc(c.titulo)}</h1><p class="lead">${esc(c.resumo)}</p>${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(c, true)}</div>`}</div></div></header>
@@ -562,7 +571,7 @@
     const evs = CASOS.flatMap(c => (c.datas || []).map(d => ({ ...d, c }))).concat((X.marcos || []).map(m => ({ ...m, c: null }))).sort((a, b) => a.data.localeCompare(b.data));
     let yr = '';
     const items = evs.map(e => { const y = e.data.slice(0, 4); const h = y !== yr ? `<div class="yr">${y}</div>` : ''; yr = y;
-      return `${h}<div class="ev" data-a="${esc(e.c ? e.c.area : 'Marco')}" data-t="${esc(norm(e.evento + ' ' + (e.c ? e.c.titulo + JSON.stringify(e.c.pessoas) : '')))}"><time>${fmtData(e.data)}</time> ${e.c ? `<span class="chip">${esc(e.c.area)}</span>` : '<span class="chip st-juizo">Marco</span>'}<div style="margin-top:6px">${esc(e.evento)}</div>${e.c ? `<a href="#/caso/${e.c.id}" style="font-size:14px">${esc(e.c.titulo)} →</a>` : ''}</div>`; }).join('');
+      return `${h}<div class="ev" data-a="${esc(e.c ? e.c.area : 'Marco')}" data-t="${esc(norm(e.evento + ' ' + (e.c ? e.c.titulo + JSON.stringify(e.c.pessoas) : '')))}"><time>${fmtData(e.data)}</time> ${e.c ? `<span class="chip">${esc(e.c.area)}</span>` : '<span class="chip st-juizo">Marco</span>'}<div style="margin-top:6px">${esc(e.evento)}</div>${e.c ? `<a href="/caso/${e.c.id}/" style="font-size:14px">${esc(e.c.titulo)} →</a>` : ''}</div>`; }).join('');
     return `<section class="block"><div class="wrap"><div class="kicker">Cronologia</div><h1>Linha do tempo</h1>
       <p class="lead">Todos os fatos datados do dossiê, em ordem. Use os filtros para ver uma área ou uma pessoa.</p>
       <h2 style="margin-top:var(--s5)">Como o dinheiro anda</h2><p>O caminho que todo recurso público percorre, e em que ponto de cada etapa os documentos de Acopiara mostram falhas.</p>
@@ -624,7 +633,7 @@
       <div class="concl"><span class="tag">Nossa leitura</span><p>A diferença de ${fmtN(tot.g)} entre repasses e pagamentos identificados exige conciliação por programa e fonte. Ela não é saldo bancário nem prova de desvio ou disponibilidade livre: pode envolver saldo anterior, prazo de execução, classificação ou relançamento. Extratos, restos a pagar e registros da execução devem mostrar o destino de cada recurso.</p></div>
 
       <h2 id="d-estado">2. Convênios e repasses registrados do Estado</h2><p>Valores pactuados em convênios e repasses estaduais registrados pelo Município no Tribunal de Contas: ${fmtN(estTot)} em transporte escolar, saúde, educação e obras. O valor pactuado não demonstra, sozinho, liberação integral ou pagamento; é necessário conferir as parcelas efetivamente transferidas.</p>
-      </div><div class="estcards">${est.map(e => `<div class="est"><span class="muted" style="font-size:12.5px">${fmtData(e.data)} · ${esc(e.orgao)}</span><div class="v">${brl(e.valor)}</div><div class="o">${esc(e.objeto)}</div><p>${esc(e.nota)}</p>${e.caso ? `<a href="#/caso/${e.caso}" style="font-size:14px;margin-top:auto">Ver o caso relacionado →</a>` : ''}</div>`).join('')}</div>
+      </div><div class="estcards">${est.map(e => `<div class="est"><span class="muted" style="font-size:12.5px">${fmtData(e.data)} · ${esc(e.orgao)}</span><div class="v">${brl(e.valor)}</div><div class="o">${esc(e.objeto)}</div><p>${esc(e.nota)}</p>${e.caso ? `<a href="/caso/${e.caso}/" style="font-size:14px;margin-top:auto">Ver o caso relacionado →</a>` : ''}</div>`).join('')}</div>
       <div class="prose" style="max-width:none">
       <div class="concl" style="margin-top:var(--s3)"><span class="tag">Nossa leitura</span><p>O Estado paga transporte, saúde e obras em Acopiara, mas os planos de trabalho e as prestações de contas desses convênios não estão no portal da Prefeitura. Quem paga a conta, a população, tem o direito de ver obra por obra e repasse por repasse.</p></div>
 
@@ -689,7 +698,7 @@
     const P = todasPessoas(); const s = X.salarios || { linhas: [] };
     const linhas = P.map(p => [p.nome, [...p.papeis].filter(Boolean).join('; '), p.casos.length]);
     const tab = M ? `<div class="recs" id="pt">${P.map(p => `<a class="rec" style="text-decoration:none;color:inherit" href="#/pessoa/${encodeURIComponent(p.nome)}" data-t="${esc(norm(p.nome + ' ' + [...p.papeis].join(' ')))}" data-qtd="${p.casos.length}"><div class="h person-list-identity">${avatar(p)}<span>${esc(p.nome)}</span></div><div class="muted" style="font-size:14px">${esc([...p.papeis].filter(Boolean).join('; '))}</div><div style="font-size:13px;margin-top:6px">${p.casos.length} caso${p.casos.length === 1 ? '' : 's'}</div></a>`).join('')}</div>`
-      : `<div class="tscroll"><table class="t" id="pt"><thead><tr><th>Nome</th><th>Papel nos documentos</th><th>Casos</th></tr></thead><tbody>${P.map(p => `<tr data-t="${esc(norm(p.nome + ' ' + [...p.papeis].join(' ')))}" data-qtd="${p.casos.length}"><td><div class="person-list-identity">${avatar(p)}<a href="#/pessoa/${encodeURIComponent(p.nome)}"><b>${esc(p.nome)}</b></a></div></td><td>${esc([...p.papeis].filter(Boolean).join('; '))}</td><td>${p.casos.map(c => `<a href="#/caso/${c.id}">${esc(c.titulo)}</a>`).join('<br>')}</td></tr>`).join('')}</tbody></table></div>`;
+      : `<div class="tscroll"><table class="t" id="pt"><thead><tr><th>Nome</th><th>Papel nos documentos</th><th>Casos</th></tr></thead><tbody>${P.map(p => `<tr data-t="${esc(norm(p.nome + ' ' + [...p.papeis].join(' ')))}" data-qtd="${p.casos.length}"><td><div class="person-list-identity">${avatar(p)}<a href="#/pessoa/${encodeURIComponent(p.nome)}"><b>${esc(p.nome)}</b></a></div></td><td>${esc([...p.papeis].filter(Boolean).join('; '))}</td><td>${p.casos.map(c => `<a href="/caso/${c.id}/">${esc(c.titulo)}</a>`).join('<br>')}</td></tr>`).join('')}</tbody></table></div>`;
     return `<section class="block"><div class="wrap"><div class="kicker">Pessoas</div><h1>Quem aparece nos documentos</h1>
       <p class="lead">Agentes públicos, empresas e pessoas citadas nos atos oficiais, com os casos em que aparecem. Aparecer aqui não significa culpa.</p>
       <p><a class="btn ghost" href="#/diarias">Consultar diárias pagas por pessoa e ano ↗</a></p>
@@ -782,11 +791,11 @@
       tipo: 'Consulta', titulo: 'Diárias pagas em Acopiara', sub: 'Beneficiários, valores por ano, destinos e motivos',
       href: '#/diarias', t: 'diarias viagens pagamento servidor vereador beneficiario', tt: 'diarias pagas em acopiara'
     });
-    CASOS.forEach(c => it.push({ tipo: 'Caso', titulo: c.titulo, sub: c.resumo, href: '#/caso/' + c.id, area: c.area, ano: c.periodo?.inicio?.slice(0, 4), fim: (c.periodo?.fim || c.periodo?.inicio || '').slice(0, 4), status: c.status, t: norm([c.titulo, c.resumo, c.area, c.secretaria, (c.o_que_aconteceu || []).join(' '), JSON.stringify(c.tabelas || []), (c.pessoas || []).map(p => p.nome + ' ' + p.papel).join(' ')].join(' ')), tt: norm(c.titulo) }));
-    NOT.forEach(n => it.push({ tipo: 'Notícia', titulo: n.titulo, sub: n.veiculo + ' · ' + fmtData(n.data), href: '#/noticia/' + n.id, area: (n.tags || [])[0], ano: n.data.slice(0, 4), fim: n.data.slice(0, 4), t: norm([n.titulo, n.fato, n.analise.join(' '), n.veiculo, (n.tags || []).join(' ')].join(' ')), tt: norm(n.titulo) }));
+    CASOS.forEach(c => it.push({ tipo: 'Caso', titulo: c.titulo, sub: c.resumo, href: '/caso/' + c.id + '/', area: c.area, ano: c.periodo?.inicio?.slice(0, 4), fim: (c.periodo?.fim || c.periodo?.inicio || '').slice(0, 4), status: c.status, t: norm([c.titulo, c.resumo, c.area, c.secretaria, (c.o_que_aconteceu || []).join(' '), JSON.stringify(c.tabelas || []), (c.pessoas || []).map(p => p.nome + ' ' + p.papel).join(' ')].join(' ')), tt: norm(c.titulo) }));
+    NOT.forEach(n => it.push({ tipo: 'Notícia', titulo: n.titulo, sub: n.veiculo + ' · ' + fmtData(n.data), href: '/noticia/' + n.id + '/', area: (n.tags || [])[0], ano: n.data.slice(0, 4), fim: n.data.slice(0, 4), t: norm([n.titulo, n.fato, (n.analise || []).join(' '), n.veiculo, (n.tags || []).join(' ')].join(' ')), tt: norm(n.titulo) }));
     todasPessoas().forEach(p => { const profile = PROFILES.get(p.nome); it.push({ tipo: 'Pessoa', titulo: p.nome, sub: PROFILES.summary(p.nome) || [...p.papeis].filter(Boolean).join('; '), href: '#/pessoa/' + encodeURIComponent(p.nome), t: norm([p.nome, ...p.papeis, profile?.resumo || '', ...(profile?.trajetoria || []).map(t => t.titulo + ' ' + t.texto), ...(profile?.conferencia || []).map(t => t.titulo + ' ' + t.texto)].join(' ')), tt: norm(p.nome) }); });
     (X.tutoriais || []).forEach((t, i) => it.push({ tipo: 'Tutorial', titulo: t.titulo, sub: t.para_que, href: '#/fiscalize', t: norm(t.titulo + ' ' + t.para_que + ' ' + t.passos.join(' ')), tt: norm(t.titulo) }));
-    CASOS.forEach(c => (c.datas || []).forEach(d => it.push({ tipo: 'Data', titulo: fmtData(d.data) + ' · ' + d.evento, sub: c.titulo, href: '#/caso/' + c.id, area: c.area, ano: d.data.slice(0, 4), fim: d.data.slice(0, 4), t: norm(d.evento + ' ' + c.titulo), tt: norm(d.evento) })));
+    CASOS.forEach(c => (c.datas || []).forEach(d => it.push({ tipo: 'Data', titulo: fmtData(d.data) + ' · ' + d.evento, sub: c.titulo, href: '/caso/' + c.id + '/', area: c.area, ano: d.data.slice(0, 4), fim: d.data.slice(0, 4), t: norm(d.evento + ' ' + c.titulo), tt: norm(d.evento) })));
     return IDX = it;
   }
   const EXT = [
@@ -822,7 +831,7 @@
       $$('#sq-res a').forEach(a => a.onclick = () => closeLayer(m));
     };
     let tm; inp.oninput = () => { clearTimeout(tm); tm = setTimeout(run, 120); }; $$('#sq-tipo,#sq-area,#sq-ano,#sq-st,#sq-exato').forEach(e => e.onchange = run);
-    inp.onkeydown = e => { if (e.key === 'Enter') { const a = $('#sq-res a'); if (a) { location.hash = a.getAttribute('href'); closeLayer(m); } } };
+    inp.onkeydown = e => { if (e.key === 'Enter') { const a = $('#sq-res a'); if (a) { e.preventDefault(); a.click(); } } };
     closeable(m); run();
   }
   function layerFocusable(layer) {

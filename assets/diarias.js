@@ -100,9 +100,9 @@
       ${data.conferencia_executivo ? `<details class="scope-details"><summary>O que encontramos nas diárias da Prefeitura</summary>
         <p>${esc(data.conferencia_executivo.texto)}</p>
         <p>${link(data.conferencia_executivo.lista, 'Lista oficial de diárias em 2026')}</p>
-        <p><a href="#/caso/${encodeURIComponent(data.conferencia_executivo.caso)}">Leia o comparativo da Prefeitura e veja quem mais recebeu →</a></p>
+        <p><a href="/caso/${encodeURIComponent(data.conferencia_executivo.caso)}/">Leia o comparativo da Prefeitura e veja quem mais recebeu →</a></p>
       </details>` : ''}
-      ${data.conferencia_legislativo ? `<details class="scope-details"><summary>O que encontramos nas diárias da Câmara</summary><p>${esc(data.conferencia_legislativo.texto)}</p><p>${link(data.conferencia_legislativo.declaracao, 'Declaração de julho')} · ${link(data.conferencia_legislativo.contas, 'Despesas de 2025')}</p>${data.conferencia_legislativo.caso ? `<p><a href="#/caso/${encodeURIComponent(data.conferencia_legislativo.caso)}">Leia o caso e veja quem recebeu →</a></p>` : ''}</details>` : ''}
+      ${data.conferencia_legislativo ? `<details class="scope-details"><summary>O que encontramos nas diárias da Câmara</summary><p>${esc(data.conferencia_legislativo.texto)}</p><p>${link(data.conferencia_legislativo.declaracao, 'Declaração de julho')} · ${link(data.conferencia_legislativo.contas, 'Despesas de 2025')}</p>${data.conferencia_legislativo.caso ? `<p><a href="/caso/${encodeURIComponent(data.conferencia_legislativo.caso)}/">Leia o caso e veja quem recebeu →</a></p>` : ''}</details>` : ''}
       <form id="diarias-filtros" class="diarias-filtros">
         <label>Beneficiário<input name="nome" type="search" placeholder="Buscar pelo nome"></label>
         <label>Ano do pagamento<select name="ano"><option value="">Todos</option><option>2025</option><option>2026</option></select></label>
