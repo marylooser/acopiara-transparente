@@ -282,6 +282,15 @@ window.EDITORIAL_IMAGES = {
     }
   },
   "noticias": {
+    "repasses-estradas-vicinais-2026": {
+      "src": "img/editorial/noticia-repasses-estradas-vicinais-2026.webp",
+      "width": 1774,
+      "height": 887,
+      "alt": "Ilustração editorial de uma estrada de terra entre casas rurais e vegetação da caatinga",
+      "sha256": "0e46fdb097ada9b3bee9f3832966c5c6a91f143854b1f3333c9a1c3c163f8941",
+      "nightSrc": "img/editorial/night/noticia-repasses-estradas-vicinais-2026.webp",
+      "nightSha256": "d695541da6127f09f2e461c69a06f3bfba79c9f498e7735d44cba52c7768abd6"
+    },
     "oncologia-cariri-2026": {
       "src": "img/editorial/noticia-oncologia-cariri-2026.webp",
       "width": 1774,
