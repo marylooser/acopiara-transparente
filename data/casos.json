@@ -9869,16 +9869,16 @@
   {
     "id": "donos-das-clinicas",
     "secao": "6.27",
-    "titulo": "A clínica de olhos contratada por R$ 664 mil tem sócio no cadastro do Hospital Municipal",
-    "subtitulo": "Saúde: quem são os donos das clínicas e laboratórios contratados",
+    "titulo": "Acopiara contratou clínica de olhos por R$ 2,06 milhões. Sócio consta como temporário no hospital",
+    "subtitulo": "O contrato da oftalmologia, os donos da clínica e o que falta provar sobre o vínculo com o hospital",
     "area": "Saúde",
     "secretaria": "Secretaria de Saúde",
     "periodo": {
       "inicio": "2025-03",
       "fim": "2026-09"
     },
-    "valor": 664113,
-    "valor_rotulo": "empenhados para a clínica de olhos cujo sócio consta como médico temporário do Hospital Municipal",
+    "valor": 664112.55,
+    "valor_rotulo": "empenhos identificados para a clínica de olhos no recorte até setembro de 2026",
     "status": "indício a apurar",
     "pessoas": [
       {
@@ -9906,12 +9906,13 @@
         "papel": "sócio de duas produtoras de eventos e da agência de publicidade contratadas"
       }
     ],
-    "resumo": "O cruzamento de empresas registradas e vínculos de saúde identificou que um sócio da clínica de olhos contratada por R$ 664 mil aparecia como médico temporário no Hospital Municipal. A apuração precisa confirmar a vigência dos vínculos e a participação na contratação ou na execução.",
+    "resumo": "A Clínica de Olhos José Lucena da Rocha assinou contrato de R$ 2.062.948,55 com Acopiara. Davyson Sampaio Braga representou a empresa e consta no cadastro do SUS como médico temporário do hospital municipal. Das notas identificadas para a clínica até setembro de 2026, R$ 664.112,55 foram empenhados e R$ 608.500,70 foram pagos.",
     "o_que_aconteceu": [
       "Para verificar se pessoas ligadas à Prefeitura são donas de empresas contratadas, o estudo levantou o quadro de sócios (QSA da Receita Federal, consulta pública de 26/11/2026) das 258 empresas que participaram de contratações do Município em 2025 e 2026 segundo o TCE-CE, e cruzou cada sócio com três bases: a folha de pagamento municipal (jan./2025 a out./2026, 3.250 nomes), o CNES dos estabelecimentos municipais de saúde e os sócios das demais fornecedoras. Na saúde, as contratações de serviços com clínicas e laboratórios privados somam cerca de R$ 3 milhões empenhados no período.",
-      "O achado principal é o da oftalmologia. A lei proíbe que agente público do órgão contratante participe, direta ou indiretamente, da licitação ou da execução do contrato (Lei 14.133/2021, art. 9º, § 1º, e art. 14, IV). Se o sócio da clínica contratada é, ao mesmo tempo, médico com vínculo temporário no Hospital Municipal, há indício de conflito de interesses: ele pode estar do lado de quem compra e do lado de quem vende, e os pacientes que atende no hospital podem ser encaminhados para a clínica da qual é dono. O registro no CNES pode também refletir apenas a forma como a clínica executa o contrato dentro do hospital, o que precisa ser esclarecido pelo Município com o contrato, as escalas e a folha.",
+      "O contrato original 2025.05.07.01 foi assinado em 7 de maio de 2025 pela Secretaria de Saúde e pela Clínica de Olhos José Lucena da Rocha Ltda., de Brejo Santo (CNPJ 36.114.656/0001-82). O valor global do instrumento foi R$ 2.062.948,55. O aditivo assinado em 6 de maio de 2026 prorrogou a execução e a vigência por 12 meses a partir de 9 de maio de 2026. O quadro societário consultado apresenta Davyson Sampaio Braga como sócio-administrador e Isabela Rocha de Lucena como sócia. Davyson assinou os dois instrumentos pela empresa.",
+      "No Cadastro Nacional de Estabelecimentos de Saúde consultado em 26 de novembro de 2026, Davyson aparecia no Hospital Geral Padre Crisares Sampaio Couto como oftalmologista com vínculo classificado como temporário público, com 10 horas ambulatoriais e 10 hospitalares. A Prefeitura precisa esclarecer se houve contrato individual com o médico, em que datas ele esteve vigente e se o registro corresponde à execução do contrato da clínica. O cadastro, por si só, não identifica quem encaminhou pacientes nem quem atestou o atendimento.",
       "Fora da saúde, o cruzamento achou três situações que reforçam padrões já descritos. Um mesmo empresário, Josenildo Mourato da Silva, é sócio de três fornecedoras: duas produtoras de eventos (Dueto Produções e Forró Balancear) e a agência de publicidade Marplus, que recebeu R$ 1,16 milhão empenhado em 2025 e 2026. A sócia Fernanda Lobo de Pinho Morais está nas duas contratadas de contabilidade, Meritus e Método (seção 6.12). E o sócio do Clube Social de Acopiara, que recebeu R$ 25 mil por inexigibilidade em 2026, é agente administrativo concursado da Educação. O sócio da MF Papaleo Veterinária é o servidor temporário que foi credenciado pela própria secretaria (seção 6.9).",
-      "O cruzamento não encontrou sócio de clínica ou laboratório com sobrenome do Prefeito, nem coincidência de nome entre sócios e servidores de cargo comissionado. Sobrenomes iguais, sozinhos, não provam parentesco; por isso não foram usados como indício. Casamentos e parentescos só podem ser confirmados por certidão ou declaração oficial."
+      "O cadastro da empresa e o cadastro de saúde respondem a perguntas diferentes. O primeiro identifica quem compõe a sociedade. O segundo informa onde o profissional está cadastrado e qual vínculo foi declarado. A documentação da contratação e da execução deve mostrar quem autorizou os atendimentos, quem os realizou e quem conferiu a entrega."
     ],
     "tabelas": [
       [
@@ -9924,9 +9925,9 @@
         ],
         [
           "Clínica de Olhos José Lucena da Rocha Ltda. (Brejo Santo)",
-          "CE 012/2025: consultas, exames e cirurgias oftalmológicas (estimativa de R$ 2,09 milhões), homologada pela então Secretária de Saúde",
-          "R$ 664.113",
-          "Davyson Sampaio Braga; Isabela Rocha de Lucena",
+          "Contrato 2025.05.07.01, derivado da CE-012/2025, por R$ 2.062.948,55. Aditivo de prazo em maio de 2026.",
+          "R$ 664.112,55",
+          "Davyson Sampaio Braga (sócio-administrador) e Isabela Rocha de Lucena (sócia)",
           "O sócio Davyson Sampaio Braga consta do CNES do Hospital Municipal de Acopiara como médico oftalmologista com vínculo de contrato temporário, subtipo público (10 h ambulatoriais e 10 h hospitalares)"
         ],
         [
@@ -9971,6 +9972,10 @@
         "evento": "Credenciamento CE 012/2025 para oftalmologia, estimado em R$ 2,09 milhões"
       },
       {
+        "data": "2025-05-07",
+        "evento": "Assinatura do contrato 2025.05.07.01, por R$ 2.062.948,55."
+      },
+      {
         "data": "2025-07-02",
         "evento": "Primeiro empenho para a clínica de olhos"
       },
@@ -9979,11 +9984,40 @@
         "evento": "Pregão PE 004/2026 de exames laboratoriais, estimado em R$ 1,63 milhão"
       },
       {
+        "data": "2026-05-06",
+        "evento": "Assinatura do aditivo que prorroga a vigência por 12 meses a partir de 9 de maio."
+      },
+      {
         "data": "2026-11-26",
         "evento": "Cruzamento de sócios (Receita Federal) com folha e CNES"
       }
     ],
     "fontes": [
+      {
+        "titulo": "Prefeitura de Acopiara · contrato original 2025.05.07.01, valor e documento assinado",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2380",
+        "tipo": "contrato"
+      },
+      {
+        "titulo": "Prefeitura de Acopiara · aditivo de prazo assinado em maio de 2026",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=3217",
+        "tipo": "aditivo"
+      },
+      {
+        "titulo": "TCE-CE · concorrência CE-012/2025 e documentos da licitação",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/246193/licit/175969",
+        "tipo": "licitação"
+      },
+      {
+        "titulo": "Cadastro do CNPJ · quadro societário da Clínica de Olhos José Lucena da Rocha",
+        "url": "https://publica.cnpj.ws/cnpj/36114656000182",
+        "tipo": "cadastro empresarial"
+      },
+      {
+        "titulo": "Ministério da Saúde · consulta de profissionais no Cadastro Nacional de Estabelecimentos de Saúde",
+        "url": "https://cnes.datasus.gov.br/pages/profissionais/consulta.jsp",
+        "tipo": "cadastro de saúde"
+      },
       {
         "titulo": "Fontes: TCE-CE/SIM (licitantes, processos e empenhos, dados até set./2026); Receita Federal, QSA via BrasilAPI (consulta de 26/11/2026); CNES/DataSUS (consulta de 26/11/2026); folha municipal. Dados brutos na documentação, pasta 13. Cruzamento por nome completo idêntico.",
         "tipo": "documentos do dossiê"
@@ -9994,7 +10028,14 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "recortes": [],
+    "recortes": [
+      {
+        "img": "img/recortes/oftalmologia-contrato-2025-05-07-01.png",
+        "legenda": "Ficha do contrato original da oftalmologia com a Clínica José Lucena. O portal informa R$ 2.062.948,55. A vigência exibida nesse recorte é a do instrumento inicial. A prorrogação consta em ficha própria.",
+        "doc": "Portal da Prefeitura de Acopiara · contrato 2025.05.07.01",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2380"
+      }
+    ],
     "na_pratica": [
       {
         "n": "258",
@@ -10557,7 +10598,7 @@
       "Os gráficos e a divisão por fornecedor e gestor abaixo usam os empenhos líquidos deste recorte. A lista de notas mantém também o valor bruto, o cancelamento parcial e o pagamento de cada registro. Mudanças de fonte e notas substitutas precisam ser lidas em conjunto; uma anulação, isoladamente, não comprova dano nem ausência de serviço."
     ],
     "materia": {
-      "intro": "A apuração encontrou um vínculo entre o quadro societário de uma clínica e o cadastro de profissionais de saúde. O próximo passo é identificar o papel daquela pessoa nas decisões e no atendimento do contrato.",
+      "intro": "A Secretaria de Saúde contratou por R$ 2.062.948,55 a Clínica de Olhos José Lucena da Rocha para consultas, procedimentos de diagnóstico e cirurgias. O contrato mostra quem assinou pela empresa. O cadastro do SUS identifica esse mesmo profissional como temporário no hospital municipal. O cruzamento exige conferir em que condição ele atuava e quais decisões tomou.",
       "problema": "O cruzamento encontrou um sócio de clínica contratada registrado como médico temporário no hospital. É preciso confirmar a vigência dos vínculos e se ele participou da contratação, da execução ou da fiscalização do serviço.",
       "direitos": [
         {
@@ -10568,7 +10609,9 @@
       "efeitos_coletivos": "Pacientes precisam entrar na fila e ser encaminhados por critérios de necessidade e disponibilidade. Se o profissional encaminhador tem vínculo com um prestador, a Secretaria precisa mostrar como controla a distribuição e quem decide os casos. O acervo ainda não prova encaminhamento favorecido.",
       "efeitos_bem_publico": "O valor contratado só se torna despesa comprovada com requisição, produção, ateste e pagamento. O vínculo identificado justifica examinar quem autorizou e conferiu esses registros.",
       "consequencias": "O exame dos impedimentos da Lei 14.133/2021 deve confrontar o órgão contratante, a vigência e a participação do agente na contratação ou execução. Cadastro simultâneo é base para verificação, sem presunção sobre a conduta.",
-      "tomadas": [],
+      "tomadas": [
+        "Foram conferidos o contrato original, o termo aditivo, o cadastro da sociedade, o vínculo declarado no CNES e as 18 notas da clínica no recorte."
+      ],
       "cabiveis": [
         "Obter escalas e atos dos períodos de vigência",
         "Identificar quem encaminhou, fiscalizou e atestou o serviço",
@@ -10596,9 +10639,17 @@
       "leitura_dos_registros": "O quadro societário mostra participação na clínica. O CNES e a folha situam o vínculo. O próximo passo é verificar as datas do contrato, os encaminhamentos e os atos assinados por cada responsável.",
       "situacao_das_medidas": "O vínculo foi identificado nos cadastros consultados. Falta apurar se a Secretaria avaliou o conflito e quais atos registram a execução.",
       "destino_recursos": {
-        "previsto": "Os R$ 664.113 foram empenhados para a clínica de olhos. Devem remunerar os serviços oftalmológicos solicitados e prestados aos usuários encaminhados conforme o contrato.",
+        "previsto": "O contrato original fixou o valor global de R$ 2.062.948,55 para consultas, procedimentos de diagnóstico e cirurgias oftalmológicas autorizados pela Secretaria de Saúde. As 18 notas da clínica no recorte até setembro de 2026 somam R$ 664.112,55 em empenhos e R$ 608.500,70 em pagamentos identificados.",
         "usos": "A conferência deve mostrar quantos procedimentos de cada tipo foram autorizados, realizados e atestados, com dados agregados que preservem os pacientes. A folha de um médico do Hospital Municipal tem finalidade própria e exige conferência de vínculos, horários e participação na contratação.",
         "fontes": [
+          {
+            "titulo": "Prefeitura de Acopiara · contrato original 2025.05.07.01, valor e documento assinado",
+            "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2380"
+          },
+          {
+            "titulo": "Prefeitura de Acopiara · aditivo de prazo assinado em maio de 2026",
+            "url": "https://www.acopiara.ce.gov.br/contratos.php?id=3217"
+          },
           {
             "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
             "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
@@ -10623,7 +10674,8 @@
       "base": "Notas de empenho do recorte publicado; excluídas as totalmente anuladas. Anulações parciais até 30/09/2026 e pagamentos sem estorno."
     },
     "conferencia": [
-      "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
+      "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas.",
+      "O histórico de empenhos do caso reúne despesas de mais de uma empresa. Os R$ 664.112,55 empenhados e os R$ 608.500,70 pagos são o recorte de 18 notas da Clínica José Lucena. O valor global de R$ 2.062.948,55 vem do contrato original."
     ]
   },
   {
