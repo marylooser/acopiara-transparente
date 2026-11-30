@@ -112,8 +112,8 @@
   {
     "id": "repasses-hospital-suzana-gurgel-2026",
     "data": "2026-11-30",
-    "titulo": "Acopiara lançou R$ 3,27 milhões para o Hospital Suzana Gurgel. Quais serviços a verba sustentou?",
-    "subtitulo": "Dez talões do Fundo Estadual de Saúde apontam o hospital como destino. A prestação de contas precisa ligar os créditos aos serviços da unidade.",
+    "titulo": "Acopiara registrou R$ 3,27 milhões para o Hospital Padre Crisares. O que a verba pagou?",
+    "subtitulo": "Dez talões de 2026 ainda usam o nome Suzana Gurgel. A lei municipal mudou a denominação do hospital em 2022.",
     "veiculo": "Portal da Prefeitura de Acopiara",
     "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=04030013&org=06&uni=02",
     "cena": "Saúde",
@@ -122,7 +122,7 @@
       "Saúde",
       "Hospital"
     ],
-    "fato": "A Prefeitura registrou R$ 3.268.360,00 do Fundo Estadual de Saúde para custear o Hospital Municipal Suzana Gurgel em 2026. A apuração busca os pagamentos e os serviços vinculados a esses créditos.",
+    "fato": "A Prefeitura registrou R$ 3.268.360,00 do Fundo Estadual de Saúde em dez talões de custeio do hospital municipal, entre 4 de março e 6 de novembro de 2026. O histórico dos lançamentos ainda usa o nome anterior, Suzana Gurgel.",
     "numeros": [
       {
         "n": "R$ 3,27 milhões",
@@ -178,6 +178,14 @@
       {
         "t": "06/11/2026 · talão 06110037 · R$ 226.520,00",
         "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=06110037&org=06&uni=02"
+      },
+      {
+        "t": "Diário Oficial · Lei Municipal 2.088/2022, art. 1º · mudança do nome do hospital",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/689EA4B0"
+      },
+      {
+        "t": "Cadastro Nacional de Estabelecimentos de Saúde · ficha do Hospital Padre Crisares (CNES 9275134)",
+        "u": "https://cnes2.datasus.gov.br/Mod_Basico.asp?VCo_Unidade=2300309275134"
       },
       {
         "t": "Siconfi · Declaração de Contas Anuais 2025",
@@ -261,15 +269,22 @@
     "recortes": [
       {
         "img": "img/recortes/repasse-2026-04030013.png",
-        "legenda": "Talão de março registra R$ 647.200,00 para custear o Hospital Suzana Gurgel.",
+        "legenda": "Talão de 4 de março de 2026 registra R$ 647.200,00 para custeio e ainda usa o nome anterior do hospital, Suzana Gurgel.",
         "doc": "Portal de Acopiara · talão 04030013",
         "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=04030013&org=06&uni=02"
+      },
+      {
+        "img": "img/recortes/lei-2088-2022-hospital-padre-crisares.png",
+        "legenda": "O art. 1º da Lei Municipal 2.088/2022 muda o nome de Hospital Geral Suzana Gurgel do Vale para Hospital Geral Padre Crisares Sampaio Couto.",
+        "doc": "Diário Oficial dos Municípios do Ceará · Lei Municipal 2.088/2022",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/689EA4B0"
       }
     ],
     "materia": {
-      "intro": "Dez talões de 2026 identificam o Hospital Municipal Suzana Gurgel como destino do custeio do Fundo Estadual de Saúde. Eles somam R$ 3.268.360,00 na extração que contém lançamentos até 19 de novembro.",
+      "intro": "Entre 4 de março e 6 de novembro de 2026, a Prefeitura de Acopiara registrou dez lançamentos do Fundo Estadual de Saúde para custeio do hospital municipal. Eles somam R$ 3.268.360,00. Todos trazem no histórico a expressão “Hospital Municipal Suzana Gurgel”, a denominação anterior à mudança de 2022.",
       "problema": "Os históricos citam as resoluções 40/2024 e 72/2024 do Conselho Estadual de Saúde. Os valores dos talões variam. A apuração ainda não ligou cada entrada à competência, à meta de atendimento e à lista de pagamentos.",
       "fatos_editoriais": [
+        "A Lei Municipal 2.088, de 11 de março de 2022, deu à unidade da Rua Eduardo Gurgel Valente, 173, o nome de Hospital Geral Padre Crisares Sampaio Couto. O cadastro oficial do SUS também registra a denominação Padre Crisares Sampaio Couto para a unidade nesse endereço. O histórico dos dez talões consultados não informa o código CNES nem explica por que a contabilidade ainda usa Suzana Gurgel.",
         "Em 4 de março, o portal registrou R$ 647.200,00. Os demais lançamentos aparecem nos valores de R$ 323.600,00 ou R$ 226.520,00. Os talões identificam o destino geral da receita e deixam em aberto o critério desses valores.",
         "O recorte municipal de 2025 contém oito talões para o hospital, no total de R$ 1.821.868,01. A declaração anual informa R$ 2.663.227,69 na categoria mais ampla de convênios estaduais para a saúde. A cobertura das duas bases precisa ser conciliada antes de uma comparação anual.",
         "O convênio 107/2026 de R$ 1,2 milhão menciona a rede municipal de saúde. As duas entradas desse instrumento foram examinadas em matéria própria e ficam fora da soma do custeio do hospital."
@@ -286,7 +301,8 @@
       },
       "consequencias": "A conferência depende da conciliação entre o registro do convênio, os créditos e a documentação da aplicação. Um lançamento contábil identifica a entrada informada e deve ser cotejado com os comprovantes da execução.",
       "tomadas": [
-        "A exportação municipal foi filtrada pelo nome do hospital no histórico. Foram conferidos os valores dos dez talões de 2026 e dos oito do recorte de 2025."
+        "A exportação municipal foi filtrada pelo nome do hospital no histórico. Foram conferidos os valores dos dez talões de 2026 e dos oito do recorte de 2025.",
+        "A denominação atual foi conferida na lei municipal e no cadastro oficial do SUS. A manchete e o texto foram corrigidos para refletir a alteração de 2022."
       ],
       "cabiveis": [
         "Publicar os critérios de custeio e os pagamentos por mês.",
@@ -2211,7 +2227,7 @@
         "u": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202609&codigo_orgao=06&codigo_unidade_orcamentaria=02&%24count=1000"
       },
       {
-        "t": "Talões de custeio do Hospital Suzana Gurgel",
+        "t": "Talões de custeio do Hospital Padre Crisares",
         "u": "https://acopiaratransparente.com.br/noticia/repasses-hospital-suzana-gurgel-2026/"
       },
       {
@@ -2239,7 +2255,7 @@
       "fatos_editoriais": [
         "O talão 01070042 registra R$ 400 mil em 1º de julho. O talão 11090096 registra R$ 800 mil em 11 de setembro. Ambos mencionam o convênio 107/2026 e o código estadual MAPP 5856.",
         "A soma coincide com o valor pactuado. Para demonstrar a aplicação, a Prefeitura precisa apresentar o plano, a conta vinculada e os pagamentos, com indicação do que foi entregue.",
-        "Há outros talões com custeio específico para o Hospital Municipal Suzana Gurgel. O levantamento acompanha essa verba em matéria própria."
+        "Há outros talões com custeio específico para o Hospital Padre Crisares Sampaio Couto. A matéria sobre essa verba mostra que os registros de 2026 ainda usam o nome anterior, Suzana Gurgel, embora a denominação tenha mudado por lei em 2022."
       ],
       "direitos": [
         {

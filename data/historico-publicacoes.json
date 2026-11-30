@@ -959,8 +959,8 @@
     },
     "noticia/estado-saude-1-2mi-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T11:47:29-03:00",
-      "contentHash": "a7c7ec8ea457c65b43749ec4893b4f189cc56442880c81aa620ae6447f2394c7",
+      "updatedAt": "2026-11-30T12:37:05-03:00",
+      "contentHash": "ef31d041b5c1c9b8b2ce457d7fc60e9d90c19422a7c03f4a2a8922db6f3c6854",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -985,6 +985,10 @@
         {
           "at": "2026-11-30T11:47:29-03:00",
           "description": "Atualiza a notícia com as duas parcelas do convênio estadual de R$ 1,2 milhão."
+        },
+        {
+          "at": "2026-11-30T12:37:05-03:00",
+          "description": "Atualiza a denominação do Hospital Padre Crisares na referência à matéria de custeio hospitalar."
         }
       ]
     },
@@ -1301,10 +1305,14 @@
         {
           "at": "2026-11-30T11:47:29-03:00",
           "description": "Primeira publicação sobre os talões de custeio estadual do Hospital Suzana Gurgel."
+        },
+        {
+          "at": "2026-11-30T12:37:05-03:00",
+          "description": "Corrige a denominação do hospital na manchete e no texto, cita a lei de 2022 e o CNES e identifica o nome antigo nos históricos dos talões."
         }
       ],
-      "updatedAt": "2026-11-30T11:47:29-03:00",
-      "contentHash": "1a7c77cc9f2b4bdd608e91abf0c346503d551afed2a6e9317b4ce014314fe3c7"
+      "updatedAt": "2026-11-30T12:37:05-03:00",
+      "contentHash": "7362d400e7023eb6b710fda5076d187d0bbf47c50222219579a51288da9d2951"
     },
     "noticia/repasse-estadual-cultura-acopiara-2026": {
       "registeredAt": "2026-11-30T11:47:29-03:00",
