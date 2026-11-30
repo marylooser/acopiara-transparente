@@ -14,6 +14,7 @@ O portal faz oposição fundamentada e escreve para o cidadão comum. Manter o t
 - Desenvolver a análise quando houver necessidade de explicar o mecanismo, a relevância ou a prova. Não reduzir conteúdo apenas para encurtar a página.
 - Não atribuir fraude, intenção, favorecimento ou ausência de trabalho como fatos sem suporte suficiente. O tom forte não altera o grau da prova.
 - Preservar dados pessoais de cidadãos, pacientes, beneficiários e fontes. Identificar agentes públicos pelo ato relevante e guardar credenciais fora dos arquivos publicados.
+- Oferecer os relatórios e minutas do projeto para download em PDF. Antes de publicar, conferir que a cópia não identifica a autoria do projeto no texto, nas assinaturas de modelos ou nas propriedades do arquivo. Preservar os documentos oficiais usados como fonte.
 - Manter fontes, recortes, períodos, classificações e registros das correções. Conferir as peças originais quando houver dúvida.
 - Quando uma publicação pública de rede social ajudar a demonstrar ou contextualizar a pauta, incluí-la na própria notícia ou no caso. Identificar perfil, plataforma, data e link direto. Mostrar o recorte ou indicar o trecho do vídeo quando disponível. Na legenda, dizer o que o registro permite verificar e ocultar dados pessoais alheios à apuração.
 

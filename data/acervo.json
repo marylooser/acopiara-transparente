@@ -1,5 +1,4 @@
 {
-  "archive": "https://archive.org/details/acopiara-transparente-acervo-documental-2026-20261127",
   "totalPrepared": 113,
   "files": [
     {
@@ -125,17 +124,11 @@
     {
       "title": "Relatorio Verbas Federais Acopiara 2025-2026",
       "group": "Planilhas e relatório",
-      "format": "DOCX",
-      "bytes": 38117,
-      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Relatorio_Verbas_Federais_Acopiara_2025-2026.docx?download=1"
-    },
-    {
-      "title": "Relatorio Verbas Federais Acopiara 2025-2026",
-      "group": "Planilhas e relatório",
       "format": "PDF",
-      "bytes": 310446,
-      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Relatorio_Verbas_Federais_Acopiara_2025-2026.pdf?download=1",
-      "pages": 7
+      "bytes": 381889,
+      "url": "publicacoes/acervo/Relatorio_Verbas_Federais_Acopiara_2025-2026.pdf",
+      "pages": 7,
+      "sha256": "62101c3239f47b608403eb62a827e0df7653353b68e8f5be0a36a9005f6eea7c"
     },
     {
       "title": "Verbas Federais Acopiara 2025-2026",
@@ -238,9 +231,11 @@
     {
       "title": "Relatorio Indicios Acopiara Etapa2",
       "group": "Verificação da aplicação",
-      "format": "DOCX",
-      "bytes": 24418,
-      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Relatorio_Indicios_Acopiara_Etapa2.docx?download=1"
+      "format": "PDF",
+      "bytes": 236937,
+      "url": "publicacoes/acervo/Relatorio_Indicios_Acopiara_Etapa2.pdf",
+      "pages": 6,
+      "sha256": "1b2676d80303ef6c7baa934deec023014a2d9df7529642d92c16b1e335e2a43b"
     },
     {
       "title": "Verificacao Aplicacao Acopiara",
@@ -315,9 +310,11 @@
     {
       "title": "Relatorio Irregularidades Acopiara Etapa3",
       "group": "Documentação primária",
-      "format": "DOCX",
-      "bytes": 38904,
-      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Relatorio_Irregularidades_Acopiara_Etapa3.docx?download=1"
+      "format": "PDF",
+      "bytes": 353161,
+      "url": "publicacoes/acervo/Relatorio_Irregularidades_Acopiara_Etapa3.pdf",
+      "pages": 11,
+      "sha256": "e27f2115138f1b1df1db7fba053c6ce1d2e236ea860f1db6db631f33eac77987"
     },
     {
       "title": "3000422-81.2026.8.06.0029 - Hospital Municipal - CREMEC (MPCE)",
@@ -402,16 +399,20 @@
     {
       "title": "Fechamento Dossie Federal Acopiara",
       "group": "Fechamento federal",
-      "format": "DOCX",
-      "bytes": 27108,
-      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Fechamento_Dossie_Federal_Acopiara.docx?download=1"
+      "format": "PDF",
+      "bytes": 262058,
+      "url": "publicacoes/acervo/Fechamento_Dossie_Federal_Acopiara.pdf",
+      "pages": 8,
+      "sha256": "1b3957beb205b11e0bf96a28a134224319c96a4f814e5d73f611cbe9fc913f11"
     },
     {
       "title": "Dossie Estadual Municipal Acopiara Relatorio Inicial",
       "group": "Dossiê estadual e municipal",
-      "format": "DOCX",
-      "bytes": 21455,
-      "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Dossie_Estadual_Municipal_Acopiara_Relatorio_Inicial.docx?download=1"
+      "format": "PDF",
+      "bytes": 208655,
+      "url": "publicacoes/acervo/Dossie_Estadual_Municipal_Acopiara_Relatorio_Inicial.pdf",
+      "pages": 5,
+      "sha256": "3ad09f5f97382c1ce75a074e669ac4f7eca0d5f1083149485a15e045e5ceb28e"
     }
   ]
 }

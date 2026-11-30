@@ -566,7 +566,7 @@
 
   function acervo() {
     return `<section class="block"><div class="wrap"><h1>Acervo documental</h1>
-      <p class="lead">Encontre os documentos do dossiê e baixe os arquivos diretamente pelo Internet Archive.</p>
+      <p class="lead">Encontre e baixe os documentos do dossiê.</p>
       <div id="archive-catalog" class="archive-catalog"><p role="status">Carregando arquivos…</p></div></div></section>`;
   }
 

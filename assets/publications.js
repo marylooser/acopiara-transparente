@@ -93,8 +93,13 @@ window.PUBLICATIONS = (() => {
       return;
     }
     const reference = document.createElement('p'); reference.className = 'muted archive-origin';
-    const direct = link('Abrir o item no Internet Archive ↗', data.archive); direct.target = '_blank'; direct.rel = 'noopener';
-    reference.append(`Esta edição do catálogo reúne ${data.files.length} arquivos disponíveis para baixar. `, direct);
+    reference.textContent = `Esta edição do catálogo reúne ${data.files.length} arquivos disponíveis para baixar.`;
+    if (data.archive) {
+      const direct = link('Abrir o item no Internet Archive ↗', data.archive);
+      direct.target = '_blank';
+      direct.rel = 'noopener';
+      reference.append(' ', direct);
+    }
     const filters = document.createElement('div'); filters.className = 'archive-filters';
     const searchLabel = document.createElement('label');
     const searchText = document.createElement('span'); searchText.id = 'archive-query-label'; searchText.textContent = 'Buscar por assunto ou documento';
@@ -128,8 +133,16 @@ window.PUBLICATIONS = (() => {
         const meta = document.createElement('small'); meta.className = 'muted';
         meta.textContent = `${entry.format} · ${formatSize(entry.bytes)}${entry.pages ? ` · ${entry.pages} páginas` : ''}`;
         const text = document.createElement('div'); text.append(name,meta);
-        const a = link('Baixar arquivo ↗', entry.url, 'btn ghost');
-        a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', `Baixar ${entry.title}`);
+        const url = new URL(entry.url, document.baseURI);
+        const local = url.origin === location.origin;
+        if (local && entry.sha256) url.searchParams.set('v', entry.sha256.slice(0, 12));
+        const a = link(local ? 'Baixar arquivo' : 'Baixar arquivo ↗', url.href, 'btn ghost');
+        if (local) a.download = url.pathname.split('/').pop();
+        else {
+          a.target = '_blank';
+          a.rel = 'noopener';
+        }
+        a.setAttribute('aria-label', `Baixar ${entry.title}`);
         row.append(text,a); groups.get(entry.group).list.append(row);
       }
       results.replaceChildren(...[...groups.values()].map(x => x.section));
