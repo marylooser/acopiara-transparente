@@ -235,8 +235,21 @@
   }
 
   /* ---------- estrutura editorial ---------- */
-  function secao(n, t, html) { return html && String(html).replace(/<[^>]+>/g, '').trim() ? `<section class="sec"><h2><span class="sn">${n}</span>${esc(t)}</h2>${html}</section>` : ''; }
+  function secao(n, t, html, id = '') { return html && String(html).replace(/<[^>]+>/g, '').trim() ? `<section class="sec"><h2${id ? ` id="${esc(id)}"` : ''}>${n ? `<span class="sn">${n}</span>` : ''}${esc(t)}</h2>${html}</section>` : ''; }
   const paragraphs = value => Array.isArray(value) ? value : value ? [value] : [];
+  const DESTINO_RECURSOS_ID = 'destino-dos-recursos';
+  function destinoRecursos(materia) {
+    const destino = materia.destino_recursos;
+    if (!destino) return '';
+    const fontes = (destino.fontes || []).map(f =>
+      `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)} ↗</a>`
+    ).join(' · ');
+    return secao(null, 'Para onde deveria ir o dinheiro?', `
+      <p><b>Destino previsto.</b> ${esc(destino.previsto)}</p>
+      <p><b>O que pode custear.</b> ${esc(destino.usos)}</p>
+      ${fontes ? `<p class="muted">Confira ${fontes}</p>` : ''}
+    `, DESTINO_RECURSOS_ID);
+  }
   function impactoEditorial(item, key) {
     const m = item.materia || {}, value = m.impactos_editoriais?.[key] || m[key === 'populacao' ? 'efeitos_coletivos' : 'efeitos_bem_publico'] || '';
     const text = paragraphs(value).map(p => `<p>${esc(p)}</p>`).join('');
@@ -497,6 +510,7 @@
     const art = `<div class="prose materia">${M ? nums : ''}
         ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || c.resumo)}</p>`)}
         ${secao(2, 'O problema', `<p>${esc(m.problema || c.resumo)}</p>`)}
+        ${destinoRecursos(m)}
         ${secao(3, 'Quem está envolvido', envolvidos)}
         ${secao(4, 'Os fatos', (m.leitura_dos_registros ? `<p>${esc(m.leitura_dos_registros)}</p>` : '') + reviewNotes(c) + fatos)}
         ${secao(5, 'Os direitos atingidos', direitosBloco(m.direitos))}
@@ -546,6 +560,7 @@
     const art = `<div class="prose materia">${n.numeros?.length ? `<div class="kpis">${n.numeros.map(k => `<div class="kpi"><b>${nb(k.n)}</b><span>${esc(k.t)}</span></div>`).join('')}</div>` : ''}
       ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || n.fato)}</p>`)}
       ${secao(2, 'O problema', `<p>${esc(m.problema || '')}</p>`)}
+      ${destinoRecursos(m)}
       ${secao(3, 'Quem está envolvido', H3(agentesBloco(n.agentes, 'Agentes públicos')) || '<p class="muted">A notícia não individualiza agentes públicos.</p>')}
       ${secao(4, 'Os fatos', reviewNotes(n) + fatos)}
       ${secao(5, 'Os direitos atingidos', direitosBloco(m.direitos))}
@@ -939,7 +954,9 @@
     }
     if (['direitos','fiscalize','busca'].includes(p)) return;
     const headings=$$('.materia .sec > h2,.money-scope > h2,.prose > h2,.reading-section > h2,.balanco h2',main);
-    headings.forEach((h,i)=>{
+    let i = -1;
+    headings.forEach(h=>{
+      if (h.id !== DESTINO_RECURSOS_ID) i++;
       if (h.querySelector('.section-share')) return;
       h.id ||= 'trecho-'+norm(h.textContent).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,65)+'-'+i;
       const title=h.textContent.replace(/^\d+\s*/,'').trim();
@@ -1110,7 +1127,7 @@
     if (p === 'processos') { const run = () => { const t = norm($('#prq').value), s = $('#prs').value; $$('#prl .proc').forEach(e => e.hidden = !((!t || e.dataset.t.includes(t)) && (!s || e.dataset.s === s))); }; $('#prq').oninput = run; $('#prs').oninput = run; }
     if (p === 'dinheiro') bindDin();
     if (p === 'diarias') DIARIAS.bind(main, DIARIAS_PAGAS, qs);
-    if (p === 'caso' || p === 'noticia') { const t = $('#toc'); if (t) { const hs = $$('.prose h2', main); hs.forEach((h, i) => h.id = h.id || 'sec' + i); t.innerHTML = hs.map(h => { const sn = h.querySelector('.sn'); const tx = sn ? sn.textContent + '. ' + h.textContent.slice(sn.textContent.length) : h.textContent; return `<a href="#${location.hash.slice(1)}" data-to="${h.id}">${esc(tx)}</a>`; }).join(''); $$('a', t).forEach(l => l.onclick = e => { e.preventDefault(); const el = document.getElementById(l.dataset.to); window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' }); }); } }
+    if (p === 'caso' || p === 'noticia') { const t = $('#toc'); if (t) { const hs = $$('.prose h2', main); hs.filter(h => h.id !== DESTINO_RECURSOS_ID).forEach((h, i) => h.id = h.id || 'sec' + i); t.innerHTML = hs.map(h => { const sn = h.querySelector('.sn'); const tx = sn ? sn.textContent + '. ' + h.textContent.slice(sn.textContent.length) : h.textContent; return `<a href="#${location.hash.slice(1)}" data-to="${h.id}">${esc(tx)}</a>`; }).join(''); $$('a', t).forEach(l => l.onclick = e => { e.preventDefault(); const el = document.getElementById(l.dataset.to); window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' }); }); } }
     if (p === 'caso') { const c = CASOS.find(x => x.id === a); if (c) bindEngage('caso/' + a, c); const eq = $('#eq'); if (eq) eq.oninput = () => { const t = norm(eq.value); $$('#etb tbody tr, #etb .rec').forEach(r => r.hidden = !!t && !(r.dataset.t || '').includes(t)); const sc = $('#el .tscroll'); if (sc && t) sc.classList.add('aberta'); }; }
     if (p === 'noticia') { const n = NOT.find(x => x.id === a); if (n) bindEngage('noticia/' + a, n); }
     if (p === '' || p === 'casos' || p === 'noticias' || p === 'fiscalize' || p === 'direitos' || p === 'dinheiro' || p === 'pessoas' || p === 'linha-do-tempo' || p === 'sobre' || p === 'denuncie' || p === 'pessoa' || p === 'diarias') API.hit(p || 'inicio');

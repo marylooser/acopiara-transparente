@@ -105,6 +105,28 @@
         "paragrafos": [
           "A Prefeitura pode completar a informação ligando o crédito a um edital, uma atividade executada ou um saldo que ainda aguarda aplicação."
         ]
+      },
+      "destino_recursos": {
+        "previsto": "O talão de R$ 90.733,94 identifica verba do Fundo Estadual de Cultura destinada ao fomento cultural em Acopiara. A seleção ordinária de 2026 exige plano aprovado e termo de responsabilidade, mas a apuração ainda precisa identificar se esse talão corresponde àquela seleção ou a outra modalidade de repasse.",
+        "usos": "Conforme o instrumento correto e o plano aprovado, o dinheiro pode apoiar projetos de agentes culturais e ações de formação, circulação e acesso à cultura. Para saber o que cabia a Acopiara, é preciso publicar a lista de ações e itens autorizados, os critérios de seleção, os valores e o que cada projeto entregou.",
+        "fontes": [
+          {
+            "titulo": "03/07/2026 · talão 03070007 · R$ 90.733,94",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=03070007&org=11&uni=02"
+          },
+          {
+            "titulo": "Mapa Cultural · resultado da seleção estadual, p. 1",
+            "url": "https://mapacultural.icapui.ce.gov.br/files/opportunity/7641/resultado-pos-recurso-transferencia-fundo-a-fundo-ordinaria.pdf#page=1"
+          },
+          {
+            "titulo": "Diário Oficial do Ceará · Instrução Normativa Secult 02/2026, arts. 9º a 12",
+            "url": "https://mapacultural.icapui.ce.gov.br/files/opportunity/7641/instrucao-normativa-n-02-2026-ordinaria-fundo-a-fundo-doe.pdf#page=3"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
       }
     },
     "fonte_data": "2026-07-03"
@@ -313,6 +335,32 @@
         "paragrafos": [
           "O dinheiro já tem um destino no histórico do talão. A prestação de contas precisa mostrar quanto sustentou cada serviço do hospital e em qual período."
         ]
+      },
+      "destino_recursos": {
+        "previsto": "Os dez talões, no total de R$ 3.268.360,00, descrevem custeio do hospital municipal, hoje Hospital Geral Padre Crisares Sampaio Couto. A destinação é manter serviços da unidade, com a aplicação específica definida pelas regras estaduais citadas e pelos instrumentos de execução.",
+        "usos": "Custeio hospitalar pode incluir, conforme a autorização aplicável, plantões, medicamentos e materiais usados no atendimento. Os talões, sozinhos, não mostram quais dessas despesas foram aprovadas ou pagas. Para conferir a entrega, a Prefeitura deve indicar cada despesa, a competência e o serviço hospitalar sustentado.",
+        "fontes": [
+          {
+            "titulo": "04/03/2026 · talão 04030013 · R$ 647.200,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=04030013&org=06&uni=02"
+          },
+          {
+            "titulo": "06/11/2026 · talão 06110037 · R$ 226.520,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=06110037&org=06&uni=02"
+          },
+          {
+            "titulo": "Diário Oficial · Lei Municipal 2.088/2022, art. 1º · mudança do nome do hospital",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/689EA4B0"
+          },
+          {
+            "titulo": "Lei Complementar 141/2012, arts. 2º a 4º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm#art2"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
       }
     },
     "fonte_data": "2026-03-04"
@@ -455,6 +503,36 @@
         "titulo": "O dinheiro das estradas tem de apontar para uma estrada",
         "paragrafos": [
           "A cidade consegue cobrar uma obra concreta quando a Prefeitura mostra o trecho, a medição, o pagamento e o que ainda falta concluir."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "O convênio 114/2025 destina os recursos à recuperação de estradas vicinais de Acopiara. Os R$ 1.412.500,00 são a soma de quatro registros e incluem um relançamento que precisa ser conciliado antes de tratar o total como dinheiro adicional.",
+        "usos": "Conforme o plano da obra, o repasse pode custear recuperação do leito das estradas, recomposição de trechos e serviços de drenagem previstos. A comprovação deve ligar cada medição ao trecho e à comunidade, com extensão e tipo de serviço. Assim o morador consegue saber se o dinheiro recuperou o caminho que usa.",
+        "fontes": [
+          {
+            "titulo": "02/02/2026 · talão 02020023 · R$ 50.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=02020023&org=09&uni=01"
+          },
+          {
+            "titulo": "10/02/2026 · talão 10020095 · R$ 450.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=10020095&org=09&uni=01"
+          },
+          {
+            "titulo": "31/03/2026 · talão 31030148 · R$ 300.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=31030148&org=09&uni=01"
+          },
+          {
+            "titulo": "11/08/2026 · talão 11080030 · R$ 612.500,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11080030&org=09&uni=01"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
         ]
       }
     },
@@ -761,6 +839,28 @@
           "A Prefeitura pagou oito diárias para o Sana. Nos documentos abertos, a justificativa termina no convite ou na menção ao festival, sem indicar uma tarefa específica para a equipe. Se a Secretaria decidiu conhecer uma experiência que pretendia aplicar em Acopiara, tem como mostrar a agenda cumprida e o resultado para a cidade.",
           "Se houve apenas acompanhamento das atrações, a despesa pode ter custeado lazer. A cobrança é por documentos de cada viagem, que mostrem quem foi, qual atividade de trabalho realizou e que retorno a Prefeitura registrou para Acopiara."
         ]
+      },
+      "destino_recursos": {
+        "previsto": "As oito diárias, de R$ 4.052,50, foram concedidas para o deslocamento de servidores da Secretaria de Cultura a duas edições do Sana. A diária é uma despesa de viagem a serviço. Para justificar esse uso, a Secretaria precisa mostrar a tarefa de cada participante e como ela atendia a um objetivo público de Acopiara.",
+        "usos": "Antes de realizar viagens opcionais, a gestão poderia comparar o retorno previsto com ações culturais locais, como uma oficina de audiovisual ou de desenho para jovens, se a programação e a dotação da Secretaria permitissem. Para os valores já pagos, a pergunta que pode ser verificada é qual atividade a equipe exerceu e que resultado ficou documentado para a cidade.",
+        "fontes": [
+          {
+            "titulo": "Consulta da Prefeitura por SANA em 2026, rubrica de diárias civis",
+            "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?ANO=2026&historico=SANA&elemento=33901400"
+          },
+          {
+            "titulo": "Lei Municipal 2.099/2022, finalidade, divulgação e comprovação das diárias",
+            "url": "https://acopiaraprev.com.br/wp-content/uploads/2023/04/Lei-Municipal-2099-2022.pdf"
+          },
+          {
+            "titulo": "Consulta de todas as diárias da Prefeitura por pessoa e por ano",
+            "url": "https://acopiaratransparente.com.br/#/diarias?poder=executivo"
+          },
+          {
+            "titulo": "TCE-CE · Manual SIM 2026, registro de diárias",
+            "url": "https://www.tce.ce.gov.br/downloads/municipios/sim-documentacao-e-programas/Manual_SIM_2026_-_Municpios_vMAR-1.pdf"
+          }
+        ]
       }
     },
     "capturas": [
@@ -872,6 +972,28 @@
         "titulo": "A Câmara aprovou o aumento. Onde está a conta apresentada aos vereadores?",
         "paragrafos": [
           "O reajuste e o placar estão documentados. Para a Câmara prestar contas da decisão, falta mostrar a justificativa do valor e a conta que embasou a votação. A partir de janeiro, a folha e os demonstrativos fiscais vão permitir conferir o custo efetivo e o número de cargos alcançados mês a mês."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "O acréscimo de R$ 1.100 mensais por assessor vai para a folha da Câmara, com efeitos a partir de janeiro de 2027. Com os 39 cargos ocupados durante 12 meses, somente o aumento do salário-base soma R$ 514.800, antes de férias, 13º e encargos. É uma projeção que depende da ocupação real.",
+        "usos": "O aumento ocupa espaço no orçamento do Legislativo. Na discussão sobre onde aplicar essa margem, a Câmara pode mostrar o que pretende obter com o reajuste e comparar a escolha com suas outras despesas autorizadas, como apoio técnico à fiscalização, acessibilidade das sessões e formação da Escola Legislativa. Saúde e educação do Executivo têm orçamento e regras próprios.",
+        "fontes": [
+          {
+            "titulo": "Resolução 003/2025, base anterior de R$ 2.200",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/EB9E827D"
+          },
+          {
+            "titulo": "Resolução 005/2026, base de R$ 3.300 e efeitos a partir de janeiro de 2027",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/D810D5C4"
+          },
+          {
+            "titulo": "Constituição Federal, arts. 29-A e 37",
+            "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
         ]
       }
     },
@@ -1167,6 +1289,28 @@
         "paragrafos": [
           "O vídeo documenta os 12 votos e a composição eleita. A Câmara ainda pode tornar verificáveis a decisão de antecipar, a inscrição da chapa e a posse."
         ]
+      },
+      "destino_recursos": {
+        "previsto": "O gasto discutido no contexto da eleição decorre de outro ato. Em 10 de novembro, oito dias antes da escolha da Mesa, a Câmara aprovou um acréscimo de R$ 1.100 mensais por assessor abrangido. A resolução destina o aumento à folha da Câmara a partir de janeiro de 2027.",
+        "usos": "Para entender a escolha orçamentária, o leitor pode comparar o impacto anual do reajuste com outras despesas do próprio Legislativo que tenham dotação. São exemplos o apoio técnico às comissões e a divulgação acessível das sessões. A cronologia permite conferir quando os atos ocorreram. A destinação da verba consta da resolução de reajuste.",
+        "fontes": [
+          {
+            "titulo": "Votação nominal do Projeto de Resolução 2/2026, sobre os assessores",
+            "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/304/resultados/pdf/?tipo=ordem&id=1432"
+          },
+          {
+            "titulo": "Resolução 005/2026, reajuste dos assessores",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/D810D5C4"
+          },
+          {
+            "titulo": "Acopiara Transparente · cálculo do aumento dos assessores",
+            "url": "https://acopiaratransparente.com.br/noticia/aumento-assessores-camara-acopiara-2027/"
+          },
+          {
+            "titulo": "Constituição Federal, arts. 29-A e 37",
+            "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        ]
       }
     },
     "cruzamentos": [
@@ -1323,6 +1467,40 @@
         "titulo": "A prova da execução precisa chegar ao trecho.",
         "paragrafos": [
           "A Prefeitura pode esclarecer o alcance do contrato publicando uma relação dos trechos com a ordem de serviço, a medição e o pagamento correspondentes. Com essa ligação, o morador consegue acompanhar a obra na sua comunidade e apontar divergências verificáveis."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "A planilha soma valores originais de oito contratos com objetos e financiadores diferentes. Os R$ 30.775,57 rastreados até pagamento pertencem ao contrato municipal de manutenção de ruas e estradas, que deve discriminar o serviço pago e onde ele foi executado.",
+        "usos": "Nesse contrato, o dinheiro poderia custear os reparos incluídos na ordem de serviço e efetivamente medidos. Os demais instrumentos têm entregas próprias, como transporte escolar, limpeza urbana, intervenções nas localidades indicadas, conclusão da quadra e pavimentação da CE-166. A planilha permite cobrar cada entrega sem tratar o total contratado como uma despesa única ou já paga.",
+        "fontes": [
+          {
+            "titulo": "Baixar planilha analítica de contratos, empenhos e pagamentos (Excel)",
+            "url": "https://acopiaratransparente.com.br/publicacoes/valores-contratos-acopiara-2026.xlsx"
+          },
+          {
+            "titulo": "Transporte escolar · contratos originais da MAX e da ROD, p. 5",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108822_2025-03-17_04e938756dad0de7c9f79de7e2900be0.pdf&m=sigpub.publicacao#page=5"
+          },
+          {
+            "titulo": "Limpeza urbana · contrato da Ecomill, p. 2",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116740_2026-01-09_0a0fdce2b6fd14ecb29f1ff9d4d8ec41.pdf&m=sigpub.publicacao#page=2"
+          },
+          {
+            "titulo": "Guaribas, Vila Luna e Tipis · extrato do contrato, p. 1",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108950_2025-09-16_7154ae4a4535cb9ea281b05086a9eee4.pdf&m=sigpub.publicacao#page=1"
+          },
+          {
+            "titulo": "Cacimbas do Noé · extrato do contrato, p. 49",
+            "url": "https://imagens.seplag.ce.gov.br/PDF/20260616/do20260616p04.pdf#page=49"
+          },
+          {
+            "titulo": "CE-166 · contrato estadual da SOP, p. 20",
+            "url": "https://imagens.seplag.ce.gov.br/PDF/20260915/do20260915p01.pdf#page=20"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
         ]
       }
     },
@@ -1493,6 +1671,20 @@
         "paragrafos": [
           "A atuação do Conselho será verificável pelas atas, pedidos de informação e respostas sobre a classificação."
         ]
+      },
+      "destino_recursos": {
+        "previsto": "A concorrência CE-002/2026 registra R$ 5.740.951,61 para a construção de 40 moradias urbanas com recursos do Fundo Nacional de Habitação de Interesse Social. A atribuição do Conselho na pauta é acompanhar a seleção, para que as unidades financiadas cheguem às famílias que cumpriram os critérios.",
+        "usos": "O Conselho pode cobrar relatórios que esclareçam quais etapas da obra foram executadas e como a Prefeitura aplicou pontuação e prioridades na escolha das famílias. A verba da obra tem destinação habitacional. A publicação da lista não demonstra, sozinha, a execução física nem os pagamentos à construtora.",
+        "fontes": [
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          },
+          {
+            "titulo": "Ministério das Cidades · documentos do FNHIS Sub 50",
+            "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-fnhis-sub-50-1/arquivos-fnhis-sub-50?b_start%3Aint=20"
+          }
+        ]
       }
     },
     "tags": [
@@ -1595,7 +1787,7 @@
       "Licitações"
     ],
     "titulo": "Acopiara planeja apoiar quem viaja ao Cariri para tratar câncer. O edital estima R$ 172 mil",
-    "fato": "A Prefeitura publicou o Edital 038/2026, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.376,00, para contratar empresa de hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento oncológico na região do Cariri.",
+    "fato": "A Prefeitura publicou o Edital 038/2026, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.375,56, para contratar empresa de hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento oncológico na região do Cariri.",
     "analise": [
       "O edital responde a uma necessidade concreta de moradores que precisam sair de Acopiara para tratamento oncológico. A previsão de hospedagem, alimentação, transporte e apoio logístico deve ser lida como estimativa de contratação, e não como atendimento já entregue. A gestão precisa apresentar a forma de acesso ao serviço, a responsabilidade pelos encaminhamentos e a capacidade que pretende oferecer. Esses elementos determinam se a contratação organizará o atendimento ou apenas acrescentará outro contrato à estrutura existente.",
       "O recorte de empenhos identificado por objeto somou R$ 28.249 de janeiro de 2025 a setembro de 2026. Esse subconjunto exige explicação, mas não mede sozinho todo apoio anterior: combustível, veículos, pessoal e despesas descritas em outros contratos podem integrar a operação. A Prefeitura deve consolidar viagens, usuários atendidos e custos por serviço, preservando a identidade dos pacientes. É essa conciliação que permite avaliar a cobertura e localizar a insuficiência da política de apoio.",
@@ -1641,8 +1833,8 @@
     "conclusao": "O controle deve acompanhar o percurso completo: necessidade, contratação, encaminhamento, atendimento e pagamento. O benefício para quem enfrenta o câncer está na assistência efetiva e na continuidade do tratamento. O valor do contrato não pode ser usado como substituto desse resultado. A cobrança central é por uma organização que ofereça acesso impessoal e permita demonstrar, com registros, que o dinheiro está cumprindo a finalidade anunciada.",
     "documentos": [
       {
-        "t": "Edital 038/2026 no PNCP (via Alerta Licitação)",
-        "u": "https://alertalicitacao.com.br/!municipios/2300309"
+        "t": "PNCP · Edital 038/2026, termo de referência, pp. 23–24",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/105/arquivos/1#page=23"
       },
       {
         "t": "PNCP: contratações de Acopiara",
@@ -1650,7 +1842,7 @@
       }
     ],
     "contexto": [
-      "O Edital 038/2026, publicado no Portal Nacional de Contratações Públicas, prevê contratar empresa para hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento de câncer na região do Cariri, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.376,00."
+      "O Edital 038/2026, publicado no Portal Nacional de Contratações Públicas, prevê contratar empresa para hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento de câncer na região do Cariri, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.375,56."
     ],
     "cruzamentos": [
       {
@@ -1668,7 +1860,7 @@
       "Antonia Norma Teclane Marques Lima"
     ],
     "materia": {
-      "intro": "Acopiara publicou edital estimado em R$ 172.376,00 para hospedagem, alimentação, transporte e apoio a pacientes em tratamento de câncer no Cariri. O serviço precisa chegar a quem necessita, por uma regulação que permita conhecer os critérios e acompanhar o atendimento.",
+      "intro": "Acopiara publicou edital estimado em R$ 172.375,56 para hospedagem, alimentação, transporte e apoio a pacientes em tratamento de câncer no Cariri. O serviço precisa chegar a quem necessita, por uma regulação que permita conhecer os critérios e acompanhar o atendimento.",
       "problema": "O anúncio da contratação precisa ser acompanhado de regras de acesso, encaminhamento, acompanhamento e prestação de contas. O valor estimado não demonstra a cobertura efetiva do serviço. A Prefeitura deve explicar como a necessidade dos pacientes será atendida e como a execução poderá ser conferida sem exposição de informações de saúde.",
       "direitos": [
         {
@@ -1711,8 +1903,26 @@
         "patrimonio": "O valor estimado reúne serviços que precisam ser identificados na execução. Hospedagem, alimentação e transporte devem ter registros compatíveis com as cobranças apresentadas, evitando confundir o limite previsto no edital com despesa já realizada. A conferência deve ligar cada pagamento ao apoio efetivamente prestado, com proteção dos dados dos pacientes."
       },
       "fatos_editoriais": [
-        "A Prefeitura publicou o Edital 038/2026, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.376,00, para contratar empresa de hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento oncológico na região do Cariri."
-      ]
+        "A Prefeitura publicou o Edital 038/2026, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.375,56, para contratar empresa de hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento oncológico na região do Cariri."
+      ],
+      "destino_recursos": {
+        "previsto": "O termo de referência do Edital 038/2026 estima R$ 14.364,63 por mês, durante 12 meses, para uma casa de apoio em Barbalha. O total estimado de R$ 172.375,56 abrange hospedagem, alimentação, transporte e apoio a moradores de Acopiara em tratamento oncológico pelo SUS no Cariri.",
+        "usos": "O edital prevê pelo menos três refeições por dia e transporte de ida e volta entre a casa de apoio e o local de tratamento. O preço é mensal para o conjunto dos serviços. A fiscalização pode mostrar quantos pacientes foram atendidos, os períodos de hospedagem e os deslocamentos realizados, em dados que preservem a identidade dos pacientes.",
+        "fontes": [
+          {
+            "titulo": "PNCP · Edital 038/2026, termo de referência, pp. 23–24",
+            "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/105/arquivos/1#page=23"
+          },
+          {
+            "titulo": "Ministério da Saúde · tratamento fora do domicílio",
+            "url": "https://wiki.saude.gov.br/regulacao/index.php/Tratamento_Fora_do_Domic%C3%ADlio_%28TFD%29"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "conferencia": [
       "R$ 172.376 é arredondamento da estimativa de R$ 172.375,56 registrada no PNCP. Não se trata, por si, de contrato assinado nem de pagamento. O recorte de R$ 28.249 não autoriza concluir que o apoio total a pacientes se limitou a esse valor."
@@ -1833,6 +2043,24 @@
       "impactos_editoriais": {
         "populacao": "O combustível sustenta deslocamentos de diferentes serviços municipais. Um preço mais alto, mantido sem explicação suficiente, pode reduzir a quantidade de viagens que o mesmo orçamento consegue financiar. O efeito sobre cada serviço, porém, depende do volume abastecido e da unidade responsável; não pode ser atribuído indistintamente à saúde ou à educação.",
         "patrimonio": "A diferença entre preço contratado e referência da ANP precisa ser multiplicada pelas quantidades correspondentes ao mesmo período, com exame das condições do fornecimento. A estimativa aponta uma questão financeira a esclarecer. Notas, abastecimentos e decisões sobre revisão do preço são necessários para avaliar o valor efetivamente pago e sua justificativa."
+      },
+      "destino_recursos": {
+        "previsto": "O dinheiro examinado pagou pelo abastecimento da frota pública. Cada despesa deveria estar ligada a um veículo ou máquina, à secretaria responsável e ao serviço que precisou do combustível.",
+        "usos": "Dentro das dotações e finalidades autorizadas, uma economia comprovada pode garantir mais regularidade ao transporte de alunos ou de pacientes e às operações de infraestrutura, conforme a origem de cada verba. A diferença em relação ao preço da bomba é referência para investigar a compra, sem quantificar dinheiro já disponível para outra despesa.",
+        "fontes": [
+          {
+            "titulo": "Acopiara Transparente · notas e comparação do diesel por litro",
+            "url": "https://acopiaratransparente.com.br/caso/diesel-acima-do-mercado/"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
       }
     },
     "conferencia": [
@@ -1886,6 +2114,20 @@
         "titulo": "O contrato delimita a obra. A fiscalização deve chegar ao trecho.",
         "paragrafos": [
           "A prestação de contas deve mostrar o trecho executado, o prazo efetivo e a entrega. Esses registros permitirão comparar o que foi pedido com o que foi contratado e realizado."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "O contrato estadual 119/2026, de R$ 21.458.817,56, tem por objeto pavimentar 18,99 km da CE-166, do entroncamento da CE-371 até Ebron. A verba deve pagar os serviços previstos para esse trecho, conforme o projeto e as medições.",
+        "usos": "Na prática, a obra deve entregar uma ligação pavimentada apta ao tráfego. Base, pavimento, drenagem e sinalização são exemplos de itens a conferir no projeto antes de atribuir custo ou execução. Se uma via de acesso pedida pelos moradores estiver fora do projeto, ela depende de solução e orçamento próprios.",
+        "fontes": [
+          {
+            "titulo": "Diário Oficial do Estado, contrato 119/2026, p. 20",
+            "url": "https://imagens.seplag.ce.gov.br/PDF/20260915/do20260915p01.pdf#page=20"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
         ]
       }
     },
@@ -2159,7 +2401,25 @@
         "O Edital 001/2026 descrevia uma classificação por pontos. A edição do Diário Oficial localizada é de 08/09.",
         "O aditivo de 09/11 fixou 13/11 para a divulgação final. A relação saiu seis dias depois.",
         "Em 25/11, a Secretaria corrigiu o título da lista dos recursos deferidos e confirmou 746 aptos."
-      ]
+      ],
+      "destino_recursos": {
+        "previsto": "A seleção com agendamento diz respeito a quem ocupará as 40 unidades. A concorrência da construção registra R$ 5.740.951,61 em obra habitacional financiada pelo Fundo Nacional de Habitação de Interesse Social.",
+        "usos": "O dinheiro deve custear a obra prevista no projeto, com pagamentos conforme as etapas executadas. O resultado para o público são moradias para as famílias elegíveis, que dependem de dois controles distintos, a entrega da obra e a aplicação verificável da classificação.",
+        "fontes": [
+          {
+            "titulo": "Edital 001/2026",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/FC609518#page=88"
+          },
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          },
+          {
+            "titulo": "Ministério das Cidades · documentos do FNHIS Sub 50",
+            "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-fnhis-sub-50-1/arquivos-fnhis-sub-50?b_start%3Aint=20"
+          }
+        ]
+      }
     },
     "sessao": true,
     "recortes": [
@@ -2279,6 +2539,28 @@
         "titulo": "A receita está publicada. A Prefeitura precisa mostrar o gasto",
         "paragrafos": [
           "A publicação dos dois talões responde quanto foi registrado. A próxima prova é a relação de pagamentos e entregas vinculadas aos R$ 1,2 milhão."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "Os R$ 1,2 milhão lançados do convênio 107/2026, código estadual MAPP 5856, destinam-se à manutenção da rede municipal de saúde. Os talões dão a finalidade geral. As unidades beneficiadas e as despesas elegíveis precisam ser identificadas no plano de trabalho.",
+        "usos": "Conforme o plano aprovado, a manutenção da rede poderia cobrir, por exemplo, insumos, atendimentos contratados ou outras despesas de custeio permitidas. A Prefeitura deve mostrar as metas, os comprovantes e os serviços por unidade. As duas parcelas são uma receita, e a documentação disponível não permite atribuí-las a uma despesa específica.",
+        "fontes": [
+          {
+            "titulo": "01/07/2026 · talão 01070042 · R$ 400.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=01070042&org=06&uni=02"
+          },
+          {
+            "titulo": "11/09/2026 · talão 11090096 · R$ 800.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11090096&org=06&uni=02"
+          },
+          {
+            "titulo": "Lei Complementar 141/2012, arts. 2º a 4º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm#art2"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
         ]
       }
     },
@@ -2477,6 +2759,24 @@
       "impactos_editoriais": {
         "populacao": "A chegada de atendimento especializado pode diminuir deslocamentos e ampliar o acesso a consultas e exames. Para o paciente, importa saber quais procedimentos estão disponíveis, como obter encaminhamento e como acompanhar a espera. O anúncio da oferta não demonstra, sozinho, que todas as especialidades ou todas as solicitações serão atendidas.",
         "patrimonio": "A oferta anunciada deve ser relacionada às vagas recebidas e aos atendimentos realizados. Comparar solicitações, agendamentos e utilização permite localizar vagas perdidas e evitar contar uma mesma entrega em programas distintos. A participação no programa precisa ser apresentada com seu alcance, sem presumir a cobertura integral da demanda municipal."
+      },
+      "destino_recursos": {
+        "previsto": "O programa federal Agora Tem Especialistas busca ampliar a oferta de atendimento especializado no SUS. Na modalidade mencionada na notícia, a União financia a atuação de médicos especialistas. A inclusão de Acopiara na iniciativa não informa o valor aplicado no município.",
+        "usos": "O financiamento deveria aparecer em consultas e atendimentos oferecidos aos pacientes encaminhados, conforme a especialidade e a unidade onde o profissional atua. O demonstrativo necessário é a escala com a produção mensal e as vagas efetivamente abertas. Exames ou cirurgias devem ser atribuídos à modalidade e ao prestador que os executaram.",
+        "fontes": [
+          {
+            "titulo": "Empenhos da saúde no TCE-CE",
+            "url": "https://municipios-transparencia.tce.ce.gov.br/"
+          },
+          {
+            "titulo": "Ministério da Saúde · provisão federal de médicos especialistas",
+            "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-ms/2026/agosto/ministerio-da-saude-prorroga-permanencia-de-medicos-especialistas-ate-fevereiro-de-2027-em-todo-o-pais/"
+          },
+          {
+            "titulo": "Lei Complementar 141/2012, arts. 2º a 4º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm#art2"
+          }
+        ]
       }
     },
     "conferencia": [
@@ -2612,7 +2912,21 @@
       "fatos_editoriais": [
         "A vice-prefeita Josefa Marli do Nascimento Almeida foi exonerada do comando da secretaria de Trabalho e Desenvolvimento Social por portaria de 15 de maio de 2026. Ela afirmou publicamente que a saída foi uma retaliação por apoiar outro pré-candidato ao Governo do Estado. O Prefeito negou: disse que a exoneração estava prevista havia cerca de dois meses, que foi assinada antes do ato político e que um acordo entre os dois não foi cumprido.",
         "Eleita em 2024 na chapa do prefeito, a vice acumulava a Secretaria do Trabalho e Desenvolvimento Social desde janeiro de 2025. Segundo a reportagem de O Povo, sua declaração sobre a saída foi divulgada em vídeo em 18 de maio de 2026."
-      ]
+      ],
+      "destino_recursos": {
+        "previsto": "A mudança no comando da Secretaria de Trabalho e Desenvolvimento Social não define, por si, uma nova destinação para o orçamento da pasta. Cada transferência e dotação continua associada aos serviços e ações que a autorizam.",
+        "usos": "A aplicação pode ser conferida por unidade e programa, com atenção à continuidade de atendimento, por exemplo, no CRAS e nos serviços socioassistenciais. Para relacionar a troca de secretária com o uso do dinheiro, seria preciso comparar atos de despesa, pagamentos e atendimentos antes e depois da exoneração. A matéria não identificou um valor específico atribuído à mudança.",
+        "fontes": [
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          },
+          {
+            "titulo": "Lei Orgânica da Assistência Social, arts. 6º a 6º-E",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l8742.htm"
+          }
+        ]
+      }
     }
   },
   {
@@ -2826,7 +3140,21 @@
         "Em 17 de fevereiro de 2025, a 1ª Promotoria de Justiça de Acopiara recomendou à Prefeitura que anulasse o processo seletivo simplificado de professores temporários (Edital 001/2025), publicado uma semana antes, por ilegalidades no edital.",
         "O edital previa contratação em caráter de urgência de professores temporários da educação infantil e do ensino fundamental.",
         "O caso tem histórico: em 2023, o Ministério Público já havia obtido decisão para que o Município apresentasse cronograma de convocação dos aprovados em concurso, e uma sentença de dezembro de 2024 mandou rescindir os contratos temporários de professores."
-      ]
+      ],
+      "destino_recursos": {
+        "previsto": "O edital previa contratar professores temporários para a educação infantil e o ensino fundamental. Eventual despesa com pessoal deveria remunerar o ensino prestado nessas vagas, conforme a carga horária, a lotação e a fonte orçamentária autorizada.",
+        "usos": "O orçamento de pessoal deve se refletir em turmas com professores e aulas ao longo do calendário letivo. O Município precisa mostrar as carências por escola e quais vínculos as cobriram. A recomendação do Ministério Público trata da legalidade da seleção e não informa o valor total dos contratos que chegaram a ser pagos.",
+        "fontes": [
+          {
+            "titulo": "Recomendação do MPCE (18/02/2025)",
+            "url": "https://mpce.mp.br/mp-do-ceara-orienta-que-prefeitura-de-acopiara-anule-selecao-para-professores-por-ilegalidade-no-edital/"
+          },
+          {
+            "titulo": "Lei do Fundeb, arts. 25, 26 e 26-A",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14113.htm#art25"
+          }
+        ]
+      }
     }
   },
   {
@@ -2987,7 +3315,21 @@
         "O Requerimento 218/2026, do vereador Ricardo Costa, levou à Câmara perguntas sobre os critérios da seleção.",
         "O aditivo previa divulgação em 13/11. A lista saiu em 19/11. Na sessão, o secretário atribuiu a espera à validação cadastral pela Caixa. Os protocolos da remessa e do retorno não foram localizados.",
         "A errata, publicada em 25/11 e datada de 23/11, confirmou 746 aptos, incluídos os 18 recursos deferidos. O texto da errata antecede a sessão. A data da publicação, por si só, não explica o motivo administrativo da sua divulgação naquele dia."
-      ]
+      ],
+      "destino_recursos": {
+        "previsto": "O debate na Câmara foi sobre a seleção das 40 famílias. O financiamento do Fundo Nacional de Habitação de Interesse Social identificado na concorrência CE-002/2026 destina-se à construção das 40 unidades e tem valor de R$ 5.740.951,61 no cadastro da licitação.",
+        "usos": "As contas da obra precisam mostrar o avanço e o pagamento de cada etapa. A comissão de seleção deve mostrar quais famílias ficaram habilitadas pelas regras. Juntar essas informações permite saber de que forma o investimento em moradia vai alcançar as pessoas a que se destina.",
+        "fontes": [
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          },
+          {
+            "titulo": "Ministério das Cidades · documentos do FNHIS Sub 50",
+            "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-fnhis-sub-50-1/arquivos-fnhis-sub-50?b_start%3Aint=20"
+          }
+        ]
+      }
     },
     "recortes": [
       {

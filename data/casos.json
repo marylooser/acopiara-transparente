@@ -147,6 +147,28 @@
         "paragrafos": [
           "Há evidência da inconsistência na descrição dos registros. Encaminhar os avisos bancários e a documentação do convênio permite identificar o destinatário da verba, a obra a que se refere e o valor a retificar, se for o caso."
         ]
+      },
+      "destino_recursos": {
+        "previsto": "Dois registros de Acopiara somam R$ 500 mil e dizem que o dinheiro se destinava ao calçamento do bairro Vila Gonçalves, em Russas, pelo convênio 095/2024. A descrição aponta o bairro de Russas como beneficiário. A existência, a quantidade e o titular dos créditos ainda dependem dos comprovantes bancários.",
+        "usos": "Se o repasse for confirmado, o plano de trabalho deve mostrar as ruas e os serviços financiados, como pavimentação, meios-fios e acabamentos previstos. Se o Estado confirmar que a conta ou o município foi lançado incorretamente, caberá conciliar e corrigir o registro. O valor inscrito nos dois talões não comprova R$ 500 mil disponíveis para obras em Acopiara.",
+        "fontes": [
+          {
+            "titulo": "28/05/2025 · talão 28050005 · R$ 250.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2025&emp=28050005&org=09&uni=01"
+          },
+          {
+            "titulo": "TCE-CE · Russas, talão 28050396",
+            "url": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=150&exercicio_orcamento=202500&data_referencia_doc=202505&%24count=1000&codigo_orgao=12&codigo_unidade_orcamentaria=01++"
+          },
+          {
+            "titulo": "TCE-CE · licitação de Russas",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/235782/licit/170579"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
       }
     }
   },
@@ -495,7 +517,21 @@
         ]
       },
       "responsabilidade": "A Secretaria do Trabalho e Desenvolvimento Social conduziu a seleção por meio da comissão municipal. A Caixa verifica requisitos das famílias encaminhadas. O Conselho Municipal de Habitação pode acompanhar o processo e solicitar informações, conforme o regimento publicado.",
-      "leitura_dos_registros": "Leia em sequência o item 3.1.2 e a folha de pontuação do edital, a Portaria MCID 333/2026, o resultado documental, o aditivo, a lista de 19/11 e a errata. Os 18 recursos deferidos explicam a passagem de 728 para 746 aptos. As notas e os grupos ainda não constam da lista pública."
+      "leitura_dos_registros": "Leia em sequência o item 3.1.2 e a folha de pontuação do edital, a Portaria MCID 333/2026, o resultado documental, o aditivo, a lista de 19/11 e a errata. Os 18 recursos deferidos explicam a passagem de 728 para 746 aptos. As notas e os grupos ainda não constam da lista pública.",
+      "destino_recursos": {
+        "previsto": "O TCE registra R$ 5.740.951,61 em nome da Exata Serviços Construções e Locações, vencedora da concorrência CE-002/2026 para construir as 40 unidades urbanas do Minha Casa, Minha Vida. A licitação indica recursos do Fundo Nacional de Habitação de Interesse Social. A seleção municipal define quais famílias poderão receber as casas.",
+        "usos": "O objeto da licitação é a obra, com serviços de engenharia e etapas previstas no projeto e no cronograma. As famílias são as beneficiárias das casas. O registro da concorrência, a lista de selecionados e os pagamentos da construção são documentos distintos. As medições mostram quanto foi executado em cada etapa.",
+        "fontes": [
+          {
+            "titulo": "Edital 001/2026, item 3.1.2, classificação e cronograma",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/FC609518#page=88"
+          },
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          }
+        ]
+      }
     },
     "sessao": {
       "video": "https://www.youtube.com/watch?v=9BaP5VVZYb8",
@@ -829,7 +865,21 @@
         ]
       },
       "responsabilidade": "A Secretaria de Cultura conduziu e autorizou a contratação. As produtoras aparecem como contratadas. O concedente federal acompanha a aplicação da emenda, enquanto a Prefeitura responde pela contratação e pela comprovação do evento.",
-      "leitura_dos_registros": "Os R$ 865 mil do recorte correspondem aos contratados para os dois shows. A emenda de R$ 600 mil identifica uma fonte de financiamento. A documentação de execução é que permite conciliar essas cifras com o que foi efetivamente pago por artista."
+      "leitura_dos_registros": "Os R$ 865 mil do recorte correspondem aos contratados para os dois shows. A emenda de R$ 600 mil identifica uma fonte de financiamento. A documentação de execução é que permite conciliar essas cifras com o que foi efetivamente pago por artista.",
+      "destino_recursos": {
+        "previsto": "Os R$ 865 mil correspondem à contratação dos dois shows do aniversário de Acopiara. A apuração identificou R$ 600 mil de emenda federal e R$ 265 mil de recursos municipais na composição do gasto. A parte federal deve seguir o objeto e as despesas autorizadas no instrumento da transferência.",
+        "usos": "Uma decisão de gastar menos com shows poderia liberar margem da parcela municipal, se a fonte e o orçamento permitissem. Dentro da política cultural, essa margem poderia financiar, por exemplo, circulação de grupos locais, oficinas ou programação em distritos. Para a emenda, o parâmetro é o plano aprovado, com identificação de quais cachês e itens de produção a verba cobria.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 865000.0,
@@ -1044,7 +1094,17 @@
       },
       "responsabilidade": "O Fundo Municipal de Cultura autorizou os atos. As duas empresas aparecem como contratadas para atrações distintas. Cabe à Prefeitura disponibilizar a fundamentação e os documentos de representação e preço de cada show.",
       "leitura_dos_registros": "Os dois valores somam R$ 290 mil contratados. O quadro societário permite identificar o administrador comum. A leitura do ato do PNCP permite conferir a redação usada. São provas de natureza diferente e devem ser vinculadas aos processos e às notas de cada contratação.",
-      "situacao_das_medidas": "Foram publicados atos de contratação no PNCP. O recorte ainda não traz uma revisão oficial da redação que invocou regra de dispensa."
+      "situacao_das_medidas": "Foram publicados atos de contratação no PNCP. O recorte ainda não traz uma revisão oficial da redação que invocou regra de dispensa.",
+      "destino_recursos": {
+        "previsto": "As duas contratações diretas, de R$ 290 mil no total, foram autorizadas para as atrações do Festeja em 27 de setembro de 2026 pelo Fundo de Cultura. Cada processo deve identificar a atração, os itens incluídos no preço e o que coube à empresa contratada.",
+        "usos": "Dentro das finalidades e dotações autorizadas para a cultura, a gestão pode comparar o custo dessa programação com ações como apresentações de grupos de Acopiara e oficinas em bairros e distritos. Para saber o que a cidade comprou com os R$ 290 mil, a publicação deve discriminar cachê, equipe, transporte e outras despesas incluídas, quando houver.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 290000.0,
@@ -2627,7 +2687,29 @@
         ]
       },
       "responsabilidade": "A Secretaria de Educação contrata e fiscaliza. MAX e ROD são as contratadas identificadas nos extratos. O pedido da Câmara aciona a fiscalização de veículos e rotas. O Detran tem competência sobre a autorização e as inspeções veiculares previstas no Código de Trânsito.",
-      "leitura_dos_registros": "A sequência documental começa no aviso de 31/12/2024, passa pelos contratos de 29/01/2025 e chega ao aditivo assinado em 02/02/2026. Os campos de outubro de 2025 são outro registro e exigem os termos correspondentes para que sua natureza seja interpretada."
+      "leitura_dos_registros": "A sequência documental começa no aviso de 31/12/2024, passa pelos contratos de 29/01/2025 e chega ao aditivo assinado em 02/02/2026. Os campos de outubro de 2025 são outro registro e exigem os termos correspondentes para que sua natureza seja interpretada.",
+      "destino_recursos": {
+        "previsto": "Os contratos pagam o transporte de estudantes nas rotas contratadas. Os talões do repasse estadual para transporte escolar também têm finalidade própria. O terceiro aditivo da MAX declarou R$ 734.123,46 de reequilíbrio, que precisa ser relacionado aos custos que teriam encarecido a execução.",
+        "usos": "Na prática, o recurso custeia as viagens entre comunidades e escolas, conforme rotas, dias de aula, veículos e quilometragem previstos. Uma economia comprovada nessa despesa poderia preservar cobertura ou melhorar a regularidade das rotas, desde que a fonte autorize e a mudança seja formalizada. A Prefeitura deve mostrar o custo por rota e quais viagens foram atestadas.",
+        "fontes": [
+          {
+            "titulo": "Contratos de origem, Diário Oficial, p. 5",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/A325DC40#page=5"
+          },
+          {
+            "titulo": "Terceiro aditivo da MAX, Diário Oficial, p. 2",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/C462F51F#page=2"
+          },
+          {
+            "titulo": "11/03/2026 · talão 11030095 · R$ 325.395,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11030095&org=08&uni=01"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 16338926.36,
@@ -3058,7 +3140,21 @@
       },
       "responsabilidade": "A Secretaria de Educação acompanha as unidades e a chegada das vagas. A Prefeitura e os fiscais do contrato devem registrar as medições da WU Construções. O FNDE acompanha as obrigações dos instrumentos de financiamento federal.",
       "leitura_dos_registros": "O extrato original identifica Moreiras, Vila Esperança e Nova Acopiara. O extrato do primeiro aditivo identifica Moreiras e registra R$ 351.660,27 de acréscimo. O total de R$ 3.299.903,15 ali informado não deve ser comparado diretamente com o valor inicial conjunto das três creches.",
-      "situacao_das_medidas": "Foram publicados o contrato das três creches e o aditivo referente a Moreiras. A entrega e a oferta de vagas dependem de atos próprios de cada unidade."
+      "situacao_das_medidas": "Foram publicados o contrato das três creches e o aditivo referente a Moreiras. A entrega e a oferta de vagas dependem de atos próprios de cada unidade.",
+      "destino_recursos": {
+        "previsto": "O contrato original financia a construção de três creches. O aditivo atribui R$ 351.660,27 de acréscimo à obra de Moreiras. O detalhamento por unidade é necessário para saber quais itens novos ou quantidades adicionais justificam esse valor.",
+        "usos": "Conforme o projeto de cada obra, a verba deve resultar em salas para crianças, instalações sanitárias, cozinha e condições de acesso e segurança para abrir a unidade. As medições permitem conferir os itens do aditivo. Equipar a creche e manter equipes pode exigir outras dotações e contratos.",
+        "fontes": [
+          {
+            "titulo": "Diário Oficial dos Municípios, 27/01/2026, edição 3892, p. 5, código E3E5E129: extrato do primeiro aditivo ao contrato 2025.09.09.01.",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116751_2026-01-26_5be7e518306c0992fdd7019f878a8434.pdf&m=sigpub.publicacao"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 6278069.56,
@@ -3368,7 +3464,21 @@
         ]
       },
       "responsabilidade": "A Secretaria de Saúde gere o pagamento e, pela Lei 2.321/2026, elabora a folha de incentivos. A associação aparece como destinatária nos registros históricos. Cada agente deve poder conferir o próprio recebimento sem divulgar sua conta bancária.",
-      "leitura_dos_registros": "O valor de R$ 1.310.843,69 é o recorte de pagamentos históricos conciliados. A lei de setembro disciplina a forma de pagamento dos incentivos a partir de sua vigência. São marcos diferentes da prestação de contas."
+      "leitura_dos_registros": "O valor de R$ 1.310.843,69 é o recorte de pagamentos históricos conciliados. A lei de setembro disciplina a forma de pagamento dos incentivos a partir de sua vigência. São marcos diferentes da prestação de contas.",
+      "destino_recursos": {
+        "previsto": "A contabilidade registra R$ 1.310.843,69 pagos à associação como incentivo, sob a fonte federal 604. A Lei Municipal 2.321/2026 passou a prever o depósito direto dos incentivos abrangidos na conta do agente comunitário de saúde.",
+        "usos": "A aplicação a conferir é o pagamento do incentivo aos profissionais que preenchiam as condições, com competência, valor individual e comprovante. A lei atual indica o caminho daqui em diante. O período em que o dinheiro passou pela associação deve ser examinado à luz das regras e dos atos daquele período.",
+        "fontes": [
+          {
+            "titulo": "Lei Municipal 2.321/2026, arts. 1º a 3º",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/6579A534"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 1631130.25,
@@ -4427,7 +4537,25 @@
         ]
       },
       "responsabilidade": "A Secretaria de Saúde promoveu o credenciamento, contratou e deve conferir as escalas. Integra Med, COPMS e COOPBRASIL aparecem em momentos diferentes do cadastro. O Judiciário deve ser citado pelo teor e alcance de cada ato do processo.",
-      "leitura_dos_registros": "O valor do contrato, os empenhos, as habilitações e o período de credenciamento respondem a perguntas diferentes. A data da assinatura ajuda a reconstruir a distribuição inicial da demanda, e a escala é a prova necessária para examinar a execução."
+      "leitura_dos_registros": "O valor do contrato, os empenhos, as habilitações e o período de credenciamento respondem a perguntas diferentes. A data da assinatura ajuda a reconstruir a distribuição inicial da demanda, e a escala é a prova necessária para examinar a execução.",
+      "destino_recursos": {
+        "previsto": "O contrato de R$ 11.128.683,28 com a Integra Med tem por objeto serviços médicos pelo credenciamento. O valor do instrumento indica a dimensão da contratação. A despesa de cada mês deve corresponder aos plantões solicitados, cumpridos e atestados.",
+        "usos": "A verba deve se converter em horas de atendimento nos locais e especialidades previstos. A comparação útil é entre escala publicada, horas realmente cobertas e nota fiscal. Quando há mais de um habilitado, a regra de distribuição também ajuda a explicar por que cada empresa recebeu determinada parcela da demanda.",
+        "fontes": [
+          {
+            "titulo": "COPMS: habilitação no credenciamento 001/2025-SESA, DOM de 10/11/2025, p. 4, código 514E48FC.",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/4CAC8C67#page=4"
+          },
+          {
+            "titulo": "COOPBRASIL: habilitação no mesmo credenciamento, DOM de 17/11/2025, p. 2, código 98B045DA.",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108993_2025-11-14_8c00726317543c22a58b575813cdb740.pdf&m=sigpub.publicacao#page=2"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 8439901.2,
@@ -4788,7 +4916,21 @@
       },
       "responsabilidade": "A Secretaria responsável autuou a concorrência. A comissão conduziu o procedimento e a autoridade competente homologou. A empresa do ex-diretor é a contratada. Os registros de lotação e desligamento devem ser lidos junto aos atos de participação.",
       "leitura_dos_registros": "A folha situa o vínculo no período de abertura. O processo mostra a apresentação da proposta e a homologação. A hipótese de interferência exige prova do papel exercido na preparação ou nas decisões, além do registro de um único licitante.",
-      "situacao_das_medidas": "A concorrência foi homologada e os pagamentos estão no recorte. Falta localizar manifestação específica sobre a cronologia do vínculo funcional."
+      "situacao_das_medidas": "A concorrência foi homologada e os pagamentos estão no recorte. Falta localizar manifestação específica sobre a cronologia do vínculo funcional.",
+      "destino_recursos": {
+        "previsto": "A concorrência CE-006/2025 foi aberta para serviços de projetos de engenharia. Cada pagamento deve estar ligado ao projeto ou serviço técnico que a Prefeitura pediu, recebeu e aprovou.",
+        "usos": "Conforme a ordem de serviço, a despesa pode custear levantamentos, desenhos, orçamento de obra e demais peças técnicas exigidas para licitar uma intervenção. Os projetos entregues, os responsáveis técnicos e os pagamentos de cada etapa permitem saber a que obra serviu o dinheiro. O orçamento para projetar e o orçamento para executar a obra devem ser identificados separadamente.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 2043090.85,
@@ -4946,7 +5088,21 @@
       },
       "responsabilidade": "A Secretaria do Meio Ambiente conduziu o credenciamento e acompanha o serviço. O servidor aparece na folha e como sócio da empresa. A autoridade e a comissão que apreciaram a habilitação respondem pelos atos que lhes cabiam.",
       "leitura_dos_registros": "A folha mostra o vínculo na Secretaria. O cadastro empresarial situa a abertura da empresa. O edital e a homologação mostram a entrada no credenciamento. A ordem de atendimento tem de confirmar se a empresa chegou a executar serviços.",
-      "situacao_das_medidas": "A empresa consta da homologação do credenciamento. O recorte ainda não mostra revisão dos impedimentos nem a distribuição efetiva dos atendimentos."
+      "situacao_das_medidas": "A empresa consta da homologação do credenciamento. O recorte ainda não mostra revisão dos impedimentos nem a distribuição efetiva dos atendimentos.",
+      "destino_recursos": {
+        "previsto": "O credenciamento da Secretaria do Meio Ambiente prevê serviços de castração. Eventuais pagamentos à clínica devem seguir as ordens de atendimento e os procedimentos prestados. O vínculo temporário do profissional também tem atribuições e remuneração próprias na folha.",
+        "usos": "Na prática, a despesa de castração deve ser ligada ao número de procedimentos e aos itens de atendimento incluídos no credenciamento. Remuneração pelo cargo e cobrança da clínica precisam de registros distintos para verificar o que cada vínculo remunerou e se algum atendimento foi contado duas vezes.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     }
   },
   {
@@ -5052,7 +5208,25 @@
       },
       "responsabilidade": "Infraestrutura e Meio Ambiente aparecem como locatárias em seus respectivos processos. O proprietário é o mesmo cadastrado nos atos. Cada Secretaria precisa apresentar o seu contrato, o fiscal designado e a área entregue.",
       "leitura_dos_registros": "Compare as descrições e datas nos dois processos e, depois, o que saiu do Tesouro para o proprietário. A identificação rural pode abranger áreas distintas. O ponto decisivo é saber se o mesmo espaço e os mesmos meses foram cobrados duas vezes.",
-      "situacao_das_medidas": "As duas locações constam dos registros consultados. A eventual substituição depende do termo e da conferência de pagamentos de cada Secretaria."
+      "situacao_das_medidas": "As duas locações constam dos registros consultados. A eventual substituição depende do termo e da conferência de pagamentos de cada Secretaria.",
+      "destino_recursos": {
+        "previsto": "Os contratos de locação identificam o depósito ou a destinação de resíduos como finalidade e devem pagar pelo uso da área efetivamente disponibilizada no período contratado. O primeiro aluguel foi de R$ 180 mil por 12 meses.",
+        "usos": "As matrículas, a delimitação da área ocupada e os comprovantes de uso mostram se o dinheiro pagou estruturas distintas ou se os dois contratos cobriram parte da mesma área e do mesmo período. Se for comprovado pagamento em duplicidade, é essa parcela que precisa ser apurada para restituição. Recursos municipais que deixem de ser comprometidos podem voltar ao planejamento conforme sua fonte.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
+      }
     }
   },
   {
@@ -5234,7 +5408,25 @@
       },
       "responsabilidade": "A Secretaria de Educação define a necessidade pedagógica, a quantidade e a forma de compra. A Multiplus aparece como fornecedora nos dois processos. As escolas e os responsáveis pelo recebimento podem comprovar a entrega por série.",
       "leitura_dos_registros": "Separe os dois processos e leia a justificativa do maior junto ao objeto, à lista de itens e ao preço. O texto incompatível é documentável. Sua repercussão depende das demais peças e da execução.",
-      "situacao_das_medidas": "Os dois processos tiveram registros de contratação. Falta localizar resposta da Educação sobre a justificativa de outra disciplina e comprovação da entrega por escola."
+      "situacao_das_medidas": "Os dois processos tiveram registros de contratação. Falta localizar resposta da Educação sobre a justificativa de outra disciplina e comprovação da entrega por escola.",
+      "destino_recursos": {
+        "previsto": "Os R$ 1.821.695 pagos com o Fundeb foram destinados aos kits de alfabetização e matemática. O objeto a conferir é o material didático que deveria chegar às turmas das séries atendidas.",
+        "usos": "A parcela do Fundeb que admite despesas de manutenção e desenvolvimento do ensino pode, conforme as regras do fundo, custear material didático e outros itens pedagógicos. A Prefeitura precisa mostrar quantidades, escolas que receberam os kits e relação com o currículo. A reserva legal para remuneração dos profissionais da educação em exercício tem disciplina própria.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei do Fundeb, arts. 25, 26 e 26-A",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14113.htm#art25"
+          },
+          {
+            "titulo": "Lei de Diretrizes e Bases da Educação, art. 70",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm#art70"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 1821695.0,
@@ -6056,7 +6248,21 @@
       },
       "responsabilidade": "Executivo e Legislativo são contratantes distintos. Meritus e Método aparecem em instrumentos diferentes. Ordenadores e fiscais de cada Poder devem responder pelos respectivos produtos e pela guarda segregada dos registros.",
       "leitura_dos_registros": "Os cadastros societários comprovam o vínculo comum. Os contratos, as notas e os registros de pagamentos mostram a relação financeira. A hipótese de duplicidade exige confrontar o trabalho entregue em cada unidade e competência.",
-      "situacao_das_medidas": "Os contratos e o quadro societário foram identificados. O dossiê ainda não localizou ato específico sobre segregação de funções e acesso aos arquivos."
+      "situacao_das_medidas": "Os contratos e o quadro societário foram identificados. O dossiê ainda não localizou ato específico sobre segregação de funções e acesso aos arquivos.",
+      "destino_recursos": {
+        "previsto": "As contratações pagam serviços contábeis para órgãos do Executivo e do Legislativo. Cada empenho deve indicar a unidade que demandou o serviço e os pagamentos devem corresponder aos produtos aceitos por aquele órgão.",
+        "usos": "Na prática, esses serviços podem produzir balancetes, demonstrativos fiscais e peças de prestação de contas, conforme cada contrato. Listar o produto entregue por empresa, competência e órgão permite verificar se o mesmo trabalho foi cobrado em instrumentos distintos e se a Câmara recebeu apoio próprio para exercer sua fiscalização.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 2758000.0,
@@ -6510,7 +6716,21 @@
       },
       "responsabilidade": "Cada unidade gestora precisa demonstrar sua previsão de compras, autorizações e atestes. Os fornecedores aparecem nos processos identificados. A contratação por órgãos distintos exige conferir a autonomia e o objeto de cada demanda.",
       "leitura_dos_registros": "As duas compras da STDS somam R$ 84.001 no recorte. Para avaliar o limite, confira o exercício, a unidade, a natureza da demanda e outras contratações correlatas. Nos projetos de consultoria, compare os textos e, principalmente, os produtos entregues.",
-      "situacao_das_medidas": "As dispensas constam dos respectivos registros. A apuração ainda não localizou resposta à comparação por unidade e por natureza dos objetos."
+      "situacao_das_medidas": "As dispensas constam dos respectivos registros. A apuração ainda não localizou resposta à comparação por unidade e por natureza dos objetos.",
+      "destino_recursos": {
+        "previsto": "Os R$ 84.001 das duas dispensas na assistência social destinavam-se a material de papelaria. As contratações de consultoria devem pagar pelos produtos ou atividades previstos para cada Secretaria.",
+        "usos": "A papelaria deve aparecer em requisições e entregas identificadas às unidades que a utilizaram. A consultoria deve produzir entregas verificáveis, como relatórios ou trabalhos técnicos contratados. Planejar o volume anual dessas demandas permitiria comparar preços e destinar à própria política pública eventual economia, conforme a fonte e a dotação.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 464116.41,
@@ -6894,7 +7114,29 @@
         ]
       },
       "responsabilidade": "O TCE-CE atuou no procedimento de pré-qualificação. A Prefeitura anulou essa etapa e contratou a Ecomill por outro procedimento. A Câmara registrou a cobrança sobre a antiga ferrovia. Cabe à fiscalização municipal apresentar rotas e medições.",
-      "leitura_dos_registros": "O despacho cautelar explica requisitos e custos questionados. A sentença registra a extinção sem exame de mérito. O contrato de 2026 e a sessão de novembro precisam ser lidos como atos distintos."
+      "leitura_dos_registros": "O despacho cautelar explica requisitos e custos questionados. A sentença registra a extinção sem exame de mérito. O contrato de 2026 e a sessão de novembro precisam ser lidos como atos distintos.",
+      "destino_recursos": {
+        "previsto": "Os R$ 13,8 milhões eram estimativa do processo suspenso pelo TCE para serviços como coleta, varrição e capina. O contrato posterior tem seu próprio preço, rotas e itens. A aplicação deve ser conferida pelo instrumento efetivamente utilizado.",
+        "usos": "Os moradores deveriam ver o recurso em coleta regular, ruas atendidas pela varrição e trechos capinados segundo as metas contratadas. A cobrança sobre a antiga ferrovia precisa ser cruzada com a área prevista no contrato e as ordens emitidas, para saber que serviço cabia naquele ponto e se foi atestado.",
+        "fontes": [
+          {
+            "titulo": "Despacho cautelar do TCE-CE 3459/2025",
+            "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=25060216081775700000154676840"
+          },
+          {
+            "titulo": "Extrato do contrato 2026.01.07.03, p. 2",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116740_2026-01-09_0a0fdce2b6fd14ecb29f1ff9d4d8ec41.pdf&m=sigpub.publicacao#page=2"
+          },
+          {
+            "titulo": "Requerimento 219, sessão de 24/11, a partir de 06:08",
+            "url": "https://www.youtube.com/watch?v=9BaP5VVZYb8&t=368s"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 8093532.26,
@@ -7067,7 +7309,21 @@
       },
       "responsabilidade": "As unidades e fornecedores aparecem nos respectivos registros e quadros. A solicitação de esclarecimento deve ser endereçada a quem autorizou ou atestou cada despesa, conforme o documento de origem.",
       "leitura_dos_registros": "Leia cada linha como uma pergunta verificável. Identifique o processo, se o valor foi estimado, contratado, empenhado ou pago, e qual documento comprovaria entrega ou justificativa.",
-      "situacao_das_medidas": "O quadro preserva os atos localizados por item. Cada linha exige verificar, no respectivo processo, se houve esclarecimento ou correção posterior."
+      "situacao_das_medidas": "O quadro preserva os atos localizados por item. Cada linha exige verificar, no respectivo processo, se houve esclarecimento ou correção posterior.",
+      "destino_recursos": {
+        "previsto": "O fardamento deve chegar ao público indicado na contratação. O aluguel de máquinas deve cobrir as horas de serviço pedidas e realizadas. Os outros gastos reunidos no quadro da matéria têm objetos próprios, com fontes e etapas de execução diferentes.",
+        "usos": "Para o fardamento, a prova útil é a quantidade recebida e distribuída. Para as máquinas, são as horas atestadas, os locais atendidos e o serviço feito. Cada processo precisa mostrar quanto foi efetivamente pago e se a entrega corresponde ao gasto.",
+        "fontes": [
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          },
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos públicos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      }
     }
   },
   {
@@ -7267,7 +7523,21 @@
         ]
       },
       "responsabilidade": "As unidades demandantes produzem a descrição da necessidade. Compras e jurídico examinam peças dentro de suas atribuições. A autoridade que autoriza precisa ter à disposição justificativas específicas e os órgãos de controle examinam atos pontuais.",
-      "leitura_dos_registros": "Compare a informação exigida com o que aparece no documento. No material didático, a justificativa trata de outra disciplina. Em outros processos, verifique de onde vieram referências de preço, quantidades e texto reaproveitado."
+      "leitura_dos_registros": "Compare a informação exigida com o que aparece no documento. No material didático, a justificativa trata de outra disciplina. Em outros processos, verifique de onde vieram referências de preço, quantidades e texto reaproveitado.",
+      "destino_recursos": {
+        "previsto": "Cada contratação deve financiar a necessidade indicada no seu processo. A consultoria deve produzir o trabalho técnico pedido, a locação de geradores deve atender aos locais e ao tempo de uso previstos e a restauração deve recuperar o acervo especificado.",
+        "usos": "Antes de comprometer a verba, a Administração precisa dimensionar produtos técnicos, horas de geração ou quantidade de fotografias. Isso permite pagar pela necessidade real e identificar o que pode ficar disponível para outras ações autorizadas no mesmo orçamento, caso a economia se confirme.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     }
   },
   {
@@ -7356,7 +7626,21 @@
       },
       "responsabilidade": "O órgão contratante é responsável por publicar os instrumentos aplicáveis no PNCP. O portal nacional é a base consultada. O Diário Oficial, o portal municipal e o TCE fornecem identificadores para repetir a busca.",
       "leitura_dos_registros": "O levantamento do dossiê preserva o resultado da consulta de 25/11 e os termos de busca. Uma nova consulta precisa conferir o CNPJ da unidade, número do processo, modalidade e objetos alternativos, sem tratar erro de sistema como ausência de publicação.",
-      "situacao_das_medidas": "A pesquisa no PNCP foi registrada com data e filtros. A publicação de cada contrato ainda deve ser confirmada com o órgão responsável."
+      "situacao_das_medidas": "A pesquisa no PNCP foi registrada com data e filtros. A publicação de cada contrato ainda deve ser confirmada com o órgão responsável.",
+      "destino_recursos": {
+        "previsto": "Os R$ 865 mil dos shows de 2025 foram contratados para duas apresentações no aniversário de Acopiara. A falta de correspondência na busca documentada no PNCP dificulta identificar o que fez parte de cada cachê e como a despesa foi formada.",
+        "usos": "A publicação dos instrumentos e seus custos permite conferir quais partes do preço pagaram apresentação, pessoal ou logística, conforme o contrato, e comparar a parte municipal com outras escolhas do orçamento cultural. A parcela federal deve cumprir o instrumento que autorizou a transferência.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
+      }
     }
   },
   {
@@ -7487,7 +7771,25 @@
         ]
       },
       "responsabilidade": "As partes apresentam fatos e pedidos nos autos. O Judiciário decide questões específicas. As Secretarias devem explicar os atos sob sua responsabilidade. O painel reúne esses papéis sem atribuir a uma parte a palavra final.",
-      "leitura_dos_registros": "Leia a coluna do documento ou ato judicial junto à conclusão de cada linha. Uma liminar pode impor medida provisória. Uma petição expõe a tese de quem a apresentou. O resultado e o andamento precisam ser conferidos processo a processo."
+      "leitura_dos_registros": "Leia a coluna do documento ou ato judicial junto à conclusão de cada linha. Uma liminar pode impor medida provisória. Uma petição expõe a tese de quem a apresentou. O resultado e o andamento precisam ser conferidos processo a processo.",
+      "destino_recursos": {
+        "previsto": "Os processos reúnem objetos e fontes diferentes, entre eles saúde e bolsas do Capacita+. Os valores discutidos devem ser examinados pelo contrato, edital ou programa a que pertencem e pelo alcance das decisões de cada processo.",
+        "usos": "Na saúde, a prova financeira deve chegar aos serviços contratados e atestados. Em programas de bolsa, a trilha vai da previsão orçamentária ao beneficiário habilitado e às condições do edital. Para calcular impacto ou saldo, é preciso conferir o que estava previsto, o que foi suspenso e o que chegou a ser pago em cada caso.",
+        "fontes": [
+          {
+            "titulo": "Constituição Federal, direitos e controle da Administração",
+            "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
+      }
     }
   },
   {
@@ -7702,7 +8004,25 @@
       },
       "responsabilidade": "Os perfis da Prefeitura, de Secretarias e de agentes públicos citados são as fontes das postagens. O órgão que licencia, contrata, paga ou recebe a obra deve ser identificado pelo ato correspondente.",
       "leitura_dos_registros": "As capturas preservadas mostram a linguagem e a data da publicação. Contratos, licitações e dados financeiros mostram o que pôde ser confirmado. As fontes usadas também ajudam a identificar quando o anúncio se referia a uma etapa parcial.",
-      "situacao_das_medidas": "As divulgações foram preservadas e comparadas aos documentos. Eventuais correções devem ser verificadas nas publicações e perfis originais."
+      "situacao_das_medidas": "As divulgações foram preservadas e comparadas aos documentos. Eventuais correções devem ser verificadas nas publicações e perfis originais.",
+      "destino_recursos": {
+        "previsto": "Os anúncios examinados tratam de objetos diferentes. A verba habitacional tem finalidade de construir as moradias, o credenciamento de castração remunera procedimentos e o Festeja tem despesas próprias com apresentações.",
+        "usos": "Em cada anúncio, o leitor deve conseguir identificar o ente financiador, a entrega contratada e o documento de execução. É possível conferir as etapas das casas pelas medições, as castrações pelo total atestado de procedimentos e o festival pelas atrações e despesas discriminadas.",
+        "fontes": [
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          },
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos públicos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     }
   },
   {
@@ -7922,7 +8242,25 @@
       },
       "responsabilidade": "Prefeitura, Estado e União podem aparecer na mesma obra em papéis distintos. Na CE-166, o contrato identifica a SOP como contratante. A participação municipal, quando houver, precisa ser identificada por documento.",
       "leitura_dos_registros": "Compare o texto das postagens com os atos reproduzidos na tabela. Para a CE-166, o Diário Oficial estadual delimita 18,99 km entre a CE-371 e o Ebron e informa o valor assinado pela SOP.",
-      "situacao_das_medidas": "O confronto registrou os instrumentos localizados para cada anúncio. Uma correção de autoria ou etapa deve ser conferida no perfil que publicou a mensagem."
+      "situacao_das_medidas": "O confronto registrou os instrumentos localizados para cada anúncio. Uma correção de autoria ou etapa deve ser conferida no perfil que publicou a mensagem.",
+      "destino_recursos": {
+        "previsto": "Cada obra ou programa anunciado deve usar as verbas do instrumento que o financia. Nos exemplos documentados, o dinheiro da rodovia estadual tem um trecho definido, e a verba federal das 40 moradias financia a construção das casas.",
+        "usos": "Para o morador, o resultado esperado aparece em quilômetros de pista liberados, obras escolares aptas a receber alunos ou moradias entregues. A indicação de quem pagou e de quem contratou permite cobrar a entrega e verificar separadamente o que foi custeado com recursos de Acopiara.",
+        "fontes": [
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          },
+          {
+            "titulo": "Diário Oficial do Ceará · contrato 119/2026, p. 20",
+            "url": "https://imagens.seplag.ce.gov.br/PDF/20260915/do20260915p01.pdf#page=20"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
+      }
     }
   },
   {
@@ -8088,7 +8426,25 @@
       },
       "responsabilidade": "A Secretaria responde pelo planejamento setorial. O Conselho e o Fundo têm os papéis previstos nos atos de criação. O concedente federal acompanha o convênio usado no evento, conforme objeto e vigência.",
       "leitura_dos_registros": "A entrada no Mapa, a criação do Fundo e a execução de despesa são etapas distintas. Leia as leis e o anúncio com o extrato do convênio e as datas dos contratos de shows, preservando o recorte analisado.",
-      "situacao_das_medidas": "Foram instituídos instrumentos municipais de turismo e identificado um convênio ligado ao evento. A execução do Fundo e as atas do Conselho ainda precisam ser obtidas."
+      "situacao_das_medidas": "Foram instituídos instrumentos municipais de turismo e identificado um convênio ligado ao evento. A execução do Fundo e as atas do Conselho ainda precisam ser obtidas.",
+      "destino_recursos": {
+        "previsto": "A entrada no Mapa do Turismo habilita o Município a disputar oportunidades conforme as regras federais. A apuração não identificou dotação no Fundo Municipal de Turismo no recorte. A verba federal encontrada para shows deve seguir o instrumento do evento.",
+        "usos": "Com orçamento turístico próprio ou transferência que autorizasse essas despesas, Acopiara poderia financiar um inventário de atrativos, sinalização de roteiros e qualificação de quem atende visitantes. São entregas que um plano municipal pode priorizar e medir. O convênio dos shows precisa ser conferido pelo objeto que foi aprovado.",
+        "fontes": [
+          {
+            "titulo": "Constituição Federal, direitos e controle da Administração",
+            "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          },
+          {
+            "titulo": "Ministério do Turismo · regras do Mapa do Turismo Brasileiro",
+            "url": "https://www.gov.br/turismo/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/programa-de-regionalizacao-do-turismo-2/mapa-do-turismo-brasileiro"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
+      }
     }
   },
   {
@@ -8494,7 +8850,29 @@
         ]
       },
       "responsabilidade": "Os Poderes e Secretarias mencionados respondem pelos cargos que ocupam. O ato de nomeação, a forma de ingresso e o grau de parentesco devem ser atribuídos a suas fontes. Eleição, concurso, comissão e contrato temporário têm regras próprias.",
-      "leitura_dos_registros": "Cada linha deve ser lida em dois passos. Primeiro, confira o cargo e o período. Depois, verifique se o parentesco está em ato público, fonte independente ou informação recebida. Vínculos não demonstrados no acervo não ganham força por aparecerem no mesmo quadro."
+      "leitura_dos_registros": "Cada linha deve ser lida em dois passos. Primeiro, confira o cargo e o período. Depois, verifique se o parentesco está em ato público, fonte independente ou informação recebida. Vínculos não demonstrados no acervo não ganham força por aparecerem no mesmo quadro.",
+      "destino_recursos": {
+        "previsto": "A folha remunera as funções públicas identificadas, como coordenação financeira, gestão de obras, procuradoria e assessoria legislativa. Cada pagamento deve corresponder ao cargo, ao período e às atribuições previstos no ato de nomeação.",
+        "usos": "O que a população deve receber em troca são as atividades do cargo, como acompanhamento de contratos, controle financeiro, assessoramento ou trabalho jurídico, conforme o caso. Folha, nomeações e registros de atuação ajudam a verificar essa correspondência. Os valores de uma secretaria e os da Câmara devem ser lidos em seus próprios orçamentos.",
+        "fontes": [
+          {
+            "titulo": "Prefeitura de Acopiara, página da Procuradoria Geral: Francisco Marlúcio Paz Lima Júnior e nomeação 008/2025.",
+            "url": "https://www.acopiara.ce.gov.br/secretaria.php?sec=10"
+          },
+          {
+            "titulo": "Prefeitura de Acopiara, Secretaria de Infraestrutura: Francisco Rubens Félix Martins.",
+            "url": "https://www.acopiara.ce.gov.br/secretaria.php?sec=12"
+          },
+          {
+            "titulo": "Portal da Transparência municipal: folhas por competência de janeiro/2025 a outubro/2026; cargos, matrículas, lotações e tipos de vínculo examinados separadamente.",
+            "url": "https://www.acopiara.ce.gov.br/recursoshumanos.php"
+          },
+          {
+            "titulo": "Constituição Federal, arts. 29-A e 37",
+            "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        ]
+      }
     },
     "conferencia": [
       "O CNES do hospital reúne 40 registros de ocupação médica correspondentes a 38 nomes distintos; há 33 registros temporários correspondentes a 31 nomes. As exportações da folha já foram obtidas e conferidas para o quadro de jornadas; a correspondência entre cada registro CNES e a folha exige identificador profissional e competência. O cadastro não comprova sozinho vínculo funcional ou presença na escala.",
@@ -8697,7 +9075,29 @@
       },
       "responsabilidade": "A União registra transferências. A Fazenda municipal registra ingressos, saldos e fontes. As Secretarias executoras devem mostrar o serviço, o pagamento e eventuais devoluções por programa.",
       "leitura_dos_registros": "Compare receitas e despesas do mesmo programa, fonte e data de corte. O valor sem registro correspondente é uma diferença de conciliação. A movimentação bancária e o balanço informam se o recurso permaneceu disponível ou foi usado em outra classificação.",
-      "situacao_das_medidas": "O recorte de receitas e despesas foi conciliado até onde os registros permitiram. Falta o demonstrativo da Tesouraria para explicar as diferenças por fonte."
+      "situacao_das_medidas": "O recorte de receitas e despesas foi conciliado até onde os registros permitiram. Falta o demonstrativo da Tesouraria para explicar as diferenças por fonte.",
+      "destino_recursos": {
+        "previsto": "Os cerca de R$ 12 milhões sem despesa conciliada no recorte agregam programas diferentes. Cada transferência deve seguir sua finalidade e fonte. O saldo disponível e o calendário de uso dependem da conciliação bancária e contábil de cada programa.",
+        "usos": "Conforme o instrumento, as ações de saúde podem custear equipes, consultas e insumos. O transporte escolar atende estudantes nas rotas elegíveis. Alimentação escolar e assistência social têm regras e públicos próprios. O extrato e a prestação de contas de cada fonte devem indicar o que ainda pode ser executado ou precisa ser devolvido.",
+        "fontes": [
+          {
+            "titulo": "Acopiara Transparente · planilha de transferências federais por fonte",
+            "url": "https://acopiaratransparente.com.br/data/transferencias-federais-resumo.csv"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          },
+          {
+            "titulo": "Lei Complementar 141/2012, arts. 2º a 4º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm#art2"
+          },
+          {
+            "titulo": "Lei do Programa Nacional de Apoio ao Transporte Escolar",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.880.htm#art2"
+          }
+        ]
+      }
     },
     "conferencia": [
       "O total geral identificado na base federal de janeiro de 2025 a novembro de 2026, parcial, é de R$ 273.927.188,96. Este caso compara R$ 68.628.125,34 de programas selecionados somente até setembro de 2026. FPM, Fundeb e outras ações têm bases e verificações próprias; os períodos e as contas completas estão na página O dinheiro. Os dois valores representam universos diferentes e não devem ser somados.",
@@ -9019,7 +9419,25 @@
         ]
       },
       "responsabilidade": "Acopiara e os demais gestores alimentam cadastros e mantêm escalas. Os profissionais têm vínculos próprios. Cabe à direção das unidades comprovar presença e cobertura dos turnos pagos.",
-      "leitura_dos_registros": "O cruzamento usa vínculos administrativos e cargas horárias declaradas. Para qualquer caso individual compare datas de início e fim, turno real, deslocamento e eventuais registros desatualizados. O total declarado não é a jornada efetivamente cumprida."
+      "leitura_dos_registros": "O cruzamento usa vínculos administrativos e cargas horárias declaradas. Para qualquer caso individual compare datas de início e fim, turno real, deslocamento e eventuais registros desatualizados. O total declarado não é a jornada efetivamente cumprida.",
+      "destino_recursos": {
+        "previsto": "Os pagamentos da folha remuneram o trabalho dos profissionais em cada vínculo. As horas declaradas no CNES orientam a conferência, que deve chegar a escalas, frequência e atendimentos no mesmo período da folha.",
+        "usos": "O dinheiro destinado a plantões e equipes deve garantir cobertura nas unidades nos horários contratados. Se a auditoria comprovar hora paga sem serviço, é essa parcela que deve ser quantificada para eventual restituição e correção das escalas. Uma hora cadastrada em outro município, sozinha, não estabelece o valor pago indevidamente por Acopiara.",
+        "fontes": [
+          {
+            "titulo": "Folhas oficiais de Acopiara: exportações por competência, com matrículas e cargos separados e repetição exata excluída. Médias e máximos das 21 linhas reproduzidos em 27/11/2026.",
+            "url": "https://www.acopiara.ce.gov.br/recursoshumanos.php"
+          },
+          {
+            "titulo": "Lei Complementar 141/2012, arts. 2º a 4º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm#art2"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "precedente": {
       "titulo": "O precedente em Acopiara: condenação em primeiro grau, recurso pendente",
@@ -9379,7 +9797,25 @@
         ]
       },
       "responsabilidade": "A Promotoria conduz o procedimento. Educação e Infraestrutura são destinatárias das requisições identificadas. Os servidores citados podem demonstrar jornada, tarefas e eventuais compatibilidades. Recursos Humanos deve preservar os registros funcionais.",
-      "leitura_dos_registros": "A certidão de 24/11 documenta a situação das respostas naquele momento. A representação é a origem das alegações. Comprovantes de trabalho em outra cidade ajudam a formular perguntas de horário, mas não substituem o ponto municipal."
+      "leitura_dos_registros": "A certidão de 24/11 documenta a situação das respostas naquele momento. A representação é a origem das alegações. Comprovantes de trabalho em outra cidade ajudam a formular perguntas de horário, mas não substituem o ponto municipal.",
+      "destino_recursos": {
+        "previsto": "A despesa de pessoal deve remunerar o trabalho correspondente ao cargo, à lotação e à jornada. Para os três vínculos examinados, o Ministério Público pediu a documentação que permite confrontar a folha com a presença no serviço.",
+        "usos": "Fichas, frequência e registros de atividade permitem identificar quais funções foram cumpridas e em que períodos. Se vier a ser demonstrado pagamento sem trabalho, pode-se apurar o valor daquele período e a providência de ressarcimento cabível. A ausência de resposta certificada, por si só, não quantifica prejuízo.",
+        "fontes": [
+          {
+            "titulo": "Portal oficial de Acopiara: folhas de pagamento, competências de janeiro de 2025 a outubro de 2026; exportações JSON consultadas em 27/11/2026.",
+            "url": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2026&MES=10FN"
+          },
+          {
+            "titulo": "Constituição Federal, arts. 29-A e 37",
+            "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "precedente": {
       "titulo": "O precedente em Acopiara: condenação em primeiro grau, recurso pendente",
@@ -10158,7 +10594,25 @@
       },
       "responsabilidade": "A Secretaria de Saúde e o Hospital mantêm os registros de vínculo e de execução. A clínica e seu quadro societário constam dos cadastros e instrumentos. É necessário identificar quem encaminha pacientes e quem atesta o que foi entregue.",
       "leitura_dos_registros": "O quadro societário mostra participação na clínica. O CNES e a folha situam o vínculo. O próximo passo é verificar as datas do contrato, os encaminhamentos e os atos assinados por cada responsável.",
-      "situacao_das_medidas": "O vínculo foi identificado nos cadastros consultados. Falta apurar se a Secretaria avaliou o conflito e quais atos registram a execução."
+      "situacao_das_medidas": "O vínculo foi identificado nos cadastros consultados. Falta apurar se a Secretaria avaliou o conflito e quais atos registram a execução.",
+      "destino_recursos": {
+        "previsto": "Os R$ 664.113 foram empenhados para a clínica de olhos. Devem remunerar os serviços oftalmológicos solicitados e prestados aos usuários encaminhados conforme o contrato.",
+        "usos": "A conferência deve mostrar quantos procedimentos de cada tipo foram autorizados, realizados e atestados, com dados agregados que preservem os pacientes. A folha de um médico do Hospital Municipal tem finalidade própria e exige conferência de vínculos, horários e participação na contratação.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "Lei Complementar 141/2012, arts. 2º a 4º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm#art2"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 1273289.05,
@@ -10360,7 +10814,29 @@
         ]
       },
       "responsabilidade": "As comissões e Secretarias guardam avaliações e decisões de recursos. O Ministério Público fez recomendação no caso dos professores. A liminar do Capacita+ é um ato daquele processo. Habitação exige a análise do próprio edital e da Caixa.",
-      "leitura_dos_registros": "O quadro compara critérios, divulgação, recursos e intervenção de controle em três procedimentos. Confirme o ato específico antes de atribuir aos demais o mesmo defeito ou efeito jurídico."
+      "leitura_dos_registros": "O quadro compara critérios, divulgação, recursos e intervenção de controle em três procedimentos. Confirme o ato específico antes de atribuir aos demais o mesmo defeito ou efeito jurídico.",
+      "destino_recursos": {
+        "previsto": "As três seleções tratam de benefícios e despesas distintas. No Capacita+, os valores de bolsa devem alcançar os beneficiários habilitados nas condições do programa. A licitação das 40 casas financia a obra, e a seleção de professores trata da ocupação de vagas de docência.",
+        "usos": "A consequência financeira de cada seleção pode ser conferida de forma diferente. No programa de bolsas, o controle cruza resultado, frequência ou atividade exigida e pagamento. Na habitação, marcos da construção e famílias selecionadas. Na educação, vagas, contratos e aulas asseguradas às turmas.",
+        "fontes": [
+          {
+            "titulo": "Edital das 40 moradias, item 7.1.1",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/FC609518#page=88"
+          },
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          },
+          {
+            "titulo": "MPCE · recomendação sobre a seleção de professores",
+            "url": "https://mpce.mp.br/mp-do-ceara-orienta-que-prefeitura-de-acopiara-anule-selecao-para-professores-por-ilegalidade-no-edital/"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     }
   },
   {
@@ -10626,7 +11102,25 @@
       },
       "responsabilidade": "A Secretaria municipal encaminha e acompanha a demanda de Acopiara. O consórcio e os serviços regionais registram a oferta e a produção. Os órgãos gestores devem explicar o pagamento e a utilização das cotas.",
       "leitura_dos_registros": "Os registros do recorte distinguem R$ 2,51 milhões de empenhos brutos, R$ 677 mil de anulações parciais e R$ 1,65 milhão de pagamentos válidos. A conciliação precisa identificar qual parte corresponde a rateio, custeio e produção, conforme os instrumentos.",
-      "situacao_das_medidas": "Os pagamentos e as anulações do recorte foram conciliados. A conferência das cotas e da produção exige dados da Secretaria e do consórcio."
+      "situacao_das_medidas": "Os pagamentos e as anulações do recorte foram conciliados. A conferência das cotas e da produção exige dados da Secretaria e do consórcio.",
+      "destino_recursos": {
+        "previsto": "Os R$ 1.652.002,77 identificados em pagamentos ao consórcio regional de saúde devem corresponder às obrigações assumidas por Acopiara nos instrumentos de rateio e de atendimento.",
+        "usos": "Conforme o pactuado, a contribuição ajuda a manter a oferta regional de consultas, exames e outros procedimentos. O valor total inclui a participação financeira da cidade e precisa ser cruzado com cotas, produção e fila. Um relatório por mês e tipo de procedimento mostra em que medida o financiamento virou acesso para o paciente.",
+        "fontes": [
+          {
+            "titulo": "Assembleia Legislativa · Lei estadual 14.459/2009 e consórcio de Iguatu",
+            "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2009/lei14459msg7131.pdf"
+          },
+          {
+            "titulo": "Lei Complementar 141/2012, arts. 2º a 4º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm#art2"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 2507252.24,
@@ -12395,7 +12889,33 @@
       },
       "responsabilidade": "As unidades compradoras definem demanda e autorizam abastecimentos. Fornecedores emitem notas e comprovantes. Os fiscais devem ligar litros, equipamento e serviço. As séries externas de preços oferecem referência de mercado para o cotejo.",
       "leitura_dos_registros": "Compare cada média mensal por tipo de diesel, praça, data e regra de fornecimento. Em paralelo, identifique os registros sem item e obtenha notas com discriminação. Valores agregados não substituem a conciliação por produto.",
-      "situacao_das_medidas": "Os preços e notas disponíveis foram comparados com a referência de Iguatu. Ainda faltam as notas e os registros de abastecimento para explicar lançamentos sem descrição."
+      "situacao_das_medidas": "Os preços e notas disponíveis foram comparados com a referência de Iguatu. Ainda faltam as notas e os registros de abastecimento para explicar lançamentos sem descrição.",
+      "destino_recursos": {
+        "previsto": "O combustível deve abastecer os veículos e máquinas a que cada fonte e contrato se destinam. O mesmo fornecedor pode atender rotas escolares, transporte de pacientes ou máquinas de infraestrutura, mas cada abastecimento precisa ter preço, litros, tipo de combustível e identificação do veículo.",
+        "usos": "Se uma revisão comprovar economia e respeitar a finalidade da verba, o saldo pode sustentar o atendimento vinculado, como manter rotas escolares regulares ou deslocamentos de pacientes, conforme a fonte. A comparação com postos de Iguatu é referência de preços. Uma economia efetiva depende de produto, local e condições comparáveis.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          },
+          {
+            "titulo": "09/11/2026 · talão 09110018 · R$ 325.396,09",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09110018&org=08&uni=01"
+          },
+          {
+            "titulo": "01/07/2026 · talão 01070042 · R$ 400.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=01070042&org=06&uni=02"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          }
+        ]
+      }
     },
     "financeiro": {
       "bruto": 2261081.07,
@@ -12465,7 +12985,29 @@
         ]
       },
       "responsabilidade": "A Secretaria de Educação é a responsável pela contratação municipal identificada. A Saraiva aparece no contrato de conclusão. O FNDE e o SIMEC registram informações federais. Fiscalização e escola podem comprovar entrega e abertura.",
-      "leitura_dos_registros": "O ID 1014871 liga o histórico de 2023 ao retrato posterior. A disputa e o valor constam do TCE. O aditivo publicado confirma o contrato e o objeto. Cada percentual do SIMEC deve ser acompanhado da data e do campo a que pertence."
+      "leitura_dos_registros": "O ID 1014871 liga o histórico de 2023 ao retrato posterior. A disputa e o valor constam do TCE. O aditivo publicado confirma o contrato e o objeto. Cada percentual do SIMEC deve ser acompanhado da data e do campo a que pertence.",
+      "destino_recursos": {
+        "previsto": "Os R$ 449.995,10 do contrato registrado no SIMEC destinam-se a retomar e concluir a quadra escolar de Ebron. A obra deve seguir os itens e quantidades previstos no projeto e no contrato de retomada.",
+        "usos": "O dinheiro deve resultar em uma quadra concluída, segura e liberada para uso da escola. Medições e termo de entrega permitem relacionar a despesa aos componentes executados e verificar quando a estrutura pôde receber aulas e atividades esportivas.",
+        "fontes": [
+          {
+            "titulo": "FNDE, base de obras do Ceará, ID 1014871",
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/par/pacto-nacional-pela-retomada-de-obras-da-educacao/media-1/nordeste/fnde_dados-detalhados-das-obras_ce.pdf"
+          },
+          {
+            "titulo": "SIMEC, ficha da quadra escolar, ID 1014871",
+            "url": "https://simec.mec.gov.br/painelObras/print.php?obra=1014871"
+          },
+          {
+            "titulo": "TCE-CE, Concorrência 2024.07.17.02, objeto, licitante e valor",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/236175/licit/170761"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
+        ]
+      }
     },
     "subtitulo": "O contrato e a retomada aparecem no painel federal. Falta confirmar quando os alunos puderam usar a quadra.",
     "valor": 449995.1,
@@ -12634,7 +13176,25 @@
         ]
       },
       "responsabilidade": "O Ministério Público ajuizou a ação. A Secretaria de Educação deve informar os profissionais, lotação, fluxo de atendimento e plano da rede. A Prefeitura apresentou defesa e pediu perícia. Ao Judiciário cabe decidir os pedidos.",
-      "leitura_dos_registros": "A inicial mostra o que o Ministério Público pediu. A defesa traz os serviços informados pelo Município. A manifestação de setembro de 2026 detalha a prova contábil requerida. Um pedido de perícia não demonstra que ela foi deferida ou realizada."
+      "leitura_dos_registros": "A inicial mostra o que o Ministério Público pediu. A defesa traz os serviços informados pelo Município. A manifestação de setembro de 2026 detalha a prova contábil requerida. Um pedido de perícia não demonstra que ela foi deferida ou realizada.",
+      "destino_recursos": {
+        "previsto": "A ação cobra a oferta de serviços de psicologia e serviço social na rede pública de educação básica. A Lei 13.935/2019 prevê equipes multiprofissionais. O custo e a forma de cobertura em Acopiara dependem da organização da rede e do orçamento adotado.",
+        "usos": "A legislação admite, cumpridas as condições, pagar esses profissionais com a parcela de até 30% do Fundeb que fica fora do mínimo reservado à remuneração dos profissionais da educação básica. Na prática, o orçamento deve financiar equipes que apoiem escolas, estudantes, famílias e profissionais da rede, com cobertura definida por unidade.",
+        "fontes": [
+          {
+            "titulo": "Lei Federal 13.935/2019",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13935.htm"
+          },
+          {
+            "titulo": "Manifestação municipal de 17/09/2026, documento PJe",
+            "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=26091711244648400000233787766"
+          },
+          {
+            "titulo": "Lei do Fundeb, arts. 25, 26 e 26-A",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14113.htm#art25"
+          }
+        ]
+      }
     },
     "subtitulo": "A ação civil e a defesa estão documentadas. A cobertura real das escolas depende da composição e da lotação das equipes.",
     "o_que_aconteceu": [
@@ -12773,6 +13333,28 @@
         "titulo": "A lista existe na contabilidade. O portal pode mostrá-la",
         "paragrafos": [
           "A Câmara tem como corrigir a informação de julho. A contabilidade e as portarias já permitem publicar os nove nomes, os valores e o motivo declarado. A Câmara ainda precisa explicar a divergência e apresentar os comprovantes de cada viagem."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "As portarias destinaram as diárias ao deslocamento para o Seminário Estadual das Escolas Legislativas, em Fortaleza. Os nove pagamentos de julho de 2025 encontrados somam R$ 9.411,60. O ato de cada concessão identifica a atividade, e o comprovante individual deve demonstrar a participação.",
+        "usos": "Com finalidade demonstrada, diárias cobrem despesas de viagem a serviço nas condições da norma aplicável. Para comparar prioridades no orçamento da Câmara, a Mesa poderia mostrar o custo e o resultado da capacitação externa frente a alternativas como capacitação local e atividades da escola legislativa, se previstas no orçamento.",
+        "fontes": [
+          {
+            "titulo": "Notas de pagamento de julho de 2025 no TCE-CE, órgão 01",
+            "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202507"
+          },
+          {
+            "titulo": "Realização do seminário em 2 de julho, p. 7",
+            "url": "https://www.ce.gov.br/egp/wp-content/uploads/sites/56/2025/08/REVISTA_28_julho_Final.pdf#page=7"
+          },
+          {
+            "titulo": "Portaria 062/2025 · Maria Simone Félix Gurgel Vieira",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/D4638CD5"
+          },
+          {
+            "titulo": "TCE-CE · Manual SIM 2026, registro de diárias",
+            "url": "https://www.tce.ce.gov.br/downloads/municipios/sim-documentacao-e-programas/Manual_SIM_2026_-_Municpios_vMAR-1.pdf"
+          }
         ]
       }
     },
@@ -13046,6 +13628,32 @@
         "titulo": "A conta saiu do caixa. A Prefeitura ainda deve mostrar a viagem",
         "paragrafos": [
           "A Prefeitura precisa explicar por que sua lista de diárias mostra zero para os dois exercícios e publicar os registros de forma que qualquer morador consiga ligá-los aos pagamentos. Nos congressos examinados, a auditoria confirmou o evento e identificou a despesa. Para fechar a conta, ainda é preciso confirmar a presença individual e obter as justificativas das concessões acima do limite ordinário. No Sana, oito notas comprovam o pagamento. A Prefeitura ainda precisa demonstrar o que os seis agentes foram fazer a serviço da cidade e que resultado trouxeram."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "Os R$ 327.300,50 levantados correspondem a diárias da Prefeitura, um gasto para viagens a serviço. A Lei Municipal 2.099/2022 disciplina a concessão, a divulgação e a comprovação. Cada pagamento pede vínculo entre a viagem, a atribuição do servidor e a atividade pública.",
+        "usos": "Viagens justificadas podem viabilizar, por exemplo, reuniões de regulação de saúde, atividades técnicas de habitação e capacitação que retorne em serviço para a cidade. Se uma viagem opcional for descartada antes da despesa, o saldo pode financiar outra ação da unidade somente quando a fonte e a dotação autorizarem. Para os pagamentos já feitos, o controle deve conferir a presença e o cumprimento da finalidade declarada.",
+        "fontes": [
+          {
+            "titulo": "Extrato municipal de pagamentos de diárias civis de 2025",
+            "url": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2025&elemento=33901400"
+          },
+          {
+            "titulo": "Extrato municipal de pagamentos de diárias civis de 2026",
+            "url": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2026&elemento=33901400"
+          },
+          {
+            "titulo": "Lei Municipal 2.099/2022, arts. 3º a 5º e Anexo I",
+            "url": "https://acopiaraprev.com.br/wp-content/uploads/2023/04/Lei-Municipal-2099-2022.pdf"
+          },
+          {
+            "titulo": "Diária para reunião sobre as 40 casas, nota 16100020",
+            "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=14100001&org=07&uni=01"
+          },
+          {
+            "titulo": "TCE-CE · Manual SIM 2026, registro de diárias",
+            "url": "https://www.tce.ce.gov.br/downloads/municipios/sim-documentacao-e-programas/Manual_SIM_2026_-_Municpios_vMAR-1.pdf"
+          }
         ]
       }
     },
@@ -13733,6 +14341,36 @@
         "titulo": "O passageiro precisa de data, plataforma e abrigo",
         "paragrafos": [
           "A Prefeitura deixou passar o prazo que divulgou, prorrogou a obra e chegou a novembro tendo de explicar por que ela não andava. O morador que depende do ônibus precisa saber onde embarcar e quando terá um terminal acessível e protegido da chuva. A Administração pode responder com as últimas medições, o cronograma, o termo de recebimento e o aviso de volta das linhas ao prédio."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "O convênio do Detran tem por objeto a reforma da rodoviária. O portal registra R$ 600 mil em duas entradas. Os R$ 996.251,59 da apuração correspondem a pagamentos identificados em dois contratos, de períodos diferentes. O extrato sozinho não mostra quanto de cada repasse pagou cada medição.",
+        "usos": "O dinheiro deve se transformar nos serviços de reforma previstos no plano, como melhorias nas instalações para embarque e atendimento aos passageiros, conforme os itens contratados. As medições devem mostrar o ponto atendido e o que foi entregue para uso, com indicação da fonte estadual ou municipal de cada pagamento.",
+        "fontes": [
+          {
+            "titulo": "Contrato inicial da P2J e cadastro municipal",
+            "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2838"
+          },
+          {
+            "titulo": "Convênio, plano de trabalho e resposta do Detran à Alece",
+            "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/pl256_26.pdf"
+          },
+          {
+            "titulo": "09/04/2026 · talão 09040021 · R$ 50.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09040021&org=09&uni=01"
+          },
+          {
+            "titulo": "22/04/2026 · talão 22040022 · R$ 550.000,00",
+            "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=22040022&org=09&uni=01"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, art. 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm#art8"
+          },
+          {
+            "titulo": "Lei 4.320/1964, arts. 62 e 63",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          }
         ]
       }
     },

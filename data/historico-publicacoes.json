@@ -4,8 +4,8 @@
   "entries": {
     "caso/mcmv-40-familias": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:58:30-03:00",
-      "contentHash": "0616a06e269565a231fe580f46590d1047d13cf5dea2cd85778338cdc5162675",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "7ce4053421548385433901d541a3a780e5b25fcd1b2db433ece686dea7b20f80",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -34,13 +34,17 @@
         {
           "at": "2026-11-28T23:58:30-03:00",
           "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/festeja-2025": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "f4fa9c0ef570507fbeae48c218c5d4e0ba3c48abbae5bb79518ce0932305dc90",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "1bf7d8c4a3e93803a6037f9ada10efbd965326d3a5cc5b871f05dd6947e51e44",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -61,13 +65,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/festeja-2026-pop-som": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "3ef111c9fd00c6a0cb788b747ce4f5bc93369199a75bbdcd2b2a9cf7172a2870",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "f09ef529198894f2bc444308afb0c506a6dd0a7109b671eb131cf6f952933fbe",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -88,13 +96,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/transporte-escolar-aditivos": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T11:47:29-03:00",
-      "contentHash": "6fcc346804a1523d52eb106b0ee18bda5f7dddcf841c830f7faa50702b23bbdb",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "952959d3aff5cad90b87965940cf3f41a7957343fe4b3a32658b176f74b176c8",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -127,13 +139,17 @@
         {
           "at": "2026-11-30T11:47:29-03:00",
           "description": "Acrescenta os seis talões do transporte escolar estadual de 2026."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/creches-pro-infancia": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "2a7dc479581078d1e4976f6b4757f75ea9ed2385dd7b67367f7580aa79539597",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "7bdab2689b5d2f1a6b68a06f2b495a2da6f5f4f6538256e8a5c8c4c713841dd5",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -158,13 +174,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/agentes-comunitarios-saude": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "fb33a28fbae0050725c23fac5fc74fc13bd73a3be33abb83a5d88972d469d39a",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "4da4da502e41897fe277cbd975adb02274366e56bdebed157fb0b9be71463b9d",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -189,13 +209,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/plantoes-integra-med": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "727efebe5b0caf5f8347fdcb2dd25dd77b318adc42f93cf142f3d3f5a0187d0f",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "ec370fdcd0ee6da8828de7ee20e15ee503d270fa20c880437f6e1fece212d978",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -216,13 +240,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/ex-diretor-concorrencia": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "0b33d2bdbec43c1ea4b11f6d46d9de7219de24d92b584fbcef9aeba54be4905c",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "c0c9a47aa1c9452afcc8844c7ec55241fd556b8e1ae99c6da0706f8df7f5c038",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -243,13 +271,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/servidor-credenciado-veterinaria": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "e654974d2e7549cc15f83db6e2a40b8251db232371908635a48206492e696bdf",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "25c7e10bae0f202e644618e04f7287669de0fff8fb3abcffe7be00255007acaa",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -270,13 +302,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/terreno-alugado-duas-vezes": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "092fc62114be18859aa14b6eb1efb16a1ca9f726a7c508e1c5a1960c5f73f861",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "7557de7048ef2a85a01cc9dc713325575239acca446fbf80389d0c74561aea41",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -297,13 +333,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/material-didatico-multiplus": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "327e049c03322e02bfd9f618e3c4e1bf8c8b6efce17957b84714ab14cc8d3f22",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "aa76af074b9519e14b56a2b01c6a7868c9ec55fd9f6a261b2bf9b5f4ea08f034",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -324,13 +364,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/contabilidade-meritus-metodo": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:58:30-03:00",
-      "contentHash": "c886f6da7270b9df7d7e0ab1e358580caf52eb5428a5cd808a01599a60ae3991",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "c20d29eb8218a6f256242843e4287e2720a76722ae22818a3220412b1f78c766",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -359,13 +403,17 @@
         {
           "at": "2026-11-28T23:58:30-03:00",
           "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/dispensas-fracionadas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "e5c890bb82c6f3a899fe0bf52f305e7ec6747daebd9d27cd367592d8bf4c7f56",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "4b22ef203e2fdf3195a56e31f95d31b9cc10732cec3aa7498609259ed0f65072",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -386,13 +434,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/limpeza-urbana": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "01b640534fcf7a296ac1a694124ff567af38376811f74094ca12cca99cde1115",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "c20d5ba3455af590ebfe7586d855b0127b4f702eb58f19ae2a7fface94a962ec",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -417,13 +469,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/outros-fatos": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "54432c9deb90207f01d73c35876163aad6a4b00e75d7beb8bce480403633060b",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "bd7c4d9d270eb8d745105ca4a23d9a348d08bfb00e83b06e416f2db968d989fd",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -444,13 +500,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/so-no-papel": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "aca3325c1434c73b22970f97050a5b0bbd142bc07b9f50a3ef8964d1e68913dc",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "299560e22e3970847ddcbbe268866265a4c252b38e7c81be58b9f9781efe4568",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -471,13 +531,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/pncp-publicidade": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:58:30-03:00",
-      "contentHash": "1bd6a8623a13d2175d08117e19f817caded7065eda6dc61d9de89ee7d44d50da",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "f73353a60b0d9680dd972f1ac22873562eec0ddc9ceacddef5ea88ba765d3845",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -502,13 +566,17 @@
         {
           "at": "2026-11-28T23:58:30-03:00",
           "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/padroes-processos-judiciais": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "85a336d86f249ce226bb88fd5e65f82ee35578eb7c8aedbe65a70280749c16ff",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "85387888865d777064bb3b6ca64d633648168c789212f705de6414ffea4aae8d",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -533,13 +601,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/redes-sociais-oficiais": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "2d03a11a55c3c9e3f024c8d64e5a0558b06564247e996180d8d209c29991a76e",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "b8046085a10efff31d730b9e851d31f8c7718872692f9dfc7dc9bd7f0fceab31",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -560,13 +632,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/afirmacoes-confrontadas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "350735c00be186d3fc5bdf11c0c5934055f45a966e3a9d414d10c57d105c175e",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "cffb64d4b1ea4861f35ef332d9063dcb81097432bf2c5856b61d928947255d7f",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -591,13 +667,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/turismo": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "4ac3934a4e74d3e29054fc0a2f780d96c7df0980620c49a37e1f56c144212c8e",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "6a3097314aa76f7f25e8aea1f5f3b0377c104562d5beb317e4394412f1a08748",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -618,13 +698,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/familia-no-poder": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "08b832e4f64fbf500ad04d5adab924c8f0cdb02bc8b88f7344d57c57b7de5190",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "0d69b0958876177764ca73be9a06fb89ee96ee1c29f3a54195fa58ff54212e4a",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -649,13 +733,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/quanto-veio-para-onde-foi": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "8b49989c61fda0373717278bf80c217be90b6deb03da651f8814c0b824a5649e",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "20d9f03c7bc1d70b0a5b9995b077b562fe483eab8a5e6c37f5db70efe39ea37d",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -680,13 +768,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/jornadas-impossiveis": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:58:30-03:00",
-      "contentHash": "7aa090dd4890031f44305b56833ff561904b56e372025327f19b81893c0f8f9d",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "2d9647a93175409ff2dcebf91be2f4cca972014d415d040a30a3a4bd3659a437",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -711,6 +803,10 @@
         {
           "at": "2026-11-28T23:58:30-03:00",
           "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
@@ -743,8 +839,8 @@
     },
     "caso/fantasmas-mp-sem-resposta": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "7adb5dada0d24e5f7bb1cddefd2a1ac4be5155581bf8d769cdbc115a1a8fca17",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "1b2e1c3eedc78fb970b09c9596d9cb0897f6f08cc899ec859918cddd5f885510",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -765,13 +861,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/donos-das-clinicas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "502001201948f20428f8b58cd1799458b1eda5c805a26d4e30f193a6541914b0",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "cfa63b98e90925dfa5638f5da76f9c8c827dfe41beb8f6e354cdf400b08a1dd7",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -792,13 +892,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/modo-de-operar": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "50e2575ee11ac8eacbc710a5b0c5b4ef223e9b0024c055f50cbb54d371304e72",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "8f79cb3e6d2bfb7a1cbd2e9d3b7e083dc9ad219b97d9283d33863d676cda5c45",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -823,13 +927,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/exames-do-estado": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "4b21a4900e02db101779e9a34a51f6e1c8d710e213f4b2ad0c1f77236cbffdbb",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "dd32d8149db6ab1eaa1899d6da9837b4224e9dbc65097499ba95470b0062f7b8",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -850,13 +958,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/diesel-acima-do-mercado": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T11:47:29-03:00",
-      "contentHash": "6e3960ff35e2f97eee32e0d9d3f2962b71004cd2e02849e45c1bbfdaeffac041",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "3b49f46b2fff8ed049a21dc4e7b54d3752db12cf1f316a1bb3292f7b773205ff",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -881,13 +993,17 @@
         {
           "at": "2026-11-30T11:47:29-03:00",
           "description": "Distingue os valores dos instrumentos estaduais dos lançamentos de receita encontrados."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/oncologia-cariri-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "bdf18bfb4b672a7da966245e3ddfa9dc41502ab1f49411ce1cbc53109514c738",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "9377e27395cf6f4701f3938cf1e50eb6a3fc9bf0b90ebf7405ad029e9446b35d",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -904,13 +1020,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Identifica a casa de apoio em Barbalha, detalha os serviços e confirma o valor estimado no termo de referência do PNCP."
         }
       ]
     },
     "noticia/diesel-acima-da-bomba": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "2d7b85024cd0f83ba9bdd90d742178371b6b07234f5da6b5d381f28123b59a04",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "a4c916fa96e58306860185603d867b439eadc7bbf3b5824781d5a9a6c838a1ef",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -927,13 +1047,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/mcmv-agendamento-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "253e72e4b995faa209fb1c28f13132708c235a28e381d6ff35c192c2c40752d3",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "0751429d69e7c1b50ce032594af0a8c9ce4ba57c40232f8f592a0bd086a767e8",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -954,13 +1078,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/estado-saude-1-2mi-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:37:05-03:00",
-      "contentHash": "ef31d041b5c1c9b8b2ce457d7fc60e9d90c19422a7c03f4a2a8922db6f3c6854",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "33b1341a643705508e7b8f403d11a0c11ff30f3df15bcb752f352076af258851",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -989,13 +1117,17 @@
         {
           "at": "2026-11-30T12:37:05-03:00",
           "description": "Atualiza a denominação do Hospital Padre Crisares na referência à matéria de custeio hospitalar."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/agora-tem-especialistas-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "22ac3158b6441647513e865d4d2430ef4320d85822bbb135af7bc5908eab2f0b",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "6f4e389e149ac1c532592c73fe700a768697ab59fc89457f1b2f137a3256b419",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -1012,13 +1144,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/vice-exonerada-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "2a156741ee38c3ef69a240d47cee219d5cd66ac681a7a8bb5d9e614a3ab30efc",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "d7a6f69ac55a717fa233c778029324909f8aa1cb28897a6be29a9428e7c3c5d0",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -1035,13 +1171,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/mp-anula-selecao-professores-2025": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "e179d91b87d181c47a5004683037435d41a9417a798e01d614fa70ef2f8c2264",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "60dace0a6b9fc4df0030fd576ab5babe6776e32b5d6d08a2b9499e5eb411e2b3",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -1058,13 +1198,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/sessao-camara-mcmv-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "fb61927e4ba98077791c1c76e6d3baa1aba81e2065a82755f9476de0bf26b10f",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "2ce6218284a5559b3530cdef8ef6f44095e556e685297ce4a08bc25868bcaa49",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -1085,13 +1229,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/quadra-ebron": {
       "registeredAt": "2026-11-28T17:42:33-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "75042c23019edd7924011ffd33646f7c3d866b3b990ea2b834731ea8f771ef6b",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "0bc71ac38d5294eb6b4b86e7407e6485b8375ec084419fe85a53583dc6c6ac34",
       "events": [
         {
           "at": "2026-11-28T17:42:33-03:00",
@@ -1104,13 +1252,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/psicologia-escolas": {
       "registeredAt": "2026-11-28T17:34:45-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "6507e8d7de9c3eac9837514c29f3f7a146e70271c86ea76d68bb897281964903",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "4492ffeb06ed108237010beca1a22b80eb7417d00e9bb89407c60c8dc69ed827",
       "events": [
         {
           "at": "2026-11-28T17:34:45-03:00",
@@ -1123,13 +1275,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/conselho-habitacao-regimento-2026": {
       "registeredAt": "2026-11-28T17:34:45-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "99879c824a0de4a00729a33b25e3ce2eb67a6ec5fe08d882c2c7ba08329474c0",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "967abf067387223639ba50f346ab9f0168e4afd938d76e2b7cc17949131514e7",
       "events": [
         {
           "at": "2026-11-28T17:34:45-03:00",
@@ -1142,13 +1298,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/ce-166-ebron-contrato-2026": {
       "registeredAt": "2026-11-28T17:34:45-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "f28867d05b24d77c7693cf8a869750ffed1c538e9856d62767eb74282fceab91",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "62ca21b83cb9c2147991b4a8992ed18406b980abead8a993b8e000e47fda68bc",
       "events": [
         {
           "at": "2026-11-28T17:34:45-03:00",
@@ -1161,13 +1321,17 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/contratos-acopiara-445-milhoes": {
       "registeredAt": "2026-11-28T23:25:06-03:00",
-      "updatedAt": "2026-11-28T23:58:30-03:00",
-      "contentHash": "ce89e63784fe7966402d942e40ae16389e2b407a3cb5b3a2864a2805ad09938c",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "12b0d90cc79ee07e57d558132f95617e3bee3c7c134a09073a5b06e5e90d2da6",
       "events": [
         {
           "at": "2026-11-28T23:25:06-03:00",
@@ -1180,13 +1344,17 @@
         {
           "at": "2026-11-28T23:58:30-03:00",
           "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/aumento-assessores-camara-acopiara-2027": {
       "registeredAt": "2026-11-29T12:29:31-03:00",
-      "updatedAt": "2026-11-29T13:33:27-03:00",
-      "contentHash": "cea65313eb8973a1dd354c495e8829388b6c13b0610872daaa8204c9e6c766a0",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "585d795d7ecde83cb03e1c2f188293ca0e77ae0ba80065f5dcc4156c279ffb2b",
       "events": [
         {
           "at": "2026-11-29T12:29:31-03:00",
@@ -1195,35 +1363,47 @@
         {
           "at": "2026-11-29T13:33:27-03:00",
           "description": "Inclui a data da eleição da Mesa Diretora, o intervalo de oito dias e o cruzamento entre as votações nominais."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/eleicao-mesa-camara-acopiara-2027-2028": {
       "registeredAt": "2026-11-29T13:35:39-03:00",
-      "updatedAt": "2026-11-29T13:35:39-03:00",
-      "contentHash": "99627096c7e3e6df08336511548770e0d05d1b5c9b092e9c61a4222cbe576278",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "997c6dae94aa1f5f66a08553b729f806e6de39e7e99bc7e702196cf14fb1319e",
       "events": [
         {
           "at": "2026-11-29T13:35:39-03:00",
           "description": "Primeira publicação com a cronologia, as votações anteriores e a proclamação da chapa eleita."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/diarias-camara-acopiara": {
       "registeredAt": "2026-11-29T20:00:06-03:00",
-      "updatedAt": "2026-11-29T20:00:06-03:00",
-      "contentHash": "8e12616be6024bb333bd37d907796f6da58a9564941424c9bcc55f4280a21e17",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "0f28dc93567c9230abc9f75dbf9bb8a3bd387f352c71157502b860216c1e8764",
       "events": [
         {
           "at": "2026-11-29T20:00:06-03:00",
           "description": "Primeira publicação do caso com os nove beneficiários e os documentos de execução."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/diarias-prefeitura-acopiara": {
       "registeredAt": "2026-11-29T20:28:13-03:00",
-      "updatedAt": "2026-11-29T21:13:39-03:00",
-      "contentHash": "6cbcfd348f18d9adf2c0ef527802342e0da51fee67bd7cfd4001c81b23c9af40",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "42e4715063e1927582fa20836b7b343ffb542ab4915733c6ab828f5c6eb1ebe0",
       "events": [
         {
           "at": "2026-11-29T20:28:13-03:00",
@@ -1236,13 +1416,17 @@
         {
           "at": "2026-11-29T21:13:39-03:00",
           "description": "Confirma a realização do Festival Agosto da Juventude e relaciona a apuração em notícia própria."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "caso/rodoviaria-acopiara": {
       "registeredAt": "2026-11-29T21:05:37-03:00",
-      "updatedAt": "2026-11-30T11:47:29-03:00",
-      "contentHash": "76be374d63f6a071db0ad8f3a8fb8ff54be1e1118fd66509cf15401b25842e02",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "c1263982c864655e767e8ec8b1b8dcb41cb06730da567a52dc8290cb22a89905",
       "events": [
         {
           "at": "2026-11-29T21:05:37-03:00",
@@ -1251,13 +1435,17 @@
         {
           "at": "2026-11-30T11:47:29-03:00",
           "description": "Inclui os dois talões de receita do convênio do Detran para a rodoviária."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
     "noticia/diarias-sana-festival-animes-acopiara": {
       "registeredAt": "2026-11-29T21:13:39-03:00",
-      "updatedAt": "2026-11-29T23:58:52-03:00",
-      "contentHash": "b60194c091bddff497b46d159c37fac94f56f6dd791dfc7c25d4ed1c9246728a",
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "bf35413256f5a97b9a984067a6aa6756bb11bbc87600816ac69437b2fa2dda1a",
       "events": [
         {
           "at": "2026-11-29T21:13:39-03:00",
@@ -1274,6 +1462,10 @@
         {
           "at": "2026-11-29T23:58:52-03:00",
           "description": "Inclui capturas e links de registros oficiais do Sana de janeiro e julho, com o alcance documental da busca."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ]
     },
@@ -1283,10 +1475,14 @@
         {
           "at": "2026-11-30T11:47:29-03:00",
           "description": "Primeira publicação sobre os dois talões de Acopiara com a descrição de uma obra em Russas."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ],
-      "updatedAt": "2026-11-30T11:47:29-03:00",
-      "contentHash": "13398797f61e013a806f3d97d2ddeaedd6f1dc9976fbf9bd6fe4c900fe9d8310"
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "3d2df5c12d82a241e89255453235336392f8eb1d73e9a350f2e9defbf999759d"
     },
     "noticia/repasses-estradas-vicinais-2026": {
       "registeredAt": "2026-11-30T11:47:29-03:00",
@@ -1294,10 +1490,14 @@
         {
           "at": "2026-11-30T11:47:29-03:00",
           "description": "Primeira publicação sobre os repasses estaduais para estradas vicinais."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ],
-      "updatedAt": "2026-11-30T11:47:29-03:00",
-      "contentHash": "6097baff830a82cfeaa78430baa9353eefc9c5b3d2ab5fc7a3ed956f3d95bed3"
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "e8ca872d804eaca55ad529e0d51a5a215de618a7c28f5c93577c12858f7c1ca7"
     },
     "noticia/repasses-hospital-suzana-gurgel-2026": {
       "registeredAt": "2026-11-30T11:47:29-03:00",
@@ -1309,10 +1509,14 @@
         {
           "at": "2026-11-30T12:37:05-03:00",
           "description": "Corrige a denominação do hospital na manchete e no texto, cita a lei de 2022 e o CNES e identifica o nome antigo nos históricos dos talões."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ],
-      "updatedAt": "2026-11-30T12:37:05-03:00",
-      "contentHash": "7362d400e7023eb6b710fda5076d187d0bbf47c50222219579a51288da9d2951"
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "c600ed3b899db880d3b1f7c7aa3d58a47256bb7e7b082d25ca80cfca2ce2657d"
     },
     "noticia/repasse-estadual-cultura-acopiara-2026": {
       "registeredAt": "2026-11-30T11:47:29-03:00",
@@ -1320,10 +1524,14 @@
         {
           "at": "2026-11-30T11:47:29-03:00",
           "description": "Primeira publicação sobre a transferência do Fundo Estadual de Cultura."
+        },
+        {
+          "at": "2026-11-30T12:52:40-03:00",
+          "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
         }
       ],
-      "updatedAt": "2026-11-30T11:47:29-03:00",
-      "contentHash": "27b68b1ad8b0ffefc89c4b9f5c823dd1246f418e48478dafa2c6e348c7697eb6"
+      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "contentHash": "f955b5ca114ea54ede6940d0841b91fffe51b3d0c800b0882491e1aad669aaf3"
     }
   }
 }
