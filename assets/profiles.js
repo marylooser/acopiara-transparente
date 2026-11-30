@@ -37,7 +37,10 @@ window.PROFILES = (() => {
   function provenance(name) {
     const person = get(name);
     if (!person) return '';
-    const credit = person.foto ? `<span>Retrato: <a href="${escape(person.foto.origem)}" target="_blank" rel="noopener noreferrer">${escape(person.foto.credito)} ↗</a></span>` : '';
+    const photo = person.foto;
+    const credit = photo ? `<span>Retrato: ${photo.origem
+      ? `<a href="${escape(photo.origem)}" target="_blank" rel="noopener noreferrer">${escape(photo.credito)} ↗</a>`
+      : escape(photo.credito)}</span>` : '';
     const socialStatus = person.redes?.length ? '' : '<span>Instagram não confirmado nas fontes consultadas.</span>';
     return `<div class="profile-provenance">${credit}${socialStatus}<span>Pesquisa de perfil: ${escape(person.consultadoEm.split('-').reverse().join('/'))}.</span><details><summary>Como identificamos os perfis</summary><p>${escape(criteria)}</p></details></div>`;
   }

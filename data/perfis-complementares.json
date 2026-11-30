@@ -253,7 +253,11 @@
             }
           ]
         }
-      ]
+      ],
+      "foto": {
+        "arquivo": "img/pessoas/claudenisia-felix-da-silva-do-vale.jpg",
+        "credito": "Imagem encaminhada ao portal"
+      }
     },
     {
       "nome": "Antonia Norma Teclane Marques Lima",
@@ -782,7 +786,11 @@
           ]
         }
       ],
-      "cargoExibido": "Ex-secretária interina do Trabalho e Desenvolvimento Social (2026)"
+      "cargoExibido": "Ex-secretária interina do Trabalho e Desenvolvimento Social (2026)",
+      "foto": {
+        "arquivo": "img/pessoas/francisca-valdelice-do-vale.jpg",
+        "credito": "Imagem encaminhada ao portal"
+      }
     },
     {
       "nome": "Francisco Marlucio Paz Lima Junior",
@@ -1083,7 +1091,11 @@
           ]
         }
       ],
-      "cargoExibido": "Ex-secretária do Meio Ambiente (janeiro a outubro de 2025)"
+      "cargoExibido": "Ex-secretária do Meio Ambiente (janeiro a outubro de 2025)",
+      "foto": {
+        "arquivo": "img/pessoas/kamilla-teixeira-costa-peixoto.jpg",
+        "credito": "Imagem encaminhada ao portal"
+      }
     },
     {
       "nome": "Antonio Edegildo Alves Mulato",
@@ -1229,7 +1241,11 @@
             }
           ]
         }
-      ]
+      ],
+      "foto": {
+        "arquivo": "img/pessoas/presley-gonzaga-viana.jpg",
+        "credito": "Imagem encaminhada ao portal"
+      }
     },
     {
       "nome": "Mauro Fernando Papaleo Alves",
@@ -1372,7 +1388,11 @@
             }
           ]
         }
-      ]
+      ],
+      "foto": {
+        "arquivo": "img/pessoas/gustavo-gomes-martins.jpg",
+        "credito": "Imagem encaminhada ao portal"
+      }
     },
     {
       "nome": "Larissa Gomes Martins Vasconcelos",
@@ -1404,7 +1424,11 @@
             }
           ]
         }
-      ]
+      ],
+      "foto": {
+        "arquivo": "img/pessoas/larissa-gomes-martins-vasconcelos.jpg",
+        "credito": "Imagem encaminhada ao portal"
+      }
     },
     {
       "nome": "Rodrigo Felix Gurgel",
@@ -1571,7 +1595,11 @@
             }
           ]
         }
-      ]
+      ],
+      "foto": {
+        "arquivo": "img/pessoas/tuanny-martins-teixeira-florentino-dias.jpg",
+        "credito": "Imagem encaminhada ao portal"
+      }
     },
     {
       "nome": "Ana Paula Henrique Pinho",
@@ -1730,6 +1758,14 @@
           ]
         }
       ]
+    },
+    {
+      "nome": "Ricardo de Araújo Costa",
+      "consultadoEm": "2026-11-30",
+      "foto": {
+        "arquivo": "img/pessoas/ricardo-de-araujo-costa.jpg",
+        "credito": "Imagem encaminhada ao portal"
+      }
     }
   ],
   "metodoConferencia": "Conferência biográfica em 28/11/2026: comparação de apresentações institucionais e profissionais com registros eleitorais, atos de nomeação, cadastros de saúde e publicações identificáveis. “Confirmado” se refere ao ponto descrito, não à validação integral da pessoa ou de sua atuação. Cadastros de gestão não certificam diplomas, presença diária ou exercício atual; fim não informado no extrato do SIM não comprova permanência. Falta de resultado em pesquisa aberta não prova inexistência de obra ou qualificação. Perfis e retratos com identificação ambígua não são incorporados."
