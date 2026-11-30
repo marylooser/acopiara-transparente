@@ -1,5 +1,156 @@
 [
   {
+    "id": "repasses-obra-russas-acopiara",
+    "secao": "Administração e finanças",
+    "area": "Administração",
+    "secretaria": "Secretaria de Infraestrutura",
+    "cena": "Dinheiro",
+    "periodo": {
+      "inicio": "2025-05-28",
+      "fim": "2025-05-28"
+    },
+    "titulo": "Acopiara registrou R$ 500 mil com a descrição de uma obra em Russas",
+    "subtitulo": "Dois talões repetem o mesmo documento de crédito. No mesmo dia, Russas registrou R$ 1 milhão para o convênio da obra.",
+    "resumo": "Dois talões de R$ 250 mil em Acopiara descrevem um calçamento em Russas e repetem os dados do crédito. Russas informou ao TCE uma entrada de R$ 1 milhão para o mesmo convênio, com outro documento bancário.",
+    "status": "indício a apurar",
+    "valor": 500000,
+    "valor_rotulo": "soma dos dois lançamentos em apuração",
+    "pessoas": [],
+    "o_que_aconteceu": [
+      "A Secretaria de Infraestrutura de Acopiara lançou dois talões de R$ 250 mil em 28/05/2025. O histórico de ambos identifica o convênio 095/2024 e a pavimentação em paralelepípedo no bairro Vila Gonçalves, em Russas. A licitação de Russas para essa obra está cadastrada no TCE.",
+      "Os dois talões de Acopiara reproduzidos no TCE repetem banco, agência, conta, documento e data do crédito. O talão 28050396 de Russas traz R$ 1 milhão da SOP, na mesma data, para a obra e o convênio citados. A agência, a conta e o documento de crédito de Russas são diferentes dos de Acopiara.",
+      "Na exportação municipal, a rubrica de convênios estaduais de infraestrutura de transporte soma R$ 550 mil em 2025. O terceiro talão, de R$ 50 mil, aponta o convênio 059/CIDADES/2023 e menciona calçamento de ruas de Acopiara. A declaração anual ao Tesouro registra os mesmos R$ 550 mil nessa rubrica.",
+      "Os dados contábeis mostram o mesmo identificador de crédito para dois lançamentos de igual valor. Isso sustenta a cobrança por conciliação bancária. O destino da verba e a existência de dois créditos distintos ainda dependem das ordens de pagamento e dos extratos."
+    ],
+    "tabelas": [
+      [
+        [
+          "Município",
+          "Talão",
+          "Valor lançado",
+          "Objeto declarado"
+        ],
+        [
+          "Acopiara",
+          "28050005",
+          "R$ 250.000,00",
+          "Calçamento no bairro Vila Gonçalves, em Russas"
+        ],
+        [
+          "Acopiara",
+          "28050006",
+          "R$ 250.000,00",
+          "Calçamento no bairro Vila Gonçalves, em Russas"
+        ],
+        [
+          "Russas",
+          "28050396",
+          "R$ 1.000.000,00",
+          "Calçamento no bairro Vila Gonçalves, em Russas"
+        ]
+      ]
+    ],
+    "datas": [
+      {
+        "data": "2025-05-27",
+        "evento": "Talão de R$ 50 mil identifica calçamento em Acopiara."
+      },
+      {
+        "data": "2025-05-28",
+        "evento": "Acopiara lança dois talões de R$ 250 mil com objeto em Russas. Russas informa ao TCE seu próprio talão de R$ 1 milhão."
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/repasse-2025-28050005.png",
+        "legenda": "Talão de R$ 250 mil de Acopiara descreve a pavimentação do bairro Vila Gonçalves, em Russas.",
+        "doc": "Portal de Acopiara · talão 28050005",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2025&emp=28050005&org=09&uni=01"
+      },
+      {
+        "img": "img/recortes/repasse-2025-28050006.png",
+        "legenda": "Talão de R$ 250 mil de Acopiara descreve a pavimentação do bairro Vila Gonçalves, em Russas.",
+        "doc": "Portal de Acopiara · talão 28050006",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2025&emp=28050006&org=09&uni=01"
+      }
+    ],
+    "fontes": [
+      {
+        "tipo": "Documento público",
+        "titulo": "28/05/2025 · talão 28050005 · R$ 250.000,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2025&emp=28050005&org=09&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "28/05/2025 · talão 28050006 · R$ 250.000,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2025&emp=28050006&org=09&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · Acopiara, Infraestrutura, maio de 2025",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202500&data_referencia_doc=202505&codigo_orgao=09&codigo_unidade_orcamentaria=01&%24count=1000"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · Russas, talão 28050396",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=150&exercicio_orcamento=202500&data_referencia_doc=202505&%24count=1000&codigo_orgao=12&codigo_unidade_orcamentaria=01++"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · licitação de Russas",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/235782/licit/170579"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Siconfi · Declaração de Contas Anuais de Acopiara",
+        "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo+I-C&id_ente=2300309"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Planilha de lançamentos",
+        "url": "https://acopiaratransparente.com.br/data/repasses-estaduais-acopiara-2025-2026.csv"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Lei de Acesso à Informação",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm#art8"
+      }
+    ],
+    "relacionados": [
+      "rodoviaria-acopiara",
+      "quanto-veio-para-onde-foi"
+    ],
+    "materia": {
+      "intro": "Em 28 de maio de 2025, Acopiara lançou dois talões de R$ 250 mil na Secretaria de Infraestrutura. Os dois descrevem o convênio 095/2024 para pavimentar o bairro Vila Gonçalves, em Russas. Na mesma data, Russas registrou R$ 1 milhão da Superintendência de Obras Públicas do Ceará para o mesmo objeto.",
+      "problema": "Os números de talão são diferentes. O sistema do TCE reproduz o mesmo histórico, a mesma data, o mesmo documento de crédito e a mesma agência e conta em ambos os lançamentos de Acopiara. Os comprovantes bancários devem esclarecer se houve dois créditos, um crédito rateado ou duplicação do lançamento.",
+      "direitos": [
+        {
+          "t": "Publicidade dos repasses e das despesas",
+          "d": "O art. 8º da Lei de Acesso à Informação prevê a divulgação de registros de repasses e despesas. O plano de trabalho e a documentação da execução permitem acompanhar a finalidade e o resultado."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "Quem acompanha o dinheiro dos calçamentos em Acopiara precisa ligar a receita a uma rua, a um contrato e a uma obra entregue. Com um bairro de outro município na descrição, fica impossível identificar pelo talão a comunidade que deveria fiscalizar a obra.",
+        "patrimonio": "A declaração anual de Acopiara ao Tesouro registra R$ 550 mil em convênios estaduais de infraestrutura de transporte em 2025. Os dois talões de R$ 250 mil representam R$ 500 mil dos R$ 550 mil encontrados nessa rubrica na exportação municipal. Se houve repetição contábil, o total divulgado pode exigir correção."
+      },
+      "consequencias": "A conferência depende da conciliação entre o registro do convênio, os créditos e a documentação da aplicação. Um lançamento contábil identifica a entrada informada e deve ser cotejado com os comprovantes da execução.",
+      "tomadas": [
+        "Foram confrontados o portal de Acopiara, o SIM/TCE-CE das duas prefeituras, a licitação de Russas e a declaração anual de Acopiara. A busca de maio a dezembro de 2025 na unidade de Infraestrutura do SIM não encontrou anulação ligada aos dois números de Acopiara."
+      ],
+      "cabiveis": [
+        "Apresentar os avisos de crédito e a conciliação dos dois talões.",
+        "Identificar com a SOP quem recebeu cada pagamento do convênio 095/2024.",
+        "Corrigir os registros se a Prefeitura confirmar erro e publicar a identificação da obra correspondente."
+      ],
+      "leitura_editorial": {
+        "titulo": "O mesmo documento de crédito precisa ser explicado",
+        "paragrafos": [
+          "Há evidência da inconsistência na descrição dos registros. Encaminhar os avisos bancários e a documentação do convênio permite identificar o destinatário da verba, a obra a que se refere e o valor a retificar, se for o caso."
+        ]
+      }
+    }
+  },
+  {
     "id": "mcmv-40-familias",
     "secao": "6.1",
     "titulo": "Edital das 40 casas de Acopiara pode ter barrado famílias por renda que o programa federal aceitava",
@@ -943,9 +1094,49 @@
       "Em 01/10/2025, o cadastro municipal mostrava R$ 5.122.151,07 para MAX e R$ 5.992.199,38 para ROD. Comparados com os valores originais, os campos são 56,7% e 89,6% maiores. Sem os termos correspondentes, não é possível interpretar os percentuais como acréscimos contratuais já demonstrados.",
       "O terceiro aditivo da MAX foi assinado em 02/02/2026 e publicado em 13/03/2026. O extrato identifica reequilíbrio econômico-financeiro dos lotes I e III de R$ 734.123,46 e informa total de R$ 4.003.594,65. A soma com o original publicado dá R$ 4.003.593,46, diferença de R$ 1,19. O ato apresenta o motivo formal. A verificação da recomposição exige a planilha e os documentos de custo.",
       "c) A cobrança sobre a frota",
-      "Em fevereiro de 2025 a Câmara registrou pedido de vistoria dos veículos e rotas. O art. 136 do Código de Trânsito prevê autorização e inspeção semestral. O pedido comprova que houve cobrança. A situação de cada veículo depende dos laudos e das escalas por rota."
+      "Em fevereiro de 2025 a Câmara registrou pedido de vistoria dos veículos e rotas. O art. 136 do Código de Trânsito prevê autorização e inspeção semestral. O pedido comprova que houve cobrança. A situação de cada veículo depende dos laudos e das escalas por rota.",
+      "Em 2026, seis talões da Prefeitura somam R$ 1.952.371,09 para o transporte de estudantes da rede estadual. Os históricos de março e novembro citam o termo 04/2026. O SIM/TCE-CE reproduz o registro de março. A consulta à unidade de Educação no SIM para novembro não retornou elementos nesta coleta.",
+      "Os contratos e aditivos do Município precisam ser cruzados com as rotas, as escolas e as fontes que financiaram cada pagamento. A verba estadual para estudantes da sua rede deve ser conciliada separadamente do PNATE federal e das despesas custeadas pelo Município."
     ],
-    "tabelas": [],
+    "tabelas": [
+      [
+        [
+          "Data",
+          "Talão",
+          "Valor lançado"
+        ],
+        [
+          "11/03/2026",
+          "11030095",
+          "R$ 325.395,00"
+        ],
+        [
+          "09/04/2026",
+          "09040022",
+          "R$ 325.395,00"
+        ],
+        [
+          "08/06/2026",
+          "08060008",
+          "R$ 325.395,00"
+        ],
+        [
+          "03/09/2026",
+          "03090009",
+          "R$ 325.395,00"
+        ],
+        [
+          "14/10/2026",
+          "14100008",
+          "R$ 325.395,00"
+        ],
+        [
+          "09/11/2026",
+          "09110018",
+          "R$ 325.396,09"
+        ]
+      ]
+    ],
     "por_que_importa": [],
     "o_que_diz_a_lei": "O extrato cita o art. 124, II, da Lei 14.133/2021 para o reequilíbrio. A memória de custos precisa demonstrar sua aplicação. A revogação e os atos posteriores exigem análise da íntegra do processo antes de avaliar a validade dos contratos.",
     "avaliacao": "O aumento foi publicado. O valor, sozinho, não demonstra como os custos mudaram nem qual rota foi atendida.",
@@ -1015,6 +1206,41 @@
         "titulo": "Código de Trânsito Brasileiro, art. 136",
         "tipo": "norma",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "11/03/2026 · talão 11030095 · R$ 325.395,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11030095&org=08&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "09/04/2026 · talão 09040022 · R$ 325.395,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09040022&org=08&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "08/06/2026 · talão 08060008 · R$ 325.395,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=08060008&org=08&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "03/09/2026 · talão 03090009 · R$ 325.395,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=03090009&org=08&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "14/10/2026 · talão 14100008 · R$ 325.395,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=14100008&org=08&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "09/11/2026 · talão 09110018 · R$ 325.396,09",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09110018&org=08&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · Educação, março de 2026",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202603&codigo_orgao=08&codigo_unidade_orcamentaria=01&%24count=1000"
       }
     ],
     "recortes": [
@@ -1028,6 +1254,12 @@
         "img": "img/recortes/transporte-escolar-aditivos-1.jpg",
         "legenda": "Campo de outubro para a ROD. A comparação com o contrato original produz diferença de 89,6%.",
         "doc": "Anexo 05 · Portal de Contratos da Prefeitura, p. 9"
+      },
+      {
+        "img": "img/recortes/repasse-2026-09110018.png",
+        "legenda": "Talão municipal registra a sexta parcela do transporte da rede estadual.",
+        "doc": "Portal de Acopiara · talão 09110018",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09110018&org=08&uni=01"
       }
     ],
     "na_pratica": [],
@@ -2373,7 +2605,8 @@
       "cabiveis": [
         "Obter a íntegra do pregão e o ato que liga a revogação às contratações",
         "Pedir a memória de cálculo dos lotes I e III e os termos de outubro",
-        "Cruzar laudos, frota e medições com as rotas realmente atendidas"
+        "Cruzar laudos, frota e medições com as rotas realmente atendidas",
+        "Divulgar o termo 04/2026, o plano de rotas e escolas e os pagamentos vinculados à verba estadual."
       ],
       "conclusao": "O aumento foi publicado. O valor, sozinho, não demonstra como os custos mudaram nem qual rota foi atendida.",
       "leitura_editorial": {
@@ -10444,7 +10677,7 @@
       "Para procurar indícios de superfaturamento, o estudo comparou as notas fiscais que o Município informou ao TCE-CE (SIM, 36.446 itens de notas fiscais de jan./2025 a set./2026) com preços de referência públicos. O melhor caso para comparação é o combustível, porque a Agência Nacional do Petróleo (ANP) publica o preço médio de cada mês nos postos pesquisados. A ANP não pesquisa Acopiara; a referência é Iguatu, a cerca de 60 km.",
       "O cálculo é conservador: compara com o preço ao consumidor, que já inclui a margem do posto, e não com o preço de atacado que um comprador de grande volume obtém. Quando o diesel subiu em março e abril de 2026, o preço do contrato acompanhou a alta; quando o mercado caiu em 2025, o preço contratado não foi reduzido.",
       "O segundo achado é a descrição genérica dos itens. Notas fiscais que somam R$ 4,38 milhões descrevem o que foi comprado sem identificar o produto: R$ 961 mil em \"medicamentos de A a Z descritos na tabela CMED\" (Distribuidora de Medicamentos Cedro), R$ 1,52 milhão em \"peças e demais componentes\" (H F Pneus) e R$ 1,90 milhão em materiais e gêneros \"diversos\". Sem o nome do remédio, da peça ou do material, não há como confrontar o preço com a tabela de preços máximos de medicamentos (CMED) ou com o mercado.",
-      "O terceiro é o dinheiro do Estado. Os convênios e repasses estaduais ativos em 2025 e 2026 e informados ao TCE-CE somam R$ 13,7 milhões: R$ 3,6 milhões para o transporte escolar da rede estadual, R$ 1,2 milhão (jun./2026) para manter a rede municipal de saúde, R$ 1,03 milhão para o PAIC Integral (com R$ 332 mil empenhados até set./2026) e R$ 7,9 milhões em obras. Os planos de trabalho e as prestações de contas não estão publicados no portal do Município."
+      "Os valores de convênios estaduais do cadastro anterior indicam o porte dos instrumentos. Na nova consulta às receitas, seis talões somam R$ 1.952.371,09 para o transporte escolar estadual em 2026. O convênio da saúde aparece em entradas de R$ 400 mil e R$ 800 mil. O PAIC Integral aparece em um talão separado de R$ 61.800,00, identificado como primeira parcela. A origem de cada pagamento precisa ser demonstrada com nota fiscal, fonte e conta vinculada."
     ],
     "tabelas": [
       [
@@ -10511,6 +10744,26 @@
         "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
         "tipo": "norma",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "09/11/2026 · talão 09110018 · R$ 325.396,09",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09110018&org=08&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "01/07/2026 · talão 01070042 · R$ 400.000,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=01070042&org=06&uni=02"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "11/09/2026 · talão 11090096 · R$ 800.000,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11090096&org=06&uni=02"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "01/07/2026 · talão 01070041 · R$ 61.800,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=01070041&org=08&uni=01"
       }
     ],
     "recortes": [],
@@ -12000,7 +12253,9 @@
       "so-no-papel",
       "servidor-credenciado-veterinaria",
       "redes-sociais-oficiais",
-      "pncp-publicidade"
+      "pncp-publicidade",
+      "repasses-obra-russas-acopiara",
+      "transporte-escolar-aditivos"
     ],
     "serie": {
       "meses": [
@@ -13418,7 +13673,7 @@
       "fim": "2026-11"
     },
     "status": "comprovado",
-    "resumo": "A Prefeitura prometeu entregar o terminal em 2025. O contrato de conclusão foi assinado em 2026, subiu R$ 152.666,27 e foi prorrogado. Em novembro, vereadores ainda discutiam a retomada. Dois contratos de reforma somam R$ 996.251,59 em pagamentos identificados.",
+    "resumo": "A Prefeitura prometeu entregar o terminal em 2025. O contrato de conclusão foi assinado em 2026, subiu R$ 152.666,27 e foi prorrogado. Em novembro, vereadores ainda discutiam a retomada. Dois contratos de reforma somam R$ 996.251,59 em pagamentos identificados. O portal municipal registra duas entradas do convênio do Detran, somando R$ 600 mil.",
     "valor": 996251.59,
     "valor_rotulo": "nove pagamentos identificados às empresas ACS e P2J entre 2023 e 2026",
     "pessoas": [
@@ -13470,7 +13725,8 @@
         "Publicar o cronograma vigente, o diário de obra, as ordens de interrupção e retomada, as medições e a justificativa técnica do acréscimo.",
         "Apresentar a ordem de serviço de cada fase, as peças de encerramento do contrato de 2023, o extrato da conta vinculada e os relatórios do convênio.",
         "Informar a situação de funcionamento do prédio, o local de embarque por linha e a data formal de recebimento da reforma.",
-        "Localizar o ato de inauguração original e as demais sessões em que a obra foi debatida. A gravação original pode esclarecer a promessa de campanha citada no plenário."
+        "Localizar o ato de inauguração original e as demais sessões em que a obra foi debatida. A gravação original pode esclarecer a promessa de campanha citada no plenário.",
+        "Conciliar os R$ 600 mil em receitas do convênio do Detran com os pagamentos e as medições da conta da obra."
       ],
       "conclusao": "A Prefeitura deixou passar o prazo que divulgou, prorrogou a obra e chegou a novembro tendo de explicar por que ela não andava. O morador que depende do ônibus precisa saber onde embarcar e quando terá um terminal acessível e protegido da chuva. A Administração pode responder com as últimas medições, o cronograma, o termo de recebimento e o aviso de volta das linhas ao prédio.",
       "leitura_editorial": {
@@ -13501,7 +13757,8 @@
       "A agência reguladora do Ceará inclui Acopiara na Área 6, com Iguatu como polo. A consulta localizou ligações com Fortaleza e Iguatu. O percurso Juazeiro do Norte–Canoa Quebrada divulgado em 2025 passou a listar Acopiara entre cidades como Crato, Farias Brito, Várzea Alegre, Mombaça, Quixeramobim, Quixadá, Morada Nova, Limoeiro do Norte, Russas e Aracati. Cobertura regional e itinerário têm alcances diferentes. Os registros consultados não estabelecem onde cada linha estava embarcando durante a obra.",
       "f) O paralelo com o Hospital Geral em 2016",
       "Em 2015, o Governo do Ceará registrou o compromisso de reabrir o Hospital Geral Suzana Gurgel do Vale. A cobertura local anunciou cerimônia para 19 de agosto de 2016, 44 dias antes da eleição, e publicou em setembro que o hospital havia reaberto. Depois do pleito, o mesmo veículo apontou a reabertura como realização do prefeito.",
-      "O resultado final do TSE deu 15.715 votos a Antônio Almeida e 15.486 a Vilmar, diferença de 229. O resultado definitivo veio depois do deferimento do registro de Antônio Almeida. A documentação permite comparar como o governo e a imprensa divulgaram a obra e cobrar o funcionamento depois da cerimônia. A influência do hospital na votação e eventual uso eleitoral da rodoviária exigem provas próprias."
+      "O resultado final do TSE deu 15.715 votos a Antônio Almeida e 15.486 a Vilmar, diferença de 229. O resultado definitivo veio depois do deferimento do registro de Antônio Almeida. A documentação permite comparar como o governo e a imprensa divulgaram a obra e cobrar o funcionamento depois da cerimônia. A influência do hospital na votação e eventual uso eleitoral da rodoviária exigem provas próprias.",
+      "O convênio 025/2026, MAPP 174, aparece em dois talões de receita da Prefeitura. São R$ 50 mil em 09/04 e R$ 550 mil em 22/04. Os dois registros aparecem no SIM/TCE-CE. A relação entre esses R$ 600 mil e os pagamentos da reforma depende de conciliação com a conta vinculada e as medições."
     ],
     "datas": [
       {
@@ -13543,6 +13800,14 @@
       {
         "data": "2026-04-01",
         "evento": "Aditivo eleva o contrato para R$ 1.666.763,46"
+      },
+      {
+        "data": "2026-04-09",
+        "evento": "O portal municipal registra R$ 50 mil do convênio do Detran."
+      },
+      {
+        "data": "2026-04-22",
+        "evento": "O portal municipal registra R$ 550 mil do mesmo convênio."
       },
       {
         "data": "2026-06-18",
@@ -13707,6 +13972,23 @@
           "Área 6 da regulação estadual",
           "Iguatu é o polo. A classificação indica área de operação e não um catálogo de viagens diretas"
         ]
+      ],
+      [
+        [
+          "Data",
+          "Talão",
+          "Valor lançado"
+        ],
+        [
+          "09/04/2026",
+          "09040021",
+          "R$ 50.000,00"
+        ],
+        [
+          "22/04/2026",
+          "22040022",
+          "R$ 550.000,00"
+        ]
       ]
     ],
     "recortes": [
@@ -13733,6 +14015,12 @@
         "legenda": "O aditivo registrou mais seis meses de execução e vigência a partir de 6 de julho de 2026.",
         "doc": "Contrato 2026.01.06.02 · aditivo de 03/07/2026",
         "url": "https://www.acopiara.ce.gov.br/contratos/3319/2026.01.06.02_2026_0000001.PDF"
+      },
+      {
+        "img": "img/recortes/repasse-2026-22040022.png",
+        "legenda": "Talão de R$ 550 mil identifica a reforma do terminal rodoviário.",
+        "doc": "Portal de Acopiara · talão 22040022",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=22040022&org=09&uni=01"
       }
     ],
     "capturas": [
@@ -14011,12 +14299,30 @@
         "titulo": "Pagamentos no empenho 01040088",
         "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=01040088&org=09&uni=01",
         "tipo": "Portal da Prefeitura"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "09/04/2026 · talão 09040021 · R$ 50.000,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09040021&org=09&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "22/04/2026 · talão 22040022 · R$ 550.000,00",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=22040022&org=09&uni=01"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · Infraestrutura, abril de 2026",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202604&codigo_orgao=09&codigo_unidade_orcamentaria=01&%24count=1000"
       }
     ],
     "conferencia": [
       "O status comprovado se refere aos contratos, aos pagamentos identificados, ao prazo anunciado em 2025, à lei do nome e às manifestações registradas em plenário.",
       "Os marcos ainda em apuração são a inauguração original, o primeiro anúncio do projeto nas redes, as ordens de paralisação e retomada e a data em que as instalações reformadas voltaram a receber passageiros.",
       "Os nove pagamentos do quadro incluem dois exercícios anteriores ao recorte da abertura. Para o total da abertura entraram apenas os R$ 563.500,60 da P2J conciliados no TCE-CE até setembro de 2026."
+    ],
+    "relacionados": [
+      "repasses-obra-russas-acopiara"
     ]
   }
 ]

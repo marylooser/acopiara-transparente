@@ -1,5 +1,450 @@
 [
   {
+    "id": "repasse-estadual-cultura-acopiara-2026",
+    "data": "2026-11-30",
+    "titulo": "Acopiara registrou R$ 90,7 mil para a cultura. Quem recebeu o dinheiro?",
+    "subtitulo": "O crédito estadual aparece no talão de julho. A apuração busca os projetos financiados e a aplicação da verba.",
+    "veiculo": "Portal da Prefeitura de Acopiara",
+    "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=03070007&org=11&uni=02",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Repasses estaduais",
+      "Cultura",
+      "Fiscalização"
+    ],
+    "fato": "O portal de Acopiara registra R$ 90.733,94 do Fundo Estadual de Cultura em julho. O levantamento também encontrou Acopiara no resultado estadual de uma seleção de repasses ordinários. A ligação entre as duas referências e os pagamentos a projetos ainda precisa de documentação.",
+    "numeros": [
+      {
+        "n": "R$ 90.733,94",
+        "t": "no talão municipal"
+      },
+      {
+        "n": "R$ 137.614,67",
+        "t": "na lista estadual de habilitados, sem vínculo confirmado com o talão"
+      }
+    ],
+    "casos": [],
+    "documentos": [
+      {
+        "t": "03/07/2026 · talão 03070007 · R$ 90.733,94",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=03070007&org=11&uni=02"
+      },
+      {
+        "t": "SIM/TCE-CE · Fundo Municipal de Cultura, julho de 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202607&codigo_orgao=11&codigo_unidade_orcamentaria=02&%24count=1000"
+      },
+      {
+        "t": "Mapa Cultural · resultado da seleção estadual, p. 1",
+        "u": "https://mapacultural.icapui.ce.gov.br/files/opportunity/7641/resultado-pos-recurso-transferencia-fundo-a-fundo-ordinaria.pdf#page=1"
+      },
+      {
+        "t": "Secult · orientação para municípios contemplados pelo FEC",
+        "u": "https://www.ce.gov.br/secult/2026/02/12/secult-ceara-publica-nota-tecnica-com-orientacoes-para-municipios-contemplados-com-recursos-do-fec/"
+      },
+      {
+        "t": "Planilha dos 625 lançamentos com links por talão",
+        "u": "https://acopiaratransparente.com.br/data/repasses-estaduais-acopiara-2025-2026.csv"
+      },
+      {
+        "t": "Lei de Acesso à Informação, art. 8º",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm#art8"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Entrada identificada do Fundo Estadual de Cultura",
+        "linhas": [
+          [
+            "Data",
+            "Talão",
+            "Valor lançado"
+          ],
+          [
+            "03/07/2026",
+            "03070007",
+            "R$ 90.733,94"
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/repasse-2026-03070007.png",
+        "legenda": "Talão de 3 de julho registra a transferência do Fundo Estadual de Cultura para fomentar políticas culturais.",
+        "doc": "Portal de Acopiara · talão 03070007",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=03070007&org=11&uni=02"
+      }
+    ],
+    "materia": {
+      "intro": "Em 3 de julho de 2026, a Prefeitura registrou R$ 90.733,94 em uma transferência entre fundos para o fomento cultural. A origem indicada é o Fundo Estadual de Cultura. O SIM/TCE-CE reproduz o lançamento.",
+      "problema": "O talão permite identificar a receita. Para saber quem recebeu os recursos, é preciso vincular o valor ao plano de ação, à forma de seleção e aos pagamentos realizados pelo Fundo Municipal de Cultura.",
+      "fatos_editoriais": [
+        "No resultado estadual após recursos da seleção ordinária de 2026, Acopiara aparece na lista de habilitados do Centro Sul, com R$ 137.614,67. A publicação indica um valor de seleção. O talão municipal indica uma receita de R$ 90.733,94. A identificação do instrumento e dos comprovantes é necessária para saber se o lançamento pertence a essa seleção.",
+        "O Mapa Cultural do Ceará divulga oportunidades da Secretaria de Cultura de Acopiara. Um edital local pode ter outra fonte de dinheiro. Para atribuir o pagamento a essa transferência, é preciso encontrar a dotação, o resultado e o registro da saída da conta."
+      ],
+      "direitos": [
+        {
+          "t": "Publicidade dos repasses e das despesas",
+          "d": "O art. 8º da Lei de Acesso à Informação prevê a divulgação de registros de repasses e despesas. O plano de trabalho e a documentação da execução permitem acompanhar a finalidade e o resultado."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "Artistas e coletivos precisam saber como puderam disputar a verba, quais territórios foram atendidos e que atividades chegaram ao público. A publicação da lista de projetos e valores permite conferir a distribuição do recurso.",
+        "patrimonio": "A mesma despesa cultural pode reunir várias fontes. A prestação de contas deve mostrar quanto saiu do Fundo Municipal, por projeto, e quanto ficou disponível na conta vinculada."
+      },
+      "consequencias": "A conferência depende da conciliação entre o registro do convênio, os créditos e a documentação da aplicação. Um lançamento contábil identifica a entrada informada e deve ser cotejado com os comprovantes da execução.",
+      "tomadas": [
+        "Foram confrontados o talão municipal, a consulta do Tribunal de Contas e o resultado estadual da seleção ordinária."
+      ],
+      "cabiveis": [
+        "Identificar o instrumento a que pertence o talão 03070007.",
+        "Divulgar o plano de ação e os pagamentos com valores, atividades e projetos financiados."
+      ],
+      "leitura_editorial": {
+        "titulo": "A verba já aparece na receita. Falta mostrar onde virou cultura",
+        "paragrafos": [
+          "A Prefeitura pode completar a informação ligando o crédito a um edital, uma atividade executada ou um saldo que ainda aguarda aplicação."
+        ]
+      }
+    },
+    "fonte_data": "2026-07-03"
+  },
+  {
+    "id": "repasses-hospital-suzana-gurgel-2026",
+    "data": "2026-11-30",
+    "titulo": "Acopiara lançou R$ 3,27 milhões para o Hospital Suzana Gurgel. Quais serviços a verba sustentou?",
+    "subtitulo": "Dez talões do Fundo Estadual de Saúde apontam o hospital como destino. A prestação de contas precisa ligar os créditos aos serviços da unidade.",
+    "veiculo": "Portal da Prefeitura de Acopiara",
+    "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=04030013&org=06&uni=02",
+    "cena": "Saúde",
+    "tags": [
+      "Repasses estaduais",
+      "Saúde",
+      "Hospital"
+    ],
+    "fato": "A Prefeitura registrou R$ 3.268.360,00 do Fundo Estadual de Saúde para custear o Hospital Municipal Suzana Gurgel em 2026. A apuração busca os pagamentos e os serviços vinculados a esses créditos.",
+    "numeros": [
+      {
+        "n": "R$ 3,27 milhões",
+        "t": "nos talões de custeio em 2026"
+      },
+      {
+        "n": 10,
+        "t": "lançamentos identificados"
+      },
+      {
+        "n": "R$ 1,82 milhão",
+        "t": "no recorte municipal de 2025"
+      }
+    ],
+    "casos": [],
+    "documentos": [
+      {
+        "t": "04/03/2026 · talão 04030013 · R$ 647.200,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=04030013&org=06&uni=02"
+      },
+      {
+        "t": "31/03/2026 · talão 31030159 · R$ 323.600,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=31030159&org=06&uni=02"
+      },
+      {
+        "t": "09/04/2026 · talão 09040010 · R$ 323.600,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09040010&org=06&uni=02"
+      },
+      {
+        "t": "14/05/2026 · talão 14050017 · R$ 323.600,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=14050017&org=06&uni=02"
+      },
+      {
+        "t": "08/06/2026 · talão 08060010 · R$ 323.600,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=08060010&org=06&uni=02"
+      },
+      {
+        "t": "10/07/2026 · talão 10070099 · R$ 226.520,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=10070099&org=06&uni=02"
+      },
+      {
+        "t": "05/08/2026 · talão 05080013 · R$ 226.520,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=05080013&org=06&uni=02"
+      },
+      {
+        "t": "09/09/2026 · talão 09090019 · R$ 323.600,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09090019&org=06&uni=02"
+      },
+      {
+        "t": "09/10/2026 · talão 09100090 · R$ 323.600,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=09100090&org=06&uni=02"
+      },
+      {
+        "t": "06/11/2026 · talão 06110037 · R$ 226.520,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=06110037&org=06&uni=02"
+      },
+      {
+        "t": "Siconfi · Declaração de Contas Anuais 2025",
+        "u": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo+I-C&id_ente=2300309"
+      },
+      {
+        "t": "Convênio de R$ 1,2 milhão para a rede de saúde",
+        "u": "https://acopiaratransparente.com.br/noticia/estado-saude-1-2mi-2026/"
+      },
+      {
+        "t": "Planilha dos 625 lançamentos com links por talão",
+        "u": "https://acopiaratransparente.com.br/data/repasses-estaduais-acopiara-2025-2026.csv"
+      },
+      {
+        "t": "Lei de Acesso à Informação, art. 8º",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm#art8"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Talões que identificam o hospital em 2026",
+        "linhas": [
+          [
+            "Data",
+            "Talão",
+            "Valor lançado"
+          ],
+          [
+            "04/03/2026",
+            "04030013",
+            "R$ 647.200,00"
+          ],
+          [
+            "31/03/2026",
+            "31030159",
+            "R$ 323.600,00"
+          ],
+          [
+            "09/04/2026",
+            "09040010",
+            "R$ 323.600,00"
+          ],
+          [
+            "14/05/2026",
+            "14050017",
+            "R$ 323.600,00"
+          ],
+          [
+            "08/06/2026",
+            "08060010",
+            "R$ 323.600,00"
+          ],
+          [
+            "10/07/2026",
+            "10070099",
+            "R$ 226.520,00"
+          ],
+          [
+            "05/08/2026",
+            "05080013",
+            "R$ 226.520,00"
+          ],
+          [
+            "09/09/2026",
+            "09090019",
+            "R$ 323.600,00"
+          ],
+          [
+            "09/10/2026",
+            "09100090",
+            "R$ 323.600,00"
+          ],
+          [
+            "06/11/2026",
+            "06110037",
+            "R$ 226.520,00"
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/repasse-2026-04030013.png",
+        "legenda": "Talão de março registra R$ 647.200,00 para custear o Hospital Suzana Gurgel.",
+        "doc": "Portal de Acopiara · talão 04030013",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=04030013&org=06&uni=02"
+      }
+    ],
+    "materia": {
+      "intro": "Dez talões de 2026 identificam o Hospital Municipal Suzana Gurgel como destino do custeio do Fundo Estadual de Saúde. Eles somam R$ 3.268.360,00 na extração que contém lançamentos até 19 de novembro.",
+      "problema": "Os históricos citam as resoluções 40/2024 e 72/2024 do Conselho Estadual de Saúde. Os valores dos talões variam. A apuração ainda não ligou cada entrada à competência, à meta de atendimento e à lista de pagamentos.",
+      "fatos_editoriais": [
+        "Em 4 de março, o portal registrou R$ 647.200,00. Os demais lançamentos aparecem nos valores de R$ 323.600,00 ou R$ 226.520,00. Os talões identificam o destino geral da receita e deixam em aberto o critério desses valores.",
+        "O recorte municipal de 2025 contém oito talões para o hospital, no total de R$ 1.821.868,01. A declaração anual informa R$ 2.663.227,69 na categoria mais ampla de convênios estaduais para a saúde. A cobertura das duas bases precisa ser conciliada antes de uma comparação anual.",
+        "O convênio 107/2026 de R$ 1,2 milhão menciona a rede municipal de saúde. As duas entradas desse instrumento foram examinadas em matéria própria e ficam fora da soma do custeio do hospital."
+      ],
+      "direitos": [
+        {
+          "t": "Publicidade dos repasses e das despesas",
+          "d": "O art. 8º da Lei de Acesso à Informação prevê a divulgação de registros de repasses e despesas. O plano de trabalho e a documentação da execução permitem acompanhar a finalidade e o resultado."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "Quem precisa do hospital pode cobrar quais plantões, exames, equipes ou insumos foram sustentados pela verba. Um demonstrativo mensal permite comparar o dinheiro registrado com o serviço que esteve disponível.",
+        "patrimonio": "Identificar a competência e a fonte de cada pagamento permite conciliar a conta do hospital, conferir o saldo e evitar atribuir a essa verba despesas custeadas por outras fontes."
+      },
+      "consequencias": "A conferência depende da conciliação entre o registro do convênio, os créditos e a documentação da aplicação. Um lançamento contábil identifica a entrada informada e deve ser cotejado com os comprovantes da execução.",
+      "tomadas": [
+        "A exportação municipal foi filtrada pelo nome do hospital no histórico. Foram conferidos os valores dos dez talões de 2026 e dos oito do recorte de 2025."
+      ],
+      "cabiveis": [
+        "Publicar os critérios de custeio e os pagamentos por mês.",
+        "Ligar as despesas da fonte estadual aos relatórios de atendimento da unidade."
+      ],
+      "leitura_editorial": {
+        "titulo": "A conta precisa chegar até a porta do hospital",
+        "paragrafos": [
+          "O dinheiro já tem um destino no histórico do talão. A prestação de contas precisa mostrar quanto sustentou cada serviço do hospital e em qual período."
+        ]
+      }
+    },
+    "fonte_data": "2026-03-04"
+  },
+  {
+    "id": "repasses-estradas-vicinais-2026",
+    "data": "2026-11-30",
+    "titulo": "Acopiara lançou R$ 1,41 milhão para estradas vicinais. Quais trechos receberam serviço?",
+    "subtitulo": "Quatro talões registram a verba da SOP. Um deles, de R$ 50 mil, é descrito como relançamento.",
+    "veiculo": "Portal da Prefeitura de Acopiara",
+    "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=02020023&org=09&uni=01",
+    "cena": "Estradas e ruas",
+    "tags": [
+      "Repasses estaduais",
+      "Infraestrutura"
+    ],
+    "fato": "Quatro talões somam R$ 1.412.500,00 para recuperar estradas vicinais em 2026. A Prefeitura precisa identificar as comunidades, os trechos e os serviços medidos.",
+    "numeros": [
+      {
+        "n": "R$ 1,41 milhão",
+        "t": "soma dos quatro talões"
+      },
+      {
+        "n": "R$ 50 mil",
+        "t": "em talão marcado como relançamento"
+      }
+    ],
+    "casos": [
+      "repasses-obra-russas-acopiara"
+    ],
+    "documentos": [
+      {
+        "t": "02/02/2026 · talão 02020023 · R$ 50.000,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=02020023&org=09&uni=01"
+      },
+      {
+        "t": "10/02/2026 · talão 10020095 · R$ 450.000,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=10020095&org=09&uni=01"
+      },
+      {
+        "t": "31/03/2026 · talão 31030148 · R$ 300.000,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=31030148&org=09&uni=01"
+      },
+      {
+        "t": "11/08/2026 · talão 11080030 · R$ 612.500,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11080030&org=09&uni=01"
+      },
+      {
+        "t": "TCE-CE · concorrência CE-015/2025, revogada",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/250121/licit/177944"
+      },
+      {
+        "t": "TCE-CE · concorrência CE-021/2025, finalizada",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/253009/licit/179317"
+      },
+      {
+        "t": "SIM/TCE-CE · Infraestrutura, agosto de 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202608&codigo_orgao=09&codigo_unidade_orcamentaria=01&%24count=1000"
+      },
+      {
+        "t": "Talão do convênio de calçamento 059/2023",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=28090016&org=09&uni=01"
+      },
+      {
+        "t": "Planilha dos 625 lançamentos com links por talão",
+        "u": "https://acopiaratransparente.com.br/data/repasses-estaduais-acopiara-2025-2026.csv"
+      },
+      {
+        "t": "Lei de Acesso à Informação, art. 8º",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm#art8"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Receitas lançadas do convênio 114/2025",
+        "linhas": [
+          [
+            "Data",
+            "Talão",
+            "Valor lançado"
+          ],
+          [
+            "02/02/2026",
+            "02020023",
+            "R$ 50.000,00"
+          ],
+          [
+            "10/02/2026",
+            "10020095",
+            "R$ 450.000,00"
+          ],
+          [
+            "31/03/2026",
+            "31030148",
+            "R$ 300.000,00"
+          ],
+          [
+            "11/08/2026",
+            "11080030",
+            "R$ 612.500,00"
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/repasse-2026-11080030.png",
+        "legenda": "Talão de agosto registra R$ 612.500,00 para estradas vicinais.",
+        "doc": "Portal de Acopiara · talão 11080030",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11080030&org=09&uni=01"
+      }
+    ],
+    "materia": {
+      "intro": "A Secretaria de Infraestrutura registrou quatro receitas do convênio 114/2025, identificado no Estado pelo código MAPP 2663. O objeto é recuperar estradas vicinais de Acopiara. O lançamento mais alto foi de R$ 612.500,00 em 11 de agosto.",
+      "problema": "Os talões indicam a finalidade geral da receita. A prefeitura precisa indicar os trechos atendidos e mostrar a medição correspondente. Um registro de R$ 50 mil declara ser relançamento e depende de conciliação com a entrada original.",
+      "fatos_editoriais": [
+        "Os três talões sem indicação de relançamento somam R$ 1.362.500,00. As datas registradas são fevereiro, março e agosto.",
+        "O portal do Tribunal de Contas apresenta duas concorrências de Acopiara em 2025 para reconformação e patrolagem de estradas. A CE-015 aparece revogada e a CE-021, finalizada. Os registros consultados ainda não permitem identificar qual contrato utilizou a conta do convênio 114/2025.",
+        "O convênio 059/CIDADES/2023, destinado ao calçamento de ruas, aparece em outros talões. A soma localizada é de R$ 50 mil em 2025 e R$ 1,1 milhão em 2026. A fiscalização precisa manter cada objeto ligado à sua conta."
+      ],
+      "direitos": [
+        {
+          "t": "Publicidade dos repasses e das despesas",
+          "d": "O art. 8º da Lei de Acesso à Informação prevê a divulgação de registros de repasses e despesas. O plano de trabalho e a documentação da execução permitem acompanhar a finalidade e o resultado."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "As estradas vicinais conectam os distritos a escolas, postos de saúde e mercados. A lista com a comunidade, o início e o fim do trecho permite que o morador confira onde a máquina passou e que serviço foi feito.",
+        "patrimonio": "Medições e pagamentos vinculados à verba permitem comparar quilômetros recuperados, drenagem e serviços de máquinas. A conciliação do relançamento esclarece quanto dinheiro entrou em parcelas distintas."
+      },
+      "consequencias": "A conferência depende da conciliação entre o registro do convênio, os créditos e a documentação da aplicação. Um lançamento contábil identifica a entrada informada e deve ser cotejado com os comprovantes da execução.",
+      "tomadas": [
+        "O levantamento encontrou quatro talões municipais e cotejou registros de fevereiro e agosto no SIM/TCE-CE. Também verificou dois procedimentos de contratação com objeto de estradas vicinais."
+      ],
+      "cabiveis": [
+        "Publicar o plano de trabalho do MAPP 2663, o contrato que utilizou a verba e a lista de trechos.",
+        "Apresentar medições, notas pagas e a conciliação do relançamento de R$ 50 mil."
+      ],
+      "leitura_editorial": {
+        "titulo": "O dinheiro das estradas tem de apontar para uma estrada",
+        "paragrafos": [
+          "A cidade consegue cobrar uma obra concreta quando a Prefeitura mostra o trecho, a medição, o pagamento e o que ainda falta concluir."
+        ]
+      }
+    },
+    "fonte_data": "2026-02-02"
+  },
+  {
     "id": "diarias-sana-festival-animes-acopiara",
     "data": "2026-11-29",
     "titulo": "Acopiara pagou R$ 4 mil em diárias para servidores irem a festival de anime e cultura geek em Fortaleza",
@@ -1713,77 +2158,35 @@
   {
     "id": "estado-saude-1-2mi-2026",
     "data": "2026-06-18",
-    "veiculo": "TCE-CE (dados enviados pela Prefeitura)",
-    "url": "https://municipios-transparencia.tce.ce.gov.br/",
+    "veiculo": "Portal da Prefeitura de Acopiara e TCE-CE",
+    "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=01070042&org=06&uni=02",
     "cena": "Saúde",
     "tags": [
       "Saúde",
       "Dinheiro"
     ],
-    "titulo": "Acordo prevê R$ 1,2 milhão para a saúde de Acopiara. Onde está o plano de gastos?",
-    "fato": "Em 18 de junho de 2026, o Governo do Ceará firmou convênio com Acopiara para transferir R$ 1,2 milhão destinados à manutenção da rede municipal de serviços de saúde. A informação consta da prestação de contas que o próprio Município envia ao Tribunal de Contas do Estado.",
+    "titulo": "Acopiara registrou a entrada de R$ 1,2 milhão para a saúde. Onde a verba foi gasta?",
+    "fato": "A Prefeitura registrou R$ 1,2 milhão do convênio estadual 107/2026 para a rede de saúde. Foram R$ 400 mil em 1º de julho e R$ 800 mil em 11 de setembro. O Tribunal de Contas reproduz as duas parcelas informadas pelo Município. Falta mostrar as despesas ligadas à verba.",
     "numeros": [
       {
-        "n": "R$ 1,2 milhões",
-        "t": "convênio estadual para a rede de saúde (jun./2026)"
+        "n": "R$ 1,2 milhão",
+        "t": "nos dois talões"
       },
       {
-        "n": "R$ 3,6 milhões",
-        "t": "do Estado para o transporte escolar estadual em 2025 e 2026"
+        "n": "R$ 400 mil",
+        "t": "lançados em julho"
       },
       {
-        "n": "R$ 8,3 milhões",
-        "t": "em convênios estaduais de obras ativos em 2026"
+        "n": "R$ 800 mil",
+        "t": "lançados em setembro"
       }
     ],
-    "grafico": {
-      "tipo": "barras",
-      "titulo": "Convênios e repasses do Estado registrados no TCE-CE (R$)",
-      "dados": [
-        [
-          "Transporte escolar 2026",
-          1952371
-        ],
-        [
-          "Transporte escolar 2025",
-          1642486
-        ],
-        [
-          "Pavimentação Trussu e Santo Antônio",
-          3000000
-        ],
-        [
-          "Terminal rodoviário (Detran)",
-          1300000
-        ],
-        [
-          "Rede de saúde",
-          1200000
-        ],
-        [
-          "PAIC Integral",
-          1030000
-        ],
-        [
-          "Paralelepípedo (2026)",
-          500000
-        ],
-        [
-          "Cacimba dos Noé",
-          100000
-        ]
-      ]
-    },
-    "analise": [
-      "O registro do convênio demonstra o valor pactuado, mas não comprova desembolso integral nem execução. Essa distinção precisa acompanhar a divulgação dos R$ 1,2 milhão. O plano de trabalho e o cronograma devem indicar a finalidade e a forma de aplicação, enquanto os registros financeiros e assistenciais devem demonstrar o que foi realizado. A Prefeitura precisa permitir o acompanhamento do percurso entre a previsão e o atendimento efetivo.",
-      "O plano de aplicação não aparece no portal municipal no recorte descrito pelo levantamento. Essa ausência dificulta conferir quais necessidades deveriam ser atendidas e quais resultados eram esperados. A administração deve apresentar o documento e ligá-lo às despesas identificadas. O controle não se satisfaz com a repetição do valor anunciado: precisa de objeto, fonte, período e comprovação da execução correspondente.",
-      "A manutenção da rede pode envolver despesas diferentes, mas essa amplitude não elimina a obrigação de identificá-las. O acompanhamento deve separar gasto previsto, liberação de parcelas, reserva orçamentária e pagamento, com documentos de recebimento dos serviços e materiais. Essa organização permite examinar se o financiamento correspondeu às prioridades declaradas e localizar falhas concretas na execução ou na prestação de contas, preservando dados de pacientes e trabalhadores."
-    ],
-    "conclusao": "A fiscalização deve acompanhar essa conta ao longo do tempo, porque um convênio envolve etapas e prazos próprios. A existência de recursos pactuados não equivale a disponibilidade imediata, e um pagamento isolado não comprova toda a execução. Manter essas diferenças claras permite cobrar a responsabilidade correta em cada momento. O dever administrativo é demonstrar a aplicação e corrigir as lacunas de informação que impedem sua conferência.",
+    "analise": [],
+    "conclusao": "As duas parcelas constam dos registros públicos de receita. Falta indicar quais despesas foram pagas com a verba.",
     "perguntas": [
-      "Qual é o plano de trabalho do convênio de R$ 1,2 milhão e o que já foi pago com ele?",
-      "Quantas consultas e exames a mais foram feitos depois do repasse?",
-      "Onde estão os relatórios de rotas e alunos do transporte escolar estadual?"
+      "Quais despesas da rede de saúde foram pagas com o convênio 107/2026?",
+      "Quais unidades e serviços foram atendidos?",
+      "Onde estão o plano de trabalho, os pagamentos e o saldo da conta?"
     ],
     "casos": [
       "exames-do-estado",
@@ -1791,6 +2194,30 @@
       "quanto-veio-para-onde-foi"
     ],
     "documentos": [
+      {
+        "t": "01/07/2026 · talão 01070042 · R$ 400.000,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=01070042&org=06&uni=02"
+      },
+      {
+        "t": "11/09/2026 · talão 11090096 · R$ 800.000,00",
+        "u": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11090096&org=06&uni=02"
+      },
+      {
+        "t": "SIM/TCE-CE · Saúde, julho de 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202607&codigo_orgao=06&codigo_unidade_orcamentaria=02&%24count=1000"
+      },
+      {
+        "t": "SIM/TCE-CE · Saúde, setembro de 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202609&codigo_orgao=06&codigo_unidade_orcamentaria=02&%24count=1000"
+      },
+      {
+        "t": "Talões de custeio do Hospital Suzana Gurgel",
+        "u": "https://acopiaratransparente.com.br/noticia/repasses-hospital-suzana-gurgel-2026/"
+      },
+      {
+        "t": "Lei de Acesso à Informação",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm#art8"
+      },
       {
         "t": "Portal de transparência dos municípios do TCE-CE",
         "u": "https://municipios-transparencia.tce.ce.gov.br/"
@@ -1800,70 +2227,83 @@
         "u": "https://cearatransparente.ce.gov.br/"
       }
     ],
-    "contexto": [
-      "O cadastro de convênios que a Prefeitura envia ao Tribunal de Contas registra nove convênios e repasses do Governo do Ceará ativos em 2025 e 2026, somando R$ 13,7 milhões. O de saúde, de 18 de junho de 2026, transfere R$ 1,2 milhão para \"manutenção da prestação de serviços\" e \"adequado funcionamento da rede de serviços de saúde\"."
-    ],
-    "cruzamentos": [
-      {
-        "t": "Quem gere o dinheiro",
-        "d": "A Secretaria de Saúde é gerida por Antonia Norma Teclane Marques Lima desde 18/11/2025. Sob sua gestão, a pasta empenhou R$ 67,9 milhões, com a Integra Med (R$ 7,4 milhões) e o posto Francisco Norberto Teixeira (R$ 2,4 milhões) entre os maiores recebedores.",
-        "fonte": "TCE-CE/SIM"
-      },
-      {
-        "t": "PAIC sem execução",
-        "d": "Do convênio de R$ 1,03 milhão do PAIC Integral, R$ 332 mil haviam sido empenhados até setembro de 2026.",
-        "fonte": "TCE-CE/SIM"
-      }
-    ],
+    "contexto": [],
     "agentes": [
       "Francisco Vilmar Félix Martins",
       "Antonia Norma Teclane Marques Lima",
       "Maria Ivânia de Araújo Ferreira"
     ],
     "materia": {
-      "intro": "O convênio de R$ 1,2 milhão entre o Estado e Acopiara identifica uma previsão de financiamento da rede de saúde. A Prefeitura precisa demonstrar o plano de aplicação, a liberação e a execução, permitindo acompanhar como o valor pactuado se transforma em serviço para a população.",
-      "problema": "A divulgação do valor do convênio não apresenta, sozinha, o que foi transferido, gasto e entregue. Sem plano e registros de execução vinculados à fonte, o cidadão não consegue avaliar prioridades e resultados. A administração deve abrir a conta do recurso e sua relação com a manutenção dos serviços de saúde.",
+      "intro": "O Governo do Ceará e Acopiara firmaram o convênio 107/2026 em junho para manter a rede municipal de saúde. A Prefeitura registrou duas entradas que somam R$ 1,2 milhão.",
+      "problema": "As duas parcelas aparecem no portal municipal e nos dados enviados ao TCE. Os registros identificam a finalidade geral. Ainda falta uma prestação de contas que ligue a verba às unidades, às despesas e ao serviço realizado.",
+      "fatos_editoriais": [
+        "O talão 01070042 registra R$ 400 mil em 1º de julho. O talão 11090096 registra R$ 800 mil em 11 de setembro. Ambos mencionam o convênio 107/2026 e o código estadual MAPP 5856.",
+        "A soma coincide com o valor pactuado. Para demonstrar a aplicação, a Prefeitura precisa apresentar o plano, a conta vinculada e os pagamentos, com indicação do que foi entregue.",
+        "Há outros talões com custeio específico para o Hospital Municipal Suzana Gurgel. O levantamento acompanha essa verba em matéria própria."
+      ],
       "direitos": [
         {
-          "t": "Direito à educação de qualidade",
-          "d": "Constituição, arts. 205 a 212; o dinheiro do Fundeb é carimbado para a escola pública e não admite desvio de finalidade."
-        },
-        {
-          "t": "Concorrência leal pelo dinheiro público",
-          "d": "Constituição, art. 37, XXI; Lei 14.133/2021: contratar sem disputa é exceção, e a exceção precisa ser provada."
-        },
-        {
-          "t": "Eficiência e economicidade",
-          "d": "Constituição, arts. 37 e 70: cada real gasto deve render o máximo para a população."
-        },
-        {
-          "t": "Publicidade e acesso à informação",
-          "d": "Constituição, arts. 5º, XXXIII, e 37; Lei 12.527/2011: o que é público deve ser mostrado sem que o cidadão precise pedir."
+          "t": "Publicidade dos repasses e das despesas",
+          "d": "O art. 8º da Lei de Acesso à Informação prevê a divulgação de registros de repasses e despesas. O plano de trabalho e a documentação da execução permitem acompanhar a finalidade e o resultado."
         }
       ],
-      "efeitos_coletivos": "As crianças de Acopiara pagam a conta em transporte, material e estrutura. A escola pública é o caminho de quem não tem outro; quando o recurso escoa por contratos mal feitos, a desigualdade de origem se torna desigualdade de destino.",
-      "efeitos_bem_publico": "Fundeb e recursos do FNDE são carimbados. Aditivos acima do limite legal e compras sem justificativa consistente reduzem o que sobra para professor, merenda e sala de aula.",
-      "consequencias": "Se confirmados, os fatos podem levar à anulação dos atos e contratos (Lei 14.133/2021, arts. 147 a 150), ao ressarcimento do que foi pago indevidamente, a multa e glosa pelo Tribunal de Contas do Estado, e a responsabilização por improbidade (Lei 8.429/1992, arts. 10 e 11), que exige dolo e é apurada com direito de defesa. Qualquer eleitor pode propor ação popular (Lei 4.717/1965) para anular ato lesivo ao patrimônio público; a Câmara tem o dever de fiscalizar (Constituição, art. 31).",
-      "tomadas": [],
-      "cabiveis": [
-        "Pedido de informação pela Lei de Acesso (prazo de 20 dias, prorrogável por 10) para obter os documentos que faltam.",
-        "Representação ao Ministério Público do Ceará e ao Tribunal de Contas do Estado, e ao Ministério Público Federal quando houver dinheiro da União.",
-        "Requerimento de informações e convocação do secretário pela Câmara Municipal.",
-        "Ação popular, por qualquer eleitor, para anular o ato e obter o ressarcimento."
-      ],
-      "conclusao": "A fiscalização deve acompanhar essa conta ao longo do tempo, porque um convênio envolve etapas e prazos próprios. A existência de recursos pactuados não equivale a disponibilidade imediata, e um pagamento isolado não comprova toda a execução. Manter essas diferenças claras permite cobrar a responsabilidade correta em cada momento. O dever administrativo é demonstrar a aplicação e corrigir as lacunas de informação que impedem sua conferência.",
-      "leitura_editorial": {
-        "titulo": "O anúncio do convênio precisa ser acompanhado de uma conta verificável",
-        "paragrafos": [
-          "A população precisa conhecer o serviço financiado e os resultados da aplicação. A Prefeitura deve demonstrar quais despesas foram previstas, quais parcelas recebeu e como acompanhou as entregas. A crítica tem fundamento na falta de uma ligação pública suficiente entre esses registros. A resposta deve fornecer o plano e a execução organizada, permitindo examinar o gasto com a mesma precisão usada para divulgar seu valor.",
-          "A fiscalização deve acompanhar essa conta ao longo do tempo, porque um convênio envolve etapas e prazos próprios. A existência de recursos pactuados não equivale a disponibilidade imediata, e um pagamento isolado não comprova toda a execução. Manter essas diferenças claras permite cobrar a responsabilidade correta em cada momento. O dever administrativo é demonstrar a aplicação e corrigir as lacunas de informação que impedem sua conferência."
-        ]
-      },
       "impactos_editoriais": {
-        "populacao": "O repasse anunciado pode melhorar a estrutura ou a oferta de atendimento, conforme o plano de aplicação. Para quem utiliza a rede municipal, o benefício depende do que for efetivamente realizado e disponibilizado. A notícia deve ser acompanhada pelas entregas previstas e por seu andamento, sem tratar o recebimento da verba como melhoria já concluída.",
-        "patrimonio": "O acompanhamento deve separar transferência recebida, despesa autorizada, pagamento e entrega. Essa sequência permite conferir se o recurso estadual foi aplicado no objeto do convênio e em qual período. Os documentos pertinentes são os da saúde e da execução dessa transferência, sem confundir seu financiamento com Fundeb ou obras de educação."
+        "populacao": "O morador precisa saber se o convênio custeou insumos, exames, plantões ou outros serviços. A divulgação por unidade e período ajuda a conferir onde houve atendimento e quais carências continuaram.",
+        "patrimonio": "As parcelas dão o total registrado de receita. Os comprovantes da conta vinculada permitem conferir saldo, despesas pagas e eventual restituição."
+      },
+      "consequencias": "A conferência depende da conciliação entre o registro do convênio, os créditos e a documentação da aplicação. Um lançamento contábil identifica a entrada informada e deve ser cotejado com os comprovantes da execução.",
+      "tomadas": [
+        "A Prefeitura e o cadastro do TCE exibem os dois talões de receita."
+      ],
+      "cabiveis": [
+        "Publicar o plano de trabalho, a relação de pagamentos e a prestação de contas do convênio.",
+        "Identificar as unidades e as entregas vinculadas ao recurso."
+      ],
+      "leitura_editorial": {
+        "titulo": "A receita está publicada. A Prefeitura precisa mostrar o gasto",
+        "paragrafos": [
+          "A publicação dos dois talões responde quanto foi registrado. A próxima prova é a relação de pagamentos e entregas vinculadas aos R$ 1,2 milhão."
+        ]
       }
-    }
+    },
+    "subtitulo": "Dois talões registram as parcelas do convênio estadual: R$ 400 mil em julho e R$ 800 mil em setembro.",
+    "quadros_dados": [
+      {
+        "titulo": "As duas parcelas do convênio 107/2026",
+        "linhas": [
+          [
+            "Data",
+            "Talão",
+            "Valor lançado"
+          ],
+          [
+            "01/07/2026",
+            "01070042",
+            "R$ 400.000,00"
+          ],
+          [
+            "11/09/2026",
+            "11090096",
+            "R$ 800.000,00"
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/repasse-2026-01070042.png",
+        "legenda": "Talão de R$ 400.000,00 identifica o convênio estadual de manutenção da rede de saúde.",
+        "doc": "Portal de Acopiara · talão 01070042",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=01070042&org=06&uni=02"
+      },
+      {
+        "img": "img/recortes/repasse-2026-11090096.png",
+        "legenda": "Talão de R$ 800.000,00 identifica o convênio estadual de manutenção da rede de saúde.",
+        "doc": "Portal de Acopiara · talão 11090096",
+        "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11090096&org=06&uni=02"
+      }
+    ],
+    "fonte_data": "2026-07-01"
   },
   {
     "id": "agora-tem-especialistas-2026",

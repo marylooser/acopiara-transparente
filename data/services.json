@@ -1,1 +1,12 @@
-{"audience":null,"stats4u":{"id":"1484354763","frame":"contador.html","since":"2026-11-27"}}
+{
+  "audience": null,
+  "stats4u": {
+    "id": "1484354763",
+    "frame": "contador.html",
+    "since": "2026-11-27"
+  },
+  "portalMetrics": {
+    "sharesBeforeLaunch": 55,
+    "shareBaselineAt": "2026-11-30T11:50:23-03:00"
+  }
+}

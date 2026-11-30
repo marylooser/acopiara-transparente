@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "publications": [
     {
       "id": "mcmv-40-familias",
@@ -82,17 +82,17 @@
       "id": "transporte-escolar-aditivos",
       "kind": "caso",
       "title": "Prefeitura assinou contratos de transporte escolar depois de publicar aviso de cancelamento da licitação",
-      "url": "https://acopiaratransparente.com.br/#/caso/transporte-escolar-aditivos",
+      "url": "https://acopiaratransparente.com.br/caso/transporte-escolar-aditivos/",
       "pdf": "publicacoes/caso-transporte-escolar-aditivos.pdf",
-      "pages": 43,
-      "bytes": 1681674,
-      "sha256": "b50e4322c1462a0dae235159e07845ec2dd7bea91fea56649ea9c8e3620c862c",
-      "exported": "2026-11-28",
+      "pages": 44,
+      "bytes": 1755330,
+      "sha256": "8e753c944e6377037af78946cfcba4f6654d2a20ccf947764e23098f1284959e",
+      "exported": "2026-11-30",
       "withSources": {
         "pdf": "publicacoes/caso-transporte-escolar-aditivos-com-fontes.pdf",
-        "pages": 288,
-        "bytes": 4990042,
-        "sha256": "8940442a0f3de192662391d47a963c8a5e0d608148753b831533e2d54221bdfb",
+        "pages": 289,
+        "bytes": 5049319,
+        "sha256": "9ae93d8c60eec07875a1768150fc0b6f819a235216f27ce05e43cf3e73c4fe2b",
         "documents": [
           {
             "title": "Diário Oficial de 18/03/2025 · extratos dos contratos 2025.01.29.01 e 2025.01.29.02",
@@ -555,12 +555,12 @@
       "id": "diesel-acima-do-mercado",
       "kind": "caso",
       "title": "R$ 4,4 milhões em registros de combustível sem item discriminado. O que foi comprado?",
-      "url": "https://acopiaratransparente.com.br/#/caso/diesel-acima-do-mercado",
+      "url": "https://acopiaratransparente.com.br/caso/diesel-acima-do-mercado/",
       "pdf": "publicacoes/caso-diesel-acima-do-mercado.pdf",
       "pages": 60,
-      "bytes": 1380872,
-      "sha256": "55e2ab73e767ccf570ed487623deff9f68dc921e8e804e5d97406c7c988e08a9",
-      "exported": "2026-11-28"
+      "bytes": 1387385,
+      "sha256": "8c2aab61f30c186f2ed9012d8b9c7df95ba05b056b92fa5aa42f6e7d6d1ac433",
+      "exported": "2026-11-30"
     },
     {
       "id": "quadra-ebron",
@@ -655,13 +655,13 @@
     {
       "id": "estado-saude-1-2mi-2026",
       "kind": "noticia",
-      "title": "Acordo prevê R$ 1,2 milhão para a saúde de Acopiara. Onde está o plano de gastos?",
-      "url": "https://acopiaratransparente.com.br/#/noticia/estado-saude-1-2mi-2026",
+      "title": "Acopiara registrou a entrada de R$ 1,2 milhão para a saúde. Onde a verba foi gasta?",
+      "url": "https://acopiaratransparente.com.br/noticia/estado-saude-1-2mi-2026/",
       "pdf": "publicacoes/noticia-estado-saude-1-2mi-2026.pdf",
       "pages": 6,
-      "bytes": 1686421,
-      "sha256": "a50510b4f1a1d4d86b43f664f0106256d9831530461256d0e353e181659da802",
-      "exported": "2026-11-28"
+      "bytes": 1801233,
+      "sha256": "d087175cf1d761e529c7248153745a6e105a6c67e272aa7107503644526949eb",
+      "exported": "2026-11-30"
     },
     {
       "id": "agora-tem-especialistas-2026",
@@ -794,12 +794,12 @@
       "id": "rodoviaria-acopiara",
       "kind": "caso",
       "title": "Prometeram a rodoviária de Acopiara para 2025. Em novembro de 2026, a Câmara ainda cobrava a obra",
-      "url": "https://acopiaratransparente.com.br/#/caso/rodoviaria-acopiara",
+      "url": "https://acopiaratransparente.com.br/caso/rodoviaria-acopiara/",
       "pdf": "publicacoes/caso-rodoviaria-acopiara.pdf",
-      "pages": 12,
-      "bytes": 2496028,
-      "sha256": "dee392740f46d047d8c7290b081aff741203cfa5faf5fdb85e2ccef0db46ba50",
-      "exported": "2026-11-29"
+      "pages": 13,
+      "bytes": 2567561,
+      "sha256": "348d7cc90877c11f2a6dd4d33b15cd7b3dd7a16f6f3cdb9f3696ef3d975cd615",
+      "exported": "2026-11-30"
     },
     {
       "id": "diarias-prefeitura-acopiara",
@@ -822,6 +822,50 @@
       "bytes": 1745252,
       "sha256": "f1a2b8eb8bf822634fc5aebc8b6fbeda75f5019ad66f72c184de7fa2a0f90495",
       "exported": "2026-11-29"
+    },
+    {
+      "id": "repasses-obra-russas-acopiara",
+      "kind": "caso",
+      "title": "Acopiara registrou R$ 500 mil com a descrição de uma obra em Russas",
+      "url": "https://acopiaratransparente.com.br/caso/repasses-obra-russas-acopiara/",
+      "pdf": "publicacoes/caso-repasses-obra-russas-acopiara.pdf",
+      "pages": 6,
+      "bytes": 1887425,
+      "sha256": "0daeedcb3aaaf5fd7e1f033a7e073936f7f9ca5891b8f06200841eebddcf8ba5",
+      "exported": "2026-11-30"
+    },
+    {
+      "id": "repasse-estadual-cultura-acopiara-2026",
+      "kind": "noticia",
+      "title": "Acopiara registrou R$ 90,7 mil para a cultura. Quem recebeu o dinheiro?",
+      "url": "https://acopiaratransparente.com.br/noticia/repasse-estadual-cultura-acopiara-2026/",
+      "pdf": "publicacoes/noticia-repasse-estadual-cultura-acopiara-2026.pdf",
+      "pages": 4,
+      "bytes": 457637,
+      "sha256": "315372c2115a287b686a2e7d38eae801af492b054fecea4e3c056d6c65ebac0e",
+      "exported": "2026-11-30"
+    },
+    {
+      "id": "repasses-hospital-suzana-gurgel-2026",
+      "kind": "noticia",
+      "title": "Acopiara lançou R$ 3,27 milhões para o Hospital Suzana Gurgel. Quais serviços a verba sustentou?",
+      "url": "https://acopiaratransparente.com.br/noticia/repasses-hospital-suzana-gurgel-2026/",
+      "pdf": "publicacoes/noticia-repasses-hospital-suzana-gurgel-2026.pdf",
+      "pages": 5,
+      "bytes": 2063428,
+      "sha256": "7461d18e8d5e1326f8c14cfdd54dd1e6b8d8616dd3d6d1c9eb304d80a50cec45",
+      "exported": "2026-11-30"
+    },
+    {
+      "id": "repasses-estradas-vicinais-2026",
+      "kind": "noticia",
+      "title": "Acopiara lançou R$ 1,41 milhão para estradas vicinais. Quais trechos receberam serviço?",
+      "url": "https://acopiaratransparente.com.br/noticia/repasses-estradas-vicinais-2026/",
+      "pdf": "publicacoes/noticia-repasses-estradas-vicinais-2026.pdf",
+      "pages": 4,
+      "bytes": 338083,
+      "sha256": "286b97f379274ea117c9dda5e25ebb6e9ee3cee5637cd3ca16be6e66b0ab8f8e",
+      "exported": "2026-11-30"
     }
   ]
 }

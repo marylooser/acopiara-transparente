@@ -7,9 +7,20 @@ window.API = (function () {
   const post = (u, b) => off ? Promise.resolve({ off: true }) : fetch(u, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.assign({ sid }, b)), keepalive: true }).then(r => r.json()).catch(() => ({ off: true }));
   // Contador público sem servidor próprio (GitHub Pages): abacus.jasoncameron.dev, só números, nenhum dado pessoal.
   const AB = 'https://abacus.jasoncameron.dev', NS = 'acopiara-transparente';
+  const PORTAL_SHARES = 'estatisticas-portal-compartilhamentos-v1';
   const key = (p, s) => (String(p).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 58) || 'inicio') + '-' + s;
-  const abGet = k => fetch(`${AB}/get/${NS}/${k}`).then(r => r.ok ? r.json() : { value: 0 }).then(j => j.value || 0).catch(() => null);
-  const abHit = k => fetch(`${AB}/hit/${NS}/${k}`).then(r => r.json()).then(j => j.value || 0).catch(() => null);
+  async function abCounter(action, key) {
+    try {
+      const response = await fetch(`${AB}/${action}/${NS}/${key}`, { cache: 'no-store', referrerPolicy: 'no-referrer' });
+      if (action === 'get' && response.status === 404) return 0;
+      if (!response.ok) return null;
+      const { value } = await response.json();
+      return Number.isSafeInteger(value) && value >= 0 ? value : null;
+    } catch (_) { return null; }
+  }
+  const abGet = k => abCounter('get', k);
+  const abHit = k => abCounter('hit', k);
+  const portalShares = () => abGet(PORTAL_SHARES);
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { } };
   const ss = k => { try { if (sessionStorage.getItem(k)) return true; sessionStorage.setItem(k, '1'); } catch (e) { } return false; };
   let useAb = null; // null = ainda não sabe; true = usa o contador público
@@ -25,7 +36,15 @@ window.API = (function () {
     if (!ls('r:' + p)) { ls('r:' + p, v); await abHit(key(p, v === 'like' ? 'l' : 'd')); }
     return abState(p, false);
   }
-  async function share(p, kind) { const r = await server('/api/share', { p, kind }); if (!r.off) return r; await abHit(key(p, 's')); return abState(p, false); }
+  async function share(p, kind) {
+    const r = await server('/api/share', { p, kind });
+    if (!r.off) return r;
+    if (await abHit(key(p, 's')) !== null) {
+      const total = await abHit(PORTAL_SHARES);
+      if (total !== null) document.dispatchEvent(new CustomEvent('api:portal-shares', { detail: total }));
+    }
+    return abState(p, false);
+  }
   const denuncia = d => (off || useAb) ? Promise.resolve({ erro: 'O canal está temporariamente indisponível.' }) : fetch('/api/denuncia', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) }).then(r => r.json()).catch(() => ({ erro: 'Sem conexão. Tente novamente.' }));
   // presença discreta: um sinal a cada 45 s enquanto a aba está visível
   setInterval(() => { if (!off && useAb === false && document.visibilityState === 'visible') post('/api/ping', {}); }, 45000);
@@ -53,5 +72,5 @@ window.API = (function () {
     return { ok: true };
   }
   const subscribed = () => { try { return localStorage.getItem('push') === '1'; } catch (e) { return false; } };
-  return { sid, hit, react, share, denuncia, canInstall, install, isIOS, standalone, pushOK, subscribe, subscribed, get off() { return off; } };
+  return { sid, hit, react, share, portalShares, denuncia, canInstall, install, isIOS, standalone, pushOK, subscribe, subscribed, get off() { return off; } };
 })();

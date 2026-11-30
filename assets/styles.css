@@ -375,8 +375,10 @@ body.m .foot{padding:var(--s4) 0}
 .aside .box{min-width:0;overflow-wrap:anywhere}
 [hidden]{display:none!important}
 .plinks{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:15px}
-.plinks a{color:#FFD84D;text-decoration:none;border-bottom:1px solid rgba(255,216,77,.4)}
-.plinks a:hover{color:#fff;border-color:#fff}
+.plinks a{color:var(--azul);text-decoration:underline;text-underline-offset:3px}
+.plinks a:hover{color:var(--verde)}
+.padrao .plinks a{color:#FFD84D}
+.padrao .plinks a:hover{color:#fff}
 
 /* fluxograma em HTML: o texto quebra dentro da caixa, sem rolagem lateral */
 .fluxo{list-style:none;padding:0;margin:var(--s3) 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--s3) var(--s2)}
@@ -456,7 +458,7 @@ body.m .caps{grid-template-columns:1fr}
 /* estrutura editorial */
 .materia .sec{margin:0 0 var(--s4)}
 .materia .sec>h2{display:flex;align-items:baseline;gap:12px;border-top:2px solid var(--ink);padding-top:var(--s2)}
-.materia .sn{font:700 13px/1 var(--sans);color:var(--ink);background:var(--mark);min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border-radius:var(--r);flex:none;transform:translateY(-3px)}
+.materia .sn{font:700 13px/1 var(--sans);color:#17211C;background:var(--mark);min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border-radius:var(--r);flex:none;transform:translateY(-3px)}
 .materia h3{font-size:20px;margin:var(--s3) 0 var(--s1)}
 .materia h4.sub{font:700 13px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:var(--s3) 0 var(--s1)}
 .materia .intro{font:500 21px/1.5 var(--serif);color:var(--ink)}
@@ -485,7 +487,7 @@ body.m .materia .intro{font-size:19px}
 .proc dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;margin:0 0 var(--s2)}.proc dt{color:var(--muted)}.proc dd{margin:0}
 .proc .aviso{font-size:14px;background:var(--surface-2);padding:10px 12px;border-radius:var(--r);margin:0 0 var(--s2)}
 .proc .tl{margin-top:var(--s1)}
-.chip.st-sens{background:var(--alerta);color:#fff;border-color:var(--alerta)}
+.chip.st-sens{background:var(--alerta);color:var(--bg);border-color:var(--alerta)}
 body.m .procs{grid-template-columns:1fr}
 
 .nav a{white-space:nowrap}

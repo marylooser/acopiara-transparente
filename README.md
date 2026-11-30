@@ -26,6 +26,8 @@ O widget apresenta total de acessos e estimativa de presença recente segundo os
 
 O serviço não usa cookies de rastreamento no contador. Segundo sua política, o IP participa de um hash diário com salt, retido por dois dias, e pode permanecer no log operacional por 14 dias; agregados ficam 400 dias. Os relatórios detalhados deste portal são privados. A descrição pública e a política do provedor estão referenciadas em Sobre e correções.
 
+O total de compartilhamentos do rodapé usa o histórico consolidado dos contadores por página e soma as ações registradas a partir da instalação do contador geral. Inclui cópias de link e downloads de artes de compartilhamento. O texto indica quando só o último consolidado está disponível.
+
 ## Funções legadas
 
 A pasta `api/` contém funções para outras possibilidades de backend. O GitHub Pages não as executa. A opção `audience: null` mantém desativado o backend Redis preparado anteriormente. Ele não é utilizado pelo contador Stats4U e não deve ser confundido com um serviço já implantado.

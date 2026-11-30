@@ -93,8 +93,8 @@
     },
     "caso/transporte-escolar-aditivos": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:58:30-03:00",
-      "contentHash": "f2b31b101f16d558eb3fbd2d8f7f097d539825ec478de2a6a8f96a6ce13e7e24",
+      "updatedAt": "2026-11-30T11:47:29-03:00",
+      "contentHash": "6fcc346804a1523d52eb106b0ee18bda5f7dddcf841c830f7faa50702b23bbdb",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -123,6 +123,10 @@
         {
           "at": "2026-11-28T23:58:30-03:00",
           "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
+        },
+        {
+          "at": "2026-11-30T11:47:29-03:00",
+          "description": "Acrescenta os seis talões do transporte escolar estadual de 2026."
         }
       ]
     },
@@ -851,8 +855,8 @@
     },
     "caso/diesel-acima-do-mercado": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:34:54-03:00",
-      "contentHash": "deb6186fe541b3daa348fa19a20b093c0b821619e4cf553c5e7c75c8a7bc25d3",
+      "updatedAt": "2026-11-30T11:47:29-03:00",
+      "contentHash": "6e3960ff35e2f97eee32e0d9d3f2962b71004cd2e02849e45c1bbfdaeffac041",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -873,6 +877,10 @@
         {
           "at": "2026-11-28T23:34:54-03:00",
           "description": "Revisa a manchete para identificar o achado, o assunto e a pergunta da apuração."
+        },
+        {
+          "at": "2026-11-30T11:47:29-03:00",
+          "description": "Distingue os valores dos instrumentos estaduais dos lançamentos de receita encontrados."
         }
       ]
     },
@@ -951,8 +959,8 @@
     },
     "noticia/estado-saude-1-2mi-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-28T23:58:30-03:00",
-      "contentHash": "463c31e3af4e277abde3405eeaeb28399506c597a3812ee38b943e6c9e1dacd3",
+      "updatedAt": "2026-11-30T11:47:29-03:00",
+      "contentHash": "a7c7ec8ea457c65b43749ec4893b4f189cc56442880c81aa620ae6447f2394c7",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -973,6 +981,10 @@
         {
           "at": "2026-11-28T23:58:30-03:00",
           "description": "Aplica a manchete aprovada para explicar o problema a quem conhece a pauta pela primeira vez."
+        },
+        {
+          "at": "2026-11-30T11:47:29-03:00",
+          "description": "Atualiza a notícia com as duas parcelas do convênio estadual de R$ 1,2 milhão."
         }
       ]
     },
@@ -1225,12 +1237,16 @@
     },
     "caso/rodoviaria-acopiara": {
       "registeredAt": "2026-11-29T21:05:37-03:00",
-      "updatedAt": "2026-11-29T21:05:37-03:00",
-      "contentHash": "f2fdba05fbfbcd5b668ac02113adb5f28ebdfdc0e2119659d2c86856122a9cba",
+      "updatedAt": "2026-11-30T11:47:29-03:00",
+      "contentHash": "76be374d63f6a071db0ad8f3a8fb8ff54be1e1118fd66509cf15401b25842e02",
       "events": [
         {
           "at": "2026-11-29T21:05:37-03:00",
           "description": "Primeira publicação do caso da rodoviária com a cronologia, os contratos, os pagamentos e os registros de plenário."
+        },
+        {
+          "at": "2026-11-30T11:47:29-03:00",
+          "description": "Inclui os dois talões de receita do convênio do Detran para a rodoviária."
         }
       ]
     },
@@ -1256,6 +1272,50 @@
           "description": "Inclui capturas e links de registros oficiais do Sana de janeiro e julho, com o alcance documental da busca."
         }
       ]
+    },
+    "caso/repasses-obra-russas-acopiara": {
+      "registeredAt": "2026-11-30T11:47:29-03:00",
+      "events": [
+        {
+          "at": "2026-11-30T11:47:29-03:00",
+          "description": "Primeira publicação sobre os dois talões de Acopiara com a descrição de uma obra em Russas."
+        }
+      ],
+      "updatedAt": "2026-11-30T11:47:29-03:00",
+      "contentHash": "13398797f61e013a806f3d97d2ddeaedd6f1dc9976fbf9bd6fe4c900fe9d8310"
+    },
+    "noticia/repasses-estradas-vicinais-2026": {
+      "registeredAt": "2026-11-30T11:47:29-03:00",
+      "events": [
+        {
+          "at": "2026-11-30T11:47:29-03:00",
+          "description": "Primeira publicação sobre os repasses estaduais para estradas vicinais."
+        }
+      ],
+      "updatedAt": "2026-11-30T11:47:29-03:00",
+      "contentHash": "6097baff830a82cfeaa78430baa9353eefc9c5b3d2ab5fc7a3ed956f3d95bed3"
+    },
+    "noticia/repasses-hospital-suzana-gurgel-2026": {
+      "registeredAt": "2026-11-30T11:47:29-03:00",
+      "events": [
+        {
+          "at": "2026-11-30T11:47:29-03:00",
+          "description": "Primeira publicação sobre os talões de custeio estadual do Hospital Suzana Gurgel."
+        }
+      ],
+      "updatedAt": "2026-11-30T11:47:29-03:00",
+      "contentHash": "1a7c77cc9f2b4bdd608e91abf0c346503d551afed2a6e9317b4ce014314fe3c7"
+    },
+    "noticia/repasse-estadual-cultura-acopiara-2026": {
+      "registeredAt": "2026-11-30T11:47:29-03:00",
+      "events": [
+        {
+          "at": "2026-11-30T11:47:29-03:00",
+          "description": "Primeira publicação sobre a transferência do Fundo Estadual de Cultura."
+        }
+      ],
+      "updatedAt": "2026-11-30T11:47:29-03:00",
+      "contentHash": "27b68b1ad8b0ffefc89c4b9f5c823dd1246f418e48478dafa2c6e348c7697eb6"
     }
   }
 }
