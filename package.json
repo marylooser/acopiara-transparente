@@ -2,5 +2,11 @@
   "name": "acopiara-transparente",
   "private": true,
   "description": "Site estático com funções serverless para contadores, reações, denúncias e notificações.",
-  "dependencies": { "web-push": "^3.6.7" }
+  "dependencies": {
+    "web-push": "^3.6.7"
+  },
+  "scripts": {
+    "atualizar-previas": "node scripts/gerar-previas.mjs",
+    "conferir-previas": "node scripts/gerar-previas.mjs --check"
+  }
 }

@@ -12,7 +12,7 @@ window.PUBLICATIONS = (() => {
     return result;
   }
   function editionLink(item, label, style) {
-    const url = new URL(item.pdf, location.href.split('#')[0]);
+    const url = new URL(item.pdf, document.baseURI);
     url.searchParams.set('v', String(item.sha256 || '').slice(0, 12));
     const result = link(label, url.href, style);
     result.download = item.pdf.split('/').pop();
@@ -145,8 +145,9 @@ window.PUBLICATIONS = (() => {
   }
   async function dates(root,route){
     if(!/^(caso|noticia)\//.test(route||''))return;
-    const data=await loadHistory(),item=data?.entries?.[route],target=root.querySelector('.casebody article>.prose');
-    if(!item||!target||decodeURIComponent(location.hash.replace(/^#\/?/,'').split('?')[0])!==route)return;
+    const target=root.querySelector('.casebody article>.prose');
+    const data=await loadHistory(),item=data?.entries?.[route];
+    if(!item||!target?.isConnected)return;
     target.querySelector('.publication-history')?.remove();
     const date=s=>new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Fortaleza',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(s)).replace(',',' às');
     const box=document.createElement('div');box.className='publication-history';

@@ -7,7 +7,8 @@
   const summaryValue = s => String(s).replace(/\s+(milhões|milhão)\b/i, '\n$1');
   const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   const ic = n => `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`;
-  const SITE = 'www.acopiaratransparente.com.br';
+  const SITE = 'acopiaratransparente.com.br';
+  const articleRoute = /^(?:caso|noticia)\/[a-z0-9-]+$/;
   const mq = matchMedia('(max-width: 760px)'); let M = mq.matches;
   let CASOS = [], X = {}, NOT = [], PERF = [], DIN = {}, PROC = [], HISTORICO = {};
   let INDICADORES = [], EXECUCAO = null, DIARIAS_PAGAS = null;
@@ -16,7 +17,7 @@
   const per = p => p ? CARDS.fmtPer(p) : '';
   const fmtData = d => { if (!d) return ''; const [y, m, dd] = d.split('-'); return dd ? `${dd}/${m}/${y}` : m ? `${m}/${y}` : y; };
   const main = $('#main');
-  let layerTrigger = null;
+  let layerTrigger = null, renderedRoute, loaded = false;
   const cenaKey = a => window.SCENES && SCENES.IMG[a];
   const img = (a, cls) => SCENES.get(a);
   const toast = t => { const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2600); };
@@ -35,14 +36,38 @@
     EXECUCAO = resumirExecucao(execution, c);
     DIARIAS_PAGAS = diarias;
     INDICADORES = indicadoresInicio(c, n, pr, X.dinheiro);
+    loaded = true;
     $('#footdoodle').innerHTML = SCENES.footer(); route(); animate($('.foot')); chrome();
   });
+  $('.skip').addEventListener('click', event => {
+    event.preventDefault();
+    main.focus();
+    main.scrollIntoView();
+  });
   window.addEventListener('hashchange', route);
+  window.addEventListener('popstate', route);
   mq.addEventListener ? mq.addEventListener('change', e => { M = e.matches; document.body.classList.toggle('m', M); route(true); }) : 0;
 
   /* ---------- roteador ---------- */
   function route(keep) {
-    const h = location.hash.replace(/^#\/?/, ''); const [path, qs] = h.split('?'); const [p, ...rest] = path.split('/'); const a = decodeURIComponent(rest.join('/') || '');
+    if (!loaded) return;
+    const publishedPath = location.pathname.replace(/^\/|\/(?:index\.html)?$/g, '');
+    const directArticle = articleRoute.test(publishedPath);
+    const fromHash = location.hash.startsWith('#/') ||
+      (/^#(?:caso|noticia)\//.test(location.hash)) ||
+      (!directArticle && location.hash !== '#main' && Boolean(location.hash));
+    const h = fromHash ? location.hash.replace(/^#\/?/, '') : directArticle ? publishedPath + location.search : '';
+    const [path, qs] = h.split('?'); const [p, ...rest] = path.split('/');
+    let a;
+    try { a = decodeURIComponent(rest.join('/') || ''); } catch (_) { a = ''; }
+    const published = p === 'caso' ? CASOS.find(item => item.id === a) : p === 'noticia' ? NOT.find(item => item.id === a) : null;
+    if (published && fromHash) {
+      history.replaceState(null, '', '/' + p + '/' + a + '/' + (qs ? '?' + qs : location.search));
+    } else if (fromHash && directArticle) {
+      history.replaceState(null, '', '/' + location.search + location.hash);
+    }
+    if (keep !== true && renderedRoute === h) return;
+    renderedRoute = h;
     const current = p === 'caso' ? 'casos' : p === 'noticia' ? 'noticias' : (p === 'pessoa' || p === 'diarias') ? 'pessoas' : p;
     $$('.nav a,.tabbar [data-r]').forEach(n => {
       const on = n.getAttribute('href') === '#/' + current;
@@ -56,7 +81,8 @@
     main.innerHTML = v(); if (keep !== true) { window.scrollTo({ top: 0, behavior: 'instant' }); main.focus({ preventScroll: true }); }
     after(p, a, qs); animate(main);
     $('#footdoodle').innerHTML = SCENES.footer(); animate($('.foot'));
-    document.title = (($('h1', main) || {}).textContent || 'Acopiara Transparente').slice(0, 70) + (p ? ' · Acopiara Transparente' : '');
+    const heading = $('h1', main)?.textContent || 'Acopiara Transparente';
+    document.title = published ? published.titulo + ' | Acopiara Transparente' : heading.slice(0, 70) + (p ? ' · Acopiara Transparente' : '');
   }
 
   /* Informação e documentos ficam legíveis desde o primeiro quadro. */
@@ -894,7 +920,7 @@
       if (heading && !$('.context-page-share',main)) {
         const wrap = document.createElement('div'); wrap.className='page-share context-page-share';
         wrap.innerHTML=`<button class="btn ghost">${ic('share')}Compartilhar página</button>`;
-        wrap.firstChild.onclick=()=>openShare(contextShare(p,a,location.hash.split('?')[1]),p === 'caso' || p === 'noticia' ? p+'/'+a : p+(a?'/'+a:''));
+        wrap.firstChild.onclick=()=>openShare(contextShare(p,a,qs),p === 'caso' || p === 'noticia' ? p+'/'+a : p+(a?'/'+a:''));
         heading.after(wrap);
       }
     }
@@ -906,7 +932,7 @@
       const title=h.textContent.replace(/^\d+\s*/,'').trim();
       const label=document.createElement('span');label.className='heading-label';label.append(...h.childNodes);
       const button=document.createElement('button');button.type='button';button.className='section-share';button.setAttribute('aria-label','Compartilhar trecho: '+title);button.title='Compartilhar este trecho';button.innerHTML=ic('share');
-      button.onclick=()=>openShare(contextShare(p,a,location.hash.split('?')[1],h));
+      button.onclick=()=>openShare(contextShare(p,a,qs,h));
       h.replaceChildren(label,button);h.classList.add('section-share-heading');
     });
     const id=new URLSearchParams(qs||'').get('trecho');
@@ -915,7 +941,11 @@
   }
 
   function shareBase() {
-    return location.protocol === 'https:' ? location.host + location.pathname.replace(/\/(?:index\.html)?$/, '') : SITE;
+    return location.protocol === 'https:' ? location.host : SITE;
+  }
+  function shareLink(route) {
+    const [path, query] = route.split('?');
+    return shareBase() + (articleRoute.test(path) ? '/' + path + '/' + (query ? '?' + query : '') : '/#/' + route);
   }
   const shareStatus = status => ({comprovado:'Comprovado nos documentos',indicio:'Indício a apurar','indício a apurar':'Indício a apurar',juizo:'Em discussão na Justiça','em juízo':'Em discussão na Justiça'}[status] || status || '');
   function feedCaption(x, url) {
@@ -940,9 +970,9 @@
   function shareItem(x) {
     const theme = x.theme || document.documentElement.dataset.theme || 'light';
     if (x.shareType === 'page') return { kicker: x.area, titulo: x.titulo, resumo: x.resumo, status: x.status, imagem: x.imagem || SCENES.source(x), theme,
-      link: x.id === 'portal' ? 'acopiaratransparente.com.br/' : shareBase() + '/#/' + x.route, fonte: x.fonte, cta: x.id === 'portal' ? 'Explore o portal:' : x.cta || 'Leia o guia completo:', nome: 'acopiara-' + x.id + (x.route.includes('?') ? '-trecho-' + x.route.split('=')[1] : '') };
-    if (x.fato) return { theme, kicker: 'Notícia · ' + x.veiculo + ' · ' + fmtData(x.data), titulo: x.titulo, resumo: (x.analise || [])[0] || x.fato, cena: cenaKey(x.cena), imagem: SCENES.source(x), link: shareBase() + '/#/noticia/' + x.id, fonte: x.veiculo + ' e documentos públicos', cta: 'Leia a análise completa:', nome: 'acopiara-noticia-' + x.id };
-    return { theme, kicker: x.area + (x.periodo ? ' · ' + per(x.periodo) : ''), titulo: x.titulo, valor: x.valor, valor_rotulo: x.valor_rotulo, resumo: x.resumo, status: x.status, cena: cenaKey(x.cena || x.area), imagem: SCENES.source(x), link: shareBase() + '/#/caso/' + x.id, fonte: (x.fontes && x.fontes[0] && x.fontes[0].tipo) || 'documentos públicos', nome: 'acopiara-caso-' + x.id };
+      link: x.id === 'portal' ? SITE + '/' : shareLink(x.route), fonte: x.fonte, cta: x.id === 'portal' ? 'Explore o portal:' : x.cta || 'Leia o guia completo:', nome: 'acopiara-' + x.id + (x.route.includes('?') ? '-trecho-' + x.route.split('=')[1] : '') };
+    if (x.fato) return { theme, kicker: 'Notícia · ' + x.veiculo + ' · ' + fmtData(x.data), titulo: x.titulo, resumo: (x.analise || [])[0] || x.fato, cena: cenaKey(x.cena), imagem: SCENES.source(x), link: shareLink('noticia/' + x.id), fonte: x.veiculo + ' e documentos públicos', cta: 'Leia a análise completa:', nome: 'acopiara-noticia-' + x.id };
+    return { theme, kicker: x.area + (x.periodo ? ' · ' + per(x.periodo) : ''), titulo: x.titulo, valor: x.valor, valor_rotulo: x.valor_rotulo, resumo: x.resumo, status: x.status, cena: cenaKey(x.cena || x.area), imagem: SCENES.source(x), link: shareLink('caso/' + x.id), fonte: (x.fontes && x.fontes[0] && x.fontes[0].tipo) || 'documentos públicos', nome: 'acopiara-caso-' + x.id };
   }
 
   function slidesDe(x, link) {
@@ -995,7 +1025,7 @@
     if (x.id === 'portal') $('#sh-modo').remove();
     if (!navigator.share) $('#sh-native').remove();
     else $('#sh-native').onclick = async () => {
-      try { await navigator.share({ title: x.titulo, text: x.resumo, url }); await recordShare('native'); }
+      try { await navigator.share({ title: x.titulo + ' | Acopiara Transparente', text: x.resumo || x.fato, url }); await recordShare('native'); }
       catch (e) { if (e.name !== 'AbortError') toast('Use Copiar link ou envie pelo WhatsApp.'); }
     };
     openLayer(m); closeable(m);

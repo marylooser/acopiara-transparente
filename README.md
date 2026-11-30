@@ -10,6 +10,8 @@ Os dados ficam em `data/`. A redação deve seguir `DIRETRIZES_EDITORIAIS.md`: l
 
 O portal compartilha páginas, perfis e trechos, com links para as seções, artes e legendas. Os trechos preservam a classificação do caso. Stories oferecem link; feed oferece legenda. Há cópia, WhatsApp e compartilhamento nativo quando suportado.
 
+Cada caso e notícia tem um endereço próprio com título, nome do portal, descrição e imagem para a prévia. Os dados vêm de `data/casos.json` e `data/noticias.json`. Ao criar, editar ou reordenar as páginas do site antes do envio para o GitHub Pages, execute `npm run atualizar-previas` e confira com `npm run conferir-previas`. Os endereços antigos com `#` continuam abrindo as publicações.
+
 `assets/reading-motion.js` aplica entradas de leitura, barras de gráficos e contagem progressiva de valores. A preferência de movimento reduzido e a navegação por teclado finalizam ou dispensam esses efeitos.
 
 ## Audiência: Stats4U
