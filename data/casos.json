@@ -13401,5 +13401,617 @@
       "O status comprovado se refere aos pagamentos, ao resultado da consulta municipal e às divergências registradas. A presença individual nos congressos examinados, a publicação de cada ato no prazo e a documentação das exceções seguem em apuração.",
       "As duas edições do Sana foram identificadas em fontes públicas. A eventual participação das pessoas identificadas nas oito notas e a finalidade pública concreta de cada viagem dependem de documentos adicionais."
     ]
+  },
+  {
+    "id": "rodoviaria-acopiara",
+    "secao": "Obras e infraestrutura",
+    "titulo": "Prometeram a rodoviária de Acopiara para 2025. Em novembro de 2026, a Câmara ainda cobrava a obra",
+    "area": "Obras e infraestrutura",
+    "secretaria": "Secretaria Municipal de Infraestrutura",
+    "periodo": {
+      "inicio": "2025-03",
+      "fim": "2026-11"
+    },
+    "status": "comprovado",
+    "resumo": "A Prefeitura prometeu entregar o terminal em 2025. O contrato de conclusão foi assinado em 2026, subiu R$ 152.666,27 e foi prorrogado. Em novembro, vereadores ainda discutiam a retomada. Dois contratos de reforma somam R$ 996.251,59 em pagamentos identificados.",
+    "valor": 996251.59,
+    "valor_rotulo": "nove pagamentos identificados às empresas ACS e P2J entre 2023 e 2026",
+    "pessoas": [
+      {
+        "nome": "Francisco Vilmar Félix Martins",
+        "papel": "Prefeito, anunciou a previsão de entrega e assinou a ordem de serviço segundo a Prefeitura"
+      },
+      {
+        "nome": "José Lindomar Batista Duarte",
+        "papel": "Secretário de Infraestrutura e signatário do contrato de 2026"
+      },
+      {
+        "nome": "Ricardo de Araújo Costa",
+        "papel": "Vereador que cobrou a reforma em 3 de novembro de 2026"
+      },
+      {
+        "nome": "Maria Simone Félix Gurgel Vieira",
+        "papel": "Presidente da Câmara, relatou que o serviço vinha sem andamento"
+      }
+    ],
+    "materia": {
+      "intro": "A previsão divulgada em março de 2025 era entregar a rodoviária de Acopiara naquele ano. O município só assinou o contrato para concluir a reforma em janeiro de 2026. Em julho, prorrogou a execução. Em 3 de novembro, o vereador Ricardo Costa disse que a obra estava parada. A presidente da Câmara, Simone Félix, afirmou que o serviço vinha sem andar e falou em retomada após a troca do mestre de obras.",
+      "problema": "O terminal tem uma nova denominação oficial, contrato aditado e pagamentos registrados. No período pesquisado, a documentação aberta ainda não permitiu confirmar o dia em que as plataformas reformadas foram liberadas aos passageiros, nem as datas e causas de cada interrupção. As falas de novembro mostram a necessidade de confrontar o cronograma com o que aconteceu no canteiro.",
+      "responsabilidade": "O município é titular do equipamento e contrata a obra pela Secretaria de Infraestrutura. O Detran-CE é o parceiro do convênio estadual. A ACS Engenharia assinou o contrato de 2023 e a P2J Empreendimentos assumiu o contrato de conclusão em 2026. Marcos Sobreira apresentou o projeto de denominação e o governador Elmano de Freitas sancionou a lei.",
+      "direitos": [
+        {
+          "t": "Transporte e acessibilidade",
+          "d": "O terminal atende pessoas que dependem do ônibus para trabalhar, estudar, fazer compras e chegar a serviços regionais. A informação sobre o local de embarque e o caminho acessível precisa acompanhar qualquer mudança no atendimento."
+        },
+        {
+          "t": "Transparência da obra",
+          "d": "Cronograma, aditivos, medições e registros de recebimento permitem acompanhar o emprego da verba e verificar o que foi concluído em cada contrato."
+        },
+        {
+          "t": "Publicidade impessoal",
+          "d": "A Constituição vincula a publicidade pública a fins educativos, informativos ou de orientação social. A análise de eventual promoção pessoal ou eleitoral depende do conteúdo, dos responsáveis e das circunstâncias de cada divulgação."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "Na Câmara, Ricardo Costa e Simone Félix descreveram passageiros expostos ao sol e à chuva. Uma obra prolongada pesa especialmente sobre idosos, gestantes, famílias com crianças e pessoas com mobilidade reduzida. Saber qual empresa embarca onde, se há abrigo e quando o ponto será transferido permite planejar a viagem e cobrar atendimento.",
+        "patrimonio": "A apuração localizou R$ 996.251,59 pagos às duas construtoras. Os boletins de medição de cada contrato permitem verificar quais serviços ficaram para a etapa seguinte e se há sobreposição. O convênio tem orçamento próprio. Seu valor não entra somado ao contrato nem comprova o total efetivamente transferido."
+      },
+      "consequencias": "O aditivo amplia o prazo de execução. A data de término anunciada em 2025, os valores e as falas na Câmara podem ser verificados. Para atribuir atraso contratual a uma empresa, identificar uma cobrança em duplicidade ou avaliar a regularidade da publicidade, ainda é preciso consultar o processo específico e os documentos da fiscalização. A pesquisa não encontrou ordem de suspensão capaz de datar cada paralisação.",
+      "tomadas": [
+        "O Município publicou os contratos e os dois aditivos de 2026. O Detran respondeu à Assembleia sobre a execução e o financiamento.",
+        "A Câmara registrou a cobrança de 3 de novembro e as explicações dadas no expediente. As notas de pagamento localizadas foram cruzadas com os empenhos e estão disponíveis na planilha."
+      ],
+      "cabiveis": [
+        "Publicar o cronograma vigente, o diário de obra, as ordens de interrupção e retomada, as medições e a justificativa técnica do acréscimo.",
+        "Apresentar a ordem de serviço de cada fase, as peças de encerramento do contrato de 2023, o extrato da conta vinculada e os relatórios do convênio.",
+        "Informar a situação de funcionamento do prédio, o local de embarque por linha e a data formal de recebimento da reforma.",
+        "Localizar o ato de inauguração original e as demais sessões em que a obra foi debatida. A gravação original pode esclarecer a promessa de campanha citada no plenário."
+      ],
+      "conclusao": "A Prefeitura deixou passar o prazo que divulgou, prorrogou a obra e chegou a novembro tendo de explicar por que ela não andava. O morador que depende do ônibus precisa saber onde embarcar e quando terá um terminal acessível e protegido da chuva. A Administração pode responder com as últimas medições, o cronograma, o termo de recebimento e o aviso de volta das linhas ao prédio.",
+      "leitura_editorial": {
+        "titulo": "O passageiro precisa de data, plataforma e abrigo",
+        "paragrafos": [
+          "A Prefeitura deixou passar o prazo que divulgou, prorrogou a obra e chegou a novembro tendo de explicar por que ela não andava. O morador que depende do ônibus precisa saber onde embarcar e quando terá um terminal acessível e protegido da chuva. A Administração pode responder com as últimas medições, o cronograma, o termo de recebimento e o aviso de volta das linhas ao prédio."
+        ]
+      }
+    },
+    "o_que_aconteceu": [
+      "a) De onde veio a rodoviária",
+      "A Lei estadual 10.980, de 12 de dezembro de 1984, autorizou a doação de um terreno de 50 por 50 metros à SUTERCE para construir o terminal. A área ficava na esquina das ruas Padre Leopoldo Rolim e Emília Pinho e aparece na matrícula 1.504. O governador Gonzaga Mota sancionou a lei. Um relato memorialístico situa a obra na administração do prefeito Antônio Gaspar do Vale. A data da inauguração original e quem presidiu a cerimônia seguem em aberto.",
+      "Uma pesquisa da Universidade Federal do Ceará, de 2010, registra o nome Terminal Rodoviário Gov. Gonzaga Mota, administração municipal, cinco baias, quatro boxes e banheiros. Em 2026, o Detran confirmou à Assembleia a titularidade municipal. O parecer legislativo informou que os autos então consultados não continham uma denominação anterior formalizada.",
+      "b) A reforma de 2026 veio depois de outras tentativas",
+      "Em 2010, a concessão onerosa para a empresa Silvio Rui Empreendimentos Imobiliários previa administrar o terminal e mercados, além de reformas e obras em mais de um equipamento. Os R$ 2.454.389,74 eram o valor global da concessão. A imprensa local documentou reclamações sobre reforma inconclusa e cobrança de taxas em 2012 e 2013.",
+      "O Conselho Superior do MPCE registrou em 2023 que o Tribunal de Contas havia analisado irregularidades na concessão, com sanções descritas no Acórdão 1702/2017. O MPCE homologou o arquivamento do seu procedimento preparatório por falta de elementos para ajuizar ação naquele expediente. Uma reportagem sobre outro processo, de 2026, menciona a concessão e uma liminar de retomada do Mercado Público. A extensão dessa decisão à rodoviária exige a íntegra judicial.",
+      "A Secretaria de Infraestrutura contratou a ACS em agosto de 2023 por R$ 603.625,87, com quatro meses de execução previstos no extrato. Foram identificados quatro pagamentos de R$ 432.750,99 ao todo entre 2023 e 2024. O portal registra ainda uma liquidação de R$ 121.283,89 em setembro de 2024, posterior ao fim da vigência original cadastrada. A apuração não localizou pagamento dessa nota. Os documentos de prorrogação e medição podem esclarecer quando o serviço foi feito.",
+      "c) Da promessa de 2025 à cobrança de novembro de 2026",
+      "Em março de 2025, o prefeito anunciou a previsão de entregar o terminal naquele ano. Em setembro, o aviso de licitação já falava na conclusão da reforma. A ficha do Portal Nacional de Contratações Públicas registra encerramento de propostas em 25 de setembro e publicação em 28 de outubro. O aviso de setembro saiu na imprensa. O histórico das versões pode esclarecer a data da primeira divulgação no portal nacional.",
+      "O contrato da P2J foi assinado em 6 de janeiro de 2026. Em fevereiro, a Prefeitura divulgou a assinatura da ordem de serviço e apresentou rampas, boxes, espaços infantis, cobertura, restaurantes e até chafariz. A notícia da assinatura comprova a divulgação. O primeiro diário de obra pode fixar o começo dos trabalhos no local e as etapas retomadas.",
+      "O primeiro aditivo, de abril, acrescentou R$ 152.666,27, ou 10,08%, e elevou o contrato a R$ 1.666.763,46. Em julho, o segundo aditivo prorrogou execução e vigência por seis meses a partir de 6 de julho. O portal municipal cadastra 30 de janeiro de 2027 como data final. A Prefeitura precisa esclarecer a relação entre a data cadastrada e o prazo expresso no aditivo.",
+      "No reel de 20 de julho, a Prefeitura citou a rodoviária entre as obras em andamento. Em 3 de novembro, Ricardo Costa disse no plenário que o canteiro estava parado e atribuiu a Vilmar uma promessa de campanha de 90 dias. A fala está gravada. A postagem original da promessa de campanha ainda precisa ser localizada. Simone Félix relatou que o mestre de obras foi trocado e disse que a engenharia esperava progresso em cerca de 15 dias.",
+      "d) Mudança de nome, pagamentos e entrega",
+      "O deputado Marcos Sobreira apresentou em abril de 2026 o projeto que deu ao terminal o nome de Raimunda Félix Martins, mãe de Vilmar, conforme a biografia oficial do prefeito. A lei foi aprovada em junho e sancionada em 18 de junho. O parecer da Assembleia usou o percentual de financiamento estadual para fundamentar sua competência. A denominação entrou em vigor com a publicação. A reinauguração e a liberação das plataformas ainda pedem documentos próprios.",
+      "O convênio 025/2026 prevê R$ 1.901.883,98, com R$ 1,3 milhão do Detran-CE e R$ 601.883,98 de contrapartida municipal. O contrato de janeiro já cita o programa estadual MAPP 174, e o extrato do convênio informa assinatura em 20 de fevereiro e publicação em 11 de março. O calendário de transferências efetivas depende dos extratos e da prestação de contas.",
+      "Foram identificados cinco pagamentos à P2J, no total de R$ 563.500,60. O valor corresponde a 33,8% do contrato aditado e mede apenas o dinheiro pago. Para conhecer o avanço físico é preciso consultar as medições. O empenho 01040088 relançou o 02020081. Os pagamentos foram contados uma vez. Na abertura do site, os dois empenhos com pagamentos conciliados em 2026 entram no corte geral até setembro. As notas da ACS de 2023 e 2024 continuam na planilha histórica deste caso.",
+      "e) Quem depende das ligações de ônibus",
+      "A agência reguladora do Ceará inclui Acopiara na Área 6, com Iguatu como polo. A consulta localizou ligações com Fortaleza e Iguatu. O percurso Juazeiro do Norte–Canoa Quebrada divulgado em 2025 passou a listar Acopiara entre cidades como Crato, Farias Brito, Várzea Alegre, Mombaça, Quixeramobim, Quixadá, Morada Nova, Limoeiro do Norte, Russas e Aracati. Cobertura regional e itinerário têm alcances diferentes. Os registros consultados não estabelecem onde cada linha estava embarcando durante a obra.",
+      "f) O paralelo com o Hospital Geral em 2016",
+      "Em 2015, o Governo do Ceará registrou o compromisso de reabrir o Hospital Geral Suzana Gurgel do Vale. A cobertura local anunciou cerimônia para 19 de agosto de 2016, 44 dias antes da eleição, e publicou em setembro que o hospital havia reaberto. Depois do pleito, o mesmo veículo apontou a reabertura como realização do prefeito.",
+      "O resultado final do TSE deu 15.715 votos a Antônio Almeida e 15.486 a Vilmar, diferença de 229. O resultado definitivo veio depois do deferimento do registro de Antônio Almeida. A documentação permite comparar como o governo e a imprensa divulgaram a obra e cobrar o funcionamento depois da cerimônia. A influência do hospital na votação e eventual uso eleitoral da rodoviária exigem provas próprias."
+    ],
+    "datas": [
+      {
+        "data": "1984-12-12",
+        "evento": "Lei estadual autoriza a doação de terreno para a construção do terminal"
+      },
+      {
+        "data": "2010-03-17",
+        "evento": "Município assina a concessão que abrangia o terminal e outros equipamentos"
+      },
+      {
+        "data": "2023-08-04",
+        "evento": "Infraestrutura contrata a ACS para reformar e reconstruir a estação"
+      },
+      {
+        "data": "2025-03-31",
+        "evento": "Prefeito anuncia previsão de entregar a rodoviária ainda em 2025"
+      },
+      {
+        "data": "2025-09-11",
+        "evento": "Imprensa publica o aviso da licitação para concluir a reforma"
+      },
+      {
+        "data": "2025-10-28",
+        "evento": "Data de publicação registrada no PNCP, depois do encerramento de propostas de 25 de setembro"
+      },
+      {
+        "data": "2026-01-06",
+        "evento": "Prefeitura assina o contrato de conclusão com a P2J"
+      },
+      {
+        "data": "2026-02-09",
+        "evento": "Prefeitura anuncia assinatura da ordem de serviço em solenidade"
+      },
+      {
+        "data": "2026-02-20",
+        "evento": "Data de assinatura do convênio informada no extrato publicado em 11 de março"
+      },
+      {
+        "data": "2026-04-01",
+        "evento": "Aditivo eleva o contrato para R$ 1.666.763,46"
+      },
+      {
+        "data": "2026-06-18",
+        "evento": "Lei estadual dá ao terminal o nome de Raimunda Félix Martins"
+      },
+      {
+        "data": "2026-07-03",
+        "evento": "Aditivo prorroga execução e vigência por seis meses a partir de 6 de julho"
+      },
+      {
+        "data": "2026-07-20",
+        "evento": "Prefeitura divulga a reforma em reel no Instagram"
+      },
+      {
+        "data": "2026-09-02",
+        "evento": "Último pagamento identificado à P2J para a rodoviária"
+      },
+      {
+        "data": "2026-11-03",
+        "evento": "Ricardo Costa relata obra parada em plenário. Simone Félix fala em retomada"
+      }
+    ],
+    "tabelas": [
+      [
+        [
+          "Obra e financiamento",
+          "Valor",
+          "Como ler"
+        ],
+        [
+          "Contrato ACS de 2023",
+          "R$ 603.625,87",
+          "Reforma e reconstrução contratadas em 2023"
+        ],
+        [
+          "Pagamentos localizados à ACS",
+          "R$ 432.750,99",
+          "Quatro notas pagas em 2023 e 2024"
+        ],
+        [
+          "Estimativa da concorrência de 2025",
+          "R$ 1.774.375,72",
+          "Valor de referência registrado no PNCP"
+        ],
+        [
+          "Convênio Detran–Município",
+          "R$ 1.901.883,98",
+          "R$ 1.300.000,00 estaduais e R$ 601.883,98 municipais previstos"
+        ],
+        [
+          "Contrato P2J de janeiro de 2026",
+          "R$ 1.514.097,19",
+          "Valor inicial da conclusão contratada"
+        ],
+        [
+          "Aditivo de abril de 2026",
+          "R$ 152.666,27",
+          "Acréscimo de 10,08%"
+        ],
+        [
+          "Contrato P2J atualizado",
+          "R$ 1.666.763,46",
+          "Valor após o acréscimo"
+        ],
+        [
+          "Pagamentos localizados à P2J",
+          "R$ 563.500,60",
+          "Cinco notas de abril a setembro de 2026"
+        ],
+        [
+          "Total identificado nas duas reformas",
+          "R$ 996.251,59",
+          "Nove pagamentos, sem somar o convênio"
+        ]
+      ],
+      [
+        [
+          "Pagamento",
+          "Credor",
+          "Empenho",
+          "Nota de pagamento",
+          "Valor pago"
+        ],
+        [
+          "30/11/2023",
+          "ACS Engenharia e Serviços",
+          "10110006",
+          "30110049",
+          "R$ 100.000,00"
+        ],
+        [
+          "11/06/2024",
+          "ACS Engenharia e Serviços",
+          "13050007",
+          "11060017",
+          "R$ 116.375,49"
+        ],
+        [
+          "25/06/2024",
+          "ACS Engenharia e Serviços",
+          "13050007",
+          "25060009",
+          "R$ 116.375,49"
+        ],
+        [
+          "10/07/2024",
+          "ACS Engenharia e Serviços",
+          "13050007",
+          "10070049",
+          "R$ 100.000,01"
+        ],
+        [
+          "07/04/2026",
+          "P2J Empreendimentos",
+          "02020080",
+          "07040001",
+          "R$ 199.297,66"
+        ],
+        [
+          "19/05/2026",
+          "P2J Empreendimentos",
+          "01040088",
+          "19050002",
+          "R$ 115.751,36"
+        ],
+        [
+          "11/06/2026",
+          "P2J Empreendimentos",
+          "01040088",
+          "11060004",
+          "R$ 115.499,97"
+        ],
+        [
+          "14/07/2026",
+          "P2J Empreendimentos",
+          "01040088",
+          "14070032",
+          "R$ 51.126,88"
+        ],
+        [
+          "02/09/2026",
+          "P2J Empreendimentos",
+          "01040088",
+          "02090002",
+          "R$ 81.824,73"
+        ]
+      ],
+      [
+        [
+          "Ligação ou área",
+          "O que a fonte mostra"
+        ],
+        [
+          "Fortaleza e Iguatu",
+          "Ligações consultadas na oferta e na operadora"
+        ],
+        [
+          "Cariri, Sertão Central e litoral leste",
+          "Itinerário anunciado entre Juazeiro do Norte e Canoa Quebrada com passagem em Acopiara"
+        ],
+        [
+          "Área 6 da regulação estadual",
+          "Iguatu é o polo. A classificação indica área de operação e não um catálogo de viagens diretas"
+        ]
+      ]
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/rodoviaria-ordem-servico.webp",
+        "legenda": "A Prefeitura publicou em 10 de fevereiro de 2026 que a ordem de serviço havia sido assinada no dia anterior. O anúncio apresentou o projeto da reforma.",
+        "doc": "Prefeitura de Acopiara · anúncio de 10/02/2026",
+        "url": "https://www.acopiara.ce.gov.br/informa/911/prefeito-dr-vilmar-assina-a-ordem-de-servi-o-para-"
+      },
+      {
+        "img": "img/recortes/rodoviaria-convenio.webp",
+        "legenda": "O Diário Oficial publicou o extrato do convênio do Detran com o município. O documento aponta assinatura em 20 de fevereiro de 2026.",
+        "doc": "Diário Oficial de 11/03/2026 · extrato reproduzido nos autos da Alece, p. 38",
+        "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/pl256_26.pdf#page=38"
+      },
+      {
+        "img": "img/recortes/rodoviaria-denominacao.webp",
+        "legenda": "A Lei Estadual 19.809 deu ao terminal o nome de Raimunda Félix Martins em 18 de junho de 2026.",
+        "doc": "Diário Oficial do Estado, caderno 1, p. 1",
+        "url": "https://imagens.seplag.ce.gov.br/PDF/20260618/do20260618p01.pdf#page=1"
+      },
+      {
+        "img": "img/recortes/rodoviaria-aditivo-prazo.webp",
+        "legenda": "O aditivo registrou mais seis meses de execução e vigência a partir de 6 de julho de 2026.",
+        "doc": "Contrato 2026.01.06.02 · aditivo de 03/07/2026",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3319/2026.01.06.02_2026_0000001.PDF"
+      }
+    ],
+    "capturas": [
+      {
+        "img": "img/recortes/rodoviaria-instagram.webp",
+        "conta": "@prefeituraacopiara",
+        "data": "20/07/2026",
+        "tema": "Reforma do terminal",
+        "resumo": "Recorte da legenda. A Prefeitura citou a rodoviária entre as obras que divulgava. A postagem não informou a data de abertura das plataformas nem o número de etapas concluídas.",
+        "url": "https://www.instagram.com/p/DbBmu3xRnxh/"
+      }
+    ],
+    "registros_camara": [
+      {
+        "img": "img/recortes/rodoviaria-ricardo.webp",
+        "data": "2026-11-03",
+        "titulo": "Ricardo Costa disse que a obra estava parada",
+        "credito": "TV Câmara de Acopiara · 31ª sessão ordinária",
+        "descricao": "O vereador descreveu passageiros esperando sob sol e chuva. Atribuiu ao prefeito uma promessa de campanha de 90 dias. A gravação original dessa promessa ainda não foi localizada.",
+        "url": "https://www.youtube.com/watch?v=UWUVW9YVXqI&t=2040s",
+        "fonte": {
+          "titulo": "Resumo oficial da sessão pela Câmara",
+          "url": "https://www.youtube.com/watch?v=IMjcs5Q5sB4"
+        }
+      },
+      {
+        "img": "img/recortes/rodoviaria-simone.webp",
+        "data": "2026-11-03",
+        "titulo": "Simone Félix relatou que o serviço vinha sem andar",
+        "credito": "TV Câmara de Acopiara · 31ª sessão ordinária",
+        "descricao": "A presidente da Câmara atribuiu à engenharia a informação de que o mestre de obras foi trocado. Transmitiu a expectativa de avanço em cerca de 15 dias.",
+        "url": "https://www.youtube.com/watch?v=UWUVW9YVXqI&t=3550s",
+        "fonte": {
+          "titulo": "Resumo oficial da sessão pela Câmara",
+          "url": "https://www.youtube.com/watch?v=IMjcs5Q5sB4"
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Lei que destinou o terreno à construção do terminal",
+        "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis84/10980.htm",
+        "tipo": "Legislação"
+      },
+      {
+        "titulo": "Biografia de Antônio Gaspar do Vale, p. 174",
+        "url": "https://www.al.ce.gov.br/download-file/263568#page=174",
+        "tipo": "Alece"
+      },
+      {
+        "titulo": "Relato memorialístico sobre a gestão de Antônio Gaspar do Vale",
+        "url": "https://blogdowilsonfilho.blogspot.com/2023/05/?m=0",
+        "tipo": "Memória local"
+      },
+      {
+        "titulo": "Levantamento histórico sobre o Terminal Gov. Gonzaga Mota, p. 57",
+        "url": "https://repositorio.ufc.br/bitstream/riufc/574/1/2010_dis_mfhcosta.pdf#page=57",
+        "tipo": "Pesquisa da UFC"
+      },
+      {
+        "titulo": "Concessão da rodoviária e dos mercados, resultado no DOE",
+        "url": "https://imagens.seplag.ce.gov.br/PDF/20100312/do20100312p01.pdf",
+        "tipo": "Diário Oficial"
+      },
+      {
+        "titulo": "Extrato da concessão de 2010, DOU, seção 3",
+        "url": "https://www.gov.br/mme/pt-br/arquivos/do-07-04-2010-s3.pdf",
+        "tipo": "Diário Oficial"
+      },
+      {
+        "titulo": "Reforma inconclusa, cobertura local de dezembro de 2012",
+        "url": "https://www.lindomarrodrigues.com/2012/12/rodoviaria-de-acopiara-vai-virar-o-ano.html",
+        "tipo": "Imprensa local"
+      },
+      {
+        "titulo": "Reclamações sobre taxas e reforma, junho de 2013",
+        "url": "https://liderfmacopiara.blogspot.com/2013/06/ministerio-publico-podera-rever.html",
+        "tipo": "Rádio Líder FM"
+      },
+      {
+        "titulo": "Procedimento sobre a concessão, ata de 2023, p. 59",
+        "url": "https://mpce.mp.br/wp-content/uploads/atas-orgcol/CSMP/2023/Plen%C3%A1rio%20Virtual/ATA%20DA%203%C2%AA%20Sess%C3%A3o%20do%20Plen%C3%A1rio%20Virtual%20CSMP%20-%2023.02.2023%20a%2002.03.2023%20-%20REVISADA.pdf",
+        "tipo": "MPCE"
+      },
+      {
+        "titulo": "Reportagem sobre a liminar de retomada do Mercado Público",
+        "url": "https://www.lindomarrodrigues.com/2026/10/justica-determina-retomada-do-mercado.html",
+        "tipo": "Imprensa local"
+      },
+      {
+        "titulo": "Contrato 2023.08.04.01 com a ACS e vigência cadastrada",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=1834",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Extrato do contrato ACS com prazo de quatro meses de execução",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/374B6F79",
+        "tipo": "Diário Oficial"
+      },
+      {
+        "titulo": "Entrevista de março de 2025 e previsão de entrega no ano",
+        "url": "https://www.lindomarrodrigues.com/2025/03/acopiara-apos-assumir-municipio-falido.html",
+        "tipo": "Imprensa local"
+      },
+      {
+        "titulo": "Aviso da licitação de setembro de 2025",
+        "url": "https://cdn.oestadoce.com.br/wp-content/uploads/2025/09/OESTADOCE-11-09-25.pdf",
+        "tipo": "Aviso oficial"
+      },
+      {
+        "titulo": "Concorrência 023/2025 e datas cadastradas",
+        "url": "https://pncp.gov.br/api/consulta/v1/orgaos/07847379000119/compras/2025/72",
+        "tipo": "PNCP"
+      },
+      {
+        "titulo": "Contrato inicial da P2J e cadastro municipal",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2838",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Solenidade da ordem de serviço e descrição do projeto",
+        "url": "https://www.acopiara.ce.gov.br/informa/911/prefeito-dr-vilmar-assina-a-ordem-de-servi-o-para-",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Convênio, plano de trabalho e resposta do Detran à Alece",
+        "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/pl256_26.pdf",
+        "tipo": "Processo legislativo"
+      },
+      {
+        "titulo": "Primeiro aditivo assinado, acréscimo de R$ 152.666,27",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3003/2026.01.06.02_2026_0000001.PDF",
+        "tipo": "Contrato"
+      },
+      {
+        "titulo": "Segundo aditivo, documento assinado",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3319/2026.01.06.02_2026_0000001.PDF",
+        "tipo": "Contrato"
+      },
+      {
+        "titulo": "Segundo aditivo, data final cadastrada",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=3319",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Empenho da ACS liquidado em setembro de 2024",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2024&emp=09090058&org=09&uni=01",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Tramitação do projeto da nova denominação",
+        "url": "https://www2.al.ce.gov.br/legislativo/proposicoes/ver.php?codigo=3603&nome=31_legislatura&tabela=projeto_lei",
+        "tipo": "Alece"
+      },
+      {
+        "titulo": "Lei 19.809/2026 e publicação da denominação",
+        "url": "https://imagens.seplag.ce.gov.br/PDF/20260618/do20260618p01.pdf#page=1",
+        "tipo": "Diário Oficial"
+      },
+      {
+        "titulo": "Lei sobre denominação de obras com financiamento estadual",
+        "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2019/16968.htm",
+        "tipo": "Legislação"
+      },
+      {
+        "titulo": "Biografia oficial do prefeito e filiação",
+        "url": "https://www.acopiara.ce.gov.br/gestores.php",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Reel da Prefeitura de 20 de julho de 2026",
+        "url": "https://www.instagram.com/p/DbBmu3xRnxh/",
+        "tipo": "Instagram"
+      },
+      {
+        "titulo": "Trechos da sessão ordinária de 3 de novembro",
+        "url": "https://www.youtube.com/watch?v=UWUVW9YVXqI",
+        "tipo": "TV Câmara"
+      },
+      {
+        "titulo": "Resumo oficial da sessão de 3 de novembro",
+        "url": "https://www.youtube.com/watch?v=IMjcs5Q5sB4",
+        "tipo": "Câmara"
+      },
+      {
+        "titulo": "Nota técnica sobre as linhas interurbanas e área de operação",
+        "url": "https://www.arce.ce.gov.br/wp-content/uploads/sites/53/2025/11/NTCTR_2025.pdf",
+        "tipo": "ARCE"
+      },
+      {
+        "titulo": "Consulta de linhas regulares de passageiros",
+        "url": "https://sistemas2.arce.ce.gov.br/central-servicos/#/",
+        "tipo": "ARCE"
+      },
+      {
+        "titulo": "Consulta da operadora para Iguatu–Acopiara",
+        "url": "https://viajeguanabara.com.br/onibus/iguatu-ce/acopiara-ce/",
+        "tipo": "Guanabara"
+      },
+      {
+        "titulo": "Fortaleza–Acopiara, oferta consultada",
+        "url": "https://www.aguiaflex.com/onibus/fortaleza-ce/acopiara-ce",
+        "tipo": "Operadora"
+      },
+      {
+        "titulo": "Itinerário Juazeiro do Norte–Canoa Quebrada, com passagem em Acopiara",
+        "url": "https://diariodotransporte.com.br/2025/07/08/expresso-guanabara-inicia-ligacao-intermunicipal-de-juazeiro-do-norte-a-canoa-quebrada-a-partir-desta-quarta-feira-09/amp/",
+        "tipo": "Imprensa especializada"
+      },
+      {
+        "titulo": "Visita estadual ao Hospital Geral em 2015",
+        "url": "https://www.ce.gov.br/2015/09/28/camilo-santana-investe-r-18-milhoes-em-obras-no-municipio-de-acopiara/",
+        "tipo": "Governo do Ceará"
+      },
+      {
+        "titulo": "Anúncio da cerimônia do Hospital Geral de agosto de 2016",
+        "url": "https://www.lindomarrodrigues.com/2016/08/sonho-do-povo-de-acopiara-proximo-da.html",
+        "tipo": "Imprensa local"
+      },
+      {
+        "titulo": "Cobertura da reabertura do Hospital Geral em setembro de 2016",
+        "url": "https://www.lindomarrodrigues.com/2016/09/reabertura-do-hospital-geral-de.html",
+        "tipo": "Imprensa local"
+      },
+      {
+        "titulo": "Cobertura após o pleito de 2016",
+        "url": "https://www.lindomarrodrigues.com/2016/10/dr-vilmar-pdt-um-prefeito-que-vai.html",
+        "tipo": "Imprensa local"
+      },
+      {
+        "titulo": "Resultado final de 2016 para prefeito, votação nominal",
+        "url": "https://dadosabertos.tse.jus.br/dataset/resultados-2016/resource/ccd2564b-a576-4c17-a603-31e49f980667",
+        "tipo": "TSE"
+      },
+      {
+        "titulo": "Decisão sobre registro da candidatura após o pleito de 2016",
+        "url": "https://diariodonordeste.verdesmares.com.br/politica/decisao-do-tre-muda-prefeito-eleito-de-acopiara-1.1631868",
+        "tipo": "Diário do Nordeste"
+      },
+      {
+        "titulo": "Constituição Federal, art. 37, § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+        "tipo": "Legislação"
+      },
+      {
+        "titulo": "Resolução sobre condutas vedadas, texto compilado",
+        "url": "https://www.tse.jus.br/legislacao/compilada/res/2024/resolucao-no-23-735-de-27-de-fevereiro-de-2024",
+        "tipo": "TSE"
+      },
+      {
+        "titulo": "Baixar os nove pagamentos identificados, de 2023 a 2026",
+        "url": "https://acopiaratransparente.com.br/data/pagamentos-rodoviaria-acopiara.csv",
+        "tipo": "CSV"
+      },
+      {
+        "titulo": "Estudo integral com linha do tempo, recortes e fontes",
+        "url": "https://acopiaratransparente.com.br/publicacoes/estudo-rodoviaria-acopiara.pdf",
+        "tipo": "PDF"
+      },
+      {
+        "titulo": "Pagamentos no empenho 10110006",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2023&emp=10110006&org=09&uni=01",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Pagamentos no empenho 13050007",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2024&emp=13050007&org=09&uni=01",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Pagamentos no empenho 02020080",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=02020080&org=09&uni=01",
+        "tipo": "Portal da Prefeitura"
+      },
+      {
+        "titulo": "Pagamentos no empenho 01040088",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=01040088&org=09&uni=01",
+        "tipo": "Portal da Prefeitura"
+      }
+    ],
+    "conferencia": [
+      "O status comprovado se refere aos contratos, aos pagamentos identificados, ao prazo anunciado em 2025, à lei do nome e às manifestações registradas em plenário.",
+      "Os marcos ainda em apuração são a inauguração original, o primeiro anúncio do projeto nas redes, as ordens de paralisação e retomada e a data em que as instalações reformadas voltaram a receber passageiros.",
+      "Os nove pagamentos do quadro incluem dois exercícios anteriores ao recorte da abertura. Para o total da abertura entraram apenas os R$ 563.500,60 da P2J conciliados no TCE-CE até setembro de 2026."
+    ]
   }
 ]

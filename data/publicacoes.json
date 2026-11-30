@@ -800,6 +800,17 @@
       "bytes": 1493471,
       "sha256": "7d7178b7852d2f5ff5714fa23b27bbadcc513d29f156d51e76b64c636bb1aab8",
       "exported": "2026-11-29"
+    },
+    {
+      "id": "rodoviaria-acopiara",
+      "kind": "caso",
+      "title": "Prometeram a rodoviária de Acopiara para 2025. Em novembro de 2026, a Câmara ainda cobrava a obra",
+      "url": "https://acopiaratransparente.com.br/#/caso/rodoviaria-acopiara",
+      "pdf": "publicacoes/caso-rodoviaria-acopiara.pdf",
+      "pages": 12,
+      "bytes": 2496028,
+      "sha256": "dee392740f46d047d8c7290b081aff741203cfa5faf5fdb85e2ccef0db46ba50",
+      "exported": "2026-11-29"
     }
   ]
 }

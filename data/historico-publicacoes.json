@@ -1218,6 +1218,17 @@
           "description": "Acrescenta os oito pagamentos para duas edições do Sana, outros eventos examinados e os recortes do portal municipal."
         }
       ]
+    },
+    "caso/rodoviaria-acopiara": {
+      "registeredAt": "2026-11-29T21:05:37-03:00",
+      "updatedAt": "2026-11-29T21:05:37-03:00",
+      "contentHash": "f2fdba05fbfbcd5b668ac02113adb5f28ebdfdc0e2119659d2c86856122a9cba",
+      "events": [
+        {
+          "at": "2026-11-29T21:05:37-03:00",
+          "description": "Primeira publicação do caso da rodoviária com a cronologia, os contratos, os pagamentos e os registros de plenário."
+        }
+      ]
     }
   }
 }
