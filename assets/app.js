@@ -172,10 +172,14 @@
     return figures ? '<h2>O que dizem os documentos</h2><p class="muted">Recortes das fontes originais, com os trechos relevantes destacados. Toque na imagem para ampliar.</p>' + figures : '';
   }
 
-  function capturasBloco(c) {
-    if (!c.capturas?.length) return '';
-    return `<h2>O que a gestão publicou nas redes</h2><p>Capturas de publicações oficiais no Instagram, feitas em 25/11/2026. Nomes e fotos de cidadãos que comentaram foram borrados; perfis oficiais e de agentes públicos aparecem como publicados. Toque na imagem para ampliar.</p>
-      <div class="caps">${c.capturas.map(k => `<figure class="cap"><img loading="lazy" src="${esc(k.img)}" alt="Captura de ${esc(k.conta)} em ${esc(k.data)}" data-zoom="${esc(k.img)}"><figcaption><span class="tag">${esc(k.tema)} · ${esc(k.data)}</span><b>${esc(k.conta)}</b><p>${esc(k.resumo)}</p><a href="${esc(k.url)}" target="_blank" rel="noopener">Ver a publicação original ↗</a></figcaption></figure>`).join('')}</div>`;
+  function capturasBloco(item) {
+    if (!item.capturas?.length) return '';
+    const figuras = item.capturas.map(registro => {
+      const imagem = registro.img ? `<img loading="lazy" src="${esc(registro.img)}" alt="Captura de ${esc(registro.conta)} em ${esc(registro.data)}" data-zoom="${esc(registro.img)}"${registro.formato === 'paisagem' ? ' class="cap-paisagem"' : ''}>` : '';
+      return `<figure class="cap">${imagem}<figcaption><span class="tag">${esc(registro.tema)} · ${esc(registro.data)}</span><b>${esc(registro.conta)}</b><p>${esc(registro.resumo)}</p><a href="${esc(registro.url)}" target="_blank" rel="noopener">Ver a publicação original ↗</a></figcaption></figure>`;
+    }).join('');
+    const contexto = item.capturas_contexto ? `<p>${esc(item.capturas_contexto)}</p>` : '';
+    return `<h2>Registros das redes sociais</h2>${contexto}<div class="caps">${figuras}</div>`;
   }
   function leituraBloco(c) { return c.leitura_dados?.length ? `<h2>O que os dados do Tribunal de Contas mostram</h2>${c.leitura_dados.map(p => `<p>${esc(p)}</p>`).join('')}` : ''; }
   function sociosBloco(c) {

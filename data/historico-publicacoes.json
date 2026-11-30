@@ -1236,8 +1236,8 @@
     },
     "noticia/diarias-sana-festival-animes-acopiara": {
       "registeredAt": "2026-11-29T21:13:39-03:00",
-      "updatedAt": "2026-11-29T23:46:15-03:00",
-      "contentHash": "44e95110635407ec2f319aa638483bdc3e106a965763b87357e9f5f804754281",
+      "updatedAt": "2026-11-29T23:58:52-03:00",
+      "contentHash": "b60194c091bddff497b46d159c37fac94f56f6dd791dfc7c25d4ed1c9246728a",
       "events": [
         {
           "at": "2026-11-29T21:13:39-03:00",
@@ -1250,6 +1250,10 @@
         {
           "at": "2026-11-29T23:46:15-03:00",
           "description": "Revê a manchete e o subtítulo, acrescenta a busca nas agendas culturais e redes sociais e examina a possibilidade de custeio de lazer."
+        },
+        {
+          "at": "2026-11-29T23:58:52-03:00",
+          "description": "Inclui capturas e links de registros oficiais do Sana de janeiro e julho, com o alcance documental da busca."
         }
       ]
     }

@@ -163,10 +163,6 @@
         "u": "https://portalsana.com.br/primeiro-dia-do-sana-2026-parte-2-reune-milhares-de-fas-e-confirma-fortaleza-como-capital-da-cultura-pop/"
       },
       {
-        "t": "Fundação Sana, vídeo oficial da edição de janeiro",
-        "u": "https://www.youtube.com/watch?v=6xL92hJajb4"
-      },
-      {
         "t": "Festival Agosto da Juventude, agenda estadual",
         "u": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
       },
@@ -274,7 +270,7 @@
         "O Sana reúne animes, dublagem, competições de jogos, concursos de fantasia, shows e oficinas. As quatro notas ligadas ao dia 30 de janeiro somam R$ 1.945,20. As quatro ligadas a 10 de julho somam R$ 2.107,30. Jair Braz Gonçalves e Venicius Alves Teixeira aparecem nos dois grupos. Em julho, os empenhos indicam funções ligadas à gestão da Secretaria, à juventude e ao esporte, sem descrever a tarefa de cada pessoa no festival.",
         "Na nota 28010002, o cadastro do credor identifica Antônio Leandro Florentino Brito. O histórico do empenho usa o sobrenome Teixeira. A tabela reproduz o nome do credor cadastrado. A portaria e o processo de viagem podem esclarecer a divergência.",
         "Em Fortaleza, a Prefeitura publicou uma ação própria com a rede de ensino. Na edição de julho, anunciou cerca de oito mil alunos de 141 escolas e descreveu como a visita se encaixava num projeto educacional. Em Acopiara, a pesquisa no portal municipal, no Mapa Cultural do Ceará e na cobertura do festival não encontrou um coletivo, evento local ou projeto de cultura geek ligado a essas viagens. A própria Prefeitura de Acopiara reúne artistas e produtores no Fórum Municipal de Cultura e divulga ações de fomento aos pontos de cultura. Nos registros consultados, falta identificar qual atividade ou grupo da cidade seria atendido pela ida ao Sana.",
-        "A busca pelos seis beneficiários nos resultados públicos de redes sociais e na cobertura oficial não encontrou postagem que registrasse a presença ou a atuação da equipe de Acopiara. Parte do histórico do Instagram e do Facebook ficou indisponível na consulta aberta. As notas comprovam o pagamento. A presença e a atividade realizada seguem pendentes de comprovação documental.",
+        "As notas comprovam o pagamento. A presença e a atividade realizada seguem pendentes de comprovação documental.",
         "A busca encontrou ainda três diárias para o Festival Agosto da Juventude, em 12 de agosto de 2026, pagas a Gleirton Dias Figueredo, Jair Braz Gonçalves e Genilson Pereira da Silva. Foram R$ 1.783,10. O organizador registrou programação gratuita no Teatro RioMar, com debates, oficinas de vídeo e forró, batalha de rima e show. O tema guarda relação com políticas para jovens. Falta demonstrar o papel dos três beneficiários e o que a cidade ganhou com a ida.",
         "A apuração cruzou os 461 pagamentos do Executivo, de janeiro de 2025 a 18 de novembro de 2026, com buscas pelos históricos de empenhos de diárias civis no portal. Termos como carnaval, quadrilha, festa junina, forró e show não revelaram outro pagamento identificável para viagem a festa ou festival nesse conjunto. Lançamentos com motivos genéricos ou abreviados podem escapar da busca. O levantamento abrange diárias de viagem. Cachês, estruturas e outras despesas de realização de festas têm rubricas próprias.",
         "As 11 notas dos dois festivais somam R$ 5.835,60. A planilha usa o valor das notas de pagamento e indica o empenho, o dia do evento e a fonte individual de cada linha."
@@ -305,7 +301,28 @@
           "Se houve apenas acompanhamento das atrações, a despesa pode ter custeado lazer. A cobrança é por documentos de cada viagem, que mostrem quem foi, qual atividade de trabalho realizou e que retorno a Prefeitura registrou para Acopiara."
         ]
       }
-    }
+    },
+    "capturas": [
+      {
+        "tema": "Sana de janeiro · vídeo oficial",
+        "data": "21/02/2026",
+        "conta": "SANA · YouTube",
+        "img": "img/capturas/sana-2026-janeiro-youtube.png",
+        "formato": "paisagem",
+        "resumo": "O vídeo oficial reúne momentos da edição de janeiro. A descrição menciona os cosplays. O canal publicou o vídeo depois do evento.",
+        "url": "https://www.youtube.com/watch?v=6xL92hJajb4"
+      },
+      {
+        "tema": "Sana de julho · transmissão oficial",
+        "data": "11/07/2026",
+        "conta": "SANA · YouTube",
+        "img": "img/capturas/sana-2026-julho-youtube.png",
+        "formato": "paisagem",
+        "resumo": "O canal identifica a gravação como a transmissão do primeiro dia da edição de julho. A descrição cita apresentações de K-pop, concursos de cosplay e a arena de jogos.",
+        "url": "https://www.youtube.com/watch?v=n9Acd5JfM4Y"
+      }
+    ],
+    "capturas_contexto": "O canal oficial do Sana publicou registros das duas edições. Eles documentam a programação do evento. Nas buscas públicas, ainda não foi localizada postagem que registre a presença ou o trabalho dos beneficiários das diárias de Acopiara. Parte do histórico do Instagram e do Facebook ficou indisponível na consulta aberta."
   },
   {
     "id": "aumento-assessores-camara-acopiara-2027",

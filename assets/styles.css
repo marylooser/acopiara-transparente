@@ -449,6 +449,7 @@ body.m .xgrid{grid-template-columns:1fr}
 .caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--g);margin:var(--s3) 0}
 .cap{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
 .cap img{width:100%;aspect-ratio:505/640;object-fit:cover;object-position:top;cursor:zoom-in;border-bottom:1px solid var(--line);background:#fff}
+.cap img.cap-paisagem{aspect-ratio:auto;object-fit:contain}
 .cap figcaption{padding:var(--s2);font-size:14px;display:flex;flex-direction:column;gap:6px}
 .cap figcaption p{margin:0;font-size:13.5px;color:var(--ink-2)}
 body.m .caps{grid-template-columns:1fr}
