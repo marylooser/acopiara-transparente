@@ -808,19 +808,19 @@
       "url": "https://acopiaratransparente.com.br/#/caso/diarias-prefeitura-acopiara",
       "pdf": "publicacoes/caso-diarias-prefeitura-acopiara.pdf",
       "pages": 12,
-      "bytes": 1498623,
-      "sha256": "51fd8581a2254a6acf4e5275e4505e237e6dba6e2cfcb3fb2ba5617eefb83abf",
+      "bytes": 1498634,
+      "sha256": "2d942d806aadc2ff78f1b2b357c3d0b0e1b808347ec633bffe54857c1b7fa92a",
       "exported": "2026-11-29"
     },
     {
       "id": "diarias-sana-festival-animes-acopiara",
       "kind": "noticia",
-      "title": "Acopiara pagou R$ 4 mil em diárias para festival de animes. Qual era a missão?",
+      "title": "Acopiara pagou R$ 4 mil em diárias para festival de anime sem dizer que serviço a equipe faria",
       "url": "https://acopiaratransparente.com.br/#/noticia/diarias-sana-festival-animes-acopiara",
       "pdf": "publicacoes/noticia-diarias-sana-festival-animes-acopiara.pdf",
       "pages": 7,
-      "bytes": 1658081,
-      "sha256": "7bd0c62cefb1410afa22d670f7577e7592ac942199572182ac55c1861202ed6e",
+      "bytes": 1658018,
+      "sha256": "674f5693741c5bb4bca65da4b5d773a76730d86c50f3e7a043d7f43f614171f9",
       "exported": "2026-11-29"
     }
   ]

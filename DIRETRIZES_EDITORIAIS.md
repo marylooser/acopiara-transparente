@@ -4,6 +4,7 @@ O portal faz oposição fundamentada e escreve para o cidadão comum. Manter o t
 
 - Apresentar primeiro o achado comprovado e o problema concreto. Explicar depois sua relevância, a inferência sustentada e a providência necessária.
 - Escrever manchetes que funcionem fora do portal. Escrever para quem vê a pauta pela primeira vez. Nomear o assunto e explicar o problema e sua consequência com termos cotidianos. Quando a consequência estiver em apuração, indicar isso na manchete. Usar o subtítulo para os números e as normas que sustentam a apuração. Variar o gancho entre matérias, usando palavras que o leitor reconheça. Apresentar siglas e nomes pouco conhecidos no texto, junto do papel que cumprem na história.
+- Quando a apuração demonstrar uma falha, nomeá-la na manchete. Quando encontrar uma lacuna, apontar qual informação falta e onde foi procurada. Usar perguntas quando elas exprimirem uma dúvida concreta para o leitor.
 - Usar linguagem clara. Identificar assunto, órgão e impacto; explicar siglas e evitar uma abertura composta apenas de ressalvas técnicas.
 - Sustentar suspeitas com atos, documentos, cronologia e relações demonstráveis. Distinguir hipótese, interpretação e conclusão das autoridades.
 - Fazer ressalvas específicas: qual prova falta, por que importa e qual conclusão depende dela. Preservar a afirmação sobre o que já está demonstrado.
