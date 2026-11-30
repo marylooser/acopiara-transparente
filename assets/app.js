@@ -1021,7 +1021,8 @@
   }
   async function openShare(x, p) {
     const it = shareItem(x), m = $('#modal'); let fmt = 'story';
-    const url = 'https://' + it.link, txt = x.titulo + ' — ' + url;
+    const url = 'https://' + it.link;
+    const caption = feedCaption(x, url);
     const sharePage = p || (x.shareType === 'page' ? (x.route || 'inicio').split('?')[0] : '');
     const recordShare = mode => sharePage ? API.share(sharePage, mode) : Promise.resolve({ off: true });
     m.innerHTML = `<div class="in" role="dialog" aria-label="Compartilhar"><div class="mh"><h3>Compartilhar</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><div class="share">
@@ -1030,11 +1031,11 @@
         <p class="muted" style="font-size:15px" id="sh-dim">Imagem vertical de 2160 × 3840 px, pronta para Instagram, WhatsApp e Facebook. O texto fica centralizado e a ilustração vai no topo.</p>
         <div class="share-copy"><label id="sh-copy-label" for="sh-copy-text">Link para a figurinha do story</label><textarea id="sh-copy-text" readonly rows="3" spellcheck="false"></textarea><button class="btn ghost" id="sh-copy-text-btn">Copiar link para o story</button><p class="muted" id="sh-copy-help">Ao baixar ou compartilhar a imagem, tentaremos copiar este link para você colar na figurinha de link.</p></div>
         <div class="thumbs" id="sh-th" hidden></div><div class="acts"><button class="btn solid" id="sh-img">${ic('share')}Compartilhar imagem</button><button class="btn" id="sh-dl">${ic('baixar')}Baixar imagem</button>
-        <a class="btn" id="sh-wa" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Enviar link pelo WhatsApp</a><button class="btn ghost" id="sh-cp">${ic('link')}Copiar link</button><button class="btn ghost" id="sh-native">${ic('share')}Mais opções para o link</button></div><div id="sh-doc"></div></div></div></div></div>`;
+        <a class="btn" id="sh-wa" href="https://wa.me/?text=${encodeURIComponent(caption)}" target="_blank" rel="noopener">Enviar legenda e link pelo WhatsApp</a><button class="btn ghost" id="sh-cp">${ic('link')}Copiar link</button><button class="btn ghost" id="sh-native">${ic('share')}Mais opções para o link</button></div><div id="sh-doc"></div></div></div></div></div>`;
     if (x.id === 'portal') $('#sh-modo').remove();
     if (!navigator.share) $('#sh-native').remove();
     else $('#sh-native').onclick = async () => {
-      try { await navigator.share({ title: x.titulo + ' | Acopiara Transparente', text: x.resumo || x.fato, url }); await recordShare('native'); }
+      try { await navigator.share({ title: x.titulo + ' | Acopiara Transparente', text: caption }); await recordShare('native'); }
       catch (e) { if (e.name !== 'AbortError') toast('Use Copiar link ou envie pelo WhatsApp.'); }
     };
     openLayer(m); closeable(m);
@@ -1043,7 +1044,7 @@
     const syncCopy = () => {
       const story = fmt === 'story';
       $('#sh-copy-label').textContent = story ? 'Link para a figurinha do story' : 'Legenda para a publicação no feed';
-      $('#sh-copy-text').value = story ? url : feedCaption(x, url);
+      $('#sh-copy-text').value = story ? url : caption;
       $('#sh-copy-text').rows = story ? 3 : 7;
       $('#sh-copy-text-btn').textContent = story ? 'Copiar link para o story' : 'Copiar legenda';
       $('#sh-copy-help').textContent = story ? 'Ao baixar ou compartilhar a imagem, tentaremos copiar este link para você colar na figurinha de link.' : 'Ao baixar ou compartilhar a imagem, tentaremos copiar esta legenda para você colar na publicação.';
