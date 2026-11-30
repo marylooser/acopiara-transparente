@@ -15,7 +15,7 @@
     for (const row of rows) {
       const key = row.poder + '|' + norm(row.nome);
       if (!people.has(key)) {
-        people.set(key, { nome: row.nome, poder: row.poder, anos: {}, total: 0, pagamentos: [] });
+        people.set(key, { nome: window.PROFILES?.displayName(row.nome) || row.nome, poder: row.poder, anos: {}, total: 0, pagamentos: [] });
       }
       const person = people.get(key);
       const year = row.data_pagamento.slice(0, 4);

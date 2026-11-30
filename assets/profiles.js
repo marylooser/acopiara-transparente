@@ -1,9 +1,10 @@
 /* Public biographies: named sources, local portraits, and explicit social-link provenance. */
 window.PROFILES = (() => {
   const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const key = name => String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const key = name => String(name || '').normalize('NFD').replace(/\p{M}/gu, '').trim().replace(/\s+/g, ' ').toLowerCase();
   let people = new Map(), criteria = '', reviewMethod = '';
   const get = name => people.get(key(name));
+  const displayName = name => get(name)?.nome || name;
   function set(data) {
     people = new Map((data?.pessoas || []).map(person => [key(person.nome), person]));
     criteria = data?.criterios || '';
@@ -51,5 +52,5 @@ window.PROFILES = (() => {
   document.addEventListener('error', event => {
     if (event.target instanceof HTMLImageElement && event.target.matches('[data-portrait]')) event.target.remove();
   }, true);
-  return {set, get, summary, role, audit, avatar, biography, channels, provenance, dossierContext};
+  return {set, get, key, displayName, summary, role, audit, avatar, biography, channels, provenance, dossierContext};
 })();

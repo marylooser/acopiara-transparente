@@ -164,7 +164,7 @@
   }
   function ordenadoresBloco(c) {
     const o = c.serie && c.serie.ordenadores; if (!o || !o.length) return '';
-    return `<h2>Quem respondia pelas despesas</h2><p>Gestores das secretarias na data de cada empenho deste caso, segundo o cadastro que a Prefeitura envia ao Tribunal de Contas. O gestor da unidade é quem autoriza a despesa.</p>${tabela([['Secretaria', 'Gestor(a) na data do empenho', 'Empenhado líquido'], ...o.map(r => [r[0], r[1], brl(r[2])])])}<p class="muted" style="font-size:13px;margin-top:8px">${o.map(r => PERF.find(p => norm(p.nome) === norm(r[1])) ? `<a href="#/pessoa/${encodeURIComponent(PERF.find(p => norm(p.nome) === norm(r[1])).nome)}">Perfil de ${esc(r[1])} →</a>` : '').filter(Boolean).join(' · ')}</p>`;
+    return `<h2>Quem respondia pelas despesas</h2><p>Gestores das secretarias na data de cada empenho deste caso, segundo o cadastro que a Prefeitura envia ao Tribunal de Contas. O gestor da unidade é quem autoriza a despesa.</p>${tabela([['Secretaria', 'Gestor(a) na data do empenho', 'Empenhado líquido'], ...o.map(r => [r[0], r[1], brl(r[2])])])}<p class="muted" style="font-size:13px;margin-top:8px">${o.map(r => PERF.find(p => norm(p.nome) === norm(r[1])) ? `<a href="#/pessoa/${encodeURIComponent(PERF.find(p => norm(p.nome) === norm(r[1])).nome)}">Perfil de ${esc(PROFILES.displayName(r[1]))} →</a>` : '').filter(Boolean).join(' · ')}</p>`;
   }
 
   function recortesBloco(item) {
@@ -459,7 +459,8 @@
   /* ---------- CASOS ---------- */
   function casos() {
     const opts = arr => [...new Set(arr.filter(Boolean))].sort().map(v => `<option>${esc(v)}</option>`).join('');
-    const pes = CASOS.flatMap(c => (c.pessoas || []).map(p => p.nome));
+    const nomesNosCasos = new Set(CASOS.flatMap(c => (c.pessoas || []).map(p => PROFILES.key(p.nome))));
+    const pes = todasPessoas().filter(p => nomesNosCasos.has(PROFILES.key(p.nome))).map(p => p.nome);
     const anos = [...new Set(CASOS.flatMap(c => [c.periodo?.inicio?.slice(0, 4), c.periodo?.fim?.slice(0, 4)]))].filter(Boolean).sort();
     return `<section class="block"><div class="wrap"><div class="kicker">Casos</div><h1>Tudo o que os documentos mostram</h1>
       <p class="lead">Cada caso tem resumo, documentos com o trecho marcado, o que diz a lei, as perguntas que a Prefeitura precisa responder e o que você pode fazer.</p>
@@ -474,11 +475,17 @@
       <div class="count" id="fc" role="status" aria-live="polite"></div><div id="fl"></div></div></section>`;
   }
   function bindFiltros(qs) {
-    const q = new URLSearchParams(qs || ''); if (q.get('area')) $('#fa').value = q.get('area'); if (q.get('pessoa')) $('#fp').value = q.get('pessoa');
+    const q = new URLSearchParams(qs || '');
+    if (q.get('area')) $('#fa').value = q.get('area');
+    if (q.get('pessoa')) {
+      const chave = PROFILES.key(q.get('pessoa'));
+      const opcao = [...$('#fp').options].find(o => PROFILES.key(o.value) === chave);
+      if (opcao) $('#fp').value = opcao.value;
+    }
     let st = '';
     const run = () => {
-      const t = norm($('#fq').value), a = $('#fa').value, s = $('#fs').value, p = $('#fp').value, y = $('#fy').value;
-      const r = CASOS.filter(c => (!a || c.area === a) && (!s || c.secretaria === s) && (!st || c.status === st) && (!p || (c.pessoas || []).some(x => x.nome === p))
+      const t = norm($('#fq').value), a = $('#fa').value, s = $('#fs').value, p = PROFILES.key($('#fp').value), y = $('#fy').value;
+      const r = CASOS.filter(c => (!a || c.area === a) && (!s || c.secretaria === s) && (!st || c.status === st) && (!p || (c.pessoas || []).some(x => PROFILES.key(x.nome) === p))
         && (!y || (c.periodo && c.periodo.inicio.slice(0, 4) <= y && (c.periodo.fim || c.periodo.inicio).slice(0, 4) >= y)) && (!t || norm(JSON.stringify(c)).includes(t)));
       $('#fl').innerHTML = r.length ? list(r, cardCaso) : '<p>Nenhum caso com esses filtros.</p>'; animate($('#fl'));
       $('#fc').textContent = `${r.length} de ${CASOS.length} casos`;
@@ -492,7 +499,10 @@
   function caso(id) {
     const c = CASOS.find(x => x.id === id); if (!c) return `<section class="block"><div class="wrap"><h1>Caso não encontrado</h1><a href="#/casos">Voltar aos casos</a></div></section>`;
     const i = CASOS.indexOf(c), prev = CASOS[i - 1], next = CASOS[i + 1], E = engage('caso/' + id);
-    const ps = (c.pessoas || []).map(p => `<a class="chip" href="#/pessoa/${encodeURIComponent(p.nome)}">${esc(p.nome)}${p.papel ? ' · ' + esc(p.papel) : ''}</a>`).join('');
+    const ps = (c.pessoas || []).map(p => {
+      const nome = PROFILES.displayName(p.nome);
+      return `<a class="chip" href="#/pessoa/${encodeURIComponent(nome)}">${esc(nome)}${p.papel ? ' · ' + esc(p.papel) : ''}</a>`;
+    }).join('');
     const ul = a => `<ul class="q">${(a || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
     const nums = `${c.valor ? `<div class="box"><h4>Valor</h4><div class="bigval"><span class="mk">${brl(c.valor)}</span></div><div class="muted" style="font-size:14px;margin-top:8px">${esc(c.valor_rotulo || '')}</div></div>` : ''}
       ${c.numeros?.length ? `<div class="box nums"><h4>Números</h4>${c.numeros.map(n => `<div><span>${esc(n.rotulo)}</span><b>${nb(n.valor)}</b></div>`).join('')}</div>` : ''}`;
@@ -695,11 +705,22 @@
 
   /* ---------- PESSOAS ---------- */
   function todasPessoas() {
-    const m = {};
-    CASOS.forEach(c => (c.pessoas || []).forEach(p => { (m[p.nome] = m[p.nome] || { nome: p.nome, papeis: new Set(), casos: [] }); m[p.nome].papeis.add(p.papel); if (!m[p.nome].casos.includes(c)) m[p.nome].casos.push(c); }));
-    (X.pessoas_extra || []).forEach(p => { (m[p.nome] = m[p.nome] || { nome: p.nome, papeis: new Set(), casos: [] }); m[p.nome].papeis.add(p.papel); });
-    PERF.forEach(p => { (m[p.nome] = m[p.nome] || { nome: p.nome, papeis: new Set(), casos: [] }); m[p.nome].papeis.add(p.cargo); (p.casos || []).forEach(id => { const c = CASOS.find(x => x.id === id); if (c && !m[p.nome].casos.includes(c)) m[p.nome].casos.push(c); }); });
-    return Object.values(m).sort((a, b) => b.casos.length - a.casos.length || a.nome.localeCompare(b.nome));
+    const pessoas = new Map();
+    const acentos = nome => nome.normalize('NFD').match(/\p{M}/gu)?.length || 0;
+    function adicionar(nome, papel, casos = []) {
+      const chave = PROFILES.key(nome);
+      if (!chave) return;
+      const grafia = PROFILES.displayName(nome).normalize('NFC');
+      const pessoa = pessoas.get(chave) || { nome: grafia, papeis: new Set(), casos: [] };
+      if (acentos(grafia) > acentos(pessoa.nome)) pessoa.nome = grafia;
+      if (papel) pessoa.papeis.add(papel);
+      for (const caso of casos) if (caso && !pessoa.casos.includes(caso)) pessoa.casos.push(caso);
+      pessoas.set(chave, pessoa);
+    }
+    CASOS.forEach(c => (c.pessoas || []).forEach(p => adicionar(p.nome, p.papel, [c])));
+    (X.pessoas_extra || []).forEach(p => adicionar(p.nome, p.papel));
+    PERF.forEach(p => adicionar(p.nome, p.cargo, (p.casos || []).map(id => CASOS.find(c => c.id === id))));
+    return [...pessoas.values()].sort((a, b) => b.casos.length - a.casos.length || a.nome.localeCompare(b.nome, 'pt-BR'));
   }
   // separa "22 meses; média R$ 14.205, máximo R$ 17.500 (na folha em out./2026)" em colunas
   function salCols(s) {
@@ -730,9 +751,11 @@
       ${salTabela()}<p class="note">${esc(s.nota)}</p></div></section>`;
   }
   function pessoa(nome) {
-    const p = todasPessoas().find(x => x.nome === nome), pf = PERF.find(x => x.nome === nome);
+    const chave = PROFILES.key(nome);
+    const p = todasPessoas().find(x => PROFILES.key(x.nome) === chave);
+    const pf = PERF.find(x => PROFILES.key(x.nome) === chave);
     if (!p) return `<section class="block"><div class="wrap"><h1>Pessoa não encontrada</h1><a href="#/pessoas">Voltar</a></div></section>`;
-    const sal = (X.salarios?.linhas || []).filter(r => norm(r[0]) === norm(nome));
+    const sal = (X.salarios?.linhas || []).filter(r => PROFILES.key(r[0]) === chave);
     const lado = pf ? `<div class="box"><h4>Contatos oficiais</h4>${pf.contatos.map(c => `<a class="btn ghost block" style="margin-bottom:8px" href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.t)} ↗</a>`).join('')}<p class="muted" style="font-size:13px;margin:8px 0 0">Publicamos só canais institucionais. Telefones e endereços pessoais não são divulgados.</p></div>` : '';
     return `<section class="block"><div class="wrap"><div class="chips"><a class="chip" href="#/pessoas">← Pessoas</a></div>
       <div class="row" style="margin-top:var(--s3)"><div class="c8">
