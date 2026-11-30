@@ -499,6 +499,7 @@
     const fatos = H3(`${(m.fatos_editoriais || [n.fato, ...(n.contexto || [])]).map(p => `<p>${esc(p)}</p>`).join('')}<p class="muted" style="font-size:15px">Fonte: <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.veiculo)}, ${fmtData(n.fonte_data || n.data)} ↗</a></p>
       ${n.grafico ? `<h2>Os números</h2>${chart(n.grafico)}` : ''}
       ${n.quadro_impacto?.length ? `<h2>Quanto o reajuste acrescenta à folha</h2>${tabela(n.quadro_impacto)}<p class="muted">${esc(n.quadro_impacto_nota || "")}</p>` : ''}
+      ${(n.quadros_dados || []).map(q => `<h2>${esc(q.titulo)}</h2>${tabela(q.linhas)}`).join('')}
       ${sessaoBloco(sx)}${registrosCamara(n.registros_camara)}
       ${n.cruzamentos?.length ? `<h2>O que os documentos oficiais mostram</h2><div class="xgrid">${n.cruzamentos.map((x, i) => `<div class="xcard"><span class="xn">${i + 1}</span><h4>${esc(x.t)}</h4><p>${esc(x.d)}</p><small>Fonte: ${esc(x.fonte)}</small></div>`).join('')}</div>` : ''}
       ${recortesBloco(n)}

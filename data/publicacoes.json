@@ -791,17 +791,6 @@
       "exported": "2026-11-29"
     },
     {
-      "id": "diarias-prefeitura-acopiara",
-      "kind": "caso",
-      "title": "A Prefeitura de Acopiara pagou R$ 327 mil em diárias. Por que a lista oficial mostra zero?",
-      "url": "https://acopiaratransparente.com.br/#/caso/diarias-prefeitura-acopiara",
-      "pdf": "publicacoes/caso-diarias-prefeitura-acopiara.pdf",
-      "pages": 12,
-      "bytes": 1493471,
-      "sha256": "7d7178b7852d2f5ff5714fa23b27bbadcc513d29f156d51e76b64c636bb1aab8",
-      "exported": "2026-11-29"
-    },
-    {
       "id": "rodoviaria-acopiara",
       "kind": "caso",
       "title": "Prometeram a rodoviária de Acopiara para 2025. Em novembro de 2026, a Câmara ainda cobrava a obra",
@@ -810,6 +799,28 @@
       "pages": 12,
       "bytes": 2496028,
       "sha256": "dee392740f46d047d8c7290b081aff741203cfa5faf5fdb85e2ccef0db46ba50",
+      "exported": "2026-11-29"
+    },
+    {
+      "id": "diarias-prefeitura-acopiara",
+      "kind": "caso",
+      "title": "A Prefeitura de Acopiara pagou R$ 327 mil em diárias. Por que a lista oficial mostra zero?",
+      "url": "https://acopiaratransparente.com.br/#/caso/diarias-prefeitura-acopiara",
+      "pdf": "publicacoes/caso-diarias-prefeitura-acopiara.pdf",
+      "pages": 12,
+      "bytes": 1498623,
+      "sha256": "51fd8581a2254a6acf4e5275e4505e237e6dba6e2cfcb3fb2ba5617eefb83abf",
+      "exported": "2026-11-29"
+    },
+    {
+      "id": "diarias-sana-festival-animes-acopiara",
+      "kind": "noticia",
+      "title": "Acopiara pagou R$ 4 mil em diárias para festival de animes. Qual era a missão?",
+      "url": "https://acopiaratransparente.com.br/#/noticia/diarias-sana-festival-animes-acopiara",
+      "pdf": "publicacoes/noticia-diarias-sana-festival-animes-acopiara.pdf",
+      "pages": 7,
+      "bytes": 1658081,
+      "sha256": "7bd0c62cefb1410afa22d670f7577e7592ac942199572182ac55c1861202ed6e",
       "exported": "2026-11-29"
     }
   ]

@@ -933,8 +933,8 @@
       "motivo": "PARA PARTICIPAR DA TERCEIRA EDIÇÃO DO FESTIVAL AGOSTO DA JUVENTUDE, NO DIA 12 DE A",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
-      "verificacao": "Festival previsto na agenda oficial do Governo do Ceará. Presença, atividades e entregas individuais a confirmar.",
-      "fonte_verificacao": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
+      "verificacao": "Evento realizado em 12/08/2026, segundo a cobertura do próprio organizador. Presença individual, atividade e resultado em Acopiara a confirmar.",
+      "fonte_verificacao": "https://www.opovo.com.br/vidaearte/2026/08/12/festival-multicultural-reune-800-jovens-do-estado-em-programacao-gratuita.html"
     },
     {
       "poder": "executivo",
@@ -953,8 +953,8 @@
       "motivo": "PARA PARTICIPAR DA TERCEIRA EDIÇÃO DO FESTIVAL AGOSTO",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
-      "verificacao": "Festival previsto na agenda oficial do Governo do Ceará. Presença, atividades e entregas individuais a confirmar.",
-      "fonte_verificacao": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
+      "verificacao": "Evento realizado em 12/08/2026, segundo a cobertura do próprio organizador. Presença individual, atividade e resultado em Acopiara a confirmar.",
+      "fonte_verificacao": "https://www.opovo.com.br/vidaearte/2026/08/12/festival-multicultural-reune-800-jovens-do-estado-em-programacao-gratuita.html"
     },
     {
       "poder": "executivo",
@@ -973,8 +973,8 @@
       "motivo": "PARA PARTICIPAR DA TERCEIRA EDIÇÃO DO FESTIVAL AGOSTO DA JUVENTUDE, NO DIA 12",
       "fonte_pagamento": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
       "fonte_ato": "https://api-dados-abertos.tce.ce.gov.br/sim/diarias?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=11&data_referencia_doc=202608",
-      "verificacao": "Festival previsto na agenda oficial do Governo do Ceará. Presença, atividades e entregas individuais a confirmar.",
-      "fonte_verificacao": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
+      "verificacao": "Evento realizado em 12/08/2026, segundo a cobertura do próprio organizador. Presença individual, atividade e resultado em Acopiara a confirmar.",
+      "fonte_verificacao": "https://www.opovo.com.br/vidaearte/2026/08/12/festival-multicultural-reune-800-jovens-do-estado-em-programacao-gratuita.html"
     },
     {
       "poder": "executivo",

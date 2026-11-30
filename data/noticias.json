@@ -1,5 +1,288 @@
 [
   {
+    "id": "diarias-sana-festival-animes-acopiara",
+    "data": "2026-11-29",
+    "titulo": "Acopiara pagou R$ 4 mil em diárias para festival de animes. Qual era a missão?",
+    "subtitulo": "Foram oito pagamentos para duas edições do Sana e outros três para o Festival Agosto da Juventude.",
+    "veiculo": "Portal da Prefeitura de Acopiara",
+    "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?ANO=2026&historico=SANA&elemento=33901400",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Diárias",
+      "Cultura",
+      "Fiscalização"
+    ],
+    "fato": "A Prefeitura de Acopiara pagou R$ 4.052,50 em oito diárias a seis pessoas para duas edições do Sana em Fortaleza, em janeiro e julho de 2026. O festival reúne animes, campeonatos de jogos, concursos de fantasia, música e oficinas. Os empenhos indicam o motivo, mas deixam em aberto qual trabalho cada pessoa foi designada para cumprir.",
+    "casos": [
+      "diarias-prefeitura-acopiara"
+    ],
+    "agentes": [
+      "Antonio Leandro Florentino Brito",
+      "Gleirton Dias Figueredo"
+    ],
+    "orgao_cobrado": "a Prefeitura",
+    "numeros": [
+      {
+        "n": "R$ 4.052,50",
+        "t": "em diárias para o Sana"
+      },
+      {
+        "n": 6,
+        "t": "credores das notas do Sana"
+      },
+      {
+        "n": "R$ 1.783,10",
+        "t": "para o Festival Agosto da Juventude"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "As oito diárias para o Sana",
+        "linhas": [
+          [
+            "Edição do Sana",
+            "Credor registrado",
+            "Nota de pagamento",
+            "Valor pago"
+          ],
+          [
+            "30/01/2026",
+            "Venicius Alves Teixeira",
+            "28010001",
+            "R$ 324,20"
+          ],
+          [
+            "30/01/2026",
+            "Antônio Leandro Florentino Brito",
+            "28010002",
+            "R$ 810,50"
+          ],
+          [
+            "30/01/2026",
+            "Jair Braz Gonçalves",
+            "28010012",
+            "R$ 486,30"
+          ],
+          [
+            "30/01/2026",
+            "Jhony Ravne Braz da Silva",
+            "28010003",
+            "R$ 324,20"
+          ],
+          [
+            "10/07/2026",
+            "Jair Braz Gonçalves",
+            "10070143",
+            "R$ 486,30"
+          ],
+          [
+            "10/07/2026",
+            "Gleirton Dias Figueredo",
+            "10070140",
+            "R$ 810,50"
+          ],
+          [
+            "10/07/2026",
+            "Venicius Alves Teixeira",
+            "10070141",
+            "R$ 324,20"
+          ],
+          [
+            "10/07/2026",
+            "Genilson Pereira da Silva",
+            "10070142",
+            "R$ 486,30"
+          ]
+        ]
+      },
+      {
+        "titulo": "As três diárias para o Festival Agosto da Juventude",
+        "linhas": [
+          [
+            "Festival Agosto da Juventude",
+            "Nota de pagamento",
+            "Valor pago"
+          ],
+          [
+            "Genilson Pereira da Silva",
+            "12080056",
+            "R$ 486,30"
+          ],
+          [
+            "Jair Braz Gonçalves",
+            "12080054",
+            "R$ 486,30"
+          ],
+          [
+            "Gleirton Dias Figueredo",
+            "12080057",
+            "R$ 810,50"
+          ]
+        ]
+      }
+    ],
+    "documentos": [
+      {
+        "t": "Consulta da Prefeitura por SANA em 2026, rubrica de diárias civis",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?ANO=2026&historico=SANA&elemento=33901400"
+      },
+      {
+        "t": "Consulta da Prefeitura por FESTIVAL em 2026, rubrica de diárias civis",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?ANO=2026&historico=FESTIVAL&elemento=33901400"
+      },
+      {
+        "t": "Sana de janeiro, programação e ação da rede pública de Fortaleza",
+        "u": "https://fortaleza.ce.gov.br/noticias/prefeitura-conecta-aprendizagem-e-cultura-geek-no-sana-2026-com-a-participacao-de-10-mil-alunos"
+      },
+      {
+        "t": "Sana de julho, programação e ação da rede pública de Fortaleza",
+        "u": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-leva-8-mil-estudantes-da-rede-municipal-de-ensino-ao-sana-deste-mes-de-julho"
+      },
+      {
+        "t": "TV Brasil, abertura da edição de julho",
+        "u": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/07/sana-comeca-em-fortaleza-sao-esperadas-130-mil-pessoas-no-evento-geek"
+      },
+      {
+        "t": "Fundação Sana, descrição do festival e das atrações",
+        "u": "https://portalsana.com.br/apresentacao/"
+      },
+      {
+        "t": "Festival Agosto da Juventude, agenda estadual",
+        "u": "https://www.ce.gov.br/juventude/agenda-2/?agenda_view=dia&dia=12&mes=8"
+      },
+      {
+        "t": "Festival Agosto da Juventude, programação dos organizadores",
+        "u": "https://www.sympla.com.br/evento/iii-festival-agosto-da-juventude/3528815"
+      },
+      {
+        "t": "Festival Agosto da Juventude, cobertura após a realização",
+        "u": "https://www.opovo.com.br/vidaearte/2026/08/12/festival-multicultural-reune-800-jovens-do-estado-em-programacao-gratuita.html"
+      },
+      {
+        "t": "30/01/2026 · Venicius Alves Teixeira · empenho 27010001",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=27010001&org=11&uni=02"
+      },
+      {
+        "t": "30/01/2026 · Antônio Leandro Florentino Brito · empenho 27010002",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=27010002&org=11&uni=02"
+      },
+      {
+        "t": "30/01/2026 · Jair Braz Gonçalves · empenho 27010003",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=27010003&org=11&uni=02"
+      },
+      {
+        "t": "30/01/2026 · Jhony Ravne Braz da Silva · empenho 27010004",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=27010004&org=11&uni=02"
+      },
+      {
+        "t": "10/07/2026 · Jair Braz Gonçalves · empenho 08070004",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=08070004&org=11&uni=02"
+      },
+      {
+        "t": "10/07/2026 · Gleirton Dias Figueredo · empenho 08070005",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=08070005&org=11&uni=02"
+      },
+      {
+        "t": "10/07/2026 · Venicius Alves Teixeira · empenho 08070006",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=08070006&org=11&uni=02"
+      },
+      {
+        "t": "10/07/2026 · Genilson Pereira da Silva · empenho 08070007",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=08070007&org=11&uni=02"
+      },
+      {
+        "t": "12/08/2026 · Genilson Pereira da Silva · empenho 11080008",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=11080008&org=11&uni=02"
+      },
+      {
+        "t": "12/08/2026 · Jair Braz Gonçalves · empenho 11080009",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=11080009&org=11&uni=02"
+      },
+      {
+        "t": "12/08/2026 · Gleirton Dias Figueredo · empenho 11080010",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=11080010&org=11&uni=02"
+      },
+      {
+        "t": "Lei Municipal 2.099/2022, finalidade, divulgação e comprovação das diárias",
+        "u": "https://acopiaraprev.com.br/wp-content/uploads/2023/04/Lei-Municipal-2099-2022.pdf"
+      },
+      {
+        "t": "Planilha das 11 notas, com beneficiário, valor e link individual",
+        "u": "https://acopiaratransparente.com.br/data/diarias-festivais-acopiara.csv"
+      },
+      {
+        "t": "Consulta de todas as diárias da Prefeitura por pessoa e por ano",
+        "u": "https://acopiaratransparente.com.br/#/diarias?poder=executivo"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/diarias-prefeitura-sana-janeiro.webp",
+        "legenda": "A nota de janeiro menciona convite para participação institucional. O cadastro do credor usa Brito e o histórico traz Teixeira. O CPF foi ocultado.",
+        "doc": "Portal da Prefeitura · empenho 27010002",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=27010002&org=11&uni=02"
+      },
+      {
+        "img": "img/recortes/diarias-prefeitura-sana-julho.webp",
+        "legenda": "O empenho de julho cita a participação do secretário Gleirton no festival. O texto não informa uma tarefa específica. O CPF foi ocultado.",
+        "doc": "Portal da Prefeitura · empenho 08070005",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=08070005&org=11&uni=02"
+      },
+      {
+        "img": "img/recortes/prefeitura-fortaleza-sana-julho.webp",
+        "legenda": "Fortaleza publicou sua ação de julho, com escolas e estudantes envolvidos na programação do Sana.",
+        "doc": "Prefeitura de Fortaleza · ação da rede pública",
+        "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-leva-8-mil-estudantes-da-rede-municipal-de-ensino-ao-sana-deste-mes-de-julho"
+      },
+      {
+        "img": "img/recortes/diarias-prefeitura-festival-agosto-2026.webp",
+        "legenda": "Uma das três diárias pagas para o Festival Agosto da Juventude. O histórico registra o convite para participar. O CPF foi ocultado.",
+        "doc": "Portal da Prefeitura · empenho 11080009",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=11080009&org=11&uni=02"
+      }
+    ],
+    "perguntas": [
+      "Quem convidou a Prefeitura, com qual finalidade e quais tarefas foram atribuídas a cada pessoa?",
+      "Quais credenciais, relatórios ou registros comprovam quem esteve no Sana e no Festival Agosto da Juventude?",
+      "Que oficina, reunião, parceria ou projeto para Acopiara resultou de cada ida? Houve devolução de alguma diária?"
+    ],
+    "materia": {
+      "intro": "A Prefeitura de Acopiara pagou R$ 4.052,50 em oito diárias a seis pessoas para duas edições do Sana em Fortaleza, em janeiro e julho de 2026. O festival reúne animes, campeonatos de jogos, concursos de fantasia, música e oficinas. Os empenhos indicam o motivo, mas deixam em aberto qual trabalho cada pessoa foi designada para cumprir.",
+      "problema": "Uma diária de viagem cobre despesas de deslocamento a serviço do município. Em janeiro, os históricos do Sana mencionam convite institucional. Em julho, dizem que o objetivo era participar do festival. Os oito pagamentos estão documentados. Nas fontes abertas examinadas, ainda faltam a atividade de cada pessoa, a comprovação da presença e o resultado para Acopiara.",
+      "fatos_editoriais": [
+        "O Sana acontece no Centro de Eventos do Ceará. A programação combina cultura pop, competições de jogos, dublagem, cosplay, shows e atividades formativas. Na primeira edição, os pagamentos de 28 de janeiro foram destinados à programação de 30 de janeiro, quatro notas de R$ 1.945,20 ao todo. Para a edição de 10 de julho, foram quatro notas de R$ 2.107,30 ao todo. Jair Braz Gonçalves e Venicius Alves Teixeira aparecem nos dois grupos.",
+        "As notas e seus históricos vêm da Secretaria de Cultura, Esporte, Juventude e Turismo. Na nota 28010002, o cadastro do credor identifica Antônio Leandro Florentino Brito. O histórico do empenho usa o sobrenome Teixeira. A tabela reproduz o nome do credor cadastrado. A Prefeitura pode esclarecer a diferença com a portaria e o processo de viagem.",
+        "Em Fortaleza, a Prefeitura descreveu uma ação própria com estudantes e escolas da rede municipal nas duas edições. Em julho, anunciou a participação de cerca de oito mil alunos de 141 escolas. É um exemplo de vínculo que pode ser conferido entre uma programação cultural e uma política pública. A apuração em Acopiara não localizou uma atividade equivalente documentada para o grupo que recebeu as diárias.",
+        "A busca encontrou ainda três diárias para o Festival Agosto da Juventude, em 12 de agosto de 2026, pagas a Gleirton Dias Figueredo, Jair Braz Gonçalves e Genilson Pereira da Silva. Foram R$ 1.783,10. O organizador registrou programação gratuita no Teatro RioMar, com debates, oficinas de vídeo e forró, batalha de rima e show. O tema guarda relação com políticas para jovens. Falta demonstrar o papel dos três beneficiários e o que a cidade ganhou com a ida.",
+        "A apuração cruzou os 461 pagamentos do Executivo, de janeiro de 2025 a 18 de novembro de 2026, com buscas pelos históricos de empenhos de diárias civis no portal. Termos como carnaval, quadrilha, festa junina, forró e show não revelaram outro pagamento identificável para viagem a festa ou festival nesse conjunto. Lançamentos com motivos genéricos ou abreviados podem escapar da busca. O levantamento abrange diárias de viagem. Cachês, estruturas e outras despesas de realização de festas têm rubricas próprias.",
+        "As 11 notas dos dois festivais somam R$ 5.835,60. A planilha usa o valor das notas de pagamento e indica o empenho, o dia do evento e a fonte individual de cada linha."
+      ],
+      "direitos": [
+        {
+          "t": "Acesso à finalidade e à comprovação da viagem",
+          "d": "A Lei Municipal 2.099/2022 exige vínculo com atividade funcional ou institucional, divulgação dos pagamentos e documentação da viagem. A administração pode apresentar os relatórios e os registros usados para prestar contas."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "A pergunta interessa a quem espera projetos para artistas, esporte e juventude em Acopiara. Saber que um festival aconteceu em Fortaleza esclarece o destino. Saber se a equipe participou de uma oficina, apresentou um projeto ou firmou parceria permite avaliar o benefício para a cidade.",
+        "patrimonio": "Os pagamentos saíram da rubrica de diárias civis. Se o deslocamento tiver se limitado a acompanhar atrações de lazer, o dinheiro público pode ter custeado um passeio. Para esclarecer o caso, a Prefeitura tem os processos de concessão e pode informar a missão, a presença e o que foi entregue."
+      },
+      "consequencias": "A lei municipal 2.099/2022 prevê restituição nas hipóteses do art. 4º, entre elas ausência de comprovação da viagem. A documentação consultada registra o gasto e a finalidade declarada. A regularidade de cada diária depende da comprovação aceita no processo administrativo.",
+      "tomadas": [
+        "Foram cruzadas oito notas do Sana e três do Festival Agosto da Juventude com os históricos de empenho e as fontes da programação."
+      ],
+      "cabiveis": [
+        "Apresentar as portarias assinadas, os convites, as agendas e os comprovantes anexados a cada processo de viagem."
+      ],
+      "leitura_editorial": {
+        "titulo": "O que Acopiara recebeu por essas viagens?",
+        "paragrafos": [
+          "O festival tem programação cultural e interesse para seu público. O dinheiro é de Acopiara. Cabe à Prefeitura demonstrar qual missão deu a cada pessoa e que trabalho foi feito para a cidade."
+        ]
+      }
+    }
+  },
+  {
     "id": "aumento-assessores-camara-acopiara-2027",
     "data": "2026-11-29",
     "fonte_data": "2026-11-10",

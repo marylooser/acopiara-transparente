@@ -1206,8 +1206,8 @@
     },
     "caso/diarias-prefeitura-acopiara": {
       "registeredAt": "2026-11-29T20:28:13-03:00",
-      "updatedAt": "2026-11-29T20:53:05-03:00",
-      "contentHash": "d70e99685c0017c52f315b574923475cb11b551e7696310e583ad0edf75e0d8f",
+      "updatedAt": "2026-11-29T21:13:39-03:00",
+      "contentHash": "6cbcfd348f18d9adf2c0ef527802342e0da51fee67bd7cfd4001c81b23c9af40",
       "events": [
         {
           "at": "2026-11-29T20:28:13-03:00",
@@ -1216,6 +1216,10 @@
         {
           "at": "2026-11-29T20:53:05-03:00",
           "description": "Acrescenta os oito pagamentos para duas edições do Sana, outros eventos examinados e os recortes do portal municipal."
+        },
+        {
+          "at": "2026-11-29T21:13:39-03:00",
+          "description": "Confirma a realização do Festival Agosto da Juventude e relaciona a apuração em notícia própria."
         }
       ]
     },
@@ -1227,6 +1231,17 @@
         {
           "at": "2026-11-29T21:05:37-03:00",
           "description": "Primeira publicação do caso da rodoviária com a cronologia, os contratos, os pagamentos e os registros de plenário."
+        }
+      ]
+    },
+    "noticia/diarias-sana-festival-animes-acopiara": {
+      "registeredAt": "2026-11-29T21:13:39-03:00",
+      "updatedAt": "2026-11-29T21:13:39-03:00",
+      "contentHash": "da216843c1c71b9a58f1048f624efa10daa574f896eb5465938e8389ba392a45",
+      "events": [
+        {
+          "at": "2026-11-29T21:13:39-03:00",
+          "description": "Primeira publicação da notícia das diárias para o Sana e o Festival Agosto da Juventude."
         }
       ]
     }
