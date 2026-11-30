@@ -65,7 +65,7 @@ section.block{padding:var(--s6) 0;border-bottom:1px solid var(--line)}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:26px;font:600 12.5px/1 var(--sans);padding:0 10px;border-radius:var(--r);border:1px solid var(--line);background:var(--surface);color:var(--muted);text-decoration:none;white-space:nowrap}
 button.chip{cursor:pointer}
 .chip.on{border-color:var(--verde);color:var(--verde);background:var(--verde-2)}
-.st-comprovado{background:#E5F2EA;color:#2E7D4F;border-color:#B9DCC6}
+.st-comprovado{background:#E5F2EA;color:#226641;border-color:#B9DCC6}
 .st-indicio{background:#FFF4D1;color:#7A5B00;border-color:#EBD58C}
 .st-juizo{background:#E2E9F3;color:#123B6E;border-color:#BCCBE0}
 .chips{display:flex;gap:var(--s1);flex-wrap:wrap;align-items:center}

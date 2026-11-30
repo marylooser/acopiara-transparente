@@ -347,7 +347,12 @@ main[data-page="dinheiro"] .prose :is(p, li) { max-width: none; }
 .scope-totals>div{min-width:0;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface-2)}
 .scope-totals dt{font-size:13px;color:var(--muted)}.scope-number{display:block;margin:6px 0;font:700 clamp(19px,2vw,27px)/1.4 var(--sans);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .scope-totals small{font-size:12px;color:var(--muted)}.scope-details{margin:20px 0}.scope-details summary{cursor:pointer;font-weight:600}.scope-details[open] summary{margin-bottom:18px}
-.balance-method{max-width:1000px;color:var(--ink-2);font-size:15px;line-height:1.8;margin:24px 0}.balance-method a{color:var(--azul)}
+.balance-method{max-width:1000px;color:#D8D6CE;font-size:15px;line-height:1.8;margin:24px 0}
+.balance-method a{color:#FFD84D;text-decoration:underline}
+.balance-method a:hover{color:#fff}
+.balanco .section-share{color:#D8D6CE;border-color:#798780}
+.balanco .section-share:hover{color:#FFD84D;background:#222c27}
+.balanco :is(a,.section-share):focus-visible{outline-color:#FFD84D}
 @media(max-width:760px){.money-scope{padding:18px}.scope-totals{grid-template-columns:minmax(0,1fr);gap:12px}}
 
 /* Keep the currency amount and its unit on deliberate, stable lines. */
