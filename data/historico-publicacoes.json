@@ -1562,8 +1562,8 @@
     },
     "caso/assessorias-juridicas-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-11-30T23:50:27-03:00",
-      "contentHash": "98abc434b0b12a33e08481c6fb297b1a3c3e555034234cb9228177c1168f2cba",
+      "updatedAt": "2026-12-01T03:37:45-03:00",
+      "contentHash": "b81df5db541153414de9f63092b2d80bc39f2bbb07847441f9f9ee1855595fb3",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1576,6 +1576,10 @@
         {
           "at": "2026-11-30T23:50:27-03:00",
           "description": "Concentra a manchete e a abertura no trabalho documentado e nos pagamentos da assessoria jurídica."
+        },
+        {
+          "at": "2026-12-01T03:37:45-03:00",
+          "description": "Ajusta a manchete para destacar a assessoria jurídica da Câmara pelo serviço e pelo pagamento."
         }
       ]
     },

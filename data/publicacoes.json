@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "publications": [
     {
       "id": "camara-acopiara-repasses-folha-contratos",
@@ -26,13 +26,13 @@
     {
       "id": "assessorias-juridicas-camara-acopiara",
       "kind": "caso",
-      "title": "O que Jonathas Pinho fez para a Câmara de Acopiara e quanto o escritório recebeu",
+      "title": "O que a assessoria jurídica fez para a Câmara de Acopiara e quanto recebeu?",
       "url": "https://acopiaratransparente.com.br/caso/assessorias-juridicas-camara-acopiara/",
       "pdf": "publicacoes/caso-assessorias-juridicas-camara-acopiara.pdf",
       "pages": 6,
-      "bytes": 65263,
-      "sha256": "b52dd104451ed0221acd9f3c7f9d88362d9af6ba41c874574a9c3a0d1bbb147f",
-      "exported": "2026-11-30"
+      "bytes": 89778,
+      "sha256": "5a98e06ad9a3efb326904602d012f8c3a12dfbb9097e05e4248520a8785f76e6",
+      "exported": "2026-12-01"
     },
     {
       "id": "sede-camara-acopiara",
