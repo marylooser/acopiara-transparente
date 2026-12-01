@@ -11,7 +11,7 @@
   const articleRoute = /^(?:caso|noticia)\/[a-z0-9-]+$/;
   const mq = matchMedia('(max-width: 760px)'); let M = mq.matches;
   let CASOS = [], X = {}, NOT = [], PERF = [], DIN = {}, PROC = [], HISTORICO = {};
-  let INDICADORES = [], EXECUCAO = null, DIARIAS_PAGAS = null;
+  let INDICADORES = [], EXECUCAO = null, DIARIAS_PAGAS = null, ENVOLVIDOS = {};
   const stCls = s => s === 'comprovado' ? 'st-comprovado' : s === 'em juízo' ? 'st-juizo' : 'st-indicio';
   const stChip = s => `<span class="chip ${stCls(s)}">${esc(s || 'indício a apurar')}</span>`;
   const per = p => p ? CARDS.fmtPer(p) : '';
@@ -27,8 +27,9 @@
   Promise.all([
     j('data/casos.json'), j('data/site.json'), j('data/noticias.json'), j('data/perfis.json'),
     j('data/dinheiro.json'), j('data/processos.json'), j('data/perfis-complementares.json'),
-    PUBLICATIONS.loadHistory(), j('data/execucao-dos-casos.json'), j('data/diarias-pagas.json')
-  ]).then(([c, x, n, p, d, pr, profiles, history, execution, diarias]) => {
+    PUBLICATIONS.loadHistory(), j('data/execucao-dos-casos.json'), j('data/diarias-pagas.json'), j('data/envolvidos.json')
+  ]).then(([c, x, n, p, d, pr, profiles, history, execution, diarias, envolvidos]) => {
+    ENVOLVIDOS = envolvidos || {};
     HISTORICO = history?.entries || {};
     window.PROFILES?.set(profiles || []);
     DIN = d || {}; PROC = pr || [];
@@ -157,6 +158,11 @@
       <p class="cf">Fonte: TCE-CE, Sistema de Informações Municipais (SIM), empenhos de jan./2025 a set./2026, excluídas as notas totalmente anuladas e descontadas as anulações parciais até 30/09/2026.</p></figure>`;
   }
 
+  function papeisBloco(item) {
+    const rows = ENVOLVIDOS[item.id];
+    if (!rows?.length) return '';
+    return tabela([['Papel neste caso ou notícia', 'Pessoa, empresa ou órgão identificado'], ...rows]);
+  }
   function agentesBloco(nomes, titulo) {
     const ps = (nomes || []).map(n => PERF.find(p => norm(p.nome) === norm(n)) || { nome: n, cargo: '' });
     if (!ps.length) return '';
@@ -164,12 +170,24 @@
   }
   function ordenadoresBloco(c) {
     const o = c.serie && c.serie.ordenadores; if (!o || !o.length) return '';
-    return `<h2>Quem respondia pelas despesas</h2><p>Gestores das secretarias na data de cada empenho deste caso, segundo o cadastro que a Prefeitura envia ao Tribunal de Contas. O gestor da unidade é quem autoriza a despesa.</p>${tabela([['Secretaria', 'Gestor(a) na data do empenho', 'Empenhado líquido'], ...o.map(r => [r[0], r[1], brl(r[2])])])}<p class="muted" style="font-size:13px;margin-top:8px">${o.map(r => PERF.find(p => norm(p.nome) === norm(r[1])) ? `<a href="#/pessoa/${encodeURIComponent(PERF.find(p => norm(p.nome) === norm(r[1])).nome)}">Perfil de ${esc(PROFILES.displayName(r[1]))} →</a>` : '').filter(Boolean).join(' · ')}</p>`;
+    return `<h2>Quem respondia pelas despesas</h2><p>Gestores das secretarias na data de cada empenho deste caso, segundo o cadastro que a Prefeitura envia ao Tribunal de Contas. O quadro identifica o gestor associado a cada nota. As assinaturas de autorização e de ateste constam dos atos correspondentes.</p>${tabela([['Secretaria', 'Gestor(a) na data do empenho', 'Empenhado líquido'], ...o.map(r => [r[0], r[1], brl(r[2])])])}<p class="muted" style="font-size:13px;margin-top:8px">${o.map(r => PERF.find(p => norm(p.nome) === norm(r[1])) ? `<a href="#/pessoa/${encodeURIComponent(PERF.find(p => norm(p.nome) === norm(r[1])).nome)}">Perfil de ${esc(PROFILES.displayName(r[1]))} →</a>` : '').filter(Boolean).join(' · ')}</p>`;
+  }
+
+  function recorteFigura(r, k) {
+    return `<figure class="evid"><img loading="lazy" src="${esc(r.img)}" alt="Trecho do documento: ${esc(r.legenda)}" data-zoom="${esc(r.img)}"><figcaption><span class="tag">Documento ${k + 1}</span>${esc(r.legenda)}<br><span class="muted">${esc(r.doc || '')}</span>${r.url ? ` · <a href="${esc(r.url)}" target="_blank" rel="noopener">abrir a fonte ↗</a>` : ''}</figcaption></figure>`;
   }
 
   function recortesBloco(item) {
-    const figures = (item.recortes || []).map((r, k) => `<figure class="evid"><img loading="lazy" src="${esc(r.img)}" alt="Trecho do documento: ${esc(r.legenda)}" data-zoom="${esc(r.img)}"><figcaption><span class="tag">Documento ${k + 1}</span>${esc(r.legenda)}<br><span class="muted">${esc(r.doc || '')}</span>${r.url ? ` · <a href="${esc(r.url)}" target="_blank" rel="noopener">abrir a fonte ↗</a>` : ''}</figcaption></figure>`).join('');
+    const figures = (item.recortes || []).map((r, k) => Number.isInteger(r.apos) ? "" : recorteFigura(r, k)).join("");
     return figures ? '<h2>O que dizem os documentos</h2><p class="muted">Recortes das fontes originais, com os trechos relevantes destacados. Toque na imagem para ampliar.</p>' + figures : '';
+  }
+
+  function fatosComRecortes(item, trechos) {
+    return trechos.map((trecho, i) => {
+      const texto = /^[a-z]\) /.test(trecho) ? `<h4 class="sub">${esc(trecho.slice(3))}</h4>` : chunk(trecho).map(p => `<p>${esc(p)}</p>`).join("");
+      const figuras = (item.recortes || []).map((r, k) => r.apos === i ? recorteFigura(r, k) : "").join("");
+      return texto + figuras;
+    }).join("");
   }
 
   function capturasBloco(item) {
@@ -509,14 +527,14 @@
     const pratica = c.na_pratica?.length ? `<h2>Na prática</h2><div class="pratica">${c.na_pratica.map(p => { const h = /^([\d.]+)h$/.exec(p.n); const v = h ? +h[1] : 0;
       return `<div class="pr"><b>${esc(p.n.replace('.', ','))}</b><span class="pt">${esc(p.t)}</span>${h ? `<div class="dia" title="O dia tem 24 horas"><i style="width:${Math.min(100, v / 24 * 100)}%"></i>${v > 24 ? `<em style="width:${Math.min(60, (v - 24) / 24 * 100)}%"></em>` : ''}<small>0h</small><small style="right:0">24h</small></div>` : ''}<p>${esc(p.d)}</p></div>`; }).join('')}</div>` : '';
     const m = c.materia || {}, H3 = h => h.replace(/<h2([ >])/g, '<h3$1').replace(/<\/h2>/g, '</h3>');
-    const fatos = H3(`${pratica}${(c.o_que_aconteceu || []).flatMap(chunk).map(p => /^[a-z]\) /.test(p) ? `<h4 class="sub">${esc(p)}</h4>` : `<p>${esc(p)}</p>`).join('')}
+    const fatos = H3(`${pratica}${fatosComRecortes(c, c.o_que_aconteceu || [])}
         ${(c.tabelas || []).map(t => `<div style="margin:var(--s3) 0">${tabela(t)}</div>`).join('')}
         ${sessaoBloco(c.sessao)}${registrosCamara(c.registros_camara)}${precedenteBloco(c.precedente)}
         ${leituraBloco(c)}${serieCaso(c)}${empenhosBloco(c)}
         ${recortesBloco(c)}
         ${capturasBloco(c)}
         ${c.datas?.length ? `<h2>Linha do tempo do caso</h2><div class="tl">${c.datas.map(d => `<div class="ev"><time>${fmtData(d.data)}</time><span>${esc(d.evento)}</span></div>`).join('')}</div>` : ''}`);
-    const envolvidos = H3(`<p>Área: <b>${esc(c.area)}</b>. Unidade responsável: <b>${esc(c.secretaria || 'Prefeitura')}</b>.</p>${m.responsabilidade ? `<p>${esc(m.responsabilidade)}</p>` : ''}${ps ? `<div class="people">${ps}</div>` : ''}${ordenadoresBloco(c)}${sociosBloco(c)}`);
+    const envolvidos = H3(`<p>Área: <b>${esc(c.area)}</b>. Unidade responsável: <b>${esc(c.secretaria || 'Prefeitura')}</b>.</p>${papeisBloco(c)}${m.responsabilidade ? `<p>${esc(m.responsabilidade)}</p>` : ''}${ps ? `<div class="people">${ps}</div>` : ''}${ordenadoresBloco(c)}${sociosBloco(c)}`);
     const art = `<div class="prose materia">${M ? nums : ''}
         ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || c.resumo)}</p>`)}
         ${secao(2, 'O problema', `<p>${esc(m.problema || c.resumo)}</p>`)}
@@ -559,7 +577,7 @@
     const E = engage('noticia/' + id), rel = (n.casos || []).map(i => CASOS.find(c => c.id === i)).filter(Boolean);
     const m = n.materia || {}, H3 = h => h.replace(/<h2([ >])/g, '<h3$1').replace(/<\/h2>/g, '</h3>');
     const sx = n.sessao ? (CASOS.find(c => c.sessao) || {}).sessao : null;
-    const fatos = H3(`${(m.fatos_editoriais || [n.fato, ...(n.contexto || [])]).map(p => `<p>${esc(p)}</p>`).join('')}<p class="muted" style="font-size:15px">Fonte: <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.veiculo)}, ${fmtData(n.fonte_data || n.data)} ↗</a></p>
+    const fatos = H3(`${fatosComRecortes(n, m.fatos_editoriais || [n.fato, ...(n.contexto || [])])}<p class="muted" style="font-size:15px">Fonte: <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.veiculo)}, ${fmtData(n.fonte_data || n.data)} ↗</a></p>
       ${n.grafico ? `<h2>Os números</h2>${chart(n.grafico)}` : ''}
       ${n.quadro_impacto?.length ? `<h2>Quanto o reajuste acrescenta à folha</h2>${tabela(n.quadro_impacto)}<p class="muted">${esc(n.quadro_impacto_nota || "")}</p>` : ''}
       ${(n.quadros_dados || []).map(q => `<h2>${esc(q.titulo)}</h2>${tabela(q.linhas)}`).join('')}
@@ -571,7 +589,7 @@
       ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || n.fato)}</p>`)}
       ${secao(2, 'O problema', `<p>${esc(m.problema || '')}</p>`)}
       ${destinoRecursos(m)}
-      ${secao(3, 'Quem está envolvido', H3(agentesBloco(n.agentes, 'Agentes públicos')) || '<p class="muted">A notícia não individualiza agentes públicos.</p>')}
+      ${secao(3, 'Quem está envolvido', papeisBloco(n) + H3(agentesBloco(n.agentes, 'Agentes públicos')))}
       ${secao(4, 'Os fatos', reviewNotes(n) + fatos)}
       ${secao(5, 'Os direitos atingidos', direitosBloco(m.direitos))}
       ${secao(6, 'O que isso causa à população', impactoEditorial(n, 'populacao'))}

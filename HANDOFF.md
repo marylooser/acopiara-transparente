@@ -35,3 +35,11 @@
 
 - A manchete da sede passa a tratar da conta da obra e dos demais contratos. A divergência da ficha pública fica no corpo da matéria, com a data do cadastro e a indicação de possível desatualização.
 - As assessorias jurídicas, as consultorias e a notícia sobre a Câmara ganham títulos que identificam o objeto, os valores e a comparação documentada. As URLs e as datas de registro foram preservadas.
+
+## Revisão documental da Câmara · 01/12/2026
+
+- O caso da sede segue o cronograma original, os pagamentos de construção e locação, a fiscalização de Presley e as referências de outros municípios. A cerimônia e o recebimento técnico são marcos distintos. O orçamento original segue separado dos pagamentos.
+- Cruzamento do aluguel por empenho e pagamento no SIM em 2024–2026, com as notas 05010010 e 02020001 no último ano. A nota 22040001 aponta Roberlândia Vieira Martins Teixeira no campo do responsável pelo pagamento. O empenho 02020001 aponta Francisco Andrade de Oliveira como locador, no terceiro aditivo.
+- O caso jurídico cruza o cadastro da inexigibilidade da Prefeitura com a competência da Procuradoria, as nomeações de 2025 e 2026 e o trabalho documentado de Jonathas Pinho no Legislativo. A notícia explica a evolução de repasses e folha e remete aos contratos pelos casos relacionados.
+- A seção Quem está envolvido carrega os papéis por publicação em data/envolvidos.json. Os recortes de fonte em img/recortes/camara-*.webp são reproduções de trechos públicos ou campos selecionados do SIM. A propriedade apos vincula cada imagem ao parágrafo que ela documenta. URLs, PDFs históricos com-fontes e registros de publicação originais foram preservados.
+- A revisão cruzada distinguiu o contrato municipal de Presley do serviço de fiscalização da Câmara no caso original. As manchetes de diárias da Câmara e da Prefeitura passam a dar o valor e o recorte de pagamentos, respectivamente.

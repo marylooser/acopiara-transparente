@@ -14,7 +14,7 @@
       "Contratos",
       "Folha"
     ],
-    "fato": "A Câmara recebeu R$ 6,84 milhões em 2025, ante R$ 5,56 milhões em 2024. A folha total ficou perto de R$ 3,25 milhões nos dois anos. Nos empenhos de assessores parlamentares, o valor passou de R$ 719,7 mil para R$ 845,7 mil.",
+    "fato": "A Câmara recebeu R$ 6,84 milhões em 2025, ante R$ 5,56 milhões em 2024. A folha ficou perto de R$ 3,25 milhões nos dois anos, enquanto os empenhos com assessores parlamentares subiram 17,5%.",
     "numeros": [
       {
         "n": "R$ 6,84 milhões",
@@ -78,6 +78,18 @@
       {
         "t": "Câmara · audiência sobre a Lei Orgânica em 06/05/2026, a partir de 10:20",
         "u": "https://www.youtube.com/watch?v=xlYVZN143lg&t=620"
+      },
+      {
+        "t": "Câmara · prestação de contas de 2025, responsável pela gestão",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/prestacao-de-contas/gestao/11/"
+      },
+      {
+        "t": "Diário do Nordeste · relação entre Simone Félix e Dr. Vilmar",
+        "u": "https://diariodonordeste.verdesmares.com.br/pontopoder/vereador-critica-prefeito-de-acopiara-e-o-compara-a-sao-francisco-e-padre-cicero-decepcao-grande-1.3654480"
+      },
+      {
+        "t": "Assembleia Legislativa do Ceará · justificativa do PL 1.025/2023, página 2, vínculo familiar",
+        "u": "https://www2.al.ce.gov.br/legislativo/tramit2023/pl1025_23.pdf#page=2"
       }
     ],
     "quadros_dados": [
@@ -108,14 +120,15 @@
       }
     ],
     "materia": {
-      "intro": "A Câmara recebeu R$ 6,84 milhões em 2025, ante R$ 5,56 milhões em 2024. A folha total ficou perto de R$ 3,25 milhões nos dois anos. Nos empenhos de assessores parlamentares, o valor passou de R$ 719,7 mil para R$ 845,7 mil. A reportagem também acompanha as despesas com a nova sede e os contratos de assessoria e gestão.",
-      "problema": "Os valores da folha, dos empenhos e dos pagamentos descrevem etapas diferentes do gasto. A reportagem cruza essas bases para mostrar o que mudou de 2024 para 2025 e quais documentos permitem acompanhar a execução das despesas.",
+      "intro": "A Câmara recebeu R$ 6,84 milhões em 2025, ante R$ 5,56 milhões em 2024. A folha ficou perto de R$ 3,25 milhões nos dois anos, enquanto os empenhos com assessores parlamentares subiram 17,5%. O decreto do prefeito Dr. Vilmar detalha o repasse de 2025. A Câmara, presidida por Simone Félix, é quem presta contas de como usou o recurso.",
+      "problema": "Um repasse maior aumenta o dinheiro à disposição da Câmara. A comparação da folha mostra que o total mudou pouco, embora uma de suas rubricas tenha crescido. Os balanços e as notas por vínculo ajudam a entender de onde vem essa diferença.",
       "fatos_editoriais": [
-        "A folha ficou perto de R$ 3,25 milhões em 2025. Os empenhos dos assessores parlamentares aumentaram de R$ 719,7 mil em 2024 para R$ 845,7 mil em 2025. A projeção de R$ 514.800 a mais com 39 cargos é para o aumento dos salários-base aprovado para 2027. O período e a hipótese de ocupação são diferentes.",
-        "A Câmara inaugurou a sede em 29 de abril de 2026. O SIM/TCE-CE informa 23 pagamentos à Escalar em 2024 e 2025, total de R$ 1.132.766,13. O levantamento também encontrou despesas com aluguel e fiscalização. A contratação da cerimônia teve R$ 38 mil homologados, e a conta final da sede depende dos aditivos e dos documentos de recebimento.",
-        "Oito credores de consultoria, assessoria e gestão concentraram R$ 1,97 milhão em empenhos no recorte 2024–2025. O escritório de João Orleans Alves Rodrigues Júnior, identificado pelo CNPJ 51.337.134/0001-33, recebeu R$ 145 mil em 2025 e R$ 75 mil até outubro de 2026. Encontramos contratos do mesmo CNPJ em outras seis câmaras cearenses.",
-        "O escritório de Jonathas Pinho recebeu R$ 143 mil pela assessoria jurídica em 2025 e R$ 130 mil de janeiro a outubro de 2026. O mesmo advogado aparece nas fichas de quatro licitações de 2025 e foi creditado nas reformas da Lei Orgânica e do Regimento Interno. Nos pagamentos consultados, o valor de cada reforma não aparece individualizado. A Câmara transmitiu a participação do assessor nos debates e uma audiência da reforma, com os trechos indicados nos documentos.",
-        "O antigo assessor da Câmara, Carlos Eduardo Maciel Pereira, passou a atender quatro secretarias municipais por inexigibilidade. Os R$ 667 mil do levantamento são empenhos da Prefeitura em 2025 e 2026. A Prefeitura informa que possui Procuradoria-Geral, o que torna relevante saber quais demandas foram destinadas aos serviços externos."
+        "O repasse mensal do Executivo à Câmara é conhecido como duodécimo. O SIM registra R$ 5.562.914,04 recebidos em 2024 e R$ 6.840.000,00 em 2025, um aumento de R$ 1.277.085,96. O Decreto 055/2025, assinado por Francisco Vilmar Félix Martins, o Dr. Vilmar, fixa o repasse de 2025 em R$ 570 mil por mês. O decreto também informa o teto de R$ 7.136.158,65.",
+        "A presidente da Câmara nos dois exercícios era Maria Simone Félix Gurgel Vieira. Ela é irmã de Dr. Vilmar, que assumiu a Prefeitura em 2025. O Executivo transfere os recursos. O Legislativo administra a folha e as contratações, com Simone identificada na prestação de contas da Câmara como responsável pela gestão.",
+        "Em 2024, a folha identificada na apuração foi de R$ 3.238.844,16. Em 2025, foi de R$ 3.245.692,63. A diferença nominal foi de R$ 6.848,47, ou 0,21%. Esses valores têm como base os registros da Câmara enviados ao Tribunal de Contas.",
+        "O total quase estável encobre uma mudança entre rubricas. Os empenhos de assessores parlamentares foram de R$ 719.666,67 para R$ 845.726,72. A rubrica dos demais comissionados caiu de R$ 755.401,54 para R$ 636.777,60. Os valores de assessores e de outros comissionados são compromissos orçamentários daquele exercício. As notas pagas e o cadastro de pessoal são as fontes para conferir quem recebeu, por quanto tempo e de que forma.",
+        "Usando o repasse como referência, a folha identificada equivale a 47,45% em 2025, abaixo dos 70% previstos no art. 29-A, § 1º, da Constituição. A memória oficial de cálculo deve expor o que entrou na folha e qual foi a base utilizada. O reajuste aprovado para 2027 é de outro período e está detalhado na notícia sobre os salários dos assessores.",
+        "O restante do orçamento também sustenta compras e serviços. As três apurações vinculadas a esta notícia documentam despesas com a construção e o aluguel da sede, assessorias jurídicas e contratos de gestão. Cada caso detalha o fornecedor, a fase da despesa e os documentos de execução que ainda podem ser publicados."
       ],
       "destino_recursos": {
         "previsto": "O duodécimo financia o funcionamento do Legislativo, inclusive pessoal e serviços previstos no orçamento. A construção da sede tem contrato próprio, com preço original de R$ 1.411.993,64. A execução de cada despesa precisa ficar ligada à sua finalidade e entrega.",
@@ -146,24 +159,51 @@
         }
       ],
       "impactos_editoriais": {
-        "populacao": "O cidadão tem interesse em saber em que endereço será atendido, como acompanhar as sessões e como a Câmara usa os repasses para funcionar.",
-        "patrimonio": "O decreto de 2025 indica teto de R$ 7.136.158,65 e repasse de R$ 6,84 milhões. A folga de R$ 296.158,65 em relação ao teto é um dado do orçamento. Cada contrato ainda precisa demonstrar sua execução."
+        "populacao": "A Câmara pode informar quantos assessores trabalharam em cada gabinete, quais vínculos estavam ativos e quanto cada tipo de vínculo custou ao longo do ano.",
+        "patrimonio": "Em 2025, o aumento no repasse foi de R$ 1,28 milhão, enquanto a folha identificada cresceu cerca de R$ 6,8 mil. Os balancetes e pagamentos por rubrica permitem ver como a Câmara executou o restante do orçamento."
       },
-      "consequencias": "A apuração documenta diferenças de transparência e identifica questões sobre preço, escopo e entrega. Essas questões pedem os contratos, pareceres, relatórios, medições e termos de recebimento.",
+      "consequencias": "Os relatórios de gestão, a folha por vínculo e a memória do limite constitucional são os documentos que permitem fiscalizar o gasto com pessoal. A execução dos demais gastos depende da consulta por contrato e por pagamento.",
       "tomadas": [
-        "A reportagem usou as bases reunidas no dossiê da Câmara, os registros mensais do SIM, as fichas do TCE, o PNCP e publicações oficiais."
+        "O levantamento cotejou o Decreto 055/2025 com a receita recebida no SIM e agrupou os registros de folha e empenhos de 2024 e 2025."
       ],
       "cabiveis": [
-        "Atualizar a ficha da obra e divulgar as medições e o recebimento.",
-        "Publicar o índice de pareceres, a execução dos contratos de assessoria e a memória oficial da folha."
+        "Publicar a execução dos repasses por grupo de despesa, mês e fornecedor.",
+        "Divulgar o custo da folha por vínculo e gabinete, com a memória de cálculo dos limites.",
+        "Localizar nos três casos vinculados os contratos, as entregas e as assinaturas que faltam."
       ],
       "leitura_editorial": {
         "titulo": "Outro lado",
         "paragrafos": [
-          "A Câmara, a Prefeitura e os fornecedores podem encaminhar os documentos e seus esclarecimentos pelo canal de correções do portal. Há espaço para complementar os registros à medida que as peças forem publicadas."
+          "A Câmara e a Prefeitura podem enviar balancetes, memória de cálculo e esclarecimentos pelo canal de correções do portal."
         ]
       }
-    }
+    },
+    "analise": [
+      "O Legislativo recebeu mais em 2025 e manteve a folha total praticamente estável. A composição mudou, com mais empenhos para assessores e menos para os demais comissionados. A Câmara pode esclarecer essa mudança publicando a série por gabinete, os vínculos e a memória dos limites de pessoal."
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/camara-repasses-decreto.webp",
+        "legenda": "O Decreto 055/2025 fixa o repasse mensal de R$ 570 mil à Câmara.",
+        "doc": "Diário Oficial dos Municípios · decreto do Município",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/75638322",
+        "apos": 0
+      },
+      {
+        "img": "/img/recortes/camara-parentesco-alece.webp",
+        "legenda": "A justificativa do PL 1.025/2023 identifica Vilmar e Simone entre os filhos de Antônio Capistrano Martins e Raimunda Félix Martins.",
+        "doc": "Assembleia Legislativa do Ceará · justificativa do projeto, página 2",
+        "url": "https://www2.al.ce.gov.br/legislativo/tramit2023/pl1025_23.pdf#page=2",
+        "apos": 1
+      },
+      {
+        "img": "/img/recortes/camara-folha-nota.webp",
+        "legenda": "Exemplo de nota de folha da Câmara no SIM. O total anual inclui as demais competências e rubricas da série.",
+        "doc": "SIM/TCE-CE · campos selecionados da nota de janeiro de 2025",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos_folhas?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202501",
+        "apos": 2
+      }
+    ]
   },
   {
     "id": "repasse-estadual-cultura-acopiara-2026",

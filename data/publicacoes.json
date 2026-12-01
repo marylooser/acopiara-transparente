@@ -7,10 +7,10 @@
       "title": "Repasses à Câmara de Acopiara subiram 23% em 2025, e a folha total pouco mudou",
       "url": "https://acopiaratransparente.com.br/noticia/camara-acopiara-repasses-folha-contratos/",
       "pdf": "publicacoes/noticia-camara-acopiara-repasses-folha-contratos.pdf",
-      "pages": 3,
-      "bytes": 53819,
-      "sha256": "0f020f0be709499d365674d5b69a660e2e5c0dcab9c6b8e82fb15e9f01f4a042",
-      "exported": "2026-11-30"
+      "pages": 5,
+      "bytes": 683817,
+      "sha256": "4925865d013ec989ae906c78bb80e66df28c110f385511bdfe2f5773094d87a7",
+      "exported": "2026-12-01"
     },
     {
       "id": "consultorias-camara-acopiara",
@@ -18,10 +18,10 @@
       "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
       "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
       "pdf": "publicacoes/caso-consultorias-camara-acopiara.pdf",
-      "pages": 7,
-      "bytes": 71918,
-      "sha256": "5a796e9e0e1d7748ac199f0fac820c3199d2320785c98ffaedf5a279fd498c67",
-      "exported": "2026-11-30"
+      "pages": 9,
+      "bytes": 378432,
+      "sha256": "a93180ddd85f3c9b4a67e85ee9ca2084a2b91e4f4617ae93349938681dfc8ca9",
+      "exported": "2026-12-01"
     },
     {
       "id": "assessorias-juridicas-camara-acopiara",
@@ -29,21 +29,21 @@
       "title": "O que a assessoria jurídica fez para a Câmara de Acopiara e quanto recebeu?",
       "url": "https://acopiaratransparente.com.br/caso/assessorias-juridicas-camara-acopiara/",
       "pdf": "publicacoes/caso-assessorias-juridicas-camara-acopiara.pdf",
-      "pages": 6,
-      "bytes": 89778,
-      "sha256": "5a98e06ad9a3efb326904602d012f8c3a12dfbb9097e05e4248520a8785f76e6",
+      "pages": 8,
+      "bytes": 824684,
+      "sha256": "facc3eab0b8ec021069f6523062974b4fd5eb56c73ed2ea64f0ed5a877e2a5fa",
       "exported": "2026-12-01"
     },
     {
       "id": "sede-camara-acopiara",
       "kind": "caso",
-      "title": "Quanto custou a nova sede da Câmara de Acopiara?",
+      "title": "Sede da Câmara de Acopiara foi inaugurada quase 17 meses após a previsão inicial",
       "url": "https://acopiaratransparente.com.br/caso/sede-camara-acopiara/",
       "pdf": "publicacoes/caso-sede-camara-acopiara.pdf",
-      "pages": 4,
-      "bytes": 57304,
-      "sha256": "32736430bf0492a0ecc91b40012d7e0aab421d0d6179eb2f84f2309ca1beed2e",
-      "exported": "2026-11-30"
+      "pages": 7,
+      "bytes": 872845,
+      "sha256": "c9dad8c7406b48ee393409ecaf9765e310f8974ea700d0b1cbffedb1fda7cf0f",
+      "exported": "2026-12-01"
     },
     {
       "id": "mcmv-40-familias",
@@ -244,10 +244,10 @@
       "title": "Ele era diretor na abertura do edital. Sua empresa foi a única a disputar os projetos da Prefeitura",
       "url": "https://acopiaratransparente.com.br/caso/ex-diretor-concorrencia/",
       "pdf": "publicacoes/caso-ex-diretor-concorrencia.pdf",
-      "pages": 13,
-      "bytes": 1395715,
-      "sha256": "85351a62464918296404ddc591c1a9f87f92cf6854e650a096ee8dd9b0debeba",
-      "exported": "2026-11-30"
+      "pages": 3,
+      "bytes": 52018,
+      "sha256": "57916af3702954edef71432f5c7e7ec093cc485adf337955623492d499863d83",
+      "exported": "2026-12-01"
     },
     {
       "id": "servidor-credenciado-veterinaria",
@@ -826,13 +826,13 @@
     {
       "id": "diarias-camara-acopiara",
       "kind": "caso",
-      "title": "Farra das diárias na Câmara de Acopiara? Veja quem recebeu",
+      "title": "Câmara de Acopiara pagou R$ 9,4 mil em diárias para seminário em Fortaleza",
       "url": "https://acopiaratransparente.com.br/caso/diarias-camara-acopiara/",
       "pdf": "publicacoes/caso-diarias-camara-acopiara.pdf",
-      "pages": 6,
-      "bytes": 691002,
-      "sha256": "5196b9240f7226014821fb62e2f9e131937bfc7da3cbc2d8b588d4b53313ab6b",
-      "exported": "2026-11-30"
+      "pages": 4,
+      "bytes": 56274,
+      "sha256": "0fdfb2c4573574b3f118e982ba2cc0525189607d9c77a77e2fcb4c1e7ff93858",
+      "exported": "2026-12-01"
     },
     {
       "id": "rodoviaria-acopiara",
@@ -848,13 +848,13 @@
     {
       "id": "diarias-prefeitura-acopiara",
       "kind": "caso",
-      "title": "A Prefeitura de Acopiara pagou R$ 327 mil em diárias. Por que a lista oficial mostra zero?",
+      "title": "Gasto da Prefeitura de Acopiara com diárias subiu 34,4% até 18 de novembro de 2026",
       "url": "https://acopiaratransparente.com.br/caso/diarias-prefeitura-acopiara/",
       "pdf": "publicacoes/caso-diarias-prefeitura-acopiara.pdf",
-      "pages": 12,
-      "bytes": 1510641,
-      "sha256": "3dc66b794696086df53c8bb5c5db37c4a2e1718cce0fee26c8a4535921fe84f5",
-      "exported": "2026-11-30"
+      "pages": 9,
+      "bytes": 79041,
+      "sha256": "17e648599907a5e0bfac4da8e3c810d15943ae7099705187244350fddd3b58bb",
+      "exported": "2026-12-01"
     },
     {
       "id": "diarias-sana-festival-animes-acopiara",
