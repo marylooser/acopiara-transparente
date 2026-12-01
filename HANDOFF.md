@@ -26,3 +26,7 @@
 - A Câmara transmitiu a inauguração em 29/04/2026. A gravação entra na matéria da sede. A transmissão prova a realização da solenidade e os termos de recebimento continuam em apuração.
 - As sessões de 12/08/2025 e 03/03/2026 e a audiência de 06/05/2026 documentam os debates sobre as reformas. Referências com tempo aparecem na matéria de assessoria.
 - O inventário de transcrições e a triagem com tempo de vídeo ficam no dossiê de sessões.
+
+## Complemento sobre as reformas
+
+- O mesmo CNPJ tem contratações ou autorizações específicas pelas duas reformas em Piquet Carneiro, Quixelô e Jucás. Os valores e as fases constam no caso de assessoria jurídica. A pesquisa de Acopiara mantém em aberto a parcela do contrato eventualmente destinada às reformas.

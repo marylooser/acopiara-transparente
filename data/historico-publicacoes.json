@@ -1558,12 +1558,16 @@
     },
     "caso/assessorias-juridicas-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-11-30T23:27:13-03:00",
-      "contentHash": "9bae2e1316b120578fe97cd99a382cf4230bdeabdf2e2d7817206cc6b7bf421b",
+      "updatedAt": "2026-11-30T23:32:33-03:00",
+      "contentHash": "0006e0cc57d41d8dfdc04714f3be101f6135153e6791ded42c7e75a3ff93a2a0",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
           "description": "Primeira publicação, com apuração documental e fontes públicas."
+        },
+        {
+          "at": "2026-11-30T23:32:33-03:00",
+          "description": "Inclui contratos e atos de Piquet Carneiro, Quixelô e Jucás para as reformas da Lei Orgânica e do Regimento Interno."
         }
       ]
     },

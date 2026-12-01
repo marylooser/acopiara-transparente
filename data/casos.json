@@ -251,7 +251,10 @@
       "A atuação também aparece nas transmissões da Câmara. Em 12 de agosto de 2025, o assessor foi chamado a apresentar subsídios sobre as duas reformas durante a sessão. Em 3 de março de 2026, voltou à tribuna para explicar o projeto de revisão. Na audiência pública de 6 de maio de 2026, o trabalho do advogado voltou a ser mencionado. Essas manifestações documentam participação ao longo do debate legislativo. A atribuição das relatorias e decisões cabe aos atos das comissões e do plenário.",
       "No Diário Oficial de 29 de setembro de 2026, o Legislativo credita a Jonathas Pinho a assessoria jurídica na reforma da Lei Orgânica e a assessoria técnica na reforma do Regimento Interno. Quanto custaram as duas reformas? Os dois empenhos do escritório em 2026 descrevem a assessoria geral, sem discriminar valores para as reformas. O ato de promulgação também não traz remuneração específica. Os documentos confirmam a atuação e o valor total pago pela assessoria, mas não permitem calcular quanto do contrato remunerou cada reforma.",
       "Além do contrato geral com Jonathas, o PNCP registra empresas distintas como fornecedoras de consultorias jurídicas temáticas. A Alencar Segundo teve R$ 45 mil homologados por governo digital em 2025 e a Yuri Oliveira teve R$ 51 mil por governança em 2026. Ser fornecedor nesses processos e assinar a análise jurídica interna são papéis distintos. A autoria dos pareceres dessas duas dispensas segue sem confirmação.",
-      "d) O que continua em aberto",
+      "d) Três câmaras contrataram o mesmo escritório para as reformas",
+      "Pelo mesmo CNPJ, encontramos contratações com objeto específico para as duas reformas. Em 2023, o Tribunal de Contas registra R$ 53.365,17 em Piquet Carneiro. A Câmara de Quixelô autorizou R$ 45 mil em agosto de 2025. Em 2026, a Câmara de Jucás publicou contrato de R$ 55.651,26. Os três registros permitem identificar o preço previsto para a revisão da Lei Orgânica e do Regimento Interno em cada órgão.",
+      "As contratações externas documentam experiência anterior e contemporânea do escritório com o objeto. Cada órgão definiu o próprio escopo. Os valores são referências de contratação, e a apuração de Acopiara segue dependendo da discriminação da despesa e da entrega local.",
+      "e) O que continua em aberto",
       "A consulta não confirmou pareceres do advogado nos aditivos da construção da sede, nas três contratações vinculadas a Rodrigues & Rocha, nem nas dispensas de governança e inauguração de 2026. Também não permitiu identificar quem analisou a própria inexigibilidade e a sua prorrogação. A participação em um conjunto de pregões não autoriza estender a autoria aos demais.",
       "Uma referência de apuração anterior aponta atuação de Jonathas em procedimento da Prefeitura em 2022, antes do contrato da Câmara de 2025. A ficha do TCE confirma o nome dele naquele processo. Qualquer atuação simultânea em nome do Executivo em 2025 ou 2026 depende de confirmação por ato, procuração, contrato ou registro contemporâneo. A coincidência de nomes em menções sem a peça correspondente fica fora das conclusões."
     ],
@@ -328,6 +331,33 @@
           "Lei Orgânica e Regimento Interno",
           "Valor individualizado não identificado",
           "Diário Oficial credita a assessoria nas duas reformas"
+        ]
+      ],
+      [
+        [
+          "Câmara",
+          "Objeto e período",
+          "Valor documentado"
+        ],
+        [
+          "Piquet Carneiro",
+          "Revisão da Lei Orgânica e do Regimento Interno · 2023",
+          "R$ 53.365,17 na inexigibilidade"
+        ],
+        [
+          "Quixelô",
+          "Revisão da Lei Orgânica e do Regimento Interno · 2025",
+          "R$ 45.000,00 autorizados"
+        ],
+        [
+          "Jucás",
+          "Revisão da Lei Orgânica e do Regimento Interno · 2026",
+          "R$ 55.651,26 contratados"
+        ],
+        [
+          "Acopiara",
+          "Atuação nas duas reformas documentada em 2025 e 2026",
+          "Valor individualizado ainda não localizado"
         ]
       ]
     ],
@@ -455,6 +485,26 @@
         "tipo": "Transmissão oficial",
         "titulo": "Câmara · audiência sobre a Lei Orgânica em 06/05/2026, a partir de 10:20",
         "url": "https://www.youtube.com/watch?v=xlYVZN143lg&t=620"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · Piquet Carneiro, inexigibilidade 2023.09.19.01CM",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/222803/licit/39012"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara de Quixelô · autorização 2025.08.22.01",
+        "url": "https://camaraquixelo.ce.gov.br/arquivos_download/licitacao/19/75#page=1"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Diário Oficial · Jucás, contrato 202608310001, p. 40",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/A22062D9#page=40"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · contrato de Jucás com o mesmo CNPJ",
+        "url": "https://pncp.gov.br/app/contratos/04293769000104/2026/1"
       }
     ],
     "relacionados": [
