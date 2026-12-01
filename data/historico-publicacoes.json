@@ -1582,8 +1582,8 @@
     },
     "caso/assessorias-juridicas-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-12-01T03:39:53-03:00",
-      "contentHash": "488a93807bfc5e0c28afe9b2f8c95a4bd159d30614fcb964c38c71aa2dde12a3",
+      "updatedAt": "2026-12-01T06:50:10-03:00",
+      "contentHash": "6ef14143e1b45e6e9f7674278a25ce1083f6fec0d0165bb2767c053014140da3",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1604,6 +1604,10 @@
         {
           "at": "2026-12-01T03:39:53-03:00",
           "description": "Aprofunda a contratação externa da Prefeitura na vigência da Procuradoria e identifica responsabilidades e fontes."
+        },
+        {
+          "at": "2026-12-01T06:50:10-03:00",
+          "description": "Traz à manchete o total pago pelo contrato de assessoria jurídica geral."
         }
       ]
     },
