@@ -516,7 +516,7 @@
         ${recortesBloco(c)}
         ${capturasBloco(c)}
         ${c.datas?.length ? `<h2>Linha do tempo do caso</h2><div class="tl">${c.datas.map(d => `<div class="ev"><time>${fmtData(d.data)}</time><span>${esc(d.evento)}</span></div>`).join('')}</div>` : ''}`);
-    const envolvidos = H3(`<p>Área: <b>${esc(c.area)}</b>. Unidade responsável: <b>${esc(c.secretaria || 'Prefeitura')}</b>.</p>${m.responsabilidade ? `<p>${esc(m.responsabilidade)}</p>` : ''}${ps ? `<div class="people">${ps}</div>` : '<p class="muted">Os documentos não individualizam pessoas neste caso; a responsabilidade é da unidade citada e de quem a geria.</p>'}${ordenadoresBloco(c)}${sociosBloco(c)}`);
+    const envolvidos = H3(`<p>Área: <b>${esc(c.area)}</b>. Unidade responsável: <b>${esc(c.secretaria || 'Prefeitura')}</b>.</p>${m.responsabilidade ? `<p>${esc(m.responsabilidade)}</p>` : ''}${ps ? `<div class="people">${ps}</div>` : ''}${ordenadoresBloco(c)}${sociosBloco(c)}`);
     const art = `<div class="prose materia">${M ? nums : ''}
         ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || c.resumo)}</p>`)}
         ${secao(2, 'O problema', `<p>${esc(m.problema || c.resumo)}</p>`)}
