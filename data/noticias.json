@@ -1,5 +1,171 @@
 [
   {
+    "id": "camara-acopiara-repasses-folha-contratos",
+    "data": "2026-11-30",
+    "titulo": "Câmara de Acopiara recebeu R$ 1,28 milhão a mais. Veja o que a folha e os contratos mostram",
+    "subtitulo": "A folha ficou perto de R$ 3,25 milhões em 2025. A apuração rastreia a sede, a assessoria jurídica e os contratos de gestão.",
+    "veiculo": "Câmara de Acopiara, TCE-CE e PNCP",
+    "url": "https://www.diariomunicipal.com.br/aprece/materia/75638322",
+    "fonte_data": "2025-12-12",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara",
+      "Orçamento",
+      "Contratos",
+      "Folha"
+    ],
+    "fato": "A Câmara de Acopiara recebeu R$ 6,84 milhões em 2025, R$ 1.277.085,96 acima de 2024. A varredura cruza o repasse com a folha, as compras de consultoria e os pagamentos pela sede. Os registros ajudam a responder quem recebeu. Para saber o que foi entregue, a Câmara ainda precisa abrir peças de execução.",
+    "numeros": [
+      {
+        "n": "R$ 6,84 milhões",
+        "t": "recebidos em 2025"
+      },
+      {
+        "n": "R$ 3,25 milhões",
+        "t": "itens orçamentários da folha de 2025"
+      },
+      {
+        "n": "R$ 1,13 milhão",
+        "t": "pago pela construção da sede em 2024–2025"
+      }
+    ],
+    "casos": [
+      "sede-camara-acopiara",
+      "assessorias-juridicas-camara-acopiara",
+      "consultorias-camara-acopiara"
+    ],
+    "documentos": [
+      {
+        "t": "Diário Oficial · Decreto 055/2025",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/75638322"
+      },
+      {
+        "t": "Câmara · RGF do 3º quadrimestre de 2025, Anexo 1",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/RREO_3%C2%BA_QUADRI.pdf#page=4"
+      },
+      {
+        "t": "Câmara · folha pública e filtros por vínculo e competência",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-recursos-humanos/"
+      },
+      {
+        "t": "Câmara · portal de despesas",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/"
+      },
+      {
+        "t": "Diário Oficial · Lei Orgânica publicada em 29/09/2026",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+      },
+      {
+        "t": "SIM/TCE-CE · outubro de 2026, última parcela localizada",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202610"
+      },
+      {
+        "t": "Apuração do reajuste para 2027",
+        "u": "https://acopiaratransparente.com.br/noticia/aumento-assessores-camara-acopiara-2027/"
+      },
+      {
+        "t": "Câmara · sessão solene de inauguração da sede em 29/04/2026, a partir de 23:10",
+        "u": "https://www.youtube.com/watch?v=YfkNMCi0K_A&t=1390"
+      },
+      {
+        "t": "Câmara · sessão de 12/08/2025, apresentação das reformas a partir de 21:00",
+        "u": "https://www.youtube.com/watch?v=BOHUciAm7vI&t=1260"
+      },
+      {
+        "t": "Câmara · sessão de 03/03/2026, apresentação sobre as reformas a partir de 14:00",
+        "u": "https://www.youtube.com/watch?v=2dxRzNbJlIE&t=840"
+      },
+      {
+        "t": "Câmara · audiência sobre a Lei Orgânica em 06/05/2026, a partir de 10:20",
+        "u": "https://www.youtube.com/watch?v=xlYVZN143lg&t=620"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Como mudaram repasse e folha",
+        "linhas": [
+          [
+            "Registro",
+            "2024",
+            "2025"
+          ],
+          [
+            "Duodécimo recebido",
+            "R$ 5.562.914,04",
+            "R$ 6.840.000,00"
+          ],
+          [
+            "Itens orçamentários da folha",
+            "R$ 3.238.844,16",
+            "R$ 3.245.692,63"
+          ],
+          [
+            "Empenhos de assessores parlamentares",
+            "R$ 719.666,67",
+            "R$ 845.726,72"
+          ]
+        ]
+      }
+    ],
+    "materia": {
+      "intro": "A Câmara de Acopiara recebeu R$ 6,84 milhões em 2025, R$ 1.277.085,96 acima de 2024. A varredura cruza o repasse com a folha, as compras de consultoria e os pagamentos pela sede. Os registros ajudam a responder quem recebeu. Para saber o que foi entregue, a Câmara ainda precisa abrir peças de execução.",
+      "problema": "As bases oficiais mostram fases diferentes do gasto. Uma compra homologada ainda precisa de entrega e pagamento. Um parcelamento da assessoria jurídica não discrimina necessariamente o custo de cada trabalho. O problema mais visível está no portal da obra, que exibe R$ 0 despendido apesar das notas pagas.",
+      "fatos_editoriais": [
+        "A Câmara transmitiu a inauguração da sede em 29 de abril de 2026. O portal de obras ainda exibe 0%. O SIM/TCE-CE informa 23 pagamentos à Escalar em 2024 e 2025, total de R$ 1.132.766,13. A Câmara também alugava o imóvel da Avenida Paulino Félix e pagou pela fiscalização, despesa que remete à empresa citada na concorrência municipal de engenharia. A contratação da cerimônia teve R$ 38 mil homologados separadamente.",
+        "A folha ficou perto de R$ 3,25 milhões em 2025. Os empenhos dos assessores parlamentares aumentaram de R$ 719,7 mil em 2024 para R$ 845,7 mil em 2025. A projeção de R$ 514.800 a mais com 39 cargos é para o aumento dos salários-base aprovado para 2027. O período e a hipótese de ocupação são diferentes.",
+        "Oito credores de consultoria, assessoria e gestão concentraram R$ 1,97 milhão em empenhos no recorte 2024–2025. O escritório de João Orleans Alves Rodrigues Júnior, identificado pelo CNPJ 51.337.134/0001-33, recebeu R$ 145 mil em 2025 e R$ 75 mil até outubro de 2026. Encontramos contratos do mesmo CNPJ em outras seis câmaras cearenses.",
+        "O escritório de Jonathas Pinho recebeu R$ 143 mil pela assessoria jurídica em 2025 e R$ 130 mil de janeiro a outubro de 2026. O mesmo advogado aparece nas fichas de quatro licitações de 2025 e foi creditado nas reformas da Lei Orgânica e do Regimento Interno. Nos pagamentos consultados, o valor de cada reforma não aparece individualizado. A Câmara transmitiu a participação do assessor nos debates e uma audiência da reforma, com os trechos indicados nos documentos.",
+        "O antigo assessor da Câmara, Carlos Eduardo Maciel Pereira, passou a atender quatro secretarias municipais por inexigibilidade. Os R$ 667 mil do levantamento são empenhos da Prefeitura em 2025 e 2026. A Prefeitura informa que possui Procuradoria-Geral, o que torna relevante saber quais demandas foram destinadas aos serviços externos."
+      ],
+      "destino_recursos": {
+        "previsto": "O duodécimo financia o funcionamento do Legislativo, inclusive pessoal e serviços previstos no orçamento. A construção da sede tem contrato próprio, com preço original de R$ 1.411.993,64. A execução de cada despesa precisa ficar ligada à sua finalidade e entrega.",
+        "usos": "A Câmara pode mostrar folha e encargos por grupo, medições da obra e produtos das consultorias em linguagem que permita ao morador acompanhar o gasto.",
+        "fontes": [
+          {
+            "titulo": "Diário Oficial · Decreto 055/2025",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/75638322"
+          },
+          {
+            "titulo": "Câmara · RGF do 3º quadrimestre de 2025, Anexo 1",
+            "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/RREO_3%C2%BA_QUADRI.pdf#page=4"
+          },
+          {
+            "titulo": "Câmara · portal de despesas",
+            "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/"
+          }
+        ]
+      },
+      "direitos": [
+        {
+          "t": "Acesso a dados de despesa e contratação",
+          "d": "A Lei de Acesso à Informação prevê transparência ativa de despesas, licitações, contratos e acompanhamento de obras."
+        },
+        {
+          "t": "Limites do orçamento da Câmara",
+          "d": "O art. 29-A da Constituição fixa regras para o total de despesas e a folha do Legislativo municipal."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "O cidadão tem interesse em saber em que endereço será atendido, como acompanhar as sessões e como a Câmara usa os repasses para funcionar.",
+        "patrimonio": "O decreto de 2025 indica teto de R$ 7.136.158,65 e repasse de R$ 6,84 milhões. A folga de R$ 296.158,65 em relação ao teto é um dado do orçamento. Cada contrato ainda precisa demonstrar sua execução."
+      },
+      "consequencias": "A apuração documenta diferenças de transparência e identifica questões sobre preço, escopo e entrega. Essas questões pedem os contratos, pareceres, relatórios, medições e termos de recebimento.",
+      "tomadas": [
+        "A reportagem usou as bases reunidas no dossiê da Câmara, os registros mensais do SIM, as fichas do TCE, o PNCP e publicações oficiais."
+      ],
+      "cabiveis": [
+        "Atualizar a ficha da obra e divulgar as medições e o recebimento.",
+        "Publicar o índice de pareceres, a execução dos contratos de assessoria e a memória oficial da folha."
+      ],
+      "leitura_editorial": {
+        "titulo": "Outro lado",
+        "paragrafos": [
+          "A Câmara, a Prefeitura e os fornecedores podem encaminhar os documentos e seus esclarecimentos pelo canal de correções do portal. Há espaço para complementar os registros à medida que as peças forem publicadas."
+        ]
+      }
+    }
+  },
+  {
     "id": "repasse-estadual-cultura-acopiara-2026",
     "data": "2026-11-30",
     "titulo": "Acopiara registrou R$ 90,7 mil para a cultura. Quem recebeu o dinheiro?",

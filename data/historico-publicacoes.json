@@ -4,8 +4,8 @@
   "entries": {
     "caso/mcmv-40-familias": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "7ce4053421548385433901d541a3a780e5b25fcd1b2db433ece686dea7b20f80",
+      "updatedAt": "2026-11-30T23:09:04-03:00",
+      "contentHash": "700989a35f7246b0618eaa181e0f8c65eadf9093152e2fbe057f1e125f810e8b",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -38,6 +38,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-11-30T23:09:04-03:00",
+          "description": "Reúne em um fio a cobertura das 40 casas, com links para os três capítulos publicados."
         }
       ]
     },
@@ -249,8 +253,8 @@
     },
     "caso/ex-diretor-concorrencia": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "c0c9a47aa1c9452afcc8844c7ec55241fd556b8e1ae99c6da0706f8df7f5c038",
+      "updatedAt": "2026-11-30T23:09:04-03:00",
+      "contentHash": "405614d300b4686d298f1685646c6cf371f3840d210ddc9702737a5efcfc0412",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -275,6 +279,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-11-30T23:09:04-03:00",
+          "description": "Integra o caso à investigação da nova sede e identifica o capítulo sobre a fiscalização da obra."
         }
       ]
     },
@@ -1536,6 +1544,50 @@
       ],
       "updatedAt": "2026-11-30T12:52:40-03:00",
       "contentHash": "f955b5ca114ea54ede6940d0841b91fffe51b3d0c800b0882491e1aad669aaf3"
+    },
+    "caso/sede-camara-acopiara": {
+      "registeredAt": "2026-11-30T23:27:13-03:00",
+      "updatedAt": "2026-11-30T23:27:13-03:00",
+      "contentHash": "2367a4c89cda3ac89cac289143f342b7594e0bb8de83fb82b1853fc02601fc48",
+      "events": [
+        {
+          "at": "2026-11-30T23:27:13-03:00",
+          "description": "Primeira publicação, com apuração documental e fontes públicas."
+        }
+      ]
+    },
+    "caso/assessorias-juridicas-camara-acopiara": {
+      "registeredAt": "2026-11-30T23:27:13-03:00",
+      "updatedAt": "2026-11-30T23:27:13-03:00",
+      "contentHash": "9bae2e1316b120578fe97cd99a382cf4230bdeabdf2e2d7817206cc6b7bf421b",
+      "events": [
+        {
+          "at": "2026-11-30T23:27:13-03:00",
+          "description": "Primeira publicação, com apuração documental e fontes públicas."
+        }
+      ]
+    },
+    "caso/consultorias-camara-acopiara": {
+      "registeredAt": "2026-11-30T23:18:54-03:00",
+      "updatedAt": "2026-11-30T23:18:54-03:00",
+      "contentHash": "f1f8222995c9267640ea3970273f818dfb2985f23762ad2b6115a970c0584f02",
+      "events": [
+        {
+          "at": "2026-11-30T23:18:54-03:00",
+          "description": "Primeira publicação, com apuração documental e fontes públicas."
+        }
+      ]
+    },
+    "noticia/camara-acopiara-repasses-folha-contratos": {
+      "registeredAt": "2026-11-30T23:27:13-03:00",
+      "updatedAt": "2026-11-30T23:27:13-03:00",
+      "contentHash": "6e3b2c600b08dfc1341c1ce2420dbeb5e5dfcdcfb8f16ae15ddc4152406377f5",
+      "events": [
+        {
+          "at": "2026-11-30T23:27:13-03:00",
+          "description": "Primeira publicação, com apuração documental e fontes públicas."
+        }
+      ]
     }
   }
 }

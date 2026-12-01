@@ -1,0 +1,28 @@
+# Handoff da publicação da Câmara de Acopiara
+
+## Edição de 30 de novembro de 2026
+
+- Publica três casos sobre a sede e sua fiscalização, as assessorias jurídicas e os gastos administrativos, com uma notícia que conecta repasses, folha e contratos.
+- A investigação da sede incorpora o vínculo comprovável pelo CNPJ do fiscal com o caso da concorrência de engenharia. O capítulo anterior mantém a URL, os registros e as fontes e aponta de volta à sede.
+- O caso das 40 casas funciona como página principal do fio do Minha Casa, Minha Vida. O agendamento e o resultado, a fiscalização do Conselho e o relato na Câmara mantêm suas URLs e apontam ao caso principal.
+- As quatro publicações novas usam uma ilustração editorial compartilhada nos modos claro e escuro. As duas publicações preexistentes receberam páginas de atualização em seus PDFs editoriais. Os pacotes com fontes mantêm arquivos e registros anteriores.
+- O catálogo mantém os horários em America/Fortaleza e a primeira data preservada dos casos anteriores. O gerador de prévias atualiza também o carimbo da ilustração no modelo compartilhado.
+
+## Como reproduzir a apuração
+
+- Sede. No SIM/TCE-CE, pesquisar município 005, órgão 01, exercícios 202400 e 202500. Cruzar os empenhos do CNPJ 46.878.517/0001-89 ligados ao contrato 09.20.01/2023 com as notas de pagamento pelo exercício, pelo órgão, pela unidade, pela data e pelo número do empenho. A obra 291 e as medições usam bases próprias. O registro de R$ 35.338,91 em 05/12/2025 integra o total de R$ 1.132.766,13.
+- Jonathas Pinho. Procurar o CNPJ 48.899.230/0001-60 no SIM, contrato 02.03.2025-01, inexigibilidade 001/2025-INX. Em 2026, cruzar os empenhos 05010017 e 02020002 com as notas até a competência de outubro. As fichas dos quatro pregões de 2025 indicam o responsável jurídico. Os atos de setembro de 2026 creditam o trabalho nas duas reformas.
+- Rodrigues & Rocha. Cruzar o CNPJ 51.337.134/0001-33, incluindo a razão social João Orleans Alves Rodrigues Junior Sociedade Individual de Advocacia. No pregão 03.26.2025-01, conferir cada item antes de atribuir o valor da homologação a uma empresa. O contrato 05.07.2025-02 corresponde ao item do escritório. No SIM, os empenhos de 2026 são 05010016 e 08050002. Os contratos externos da tabela são os confirmados em fontes oficiais, com os valores publicados pelos órgãos de origem.
+- Folha. Os totais de 2024–2026 usam o campo de itens orçamentários da folha do SIM. Para os grupos de 2024–2025, usar os empenhos líquidos de vencimentos por credor de folha. Em 2025, o Anexo 1 do Relatório de Gestão Fiscal confirma a linha de vencimentos. O recorte de 2026 termina em outubro. A projeção de 2027 usa a hipótese de 39 cargos ocupados em 12 meses e considera o salário-base.
+
+## Peças a localizar
+
+- Sede. Obter ordem de serviço, íntegra dos aditivos, cronograma vigente, boletins assinados, ARTs, termo de recebimento da obra e atos relativos ao encerramento do aluguel.
+- Assessoria jurídica. Obter os pareceres assinados e o índice de atos, com atenção à AC2B, aos processos de Rodrigues & Rocha, aos aditivos da sede, à própria inexigibilidade de Jonathas e às dispensas de 2026. As atribuições no Diário Oficial sustentam a participação nas reformas. O valor específico depende do contrato, da ordem de serviço ou do ateste que o discrimine.
+- Gestão. Acompanhar a publicação dos produtos e aceites. Conferir a memória de cálculo do teto de 2024, o cálculo constitucional oficial da folha e a prestação de contas no TCE-CE.
+
+## Gravações conferidas
+
+- A Câmara transmitiu a inauguração em 29/04/2026. A gravação entra na matéria da sede. A transmissão prova a realização da solenidade e os termos de recebimento continuam em apuração.
+- As sessões de 12/08/2025 e 03/03/2026 e a audiência de 06/05/2026 documentam os debates sobre as reformas. Referências com tempo aparecem na matéria de assessoria.
+- O inventário de transcrições e a triagem com tempo de vídeo ficam no dossiê de sessões.

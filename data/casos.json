@@ -1,5 +1,1006 @@
 [
   {
+    "id": "sede-camara-acopiara",
+    "secao": "Câmara Municipal",
+    "area": "Obras e infraestrutura",
+    "secretaria": "Câmara Municipal de Acopiara",
+    "cena": "Câmara Municipal",
+    "periodo": {
+      "inicio": "2023-09-26",
+      "fim": "2026-11-30"
+    },
+    "titulo": "Câmara de Acopiara inaugurou a sede. No portal de obras, ela ainda aparece em 0%",
+    "subtitulo": "A inauguração foi transmitida em abril de 2026. A construtora recebeu R$ 1,13 milhão em 2024 e 2025, enquanto a ficha da obra informa R$ 0 gasto.",
+    "resumo": "A Câmara inaugurou a sede em 29 de abril de 2026, mas a ficha oficial de obras ainda a apresenta como não iniciada. Os dados do Tribunal de Contas mostram R$ 1.132.766,13 pagos à Escalar até dezembro de 2025.",
+    "status": "indício a apurar",
+    "valor": 1132766.13,
+    "valor_rotulo": "pagamentos da construção em 2024 e 2025",
+    "pessoas": [],
+    "o_que_aconteceu": [
+      "a) Duas versões oficiais da mesma obra",
+      "A tomada de preços 09.20.01/2023 saiu em setembro de 2023. O contrato com a Escalar Construtora Projetos e Engenharia, CNPJ 46.878.517/0001-89, foi assinado em 30 de novembro daquele ano, por R$ 1.411.993,64. O cadastro da obra 291 no Sistema de Informações Municipais do Tribunal de Contas do Ceará (SIM/TCE-CE) informa início em 4 de dezembro de 2023 e término previsto para 4 de dezembro de 2024.",
+      "A ficha de obras da Câmara apresenta outro prazo, 31 de março de 2025, mesma data indicada como última atualização. A página mantém a obra como não iniciada, 0% concluída e R$ 0 gasto. Nos registros mensais enviados ao SIM, a obra aparecia em andamento até dezembro de 2025. A diferença de datas entre os cadastros exige o cronograma original e os termos de prorrogação.",
+      "O cruzamento dos empenhos da Escalar com as notas de pagamento da Câmara encontrou 12 pagamentos em 2024 e 11 em 2025, sem marca de estorno nesses registros. Em 5 de dezembro de 2025, a Câmara publicou R$ 35.338,91 vinculados à 26ª medição. Esse lançamento integra o recorte de R$ 1,13 milhão. O total equivale a 80,22% do preço original em dinheiro.",
+      "b) O fiscal da sede e a concorrência da Prefeitura",
+      "Os empenhos da Câmara vinculam a fiscalização da sede à empresa Presley Gonzaga Viana ME, CNPJ 12.647.963/0001-60, com R$ 9 mil pagos em 2024 e R$ 8,4 mil em 2025. Nos registros de medição do SIM, o responsável pela parte pública aparece como Presley Gonçalves Viana. O histórico de despesa identifica a grafia Gonzaga e a ART CE20231328174. O cadastro de medições traz número de ART diferente e variações de preenchimento. As anotações de responsabilidade técnica (ARTs) originais e os boletins assinados devem esclarecer a divergência.",
+      "O mesmo CNPJ aparece na Concorrência CE-006/2025 da Prefeitura, processo 2025.01.24.01. A empresa foi a única licitante cadastrada e o caso anterior documenta que Presley ocupava cargo de diretor quando o edital foi publicado. São relações distintas, da Câmara para fiscalizar sua sede e da Prefeitura para elaborar projetos de engenharia. A coincidência justifica cruzar atribuições e datas. Os documentos de cada contratação permitem avaliar impedimentos e execução.",
+      "c) Aluguel, móveis e inauguração",
+      "O levantamento de 2024 e 2025 identificou R$ 108 mil em empenhos de aluguel do imóvel da Avenida Paulino Félix, 557. A compra de móveis planejados para a nova sede teve resultado homologado de R$ 162.500. O projeto de interiores teve R$ 23 mil homologados. A rubrica de equipamentos e material permanente da Câmara em 2025 somou cerca de R$ 446 mil e inclui objetos que ainda precisam ser vinculados item por item à sede.",
+      "Em 2026, a Câmara publicou a dispensa 04.14.2026-03 para organizar a inauguração, estimada em R$ 38.350. O PNCP registra R$ 38 mil homologados à NLX Serviços Administrativos e Atividades Comerciais. A própria Câmara transmitiu a sessão solene de inauguração de 29 de abril. Em novembro, o balanço da gestão voltou a mencionar a sede como concluída. A transmissão comprova a cerimônia. Custos finais, aceite de engenharia e data de encerramento do aluguel exigem documentos próprios."
+    ],
+    "tabelas": [
+      [
+        [
+          "Registro",
+          "Valor",
+          "Fase"
+        ],
+        [
+          "Contrato da Escalar",
+          "R$ 1.411.993,64",
+          "Preço original"
+        ],
+        [
+          "2024 · 12 registros",
+          "R$ 680.110,43",
+          "Pago à Escalar"
+        ],
+        [
+          "2025 · 11 registros",
+          "R$ 452.655,70",
+          "Pago à Escalar"
+        ],
+        [
+          "Fiscalização · 2024 e 2025",
+          "R$ 17.400,00",
+          "Pago à empresa do fiscal"
+        ],
+        [
+          "Aluguel · 2024 e 2025",
+          "R$ 108.000,00",
+          "Empenho"
+        ],
+        [
+          "Móveis planejados · 2025",
+          "R$ 162.500,00",
+          "Homologação"
+        ],
+        [
+          "Cerimônia · 2026",
+          "R$ 38.350,00",
+          "Estimativa publicada"
+        ],
+        [
+          "Cerimônia · NLX",
+          "R$ 38.000,00",
+          "Homologação"
+        ]
+      ]
+    ],
+    "datas": [
+      {
+        "data": "2023-11-30",
+        "evento": "Assinatura do contrato da construção."
+      },
+      {
+        "data": "2023-12-04",
+        "evento": "Início lançado no SIM."
+      },
+      {
+        "data": "2024-12-04",
+        "evento": "Previsão de conclusão registrada no SIM."
+      },
+      {
+        "data": "2025-03-31",
+        "evento": "Prazo e última atualização exibidos na ficha da Câmara."
+      },
+      {
+        "data": "2025-12-05",
+        "evento": "Último pagamento à Escalar identificado no recorte de 2024–2025."
+      },
+      {
+        "data": "2026-04-29",
+        "evento": "Sessão solene de inauguração transmitida oficialmente pela Câmara."
+      }
+    ],
+    "fontes": [
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · ficha da obra, com atualização indicada em 31/03/2025",
+        "url": "https://camaraacopiara.ce.gov.br/institucional/obras-publicas-detalhe/1/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · licitação original da sede e documentos",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/222291/licit/162719"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · pagamentos de dezembro de 2025, incluindo a 26ª medição",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2025&mes=12&tab=pagamentos"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · notas pagamentos da Câmara, 12/2025",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202512"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · notas pagamentos da Câmara, 01/2024",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202400&codigo_orgao=01&data_referencia_doc=202401"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · despesas de 2025",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2025&tab=empenhos"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · pregão 09.26.2025-04, móveis planejados",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/257543/licit/181484"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · projeto de interiores",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/8"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · dispensa da cerimônia de inauguração",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/?dpage=2&page=1"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Apuração relacionada · concorrência da Prefeitura",
+        "url": "https://acopiaratransparente.com.br/caso/ex-diretor-concorrencia/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · resultado da dispensa da inauguração",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/4/itens/1/resultados"
+      },
+      {
+        "tipo": "Transmissão oficial",
+        "titulo": "Câmara · sessão solene de inauguração da sede em 29/04/2026, a partir de 23:10",
+        "url": "https://www.youtube.com/watch?v=YfkNMCi0K_A&t=1390"
+      },
+      {
+        "tipo": "Transmissão oficial",
+        "titulo": "Câmara · sessão de 18/11/2026, balanço da presidência a partir de 1:00:40",
+        "url": "https://www.youtube.com/watch?v=0b66_1aUcRk&t=3640"
+      }
+    ],
+    "relacionados": [
+      "ex-diretor-concorrencia",
+      "assessorias-juridicas-camara-acopiara",
+      "consultorias-camara-acopiara"
+    ],
+    "materia": {
+      "intro": "Quem abre a ficha oficial da nova sede da Câmara de Acopiara encontra 0% de execução e R$ 0 gasto. A própria Câmara transmitiu a sessão solene de inauguração em 29 de abril de 2026. Antes disso, a Escalar já havia recebido R$ 1,13 milhão pela construção.",
+      "problema": "Sem uma ficha atualizada, o contribuinte fica sem uma resposta simples: quanto da sede foi entregue, quanto custou e quando o aluguel deixou de ser necessário? Medição, nota de pagamento e termo de recebimento respondem a partes diferentes da pergunta.",
+      "destino_recursos": {
+        "previsto": "A ficha indica recursos próprios. O contrato destinou R$ 1.411.993,64 à construção de uma sede para funcionamento do Legislativo e atendimento ao público. Os R$ 1.132.766,13 identificados são pagamentos desse contrato em 2024 e 2025.",
+        "usos": "Acompanhar por etapa exige planilha da obra e boletins que liguem cada pagamento às quantidades executadas, além dos documentos de recebimento. Mobiliário, fiscalização e aluguel têm objetos próprios e devem ser demonstrados nos respectivos processos.",
+        "fontes": [
+          {
+            "titulo": "Câmara · ficha da obra, com atualização indicada em 31/03/2025",
+            "url": "https://camaraacopiara.ce.gov.br/institucional/obras-publicas-detalhe/1/"
+          },
+          {
+            "titulo": "TCE-CE · licitação original da sede e documentos",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/222291/licit/162719"
+          }
+        ]
+      },
+      "direitos": [
+        {
+          "t": "Informação sobre obras e despesas",
+          "d": "A Lei de Acesso à Informação prevê transparência ativa sobre despesas, licitações, contratos e acompanhamento de obras."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "O prédio serve ao público que acompanha sessões, procura serviços da Câmara e cobra os vereadores. A publicação do calendário da mudança e das condições de atendimento ajuda a saber quando a sede passou a servir a esses fins.",
+        "patrimonio": "Medições com numeração reiniciada ou repetida merecem reconciliação com os boletins. A série tem lacuna entre abril e julho de 2025 no recorte encontrado. O valor pago mede a execução financeira e a vistoria mede a execução física."
+      },
+      "consequencias": "A divergência de transparência é verificável. A conclusão sobre prazo contratual, avanço físico, regularidade de pagamento e eventual responsabilidade depende dos aditivos, das medições assinadas e da inspeção ou dos termos de recebimento.",
+      "tomadas": [
+        "O levantamento cruzou o CNPJ e o histórico do contrato nos empenhos com as notas de pagamento da Câmara. Também confrontou a ficha de obra, o registro no SIM, a licitação dos móveis e a dispensa da inauguração.",
+        "A sessão solene de 29/04/2026 e a de 18/11/2026 foram localizadas no canal oficial, com referência aos minutos pertinentes."
+      ],
+      "cabiveis": [
+        "Publicar a ordem de serviço, todos os aditivos, o cronograma atualizado e os boletins com as assinaturas e as ARTs correspondentes.",
+        "Conciliar a numeração das medições e divulgar o termo de recebimento e a data de término da locação.",
+        "Explicar a ficha a zero e discriminar o custo da sede por construção, fiscalização, mobiliário e outros contratos."
+      ],
+      "leitura_editorial": {
+        "titulo": "Outro lado",
+        "paragrafos": [
+          "A Câmara, a Escalar, o fiscal e a Prefeitura podem enviar esclarecimentos e documentos pelo canal de correções do portal. Interessa especialmente a série completa de medições e o termo formal de recebimento.",
+          "A Câmara já tem registros de pagamentos suficientes para corrigir o retrato financeiro exibido na página da obra. A publicação dos comprovantes por etapa permitiria cobrar prazo e qualidade com a mesma precisão."
+        ]
+      }
+    }
+  },
+  {
+    "id": "assessorias-juridicas-camara-acopiara",
+    "secao": "Câmara Municipal",
+    "area": "Administração",
+    "secretaria": "Câmara Municipal e Prefeitura de Acopiara",
+    "cena": "Câmara Municipal",
+    "periodo": {
+      "inicio": "2024-01-01",
+      "fim": "2026-11-30"
+    },
+    "titulo": "Ex-assessor jurídico da Câmara passa a atender a Prefeitura de Acopiara, com R$ 667 mil empenhados",
+    "subtitulo": "No mesmo dia em que a Câmara contratou Jonathas Pinho, a Prefeitura empenhou despesas com o antigo assessor. O que cada escritório entregou?",
+    "resumo": "Em 2025 e 2026, a Prefeitura empenhou R$ 667 mil para o escritório de Carlos Eduardo Maciel Pereira. Na Câmara, o escritório de Jonathas Pinho recebeu R$ 143 mil em 2025. Fichas de quatro pregões e atos publicados em 2026 ajudam a delimitar sua atuação.",
+    "status": "indício a apurar",
+    "valor": 667000,
+    "valor_rotulo": "empenhos da Prefeitura com o escritório de Carlos Eduardo em 2025 e 2026",
+    "pessoas": [],
+    "o_que_aconteceu": [
+      "a) A troca de contratante",
+      "Em 2024, a Câmara pagou R$ 156 mil em 12 parcelas ao escritório de Carlos Eduardo Maciel Pereira, CNPJ 14.800.860/0001-14. A ficha do TCE da licitação da sede de 2023 já o identificava como responsável pelo parecer jurídico. Em 3 de fevereiro de 2025, a Câmara assinou com o escritório de Jonathas Pinho e a Prefeitura registrou empenhos para o antigo assessor em quatro secretarias.",
+      "A Prefeitura usou a inexigibilidade IN-002/2025-DIV para assessoria e consultoria em direito público junto a tribunais. O processo do TCE indica R$ 348 mil. Os empenhos identificados no levantamento somam R$ 319 mil em 2025 e R$ 348 mil em 2026. Os dois anos de empenhos somam R$ 667 mil, sem somar novamente o valor do processo. As unidades foram Saúde, Educação, Administração e Finanças, e Trabalho e Desenvolvimento Social.",
+      "A Prefeitura tem Procuradoria-Geral própria. A sequência mostra uma mudança de contratante e permite perguntar como o Executivo dividiu o trabalho entre procuradores e assessoria externa, e como a Câmara geriu a transição. A data coincidente, sozinha, é insuficiente para concluir que houve ajuste entre os órgãos ou conflito de interesses.",
+      "b) A Câmara contratou o escritório de Jonathas para quê?",
+      "O contrato 02.03.2025-01, da inexigibilidade 001/2025-INX, tem valor de R$ 156 mil por 12 meses para assessoria jurídica da Câmara. O escritório tem CNPJ 48.899.230/0001-60. O instrumento prevê pareceres requisitados pela Procuradoria ou Assessoria Jurídica da Câmara, com assinatura do representante da contratada. O objeto autoriza esse tipo de entrega. A autoria de cada parecer precisa ser verificada no processo respectivo.",
+      "O SIM registra 11 pagamentos de R$ 13 mil em 2025, total de R$ 143 mil. Entre janeiro e outubro de 2026, identificamos R$ 130 mil em 10 parcelas de R$ 13 mil, sem marca de estorno. Uma parcela de janeiro saiu pelo contrato original; nove saíram pelo primeiro aditivo. Os empenhos de 2026 somam R$ 156 mil, incluindo R$ 143 mil vinculados ao aditivo e R$ 13 mil ao contrato original. A pesquisa alcança outubro, último mês com dados disponíveis na consulta.",
+      "c) Onde a apuração encontrou o nome do advogado",
+      "Em quatro licitações de 2025, a ficha do Tribunal de Contas indica expressamente Jonathas Pinho Cavalcante no campo de responsável pelo parecer técnico jurídico. As mesmas fichas identificam separadamente quem adjudicou e homologou. O registro cadastral comprova a atribuição informada ao TCE. A conclusão jurídica e as ressalvas exigem o parecer assinado, com data e referência de página.",
+      "A atuação também aparece nas transmissões da Câmara. Em 12 de agosto de 2025, o assessor foi chamado a apresentar subsídios sobre as duas reformas durante a sessão. Em 3 de março de 2026, voltou à tribuna para explicar o projeto de revisão. Na audiência pública de 6 de maio de 2026, o trabalho do advogado voltou a ser mencionado. Essas manifestações documentam participação ao longo do debate legislativo. A atribuição das relatorias e decisões cabe aos atos das comissões e do plenário.",
+      "No Diário Oficial de 29 de setembro de 2026, o Legislativo credita a Jonathas Pinho a assessoria jurídica na reforma da Lei Orgânica e a assessoria técnica na reforma do Regimento Interno. Quanto custaram as duas reformas? Os dois empenhos do escritório em 2026 descrevem a assessoria geral, sem discriminar valores para as reformas. O ato de promulgação também não traz remuneração específica. Os documentos confirmam a atuação e o valor total pago pela assessoria, mas não permitem calcular quanto do contrato remunerou cada reforma.",
+      "Além do contrato geral com Jonathas, o PNCP registra empresas distintas como fornecedoras de consultorias jurídicas temáticas. A Alencar Segundo teve R$ 45 mil homologados por governo digital em 2025 e a Yuri Oliveira teve R$ 51 mil por governança em 2026. Ser fornecedor nesses processos e assinar a análise jurídica interna são papéis distintos. A autoria dos pareceres dessas duas dispensas segue sem confirmação.",
+      "d) O que continua em aberto",
+      "A consulta não confirmou pareceres do advogado nos aditivos da construção da sede, nas três contratações vinculadas a Rodrigues & Rocha, nem nas dispensas de governança e inauguração de 2026. Também não permitiu identificar quem analisou a própria inexigibilidade e a sua prorrogação. A participação em um conjunto de pregões não autoriza estender a autoria aos demais.",
+      "Uma referência de apuração anterior aponta atuação de Jonathas em procedimento da Prefeitura em 2022, antes do contrato da Câmara de 2025. A ficha do TCE confirma o nome dele naquele processo. Qualquer atuação simultânea em nome do Executivo em 2025 ou 2026 depende de confirmação por ato, procuração, contrato ou registro contemporâneo. A coincidência de nomes em menções sem a peça correspondente fica fora das conclusões."
+    ],
+    "tabelas": [
+      [
+        [
+          "Ano",
+          "Procedimento ou ato",
+          "O que identifica Jonathas"
+        ],
+        [
+          "2025",
+          "001/2025-INX · contrato 02.03.2025-01",
+          "Representante da sociedade contratada"
+        ],
+        [
+          "2025",
+          "05.06.2025-02 · plataforma AC2B",
+          "Responsável indicado na ficha do TCE"
+        ],
+        [
+          "2025",
+          "09.26.2025-04 · móveis da sede",
+          "Responsável indicado na ficha do TCE"
+        ],
+        [
+          "2025",
+          "10.29.2025-05 · gestão documental",
+          "Responsável indicado na ficha do TCE"
+        ],
+        [
+          "2025",
+          "10.30.2025-06 · inventário",
+          "Responsável indicado na ficha do TCE"
+        ],
+        [
+          "2026",
+          "Primeiro aditivo ao contrato jurídico",
+          "Prorrogação referida na despesa de agosto"
+        ],
+        [
+          "2026",
+          "Lei Orgânica e Regimento Interno",
+          "Assessoria creditada na publicação oficial"
+        ]
+      ],
+      [
+        [
+          "Despesa da Câmara com Jonathas",
+          "Valor",
+          "O que a fonte informa"
+        ],
+        [
+          "Contrato original de 12 meses",
+          "R$ 156.000,00",
+          "Valor contratado"
+        ],
+        [
+          "Janeiro a dezembro de 2025",
+          "R$ 143.000,00",
+          "11 pagamentos da assessoria"
+        ],
+        [
+          "Empenhos de 2026",
+          "R$ 156.000,00",
+          "R$ 13 mil no contrato original e R$ 143 mil no primeiro aditivo"
+        ],
+        [
+          "Janeiro a outubro de 2026",
+          "R$ 130.000,00",
+          "10 pagamentos da assessoria"
+        ],
+        [
+          "Lei Orgânica e Regimento Interno",
+          "Valor individualizado não identificado",
+          "Diário Oficial credita a assessoria nas duas reformas"
+        ]
+      ]
+    ],
+    "datas": [
+      {
+        "data": "2025-02-03",
+        "evento": "Assinatura do contrato de Jonathas Pinho e empenhos da Prefeitura para o antigo assessor da Câmara."
+      },
+      {
+        "data": "2026-08-21",
+        "evento": "Pagamento de R$ 13 mil ao escritório de Jonathas aparece no portal da Câmara."
+      },
+      {
+        "data": "2026-09-29",
+        "evento": "Diário Oficial publica as reformas da Lei Orgânica e do Regimento Interno."
+      }
+    ],
+    "fontes": [
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · inexigibilidade 001/2025-INX",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/1"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · contrato 02.03.2025-01, cláusulas nas páginas 69–73",
+        "url": "https://s3.amazonaws.com/el.com.br/portal/uploads/1884/documentos/422/61d5ebf8b9bddacad9909fa78927852a.pdf#page=69"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · liquidação 20267589, primeiro aditivo",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2026&mes=08&ocpage=1&ocscpage=2&ocsspage=1&page=3&tab=consolidado"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · pagamento 21080002, de 21/08/2026",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2026&mes=08&ocpage=2&ocsspage=2&page=2&tab=pagamentos"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · inexigibilidade IN-002/2025-DIV da Prefeitura",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/243799/licit/45519"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Prefeitura · Procuradoria-Geral do Município",
+        "url": "https://www.acopiara.ce.gov.br/secretaria.php?sec=10"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · licitação original da sede e documentos",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/222291/licit/162719"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · pregão 05.06.2025-02, plataforma integrada",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/249162/licit/177469"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · pregão 09.26.2025-04, móveis planejados",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/257543/licit/181484"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · pregão 10.29.2025-05, gestão documental",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/258976/licit/182159"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · pregão 10.30.2025-06, inventário patrimonial",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/259043/licit/182195"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Diário Oficial · Nova Lei Orgânica de Acopiara",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Diário Oficial · Novo Regimento Interno de Acopiara",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/47E1A563"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · processo anterior da Prefeitura, de 2022",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/186615/licit/138953"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Lei 14.133/2021 · arts. 53, 72, 74 e 117",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · consultoria jurídica de governo digital em 2025",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/12"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · assessoria de governança em 2026",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2026/7"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · fevereiro de 2026, empenho 02020002 da assessoria",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202602"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · outubro de 2026, última parcela localizada",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202610"
+      },
+      {
+        "tipo": "Transmissão oficial",
+        "titulo": "Câmara · sessão de 12/08/2025, apresentação das reformas a partir de 21:00",
+        "url": "https://www.youtube.com/watch?v=BOHUciAm7vI&t=1260"
+      },
+      {
+        "tipo": "Transmissão oficial",
+        "titulo": "Câmara · sessão de 03/03/2026, apresentação sobre as reformas a partir de 14:00",
+        "url": "https://www.youtube.com/watch?v=2dxRzNbJlIE&t=840"
+      },
+      {
+        "tipo": "Transmissão oficial",
+        "titulo": "Câmara · audiência sobre a Lei Orgânica em 06/05/2026, a partir de 10:20",
+        "url": "https://www.youtube.com/watch?v=xlYVZN143lg&t=620"
+      }
+    ],
+    "relacionados": [
+      "sede-camara-acopiara",
+      "consultorias-camara-acopiara"
+    ],
+    "materia": {
+      "intro": "O escritório que assessorava a Câmara de Acopiara passou a atender quatro secretarias da Prefeitura por contratação direta. O Executivo empenhou R$ 667 mil em dois exercícios. A Câmara, no mesmo dia em que a Prefeitura fez os primeiros empenhos, contratou o escritório de Jonathas Pinho.",
+      "problema": "O contribuinte tem como identificar quem foi contratado e por quanto. Ainda precisa dos pareceres, dos relatórios de atendimento e da divisão de tarefas com a Procuradoria para conferir o serviço que recebeu.",
+      "destino_recursos": {
+        "previsto": "Na Câmara, o contrato de assessoria usa recursos de impostos para a manutenção do Legislativo e inclui manifestações jurídicas. Na Prefeitura, o objeto publicado prevê assessoria em direito público e atuação junto a tribunais para quatro secretarias. Os R$ 667 mil são empenhos, compromissos de despesa antes da conferência da execução e do pagamento.",
+        "usos": "Cada órgão pode demonstrar a entrega com lista de pareceres, relatórios aceitos pelos fiscais e indicação dos procedimentos em que houve atuação, preservando sigilo legal e dados pessoais. A justificativa da contratação deve dizer o que o órgão precisava e como chegou ao preço.",
+        "fontes": [
+          {
+            "titulo": "PNCP · inexigibilidade 001/2025-INX",
+            "url": "https://pncp.gov.br/app/editais/06748321000155/2025/1"
+          },
+          {
+            "titulo": "Câmara · liquidação 20267589, primeiro aditivo",
+            "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2026&mes=08&ocpage=1&ocscpage=2&ocsspage=1&page=3&tab=consolidado"
+          },
+          {
+            "titulo": "Lei 14.133/2021 · arts. 53, 72, 74 e 117",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      },
+      "direitos": [
+        {
+          "t": "Controle jurídico e contratação direta",
+          "d": "O art. 53 da Lei 14.133/2021 disciplina a análise jurídica e admite dispensa de análise em hipóteses previamente definidas. Os arts. 72 e 74 orientam a instrução da contratação direta, a justificativa de preço e o fundamento da inexigibilidade."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "A orientação jurídica pode definir se o edital permite competição e se o contrato protege o dinheiro público. Publicar quem analisou o processo e as ressalvas feitas ajuda a Câmara a prestar contas de suas próprias compras.",
+        "patrimonio": "O valor mensal do escritório contratado pela Câmara é conhecido. A avaliação de custo depende de comparar a demanda prevista, os produtos entregues e a capacidade jurídica existente em cada órgão."
+      },
+      "consequencias": "A inexigibilidade é uma forma prevista em lei quando a competição é inviável e os requisitos aplicáveis estão demonstrados. A análise de cada contratação exige a razão da escolha, a justificativa de preço, a prova da especialização e a delimitação do serviço.",
+      "tomadas": [
+        "Foram confrontados o contrato da Câmara, o PNCP, registros de despesa, fichas de licitação no TCE e os atos publicados no Diário Oficial de setembro de 2026. A apuração distingue documentos de contratação, atribuições cadastrais e entregas nominalmente creditadas.",
+        "As transmissões oficiais de 12/08/2025, 03/03/2026 e 06/05/2026 ajudam a documentar as fases públicas de discussão da reforma."
+      ],
+      "cabiveis": [
+        "Publicar o índice de pareceres e os pareceres assinados de 2025 e 2026, com número do processo, data e indicação da unidade e do profissional responsável.",
+        "Identificar quem opinou na contratação de Jonathas e no primeiro aditivo, com cópia dos atos ou indicação de eventual hipótese de dispensa de análise.",
+        "Mostrar a justificativa de preço e de escolha em ambas as inexigibilidades e a divisão do atendimento entre Procuradoria e contratado.",
+        "Informar se as duas reformas fizeram parte da mensalidade, publicar as ordens de serviço, entregas e atestes e discriminar eventual ajuste ou pagamento específico."
+      ],
+      "leitura_editorial": {
+        "titulo": "Outro lado",
+        "paragrafos": [
+          "A Câmara, a Prefeitura e os dois escritórios podem enviar as peças faltantes, a divisão de atribuições e esclarecimentos pelo canal de correções do portal.",
+          "A atuação de Jonathas está documentada nos quatro pregões e nas duas reformas, com graus diferentes de comprovação. Um índice oficial de pareceres permitiria verificar a extensão do trabalho sem atribuir ao escritório decisões que pertenceram a outros agentes."
+        ]
+      }
+    }
+  },
+  {
+    "id": "consultorias-camara-acopiara",
+    "secao": "Câmara Municipal",
+    "area": "Administração e finanças",
+    "secretaria": "Câmara Municipal de Acopiara",
+    "cena": "Câmara Municipal",
+    "periodo": {
+      "inicio": "2024-01-01",
+      "fim": "2026-11-30"
+    },
+    "titulo": "Câmara de Acopiara empenhou quase R$ 2 milhões em assessorias. O que cada contrato entregou?",
+    "subtitulo": "Oito credores concentram R$ 1,97 milhão em dois anos. A lista inclui R$ 145 mil pagos a um escritório de advocacia por três serviços de gestão em 2025.",
+    "resumo": "Os repasses à Câmara subiram 22,96% em 2025. A apuração detalha o que foi reservado para assessorias e consultorias, os resultados publicados das compras e onde faltam relatórios de entrega.",
+    "status": "indício a apurar",
+    "valor": 1969800,
+    "valor_rotulo": "soma aproximada dos empenhos líquidos dos oito credores selecionados em 2024 e 2025",
+    "pessoas": [],
+    "o_que_aconteceu": [
+      "a) Quanto chegou e quanto ficou comprometido",
+      "O repasse cresceu R$ 1.277.085,96 em um ano. A Câmara recebeu R$ 5.562.914,04 em 2024 e R$ 6.840.000,00 em 2025. O decreto de 2025 registra R$ 570 mil mensais e teto calculado de R$ 7.136.158,65. O repasse do ano ficou R$ 296.158,65 abaixo desse teto. A memória equivalente de 2024 ainda precisa ser localizada.",
+      "Os empenhos líquidos da Câmara somaram R$ 5.554.005,55 em 2024 e R$ 6.805.031,98 em 2025. Empenho líquido é o valor comprometido depois de anulações. A diferença entre repasse e empenho não indica automaticamente saldo de caixa, porque o caixa também depende dos pagamentos e de outras movimentações.",
+      "O recorte de 2025 apontou cerca de R$ 3,25 milhões de vencimentos empenhados. O limite de folha de 70% da receita da Câmara corresponderia a R$ 4,788 milhões sobre o repasse de 2025. Essa comparação preliminar usa a rubrica de vencimentos. A conclusão sobre o limite pede a composição completa da folha e a base fiscal aplicável.",
+      "b) O que foi contratado para gerir a Câmara",
+      "Oito credores de assessoria, consultoria e gestão somam cerca de R$ 1,97 milhão no recorte de empenhos líquidos. Há serviços de controle interno e pessoal, gestão de contratos, contabilidade, gestão pública e advocacia. Os R$ 561 mil de locação de equipamentos de informática e cerca de R$ 616 mil na seleção de credores de TI ficam em recortes adicionais.",
+      "A Câmara também homologou R$ 279.550 para três lotes da plataforma integrada da AC2B. Os R$ 188,7 mil de empenhos à AC2B no recorte de 2024–2025 são registros por credor. Para identificar quais empenhos correspondem aos três lotes, é preciso reconciliar cada objeto e contrato. A comparação com os demais sistemas deve identificar licenças, módulos e usuários antes de concluir que serviços se repetem.",
+      "c) Um escritório de advocacia recebeu por três serviços de gestão",
+      "O CNPJ 51.337.134/0001-33 foi aberto em Fortaleza em julho de 2023, segundo o registro cadastral reunido no dossiê. A razão social ali é João Orleans Alves Rodrigues Junior Sociedade Individual de Advocacia. O mesmo CNPJ aparece como Rodrigues & Rocha Advogados Associados no PNCP e nos extratos do Crato, que identificam João Orleans como representante. A identidade do fornecedor foi cruzada pelo CNPJ. A presença de “Rocha” na denominação usada em contratações não identifica, por si só, outro sócio.",
+      "Em 2025, as notas de pagamento vinculadas a esse CNPJ somam R$ 145 mil. São R$ 60 mil em práticas de gestão, R$ 49 mil em Plano de Integridade e R$ 36 mil em gestão por competências. No pregão de práticas de gestão, o PNCP registra estimativa de R$ 390.399,96 e R$ 288 mil homologados. A Icontec ficou com R$ 198 mil em dois itens e Rodrigues & Rocha com R$ 90 mil em um item. O portal da Câmara também mostra R$ 7.500 pagos a esse escritório por práticas de gestão em 26 de agosto de 2026.",
+      "O contrato 05.07.2025-02, de R$ 90 mil, liga a parcela do escritório no pregão de práticas de gestão a um objeto específico no PNCP: serviços jurídicos de governança e proteção de dados. Nas despesas de 2026, a Câmara continua descrevendo os pagamentos sob o rótulo amplo do pregão. O SIM mostra R$ 90 mil empenhados em 2026: R$ 30 mil no contrato original e R$ 60 mil no primeiro aditivo. Até outubro, foram dez pagamentos de R$ 7.500, totalizando R$ 75 mil. Em 2025 e de janeiro a outubro de 2026, o escritório recebeu R$ 220 mil em Acopiara.",
+      "d) Onde mais o escritório foi contratado",
+      "A busca pelo mesmo CNPJ confirmou 12 instrumentos em outras seis câmaras cearenses, de setembro de 2024 em diante. Eles somam R$ 1.770.990 em valores contratuais publicados. Cascavel contratou revisão de regimento, Russas e Crato contrataram serviços para o Procon Legislativo, e outros contratos cobrem proteção de dados, técnica legislativa ou gestão. A soma corresponde às fichas e extratos em que confirmamos o CNPJ. Pagamentos fora de Acopiara e a lista integral de vínculos exigem consulta em cada órgão.",
+      "No Crato, Rodrigues & Rocha, Solutions e Icontec tiveram contratos do mesmo processo 1404.01/2025, em lotes distintos. Em Itaitinga, achamos contrato de R$ 480 mil em 2025 por dois lotes de práticas de gestão. Esses registros permitem comparar objeto, preço, prazo e entrega. A presença dos mesmos fornecedores em mais de um órgão é um dado de mercado, que precisa ser cruzado com a concorrência e o objeto de cada lote antes de qualquer conclusão.",
+      "e) Como saber se as entregas se somam ou se repetem",
+      "Gestão por competências pode produzir perfis de cargo e metodologias de avaliação. Um Plano de Integridade pode mapear riscos e prever controles. Uma plataforma pode publicar atos e dar acesso a fluxos de trabalho. A Câmara pode indicar quais produtos aceitou, que licença cobre cada função e onde o cidadão consegue ver os resultados.",
+      "A Câmara também homologou R$ 45 mil à Alencar Segundo Sociedade Individual de Advocacia por consultoria jurídica de governo digital em 2025. Em 2026, homologou R$ 51 mil à Yuri Oliveira Sociedade Unipessoal de Advocacia por assessoria técnico-jurídica de governança e R$ 26.010 à Imperius por um fluxograma do plano anual de contratações. Os objetos conversam com a gestão de 2025. A comparação requer termos de referência, lista de entregáveis e unidades atendidas nos dois anos.",
+      "f) A folha por grupo e o reajuste dos assessores",
+      "Na base do SIM, o total de itens orçamentários da folha foi de R$ 3.238.844,16 em 2024 e R$ 3.245.692,63 em 2025. O Anexo 1 do Relatório de Gestão Fiscal de 2025 confirma os R$ 3.245.692,63 como vencimentos, vantagens e outras despesas variáveis e informa R$ 439.974,41 em obrigações patronais em outra linha. O total dos itens de folha permaneceu quase estável, enquanto os empenhos de assessores parlamentares subiram R$ 126.060,05, cerca de 17,5%.",
+      "No recorte do SIM de janeiro a outubro de 2026, os itens orçamentários da folha somaram R$ 2.875.589,13. Esse valor parcial serve para acompanhar o ano. A folha de setembro de 2026 usada para projetar o reajuste tinha 39 assessores parlamentares. A alta de R$ 2.200 para R$ 3.300 acrescentaria R$ 514.800 a 12 salários-base se os 39 cargos permanecessem ocupados durante os 12 meses. A projeção tem vigência a partir de 2027 e é anterior à inclusão de encargos e reflexos.",
+      "Se o repasse de R$ 6,84 milhões for usado como base, os itens de folha identificados em 2025 equivalem a 47,45%, frente ao teto constitucional de 70%. É uma comparação do recorte disponível. O cálculo oficial deve divulgar a composição da folha, o tratamento dos subsídios, o denominador e a memória de cálculo. O indicador de pessoal da Lei de Responsabilidade Fiscal usa uma base diferente."
+    ],
+    "tabelas": [
+      [
+        [
+          "Credor selecionado",
+          "Objeto no recorte",
+          "Empenhos líquidos aproximados"
+        ],
+        [
+          "Millenium",
+          "Controle interno e RH",
+          "R$ 508,7 mil"
+        ],
+        [
+          "Solutions",
+          "Gestão de contratos e serviços contábeis",
+          "R$ 364,8 mil"
+        ],
+        [
+          "Merithus",
+          "Contabilidade",
+          "R$ 288 mil"
+        ],
+        [
+          "E.J.",
+          "Assessoria e controladoria contábil",
+          "R$ 184,8 mil"
+        ],
+        [
+          "Amplius",
+          "Gestão pública",
+          "R$ 179,5 mil"
+        ],
+        [
+          "Rodrigues Rocha",
+          "Gestão e integridade",
+          "R$ 145 mil"
+        ],
+        [
+          "Carlos Eduardo Maciel Pereira",
+          "Assessoria jurídica",
+          "R$ 156 mil"
+        ],
+        [
+          "Jonathas Pinho",
+          "Assessoria jurídica",
+          "R$ 143 mil"
+        ]
+      ],
+      [
+        [
+          "Procedimento de 2025",
+          "Objeto",
+          "Estimativa",
+          "Resultado ou despesa identificada"
+        ],
+        [
+          "03.26.2025-01",
+          "Práticas de gestão",
+          "R$ 390.399,96",
+          "Icontec · R$ 198 mil. Rodrigues & Rocha · R$ 90 mil homologados e R$ 60 mil pagos em 2025."
+        ],
+        [
+          "05.06.2025-02",
+          "Plataforma integrada",
+          "R$ 293.933,20",
+          "AC2B · R$ 279.550 em três lotes"
+        ],
+        [
+          "10.21.2025.01",
+          "Consolidação de 2.240 normas",
+          "R$ 61.733,33",
+          "Synteris · R$ 61.000 homologados."
+        ],
+        [
+          "10.22.2025.01",
+          "Plataforma e aplicativos",
+          "R$ 48.659,96",
+          "Synteris · R$ 45.140 homologados em dois itens."
+        ],
+        [
+          "11.10.2025-02",
+          "Plano de Integridade",
+          "R$ 50.733,33",
+          "Rodrigues & Rocha · R$ 49 mil homologados e pagos em 2025."
+        ],
+        [
+          "11.10.01-2025",
+          "Gestão por competências",
+          "R$ 38.233,33",
+          "Rodrigues & Rocha · R$ 36 mil homologados e pagos em 2025."
+        ]
+      ],
+      [
+        [
+          "Ano e Câmara",
+          "Contrato ou objeto",
+          "Valor publicado"
+        ],
+        [
+          "2024 · Cascavel",
+          "Consultoria para revisão do Regimento Interno",
+          "R$ 53.190,00"
+        ],
+        [
+          "2025 · Itaitinga",
+          "Gestão pública · lotes III e VII, contrato 01.07.03-2025",
+          "R$ 480.000,00"
+        ],
+        [
+          "2025 · Crato",
+          "Gestão pública · contrato 0206.05/2025-CMC",
+          "R$ 156.000,00"
+        ],
+        [
+          "2025 · Crato",
+          "Procon Legislativo · contrato 0206.06/2025-CMC",
+          "R$ 156.000,00"
+        ],
+        [
+          "2026 · Crato",
+          "Proteção de dados · contrato 0501.01/2026-CMC",
+          "R$ 163.800,00"
+        ],
+        [
+          "2026 · Itaitinga",
+          "Apoio operacional e indicadores de gestão · lote II",
+          "R$ 156.000,00"
+        ],
+        [
+          "2026 · Itaitinga",
+          "Normas de assessoramento e desempenho parlamentar",
+          "R$ 48.000,00"
+        ],
+        [
+          "2026 · Russas",
+          "Assessoria jurídica ao Procon Legislativo",
+          "R$ 65.000,00"
+        ],
+        [
+          "2026 · Russas",
+          "Direito digital, governança e proteção de dados",
+          "R$ 64.000,00"
+        ],
+        [
+          "2026 · Monsenhor Tabosa",
+          "Técnica e processo legislativo",
+          "R$ 156.000,00"
+        ],
+        [
+          "2026 · Monsenhor Tabosa",
+          "Apoio operacional e indicadores de gestão · lote 07",
+          "R$ 129.000,00"
+        ],
+        [
+          "2026 · Paracuru",
+          "Assessoria e consultoria técnico-jurídica",
+          "R$ 144.000,00"
+        ]
+      ],
+      [
+        [
+          "Grupo da folha",
+          "2024",
+          "2025"
+        ],
+        [
+          "Vereadores",
+          "R$ 1.763.775,95",
+          "R$ 1.763.188,31"
+        ],
+        [
+          "Assessores parlamentares",
+          "R$ 719.666,67",
+          "R$ 845.726,72"
+        ],
+        [
+          "Demais comissionados do recorte",
+          "R$ 755.401,54",
+          "R$ 636.777,60"
+        ],
+        [
+          "Total dos três grupos",
+          "R$ 3.238.844,16",
+          "R$ 3.245.692,63"
+        ]
+      ]
+    ],
+    "fontes": [
+      {
+        "tipo": "Documento público",
+        "titulo": "Diário Oficial · Decreto 055/2025 e memória do teto",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/75638322"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · receitas, despesas, contratos e licitações",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · notas empenhos da Câmara, 12/2025",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202512"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · práticas de gestão, processo 03.26.2025-01",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/3"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · pregão 05.06.2025-02, plataforma integrada",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/249162/licit/177469"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · plataforma integrada, processo 05.06.2025-02",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/4"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · consolidação normativa, 10.21.2025.01",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/f59eec0a-d1cc-4638-9ae7-aec667364d8b/detalhe/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · plataforma e aplicativos, 10.22.2025.01",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/14"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · catálogo de procedimentos de 2025",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/?page=2"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · liquidações de agosto de 2026",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2026&mes=08&ocpage=1&ocsspage=3&tab=liquidacoes"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · procedimentos de 2026",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/?dpage=2&page=1"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Constituição Federal · art. 29-A",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art29a"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Lei 14.133/2021 · arts. 53, 72, 74 e 117",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · resultado do item de Rodrigues & Rocha no pregão de práticas de gestão",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2025/3/itens/2/resultados"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · consolidação normativa, resultado da Synteris",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2025/13/itens/1/resultados"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · gestão por competências",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/15"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · Plano de Integridade",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/16"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · consultoria jurídica de governo digital",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/12"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · assessoria técnico-jurídica de governança",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2026/7"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · fluxograma do plano anual de contratações",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2026/8"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · pagamento 26080003 por práticas de gestão",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2026&mes=08&ocpage=1&ocscpage=2&tab=pagamentos"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP · contrato 05.07.2025-02 com o escritório de João Orleans",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/1"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2024 · Cascavel · Consultoria para revisão do Regimento Interno",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/extrato-de-contrato_b2zfPp8.pdf#page=1"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2025 · Itaitinga · Gestão pública · lotes III e VII, contrato 01.07.03-2025",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/41545112000105/contratos/2025/4"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2025 · Crato · Gestão pública · contrato 0206.05/2025-CMC",
+        "url": "https://mail.crato.ce.gov.br/site/conteudo/2/1751312998_1.pdf#page=4"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2025 · Crato · Procon Legislativo · contrato 0206.06/2025-CMC",
+        "url": "https://mail.crato.ce.gov.br/site/conteudo/2/1751312998_1.pdf#page=5"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2026 · Crato · Proteção de dados · contrato 0501.01/2026-CMC",
+        "url": "https://mail.crato.ce.gov.br/site/conteudo/2/1768940009_1.pdf#page=15"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2026 · Itaitinga · Apoio operacional e indicadores de gestão · lote II",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/41545112000105/contratos/2026/5"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2026 · Itaitinga · Normas de assessoramento e desempenho parlamentar",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/41545112000105/contratos/2026/18"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2026 · Russas · Assessoria jurídica ao Procon Legislativo",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/35223585000193/contratos/2026/3"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2026 · Russas · Direito digital, governança e proteção de dados",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/35223585000193/contratos/2026/4"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2026 · Monsenhor Tabosa · Técnica e processo legislativo",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/00827710000190/contratos/2026/1"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2026 · Monsenhor Tabosa · Apoio operacional e indicadores de gestão · lote 07",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/00827710000190/contratos/2026/9"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "2026 · Paracuru · Assessoria e consultoria técnico-jurídica",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/63368278000136/contratos/2026/7"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · fevereiro de 2026, empenho 02020002 da assessoria",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202602"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · outubro de 2026, última parcela localizada",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202610"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · folha da Câmara de outubro de 2026",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/folhas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202610"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · RGF do 3º quadrimestre de 2025, Anexo 1",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/RREO_3%C2%BA_QUADRI.pdf#page=4"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara · folha pública e filtros por vínculo e competência",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-recursos-humanos/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Apuração do reajuste para 2027",
+        "url": "https://acopiaratransparente.com.br/noticia/aumento-assessores-camara-acopiara-2027/"
+      }
+    ],
+    "relacionados": [
+      "assessorias-juridicas-camara-acopiara",
+      "sede-camara-acopiara",
+      "diarias-camara-acopiara"
+    ],
+    "materia": {
+      "intro": "A Câmara de Acopiara recebeu quase R$ 1,28 milhão a mais em 2025. Em dois anos, oito credores de assessoria e consultoria concentraram perto de R$ 2 milhões em despesas comprometidas, da contabilidade a serviços jurídicos e de gestão.",
+      "problema": "Quando a mesma estrutura compra assessorias de controle, contabilidade, governança, gestão de contratos e tecnologia, o cidadão precisa enxergar qual serviço cada um prestou. Um objeto amplo no portal de compras raramente permite fazer essa comparação.",
+      "destino_recursos": {
+        "previsto": "Os duodécimos são transferências do Tesouro municipal para manter o Legislativo dentro do orçamento aprovado. No recorte, os empenhos cobrem, entre outros objetos, serviços de contabilidade, gestão e assessoria jurídica. Os contratos indicam a finalidade específica de cada parcela.",
+        "usos": "O cidadão pode ligar cada serviço a um produto: relatório de controle ou consultoria, inventário, plano aprovado ou licença com módulos em operação. Uma eventual mudança de prioridade no orçamento depende das dotações autorizadas e das obrigações já assumidas.",
+        "fontes": [
+          {
+            "titulo": "Diário Oficial · Decreto 055/2025 e memória do teto",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/75638322"
+          },
+          {
+            "titulo": "Câmara · portal de despesas",
+            "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/"
+          },
+          {
+            "titulo": "Lei 14.133/2021 · arts. 53, 72, 74 e 117",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      },
+      "direitos": [
+        {
+          "t": "Teto do Legislativo e gastos com folha",
+          "d": "O art. 29-A da Constituição reúne regras distintas para o total de despesas legislativas e para o percentual de folha."
+        },
+        {
+          "t": "Planejamento e fiscalização dos contratos",
+          "d": "A Lei 14.133/2021 prevê planejamento da contratação e acompanhamento da execução pelo fiscal designado."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "Contabilidade, portais e organização de normas devem facilitar o acesso do morador à atividade da Câmara. Os produtos e o aceite de cada entrega permitem verificar o que melhorou e se a informação ficou acessível.",
+        "patrimonio": "Os números da tabela têm fases diferentes. Estimativa orienta a compra, homologação registra o resultado, empenho compromete orçamento e pagamento registra desembolso. Somá-los daria uma conta inflada."
+      },
+      "consequencias": "Os dados demonstram volume de gastos e proximidade temática em certos objetos. Sobreposição ou falta de entrega dependem de cotejo entre termos de referência, relatórios, contratos e entregas aceitas.",
+      "tomadas": [
+        "O recorte reuniu empenhos líquidos da pasta 18, pagamentos do SIM, resultados do PNCP e fichas da Câmara. Os valores por credor foram arredondados na tabela."
+      ],
+      "cabiveis": [
+        "Publicar contratos, produtos e termos de aceite dos serviços de gestão, integridade e competências.",
+        "Vincular os resultados do PNCP aos contratos e aos empenhos, com destaque para os módulos contratados da AC2B e da Synteris.",
+        "Divulgar a memória do duodécimo de 2024 e a composição utilizada no limite de folha.",
+        "Publicar a memória constitucional da folha, com grupos, subsídios e a projeção do efeito do reajuste a partir de 2027."
+      ],
+      "leitura_editorial": {
+        "titulo": "Outro lado",
+        "paragrafos": [
+          "A Câmara e os fornecedores citados podem enviar produtos, cronogramas, critérios de preço e esclarecimentos pelo canal de correções do portal.",
+          "O resultado que vale para o morador é saber o que cada contrato resolveu e onde conferir. A lista de pagamentos fornece o início da trilha. Os documentos de execução permitem completá-la."
+        ]
+      }
+    }
+  },
+  {
     "id": "repasses-obra-russas-acopiara",
     "secao": "Administração e finanças",
     "area": "Administração",
@@ -198,6 +1199,7 @@
     ],
     "resumo": "A Prefeitura limitou a inscrição no Minha Casa, Minha Vida a famílias com renda bruta de até R$ 2.850 por mês. O governo federal já admitia até R$ 3.200 para a mesma faixa de renda. Os registros públicos ainda não permitem saber quantas famílias deixaram de concorrer ou foram barradas por essa diferença.",
     "o_que_aconteceu": [
+      "Este caso reúne as etapas da apuração do Minha Casa, Minha Vida em Acopiara. A cobertura relacionada explica o agendamento e a publicação do resultado, a estrutura de fiscalização do Conselho de Habitação e o que o secretário informou à Câmara. Os capítulos continuam disponíveis nos endereços em que foram publicados.",
       "a) A obra",
       "O Município foi selecionado pela Portaria MCID nº 892/2025 na modalidade FNHIS Sub 50, para 40 unidades habitacionais, com o termo de compromisso 986965 (R$ 5,6 milhões). A licença ambiental simplificada para as 40 unidades no bairro Aroeiras saiu em setembro de 2025. A Concorrência Eletrônica CE-002/2026 foi aberta em 30/01/2026 e homologada em 16/04/2026 em favor da Exata Serviços, Construções e Locações Ltda (CNPJ 32.112.133/0001-46), por R$ 5.740.951,61. O contrato 2026.04.15.01 foi assinado pelo Secretário de Infraestrutura, Francisco Rubens Félix Martins, com dotação classificada como \"Pavimentação e Urbanização de Ruas e Avenidas\". Trinta e quatro dias depois, em 19/05/2026, o portal municipal registrou um aditivo de acréscimo sem valor. O Transferegov mostra três pagamentos à construtora, por OBTV, que somam R$ 1.524.202,82 (26,5% do contrato), e R$ 37.442,32 de contrapartida municipal.",
       "b) O edital e a regra de renda",
@@ -314,6 +1316,21 @@
         "titulo": "Lei 12.527/2011, acesso à informação pública",
         "tipo": "norma",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "tipo": "Capítulo do dossiê",
+        "titulo": "O Conselho de Habitação já tem regras para fiscalizar. As notas das 40 casas seguem fora da lista",
+        "url": "https://acopiaratransparente.com.br/noticia/conselho-habitacao-regimento-2026/"
+      },
+      {
+        "tipo": "Capítulo do dossiê",
+        "titulo": "As 40 casas tiveram inscrição com hora marcada e resultado em ordem alfabética, sem notas",
+        "url": "https://acopiaratransparente.com.br/noticia/mcmv-agendamento-2026/"
+      },
+      {
+        "tipo": "Capítulo do dossiê",
+        "titulo": "O secretário levou os números das 40 casas à Câmara. A classificação ficou de fora",
+        "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-2026/"
       }
     ],
     "recortes": [
@@ -358,7 +1375,7 @@
         401841.82,
         "licitação ou credenciamento",
         "CONTRATAÇÃO DE OBRAS E SERVIÇOS DE ENGENHARIA PARA A CONSTRUÇÃO DE 40 QUARENTA UNIDADES HABITACIONAIS EM ÁREAS URBANAS COM RECURSO DO FUNDO NACIONAL DE HABITAÇÃO DE INTERESSE SOCIA",
-        0.0,
+        0,
         401841.82,
         401841.82
       ],
@@ -370,7 +1387,7 @@
         420033.2,
         "licitação ou credenciamento",
         "CONTRATAÇÃO DE OBRAS E SERVIÇOS DE ENGENHARIA PARA A CONSTRUÇÃO DE 40 QUARENTA UNIDADES HABITACIONAIS EM ÁREAS URBANAS COM RECURSO DO FUNDO NACIONAL DE HABITAÇÃO DE INTERESSE SOCIA",
-        0.0,
+        0,
         420033.2,
         420033.2
       ]
@@ -625,7 +1642,7 @@
     },
     "financeiro": {
       "bruto": 821875.02,
-      "anulado": 0.0,
+      "anulado": 0,
       "liquido": 821875.02,
       "pago": 821875.02,
       "data_corte": "2026-09-30",
@@ -4601,7 +5618,8 @@
     "resumo": "Presley Gonzaga Viana era diretor comissionado da Prefeitura quando ela abriu e publicou a concorrência de projetos de engenharia. Semanas depois, a empresa individual dele foi a única participante e venceu. Já recebeu R$ 1,47 milhão.",
     "o_que_aconteceu": [
       "Presley Gonzaga Viana foi Diretor de Engenharia e Sinalização, cargo comissionado da Secretaria de Transporte e Logística, em janeiro (R$ 3.400,00) e fevereiro de 2025 (R$ 2.379,72, pagamento parcial). Nesse período, a Prefeitura autuou (24/01/2025) e publicou (10/02/2025) a Concorrência CE-006/2025 (processo 2025.01.24.01), para elaboração de projetos de engenharia, estimada em R$ 1.397.248,68. A sessão ocorreu em 25/02/2025, e a empresa individual Presley Gonzaga Viana – ME foi o único licitante registrado. A homologação, em 06/03/2025, foi feita pela Secretária de Educação, Maria Ivânia de Araújo Ferreira; o termo de referência, pela Secretária de Saúde, Claudenisia Felix da Silva do Vale. Seguiram-se três contratos de 12/03/2025 (Educação, R$ 354.253,80; Saúde, R$ 354.253,80; Infraestrutura, R$ 331.492,32), prorrogados até 12/03/2027. Foram empenhados R$ 2.020.957,54 e pagos R$ 1.473.333,22, com recursos próprios.",
-      "O edital publicado no PNCP exige, no item 9.10.3, \"Declaração de Inexistência de Vínculo\" com o Município (Anexo VII). A justificativa remete a descrição da necessidade e das quantidades ao estudo técnico preliminar, que não foi publicado, e não define quantos projetos serão elaborados: o preço é mensal, de R$ 37 mil a R$ 40 mil por secretaria. O lote único foi justificado por \"considerável ampliação da competitividade\", e o resultado foi um único licitante."
+      "O edital publicado no PNCP exige, no item 9.10.3, \"Declaração de Inexistência de Vínculo\" com o Município (Anexo VII). A justificativa remete a descrição da necessidade e das quantidades ao estudo técnico preliminar, que não foi publicado, e não define quantos projetos serão elaborados: o preço é mensal, de R$ 37 mil a R$ 40 mil por secretaria. O lote único foi justificado por \"considerável ampliação da competitividade\", e o resultado foi um único licitante.",
+      "A empresa do engenheiro também recebeu R$ 17.400,00 da Câmara em 2024 e 2025 pela fiscalização da construção da sede legislativa. A apuração relacionada reúne os comprovantes de despesa, os pagamentos à construtora e a divergência no portal de obras."
     ],
     "tabelas": [],
     "por_que_importa": [],
@@ -4645,6 +5663,7 @@
     ],
     "cena": null,
     "relacionados": [
+      "sede-camara-acopiara",
       "transporte-escolar-aditivos",
       "agentes-comunitarios-saude",
       "terreno-alugado-duas-vezes",
@@ -4656,12 +5675,12 @@
         "Presley Gonzaga Viana Me",
         "Câmara Municipal de Acopiara",
         "Maria Simone Felix Gurgel Vieira",
-        1800.0,
+        1800,
         "outros",
         "PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ENGENHARIA, REFERENTE A FISCALIZAÇÃO DA CONSTRUÇÃO DA SEDE DA CÂMARA MUNICIPAL DE ACOPIARA -CE, CONFORME ART CE20231328174.",
-        0.0,
-        1800.0,
-        1800.0
+        0,
+        1800,
+        1800
       ],
       [
         "2025-03-12",
@@ -4704,12 +5723,12 @@
         "Presley Gonzaga Viana Me",
         "Câmara Municipal de Acopiara",
         "Maria Simone Felix Gurgel Vieira",
-        8200.0,
+        8200,
         "outros",
         "PRESTAÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ENGENHARIA, REFERENTE A FISCALIZAÇÃO DA CONSTRUÇÃO DA SEDE DA CÂMARA MUNICIPAL DE ACOPIARA -CE, CONFORME ART CE20231328174.",
-        1600.0,
-        6600.0,
-        6600.0
+        1600,
+        6600,
+        6600
       ],
       [
         "2025-10-28",
@@ -4719,7 +5738,7 @@
         12133.31,
         "outros",
         "REFERENTE DEVOLUÇÃO DE ISS  EMPRESA PRESLEY GONZAGA VIANA - ME, DESCONTADO DE FORMA INDEVIDA.",
-        0.0,
+        0,
         12133.31,
         12133.31
       ],
@@ -4731,7 +5750,7 @@
         55248.72,
         "licitação ou credenciamento",
         "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS EM SERVIÇOS DE ENGENHARIA CIVIL, TOPOGRAFIA E ARQUITETURA PARA ELABORAÇÃO DE PROJETOS BÁSICOS, BEM COMO ORÇAMENTOS, AN",
-        0.0,
+        0,
         55248.72,
         55248.72
       ],
@@ -4743,7 +5762,7 @@
         59042.3,
         "licitação ou credenciamento",
         "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS EM SERVIÇOS DE ENGENHARIA CIVIL, TOPOGRAFIA E ARQUITETURA PARA ELABORAÇÃO DE PROJETOS BÁSICOS, BEM COMO DE ORÇAMENTOS,",
-        0.0,
+        0,
         59042.3,
         59042.3
       ],
@@ -4755,7 +5774,7 @@
         59042.3,
         "licitação ou credenciamento",
         "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHARIA CIVIL, TOPOGRAFIA E ARQUITETURA PARA ELABORAÇÃO DE PROJETOS BÁSICOS, BEM COMO DE ORÇAMENTOS, ANÁLISE, ADEQUAÇÕES, FIS",
-        0.0,
+        0,
         59042.3,
         59042.3
       ],
@@ -4767,7 +5786,7 @@
         276243.6,
         "licitação ou credenciamento",
         "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PROFISSIONAIS ESPECIALIZADOS EM SERVIÇOS DE ENGENHARIA CIVIL, TOPOGRAFIA E ARQUITETURA PARA ELABORAÇÃO DE PROJETOS BÁSICOS, BEM COMO ORÇAMENTOS, AN",
-        0.0,
+        0,
         276243.6,
         165746.16
       ],
@@ -4779,7 +5798,7 @@
         236169.2,
         "licitação ou credenciamento",
         "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHARIA CIVIL, TOPOGRAFIA E ARQUITETURA PARA ELABORAÇÃO DE PROJETOS BÁSICOS, BEM COMO DE ORÇAMENTOS, ANÁLISE, ADEQUAÇÕES, FIS",
-        0.0,
+        0,
         236169.2,
         177126.9
       ],
@@ -4791,7 +5810,7 @@
         295211.5,
         "licitação ou credenciamento",
         "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHARIA CIVIL, TOPOGRAFIA E ARQUITETURA PARA ELABORAÇÃO DE PROJETOS BÁSICOS, BEM COMO DE ORÇAMENTOS, ANÁLISE, ADEQUAÇÕES, FIS",
-        0.0,
+        0,
         295211.5,
         177126.9
       ]
@@ -4815,7 +5834,7 @@
         ],
         [
           "2025-08",
-          6600.0
+          6600
         ],
         [
           "2025-10",
@@ -4837,7 +5856,7 @@
         ],
         [
           "Presley Gonzaga Viana Me",
-          8400.0
+          8400
         ]
       ],
       "ordenadores": [
@@ -4849,7 +5868,7 @@
         [
           "Secretaria de Educação",
           "Maria Ivânia de Araújo Ferreira",
-          590423.0
+          590423
         ],
         [
           "Secretaria de Saúde",
@@ -4869,7 +5888,7 @@
         [
           "Câmara Municipal de Acopiara",
           "Maria Simone Felix Gurgel Vieira",
-          8400.0
+          8400
         ]
       ]
     },

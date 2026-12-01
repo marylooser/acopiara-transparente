@@ -279,6 +279,33 @@ window.EDITORIAL_IMAGES = {
       "sha256": "83aca077d86b1c53b908029bcabbc1694a0b72d69448eb94f0e741e4395b2a8c",
       "nightSrc": "img/editorial/night/caso-diesel-acima-do-mercado.webp",
       "nightSha256": "41354897a33b504cc85aa44bc26bd6e0d1d0b7da2a1ae7f4a5a8346fd31a5981"
+    },
+    "sede-camara-acopiara": {
+      "src": "img/editorial/camara-apuracao.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
+      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+      "nightSrc": "img/editorial/night/camara-apuracao.webp",
+      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
+    },
+    "assessorias-juridicas-camara-acopiara": {
+      "src": "img/editorial/camara-apuracao.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
+      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+      "nightSrc": "img/editorial/night/camara-apuracao.webp",
+      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
+    },
+    "consultorias-camara-acopiara": {
+      "src": "img/editorial/camara-apuracao.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
+      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+      "nightSrc": "img/editorial/night/camara-apuracao.webp",
+      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
     }
   },
   "noticias": {
@@ -362,6 +389,15 @@ window.EDITORIAL_IMAGES = {
       "sha256": "15874c95aaa0e19a4d4c65b0d9072bde958de21ac1fe057c423ee64fd6b84221",
       "nightSrc": "img/editorial/night/noticia-sessao-camara-mcmv-2026.webp",
       "nightSha256": "afc069e88ffebc25b622f7c90cee7d725006def74ec95b39eb7818ce11e6d3b1"
+    },
+    "camara-acopiara-repasses-folha-contratos": {
+      "src": "img/editorial/camara-apuracao.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
+      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+      "nightSrc": "img/editorial/night/camara-apuracao.webp",
+      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
     }
   },
   "categories": {
