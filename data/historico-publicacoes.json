@@ -1323,8 +1323,8 @@
     },
     "noticia/ce-166-ebron-contrato-2026": {
       "registeredAt": "2026-11-28T17:34:45-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "62ca21b83cb9c2147991b4a8992ed18406b980abead8a993b8e000e47fda68bc",
+      "updatedAt": "2026-12-01T03:41:37-03:00",
+      "contentHash": "cff8262c8835128b3be016baaf21eb39be751371bf064186d2f1a05734d0bd45",
       "events": [
         {
           "at": "2026-11-28T17:34:45-03:00",
@@ -1341,6 +1341,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-01T03:41:37-03:00",
+          "description": "Identifica o consórcio contratado e os signatários do extrato estadual."
         }
       ]
     },
@@ -1624,8 +1628,8 @@
     },
     "noticia/camara-acopiara-repasses-folha-contratos": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-12-01T00:06:17-03:00",
-      "contentHash": "87cccd3c219b313654498dde450929469963b1584f17d18fecab38c73de284e0",
+      "updatedAt": "2026-12-01T03:41:37-03:00",
+      "contentHash": "d61fcd403f8f759632a06182953ec5195c332936ade293d591e3fe7811ea9016",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1638,6 +1642,10 @@
         {
           "at": "2026-12-01T00:06:17-03:00",
           "description": "Reescreve a sequência de repasses e folha, identifica as autoridades e inclui recortes das fontes."
+        },
+        {
+          "at": "2026-12-01T03:41:37-03:00",
+          "description": "Alinha os indicadores de abertura à comparação de repasses e folha."
         }
       ]
     }
