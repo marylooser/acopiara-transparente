@@ -30,3 +30,8 @@
 ## Complemento sobre as reformas
 
 - O mesmo CNPJ tem contratações ou autorizações específicas pelas duas reformas em Piquet Carneiro, Quixelô e Jucás. Os valores e as fases constam no caso de assessoria jurídica. A pesquisa de Acopiara mantém em aberto a parcela do contrato eventualmente destinada às reformas.
+
+## Revisão das manchetes da Câmara
+
+- A manchete da sede passa a tratar da conta da obra e dos demais contratos. A divergência da ficha pública fica no corpo da matéria, com a data do cadastro e a indicação de possível desatualização.
+- As assessorias jurídicas, as consultorias e a notícia sobre a Câmara ganham títulos que identificam o objeto, os valores e a comparação documentada. As URLs e as datas de registro foram preservadas.

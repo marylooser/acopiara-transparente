@@ -9,24 +9,25 @@
       "inicio": "2023-09-26",
       "fim": "2026-11-30"
     },
-    "titulo": "Câmara de Acopiara inaugurou a sede. No portal de obras, ela ainda aparece em 0%",
-    "subtitulo": "A inauguração foi transmitida em abril de 2026. A construtora recebeu R$ 1,13 milhão em 2024 e 2025, enquanto a ficha da obra informa R$ 0 gasto.",
-    "resumo": "A Câmara inaugurou a sede em 29 de abril de 2026, mas a ficha oficial de obras ainda a apresenta como não iniciada. Os dados do Tribunal de Contas mostram R$ 1.132.766,13 pagos à Escalar até dezembro de 2025.",
+    "titulo": "Quanto custou a nova sede da Câmara de Acopiara?",
+    "subtitulo": "A construtora recebeu R$ 1,13 milhão até dezembro de 2025. A conta também passa pela fiscalização, pelo mobiliário e pelo aluguel do prédio anterior.",
+    "resumo": "A Câmara inaugurou a sede em abril de 2026. A construção teve R$ 1,13 milhão em pagamentos até dezembro de 2025. A apuração reúne essas despesas e identifica os documentos que faltam para fechar a conta.",
     "status": "indício a apurar",
     "valor": 1132766.13,
     "valor_rotulo": "pagamentos da construção em 2024 e 2025",
     "pessoas": [],
     "o_que_aconteceu": [
-      "a) Duas versões oficiais da mesma obra",
+      "a) O contrato e os pagamentos",
       "A tomada de preços 09.20.01/2023 saiu em setembro de 2023. O contrato com a Escalar Construtora Projetos e Engenharia, CNPJ 46.878.517/0001-89, foi assinado em 30 de novembro daquele ano, por R$ 1.411.993,64. O cadastro da obra 291 no Sistema de Informações Municipais do Tribunal de Contas do Ceará (SIM/TCE-CE) informa início em 4 de dezembro de 2023 e término previsto para 4 de dezembro de 2024.",
-      "A ficha de obras da Câmara apresenta outro prazo, 31 de março de 2025, mesma data indicada como última atualização. A página mantém a obra como não iniciada, 0% concluída e R$ 0 gasto. Nos registros mensais enviados ao SIM, a obra aparecia em andamento até dezembro de 2025. A diferença de datas entre os cadastros exige o cronograma original e os termos de prorrogação.",
       "O cruzamento dos empenhos da Escalar com as notas de pagamento da Câmara encontrou 12 pagamentos em 2024 e 11 em 2025, sem marca de estorno nesses registros. Em 5 de dezembro de 2025, a Câmara publicou R$ 35.338,91 vinculados à 26ª medição. Esse lançamento integra o recorte de R$ 1,13 milhão. O total equivale a 80,22% do preço original em dinheiro.",
       "b) O fiscal da sede e a concorrência da Prefeitura",
       "Os empenhos da Câmara vinculam a fiscalização da sede à empresa Presley Gonzaga Viana ME, CNPJ 12.647.963/0001-60, com R$ 9 mil pagos em 2024 e R$ 8,4 mil em 2025. Nos registros de medição do SIM, o responsável pela parte pública aparece como Presley Gonçalves Viana. O histórico de despesa identifica a grafia Gonzaga e a ART CE20231328174. O cadastro de medições traz número de ART diferente e variações de preenchimento. As anotações de responsabilidade técnica (ARTs) originais e os boletins assinados devem esclarecer a divergência.",
       "O mesmo CNPJ aparece na Concorrência CE-006/2025 da Prefeitura, processo 2025.01.24.01. A empresa foi a única licitante cadastrada e o caso anterior documenta que Presley ocupava cargo de diretor quando o edital foi publicado. São relações distintas, da Câmara para fiscalizar sua sede e da Prefeitura para elaborar projetos de engenharia. A coincidência justifica cruzar atribuições e datas. Os documentos de cada contratação permitem avaliar impedimentos e execução.",
       "c) Aluguel, móveis e inauguração",
       "O levantamento de 2024 e 2025 identificou R$ 108 mil em empenhos de aluguel do imóvel da Avenida Paulino Félix, 557. A compra de móveis planejados para a nova sede teve resultado homologado de R$ 162.500. O projeto de interiores teve R$ 23 mil homologados. A rubrica de equipamentos e material permanente da Câmara em 2025 somou cerca de R$ 446 mil e inclui objetos que ainda precisam ser vinculados item por item à sede.",
-      "Em 2026, a Câmara publicou a dispensa 04.14.2026-03 para organizar a inauguração, estimada em R$ 38.350. O PNCP registra R$ 38 mil homologados à NLX Serviços Administrativos e Atividades Comerciais. A própria Câmara transmitiu a sessão solene de inauguração de 29 de abril. Em novembro, o balanço da gestão voltou a mencionar a sede como concluída. A transmissão comprova a cerimônia. Custos finais, aceite de engenharia e data de encerramento do aluguel exigem documentos próprios."
+      "Em 2026, a Câmara publicou a dispensa 04.14.2026-03 para organizar a inauguração, estimada em R$ 38.350. O PNCP registra R$ 38 mil homologados à NLX Serviços Administrativos e Atividades Comerciais. A própria Câmara transmitiu a sessão solene de inauguração de 29 de abril. Em novembro, o balanço da gestão voltou a mencionar a sede como concluída. A transmissão comprova a cerimônia. Custos finais, aceite de engenharia e data de encerramento do aluguel exigem documentos próprios.",
+      "d) A ficha de obras e o cronograma",
+      "Na consulta usada nesta apuração, a ficha de obras da Câmara indicava 31 de março de 2025 como prazo e última atualização, com 0% de execução e R$ 0 despendido. Os registros mensais enviados ao SIM indicavam obra em andamento até dezembro de 2025, e a transmissão oficial documenta a inauguração em abril de 2026. A ficha pode estar desatualizada. Os registros de pagamento, o cronograma contratual e a vistoria são as referências para conferir a execução."
     ],
     "tabelas": [
       [
@@ -176,8 +177,8 @@
       "consultorias-camara-acopiara"
     ],
     "materia": {
-      "intro": "Quem abre a ficha oficial da nova sede da Câmara de Acopiara encontra 0% de execução e R$ 0 gasto. A própria Câmara transmitiu a sessão solene de inauguração em 29 de abril de 2026. Antes disso, a Escalar já havia recebido R$ 1,13 milhão pela construção.",
-      "problema": "Sem uma ficha atualizada, o contribuinte fica sem uma resposta simples: quanto da sede foi entregue, quanto custou e quando o aluguel deixou de ser necessário? Medição, nota de pagamento e termo de recebimento respondem a partes diferentes da pergunta.",
+      "intro": "A Câmara inaugurou a sede própria em 29 de abril de 2026. Até dezembro de 2025, a Escalar havia recebido R$ 1.132.766,13 pela construção. A Câmara também pagou pela fiscalização e fez contratações separadas de mobiliário e da cerimônia, enquanto registrava despesas com o aluguel do prédio anterior.",
+      "problema": "Para chegar ao custo final, é preciso conferir a vigência e o valor dos aditivos, os boletins que sustentam os pagamentos, quais compras foram destinadas ao novo prédio e quando terminou o aluguel. A inauguração tem data conhecida. O termo de recebimento técnico e a conta final ainda precisam ser localizados.",
       "destino_recursos": {
         "previsto": "A ficha indica recursos próprios. O contrato destinou R$ 1.411.993,64 à construção de uma sede para funcionamento do Legislativo e atendimento ao público. Os R$ 1.132.766,13 identificados são pagamentos desse contrato em 2024 e 2025.",
         "usos": "Acompanhar por etapa exige planilha da obra e boletins que liguem cada pagamento às quantidades executadas, além dos documentos de recebimento. Mobiliário, fiscalização e aluguel têm objetos próprios e devem ser demonstrados nos respectivos processos.",
@@ -202,7 +203,7 @@
         "populacao": "O prédio serve ao público que acompanha sessões, procura serviços da Câmara e cobra os vereadores. A publicação do calendário da mudança e das condições de atendimento ajuda a saber quando a sede passou a servir a esses fins.",
         "patrimonio": "Medições com numeração reiniciada ou repetida merecem reconciliação com os boletins. A série tem lacuna entre abril e julho de 2025 no recorte encontrado. O valor pago mede a execução financeira e a vistoria mede a execução física."
       },
-      "consequencias": "A divergência de transparência é verificável. A conclusão sobre prazo contratual, avanço físico, regularidade de pagamento e eventual responsabilidade depende dos aditivos, das medições assinadas e da inspeção ou dos termos de recebimento.",
+      "consequencias": "Para avaliar prazo, avanço físico, regularidade dos pagamentos e eventual responsabilidade, a prestação de contas precisa reunir os aditivos, as medições assinadas e o termo de recebimento da obra.",
       "tomadas": [
         "O levantamento cruzou o CNPJ e o histórico do contrato nos empenhos com as notas de pagamento da Câmara. Também confrontou a ficha de obra, o registro no SIM, a licitação dos móveis e a dispensa da inauguração.",
         "A sessão solene de 29/04/2026 e a de 18/11/2026 foram localizadas no canal oficial, com referência aos minutos pertinentes."
@@ -210,13 +211,13 @@
       "cabiveis": [
         "Publicar a ordem de serviço, todos os aditivos, o cronograma atualizado e os boletins com as assinaturas e as ARTs correspondentes.",
         "Conciliar a numeração das medições e divulgar o termo de recebimento e a data de término da locação.",
-        "Explicar a ficha a zero e discriminar o custo da sede por construção, fiscalização, mobiliário e outros contratos."
+        "Discriminar o custo da sede por construção, fiscalização, mobiliário e outros contratos, e atualizar a ficha pública com o total pago."
       ],
       "leitura_editorial": {
         "titulo": "Outro lado",
         "paragrafos": [
           "A Câmara, a Escalar, o fiscal e a Prefeitura podem enviar esclarecimentos e documentos pelo canal de correções do portal. Interessa especialmente a série completa de medições e o termo formal de recebimento.",
-          "A Câmara já tem registros de pagamentos suficientes para corrigir o retrato financeiro exibido na página da obra. A publicação dos comprovantes por etapa permitiria cobrar prazo e qualidade com a mesma precisão."
+          "A contratação da obra já tem um valor original e uma série de pagamentos identificada. A conta final exige os aditivos, os comprovantes de entrega de cada contrato e o registro de quando o prédio anterior deixou de ser alugado."
         ]
       }
     }
@@ -231,29 +232,29 @@
       "inicio": "2024-01-01",
       "fim": "2026-11-30"
     },
-    "titulo": "Ex-assessor jurídico da Câmara passa a atender a Prefeitura de Acopiara, com R$ 667 mil empenhados",
-    "subtitulo": "No mesmo dia em que a Câmara contratou Jonathas Pinho, a Prefeitura empenhou despesas com o antigo assessor. O que cada escritório entregou?",
-    "resumo": "Em 2025 e 2026, a Prefeitura empenhou R$ 667 mil para o escritório de Carlos Eduardo Maciel Pereira. Na Câmara, o escritório de Jonathas Pinho recebeu R$ 143 mil em 2025. Fichas de quatro pregões e atos publicados em 2026 ajudam a delimitar sua atuação.",
+    "titulo": "O que Jonathas Pinho fez para a Câmara de Acopiara e quanto o escritório recebeu",
+    "subtitulo": "O escritório recebeu R$ 273 mil pela assessoria geral no recorte de 2025 a outubro de 2026. Há registros da atuação nas reformas da Lei Orgânica e do Regimento Interno.",
+    "resumo": "O Diário Oficial e as sessões registram a atuação de Jonathas Pinho nas duas reformas. Quatro fichas do TCE também o apontam como responsável pela análise jurídica. Os pagamentos do contrato geral somaram R$ 273 mil até outubro de 2026. O custo específico das duas reformas segue sem discriminação.",
     "status": "indício a apurar",
-    "valor": 667000,
-    "valor_rotulo": "empenhos da Prefeitura com o escritório de Carlos Eduardo em 2025 e 2026",
+    "valor": 273000,
+    "valor_rotulo": "pagamentos da Câmara ao escritório de Jonathas em 2025 e até outubro de 2026",
     "pessoas": [],
     "o_que_aconteceu": [
-      "a) A troca de contratante",
-      "Em 2024, a Câmara pagou R$ 156 mil em 12 parcelas ao escritório de Carlos Eduardo Maciel Pereira, CNPJ 14.800.860/0001-14. A ficha do TCE da licitação da sede de 2023 já o identificava como responsável pelo parecer jurídico. Em 3 de fevereiro de 2025, a Câmara assinou com o escritório de Jonathas Pinho e a Prefeitura registrou empenhos para o antigo assessor em quatro secretarias.",
-      "A Prefeitura usou a inexigibilidade IN-002/2025-DIV para assessoria e consultoria em direito público junto a tribunais. O processo do TCE indica R$ 348 mil. Os empenhos identificados no levantamento somam R$ 319 mil em 2025 e R$ 348 mil em 2026. Os dois anos de empenhos somam R$ 667 mil, sem somar novamente o valor do processo. As unidades foram Saúde, Educação, Administração e Finanças, e Trabalho e Desenvolvimento Social.",
-      "A Prefeitura tem Procuradoria-Geral própria. A sequência mostra uma mudança de contratante e permite perguntar como o Executivo dividiu o trabalho entre procuradores e assessoria externa, e como a Câmara geriu a transição. A data coincidente, sozinha, é insuficiente para concluir que houve ajuste entre os órgãos ou conflito de interesses.",
-      "b) A Câmara contratou o escritório de Jonathas para quê?",
+      "a) A Câmara contratou o escritório de Jonathas para quê?",
       "O contrato 02.03.2025-01, da inexigibilidade 001/2025-INX, tem valor de R$ 156 mil por 12 meses para assessoria jurídica da Câmara. O escritório tem CNPJ 48.899.230/0001-60. O instrumento prevê pareceres requisitados pela Procuradoria ou Assessoria Jurídica da Câmara, com assinatura do representante da contratada. O objeto autoriza esse tipo de entrega. A autoria de cada parecer precisa ser verificada no processo respectivo.",
       "O SIM registra 11 pagamentos de R$ 13 mil em 2025, total de R$ 143 mil. Entre janeiro e outubro de 2026, identificamos R$ 130 mil em 10 parcelas de R$ 13 mil, sem marca de estorno. Uma parcela de janeiro saiu pelo contrato original; nove saíram pelo primeiro aditivo. Os empenhos de 2026 somam R$ 156 mil, incluindo R$ 143 mil vinculados ao aditivo e R$ 13 mil ao contrato original. A pesquisa alcança outubro, último mês com dados disponíveis na consulta.",
-      "c) Onde a apuração encontrou o nome do advogado",
+      "b) Onde a apuração encontrou o nome do advogado",
       "Em quatro licitações de 2025, a ficha do Tribunal de Contas indica expressamente Jonathas Pinho Cavalcante no campo de responsável pelo parecer técnico jurídico. As mesmas fichas identificam separadamente quem adjudicou e homologou. O registro cadastral comprova a atribuição informada ao TCE. A conclusão jurídica e as ressalvas exigem o parecer assinado, com data e referência de página.",
       "A atuação também aparece nas transmissões da Câmara. Em 12 de agosto de 2025, o assessor foi chamado a apresentar subsídios sobre as duas reformas durante a sessão. Em 3 de março de 2026, voltou à tribuna para explicar o projeto de revisão. Na audiência pública de 6 de maio de 2026, o trabalho do advogado voltou a ser mencionado. Essas manifestações documentam participação ao longo do debate legislativo. A atribuição das relatorias e decisões cabe aos atos das comissões e do plenário.",
       "No Diário Oficial de 29 de setembro de 2026, o Legislativo credita a Jonathas Pinho a assessoria jurídica na reforma da Lei Orgânica e a assessoria técnica na reforma do Regimento Interno. Quanto custaram as duas reformas? Os dois empenhos do escritório em 2026 descrevem a assessoria geral, sem discriminar valores para as reformas. O ato de promulgação também não traz remuneração específica. Os documentos confirmam a atuação e o valor total pago pela assessoria, mas não permitem calcular quanto do contrato remunerou cada reforma.",
       "Além do contrato geral com Jonathas, o PNCP registra empresas distintas como fornecedoras de consultorias jurídicas temáticas. A Alencar Segundo teve R$ 45 mil homologados por governo digital em 2025 e a Yuri Oliveira teve R$ 51 mil por governança em 2026. Ser fornecedor nesses processos e assinar a análise jurídica interna são papéis distintos. A autoria dos pareceres dessas duas dispensas segue sem confirmação.",
-      "d) Três câmaras contrataram o mesmo escritório para as reformas",
+      "c) Três câmaras contrataram o mesmo escritório para as reformas",
       "Pelo mesmo CNPJ, encontramos contratações com objeto específico para as duas reformas. Em 2023, o Tribunal de Contas registra R$ 53.365,17 em Piquet Carneiro. A Câmara de Quixelô autorizou R$ 45 mil em agosto de 2025. Em 2026, a Câmara de Jucás publicou contrato de R$ 55.651,26. Os três registros permitem identificar o preço previsto para a revisão da Lei Orgânica e do Regimento Interno em cada órgão.",
       "As contratações externas documentam experiência anterior e contemporânea do escritório com o objeto. Cada órgão definiu o próprio escopo. Os valores são referências de contratação, e a apuração de Acopiara segue dependendo da discriminação da despesa e da entrega local.",
+      "d) A contratação jurídica da Prefeitura",
+      "Em 2024, a Câmara pagou R$ 156 mil em 12 parcelas ao escritório de Carlos Eduardo Maciel Pereira, CNPJ 14.800.860/0001-14. A ficha do TCE da licitação da sede de 2023 já o identificava como responsável pelo parecer jurídico. Em 3 de fevereiro de 2025, a Câmara assinou com o escritório de Jonathas Pinho e a Prefeitura registrou empenhos para o antigo assessor em quatro secretarias.",
+      "A Prefeitura usou a inexigibilidade IN-002/2025-DIV para assessoria e consultoria em direito público junto a tribunais. O processo do TCE indica R$ 348 mil. Os empenhos identificados no levantamento somam R$ 319 mil em 2025 e R$ 348 mil em 2026. Os dois anos de empenhos somam R$ 667 mil, sem somar novamente o valor do processo. As unidades foram Saúde, Educação, Administração e Finanças, e Trabalho e Desenvolvimento Social.",
+      "A Prefeitura tem Procuradoria-Geral própria. A sequência mostra uma mudança de contratante e permite perguntar como o Executivo dividiu o trabalho entre procuradores e assessoria externa, e como a Câmara geriu a transição. A data coincidente, sozinha, é insuficiente para concluir que houve ajuste entre os órgãos ou conflito de interesses.",
       "e) O que continua em aberto",
       "A consulta não confirmou pareceres do advogado nos aditivos da construção da sede, nas três contratações vinculadas a Rodrigues & Rocha, nem nas dispensas de governança e inauguração de 2026. Também não permitiu identificar quem analisou a própria inexigibilidade e a sua prorrogação. A participação em um conjunto de pregões não autoriza estender a autoria aos demais.",
       "Uma referência de apuração anterior aponta atuação de Jonathas em procedimento da Prefeitura em 2022, antes do contrato da Câmara de 2025. A ficha do TCE confirma o nome dele naquele processo. Qualquer atuação simultânea em nome do Executivo em 2025 ou 2026 depende de confirmação por ato, procuração, contrato ou registro contemporâneo. A coincidência de nomes em menções sem a peça correspondente fica fora das conclusões."
@@ -512,8 +513,8 @@
       "consultorias-camara-acopiara"
     ],
     "materia": {
-      "intro": "O escritório que assessorava a Câmara de Acopiara passou a atender quatro secretarias da Prefeitura por contratação direta. O Executivo empenhou R$ 667 mil em dois exercícios. A Câmara, no mesmo dia em que a Prefeitura fez os primeiros empenhos, contratou o escritório de Jonathas Pinho.",
-      "problema": "O contribuinte tem como identificar quem foi contratado e por quanto. Ainda precisa dos pareceres, dos relatórios de atendimento e da divisão de tarefas com a Procuradoria para conferir o serviço que recebeu.",
+      "intro": "Jonathas Pinho assessorou a Câmara de Acopiara nas reformas da Lei Orgânica e do Regimento Interno, e seu nome aparece em quatro fichas de licitação como responsável pela análise jurídica. O escritório recebeu R$ 143 mil em 2025 e R$ 130 mil nos primeiros dez meses de 2026. Os registros descrevem esses pagamentos como assessoria geral.",
+      "problema": "Os contratos e pagamentos identificam quem foi contratado e por quanto. Os pareceres assinados, os relatórios de atendimento e os atestes de entrega permitiriam verificar o trabalho feito e se houve remuneração específica pelas duas reformas. A mesma prestação de contas cabe à Prefeitura sobre a assessoria contratada para suas quatro secretarias.",
       "destino_recursos": {
         "previsto": "Na Câmara, o contrato de assessoria usa recursos de impostos para a manutenção do Legislativo e inclui manifestações jurídicas. Na Prefeitura, o objeto publicado prevê assessoria em direito público e atuação junto a tribunais para quatro secretarias. Os R$ 667 mil são empenhos, compromissos de despesa antes da conferência da execução e do pagamento.",
         "usos": "Cada órgão pode demonstrar a entrega com lista de pareceres, relatórios aceitos pelos fiscais e indicação dos procedimentos em que houve atuação, preservando sigilo legal e dados pessoais. A justificativa da contratação deve dizer o que o órgão precisava e como chegou ao preço.",
@@ -572,8 +573,8 @@
       "inicio": "2024-01-01",
       "fim": "2026-11-30"
     },
-    "titulo": "Câmara de Acopiara empenhou quase R$ 2 milhões em assessorias. O que cada contrato entregou?",
-    "subtitulo": "Oito credores concentram R$ 1,97 milhão em dois anos. A lista inclui R$ 145 mil pagos a um escritório de advocacia por três serviços de gestão em 2025.",
+    "titulo": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
+    "subtitulo": "O levantamento cobre 2024 e 2025 e detalha os objetos contratados. O escritório Rodrigues & Rocha recebeu R$ 145 mil por três serviços de gestão em 2025.",
     "resumo": "Os repasses à Câmara subiram 22,96% em 2025. A apuração detalha o que foi reservado para assessorias e consultorias, os resultados publicados das compras e onde faltam relatórios de entrega.",
     "status": "indício a apurar",
     "valor": 1969800,

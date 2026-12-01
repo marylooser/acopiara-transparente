@@ -1547,19 +1547,23 @@
     },
     "caso/sede-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-11-30T23:27:13-03:00",
-      "contentHash": "2367a4c89cda3ac89cac289143f342b7594e0bb8de83fb82b1853fc02601fc48",
+      "updatedAt": "2026-11-30T23:50:27-03:00",
+      "contentHash": "6214a31d33867ee465ae0e97afa5a45ab1070e88cd68a6abf82142d9fb3df4d7",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
           "description": "Primeira publicação, com apuração documental e fontes públicas."
+        },
+        {
+          "at": "2026-11-30T23:50:27-03:00",
+          "description": "Refaz a manchete e a abertura em torno do custo da sede e da documentação necessária para fechar a conta."
         }
       ]
     },
     "caso/assessorias-juridicas-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-11-30T23:32:33-03:00",
-      "contentHash": "0006e0cc57d41d8dfdc04714f3be101f6135153e6791ded42c7e75a3ff93a2a0",
+      "updatedAt": "2026-11-30T23:50:27-03:00",
+      "contentHash": "98abc434b0b12a33e08481c6fb297b1a3c3e555034234cb9228177c1168f2cba",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1568,28 +1572,40 @@
         {
           "at": "2026-11-30T23:32:33-03:00",
           "description": "Inclui contratos e atos de Piquet Carneiro, Quixelô e Jucás para as reformas da Lei Orgânica e do Regimento Interno."
+        },
+        {
+          "at": "2026-11-30T23:50:27-03:00",
+          "description": "Concentra a manchete e a abertura no trabalho documentado e nos pagamentos da assessoria jurídica."
         }
       ]
     },
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
-      "updatedAt": "2026-11-30T23:18:54-03:00",
-      "contentHash": "f1f8222995c9267640ea3970273f818dfb2985f23762ad2b6115a970c0584f02",
+      "updatedAt": "2026-11-30T23:50:27-03:00",
+      "contentHash": "ff1612048235a1cba87ab91d41906225cf80e7b7aeec82c7581612789ddc1ee0",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
           "description": "Primeira publicação, com apuração documental e fontes públicas."
+        },
+        {
+          "at": "2026-11-30T23:50:27-03:00",
+          "description": "Delimita na manchete o valor empenhado e os oito fornecedores examinados."
         }
       ]
     },
     "noticia/camara-acopiara-repasses-folha-contratos": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-11-30T23:27:13-03:00",
-      "contentHash": "6e3b2c600b08dfc1341c1ce2420dbeb5e5dfcdcfb8f16ae15ddc4152406377f5",
+      "updatedAt": "2026-11-30T23:50:27-03:00",
+      "contentHash": "51f82d7398739e6efd9f5afe1c21e7a959180be08da47427d37ee93b0b05514d",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
           "description": "Primeira publicação, com apuração documental e fontes públicas."
+        },
+        {
+          "at": "2026-11-30T23:50:27-03:00",
+          "description": "Destaca a evolução dos repasses e da folha entre 2024 e 2025."
         }
       ]
     }
