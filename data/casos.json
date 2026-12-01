@@ -28,7 +28,9 @@
       "c) Quem fiscalizou e quem precisava atestar cada etapa",
       "A Câmara pagou R$ 17.400 à Presley Gonzaga Viana ME pela fiscalização em 2024 e 2025. O histórico do empenho identifica a ART CE20231328174. Nas informações das medições enviadas ao SIM, o responsável do lado do poder público aparece como Presley Gonçalves Viana. As diferenças no sobrenome e nos campos de ART devem ser conferidas nos boletins assinados e nas vias originais da responsabilidade técnica.",
       "O CNPJ 12.647.963/0001-60 da empresa de Presley também aparece na Concorrência CE-006/2025 da Prefeitura. Foi a única empresa cadastrada naquela disputa. O caso anterior documenta que Presley ocupava cargo de diretor municipal na data de publicação do edital. Na Câmara, o objeto era fiscalizar a sede. Na Prefeitura, era elaborar projetos de engenharia. O cruzamento identifica o profissional nas duas frentes e permite pedir os atos de designação e os atestes de cada contrato.",
-      "d) Como o preço de Acopiara se compara a outros municípios",
+      "d) Como o preço de Acopiara se compara com Várzea Alegre e outras cidades",
+      "A Prefeitura de Várzea Alegre contratou a construção da sede da sua Câmara em 2018 por R$ 650.283,34. A certidão do CREA-CE registra que o segundo aditivo levou o contrato a R$ 710.918,80. No SIM/TCE-CE, localizamos nove pagamentos diretos ao empreiteiro, sem estorno, que somam R$ 529.889,14 em 2018 e 2019. Esse é o total identificado nas notas vinculadas aos dois empenhos consultados. Para fechar quanto a obra consumiu, ainda é preciso conciliar o saldo com a prestação de contas do contrato.",
+      "Comparando os contratos iniciais de construção, Acopiara contratou por R$ 1.411.993,64 em 2023. Foram R$ 761.710,30 a mais, ou 117,14% de diferença em valores da época. Em Várzea Alegre, a Câmara licitou uma ampliação do prédio em 2021, em processo próprio. A comparação das obras originais usa somente a construção, com cinco anos entre os contratos. Área construída, projetos e preços atualizados são necessários para avaliar se o custo por metro quadrado também foi maior em Acopiara.",
       "Os R$ 1,41 milhão contratados por Acopiara superam a menor proposta de Graça e a estimativa de Penaforte. Em Marco, o contrato de construção foi de R$ 2,73 milhões. São Benedito, mais populoso que Acopiara no Censo 2022, teve proposta de R$ 3,26 milhões para a construção. Quixeramobim teve resultado abaixo de Acopiara, de R$ 914,6 mil, para reformular e readequar um imóvel.",
       "Essas referências mostram a variação dos preços. Para comparar o custo de construção, é preciso obter a área construída, os projetos, a data-base dos orçamentos e os aditivos de cada sede. As fontes verificadas até aqui não sustentam a conclusão de que uma cidade maior contratou uma construção integral equivalente por menos.",
       "e) O que a Câmara ainda pode esclarecer",
@@ -122,6 +124,26 @@
           "Acopiara",
           "Construção · contrato original",
           "R$ 1.411.993,64"
+        ],
+        [
+          "Várzea Alegre",
+          "Construção · contrato original de 2018",
+          "R$ 650.283,34"
+        ],
+        [
+          "Várzea Alegre",
+          "Construção · contrato após o segundo aditivo",
+          "R$ 710.918,80"
+        ],
+        [
+          "Várzea Alegre",
+          "Construção · 9 pagamentos identificados, 2018–2019",
+          "R$ 529.889,14"
+        ],
+        [
+          "Acopiara",
+          "Construção · 26 pagamentos identificados, 2023–2025",
+          "R$ 1.501.389,17"
         ],
         [
           "Graça",
@@ -323,6 +345,41 @@
         "tipo": "Documento público",
         "titulo": "SIM/TCE-CE · empenho 02020001, terceiro aditivo da locação",
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202602"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · licitação original da construção da sede de Várzea Alegre",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/116843/licit/90490"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "CREA-CE · certidão do contrato original e do segundo aditivo de Várzea Alegre, pág. 62",
+        "url": "https://pastosbons.ma.gov.br/anexos-sinc/2023/04/32_procedimento_648b2e6e97de8_0622068001686842990.pdf#page=62"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · empenho original 01030126 de Várzea Alegre, março de 2018",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=178&exercicio_orcamento=201800&codigo_orgao=14&data_referencia_doc=201803"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · empenho 01040080 do aditivo de Várzea Alegre, abril de 2019",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=178&exercicio_orcamento=201900&codigo_orgao=14&data_referencia_doc=201904"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · duas notas de pagamento da construção em Várzea Alegre, outubro de 2018",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=178&exercicio_orcamento=201800&codigo_orgao=14&data_referencia_doc=201810"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "SIM/TCE-CE · nota de pagamento do aditivo de Várzea Alegre, outubro de 2019",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=178&exercicio_orcamento=201900&codigo_orgao=14&data_referencia_doc=201910"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "TCE-CE · licitação da ampliação posterior do prédio de Várzea Alegre, 2021",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/184058/licit/137163"
       }
     ],
     "relacionados": [
@@ -427,6 +484,7 @@
       "a) A Câmara contratou o escritório de Jonathas para quê?",
       "O contrato 02.03.2025-01, da inexigibilidade 001/2025-INX, tem valor de R$ 156 mil por 12 meses para assessoria jurídica da Câmara. O escritório tem CNPJ 48.899.230/0001-60. O instrumento prevê pareceres requisitados pela Procuradoria ou Assessoria Jurídica da Câmara, com assinatura do representante da contratada. O objeto autoriza esse tipo de entrega. A autoria de cada parecer precisa ser verificada no processo respectivo.",
       "O SIM registra 11 pagamentos de R$ 13 mil em 2025, total de R$ 143 mil. Entre janeiro e outubro de 2026, identificamos R$ 130 mil em 10 parcelas de R$ 13 mil, sem marca de estorno. Uma parcela de janeiro saiu pelo contrato original; nove saíram pelo primeiro aditivo. Os empenhos de 2026 somam R$ 156 mil, incluindo R$ 143 mil vinculados ao aditivo e R$ 13 mil ao contrato original. A pesquisa alcança outubro, último mês com dados disponíveis na consulta.",
+      "Quanto outras câmaras contrataram por mês. Em Acopiara, a assessoria jurídica geral foi contratada por R$ 13 mil mensais. Massapê assinou em 2025 contrato de assessoria e consultoria em direito público por R$ 12.800 ao mês, R$ 200 a menos. Em Forquilha, a prorrogação de setembro de 2025 a junho de 2026 fixou R$ 8.200 mensais por assessoria e consultoria jurídica, R$ 4.800 a menos. A comparação usa o preço mensal pactuado. As frequências de atendimento, as entregas e as despesas previstas em cada contrato podem explicar parte das diferenças.",
       "b) Onde a apuração encontrou o nome do advogado",
       "Em quatro licitações de 2025, a ficha do Tribunal de Contas indica expressamente Jonathas Pinho Cavalcante no campo de responsável pelo parecer técnico jurídico. As mesmas fichas identificam separadamente quem adjudicou e homologou. O registro cadastral comprova a atribuição informada ao TCE. A conclusão jurídica e as ressalvas exigem o parecer assinado, com data e referência de página.",
       "A atuação também aparece nas transmissões da Câmara. Em 12 de agosto de 2025, o assessor foi chamado a apresentar subsídios sobre as duas reformas durante a sessão. Em 3 de março de 2026, voltou à tribuna para explicar o projeto de revisão. Na audiência pública de 6 de maio de 2026, o trabalho do advogado voltou a ser mencionado. Essas manifestações documentam participação ao longo do debate legislativo. A atribuição das relatorias e decisões cabe aos atos das comissões e do plenário.",
@@ -517,6 +575,28 @@
           "Lei Orgânica e Regimento Interno",
           "Valor individualizado não identificado",
           "Diário Oficial credita a assessoria nas duas reformas"
+        ]
+      ],
+      [
+        [
+          "Câmara",
+          "Assessoria geral · instrumento e prazo",
+          "Preço pactuado por mês"
+        ],
+        [
+          "Acopiara",
+          "Contrato original de 2025 · 12 meses",
+          "R$ 13.000,00"
+        ],
+        [
+          "Massapê",
+          "Contrato original de 2025 · 12 meses",
+          "R$ 12.800,00"
+        ],
+        [
+          "Forquilha",
+          "Prorrogação de setembro de 2025 a junho de 2026 · 10 meses",
+          "R$ 8.200,00"
         ]
       ],
       [
@@ -721,6 +801,16 @@
         "tipo": "Documento público",
         "titulo": "Assembleia Legislativa do Ceará · justificativa do PL 1.025/2023, página 2, vínculo familiar",
         "url": "https://www2.al.ce.gov.br/legislativo/tramit2023/pl1025_23.pdf#page=2"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara de Massapê · contrato 2025.01.02.03, cláusula 4.1, pág. 3",
+        "url": "https://storage.googleapis.com/storage.itransparencia.com.br/52/contratos/1257/e4trMNlpympdD8qhnRJmKLeZG4xjnrRZZCjwvH2q.pdf#page=3"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara de Forquilha · prorrogação da assessoria jurídica e valor mensal",
+        "url": "https://www.camaraforquilha.ce.gov.br/contrato/1356"
       }
     ],
     "relacionados": [
@@ -783,21 +873,21 @@
         "legenda": "A publicação oficial credita a assessoria de Jonathas Pinho na reforma da Lei Orgânica.",
         "doc": "Diário Oficial dos Municípios · publicação da Câmara",
         "url": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D",
-        "apos": 6
+        "apos": 7
       },
       {
         "img": "/img/recortes/camara-juridico-prefeitura.webp",
         "legenda": "Na ficha da inexigibilidade das quatro secretarias, o TCE identifica o objeto e a responsável Maria Ivânia de Araújo Ferreira.",
         "doc": "Portal de Licitações do TCE-CE · ficha IN-002/2025-DIV",
         "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/243799/licit/45519",
-        "apos": 13
+        "apos": 14
       },
       {
         "img": "/img/recortes/camara-parentesco-alece.webp",
         "legenda": "A justificativa do PL 1.025/2023 identifica Vilmar e Simone entre os filhos de Antônio Capistrano Martins e Raimunda Félix Martins.",
         "doc": "Assembleia Legislativa do Ceará · justificativa do projeto, página 2",
         "url": "https://www2.al.ce.gov.br/legislativo/tramit2023/pl1025_23.pdf#page=2",
-        "apos": 15
+        "apos": 16
       }
     ]
   },
@@ -830,6 +920,7 @@
       "O CNPJ 51.337.134/0001-33 foi aberto em Fortaleza em julho de 2023, segundo o registro cadastral reunido no dossiê. A razão social ali é João Orleans Alves Rodrigues Junior Sociedade Individual de Advocacia. O mesmo CNPJ aparece como Rodrigues & Rocha Advogados Associados no PNCP e nos extratos do Crato, que identificam João Orleans como representante. A identidade do fornecedor foi cruzada pelo CNPJ. A presença de “Rocha” na denominação usada em contratações não identifica, por si só, outro sócio.",
       "Em 2025, as notas de pagamento vinculadas a esse CNPJ somam R$ 145 mil. São R$ 60 mil em práticas de gestão, R$ 49 mil em Plano de Integridade e R$ 36 mil em gestão por competências. No pregão de práticas de gestão, o PNCP registra estimativa de R$ 390.399,96 e R$ 288 mil homologados. A Icontec ficou com R$ 198 mil em dois itens e Rodrigues & Rocha com R$ 90 mil em um item. O portal da Câmara também mostra R$ 7.500 pagos a esse escritório por práticas de gestão em 26 de agosto de 2026.",
       "O contrato 05.07.2025-02, de R$ 90 mil, liga a parcela do escritório no pregão de práticas de gestão a um objeto específico no PNCP: serviços jurídicos de governança e proteção de dados. Nas despesas de 2026, a Câmara continua descrevendo os pagamentos sob o rótulo amplo do pregão. O SIM mostra R$ 90 mil empenhados em 2026: R$ 30 mil no contrato original e R$ 60 mil no primeiro aditivo. Até outubro, foram dez pagamentos de R$ 7.500, totalizando R$ 75 mil. Em 2025 e de janeiro a outubro de 2026, o escritório recebeu R$ 220 mil em Acopiara.",
+      "Quanto custa a proteção de dados em Várzea Alegre. O registro do PNCP para o contrato 05.07.2025-02 de Acopiara apresenta 12 parcelas de R$ 7.500, num total de R$ 90 mil, na vigência informada de maio de 2026 a maio de 2027. Várzea Alegre contratou, em fevereiro de 2026, 12 meses de serviços jurídicos de direito digital e monitoramento em proteção de dados por R$ 10 mil mensais, ou R$ 120 mil. Na comparação desses instrumentos, Acopiara contratou por R$ 2.500 a menos por mês, diferença de 25%. Os objetos se aproximam pela proteção de dados. Para comparar o custo por entrega, ainda é preciso conferir as tarefas previstas e os produtos aceitos em cada Câmara.",
       "d) Onde mais o escritório foi contratado",
       "A busca pelo mesmo CNPJ confirmou 12 instrumentos em outras seis câmaras cearenses, de setembro de 2024 em diante. Eles somam R$ 1.770.990 em valores contratuais publicados. Cascavel contratou revisão de regimento, Russas e Crato contrataram serviços para o Procon Legislativo, e outros contratos cobrem proteção de dados, técnica legislativa ou gestão. A soma corresponde às fichas e extratos em que confirmamos o CNPJ. Pagamentos fora de Acopiara e a lista integral de vínculos exigem consulta em cada órgão.",
       "No Crato, Rodrigues & Rocha, Solutions e Icontec tiveram contratos do mesmo processo 1404.01/2025, em lotes distintos. Em Itaitinga, achamos contrato de R$ 480 mil em 2025 por dois lotes de práticas de gestão. Esses registros permitem comparar objeto, preço, prazo e entrega. A presença dos mesmos fornecedores em mais de um órgão é um dado de mercado, que precisa ser cruzado com a concorrência e o objeto de cada lote antes de qualquer conclusão.",
@@ -1025,6 +1116,23 @@
           "Total dos três grupos",
           "R$ 3.238.844,16",
           "R$ 3.245.692,63"
+        ]
+      ],
+      [
+        [
+          "Câmara",
+          "Contrato de proteção de dados · 12 meses",
+          "Valor mensal e total"
+        ],
+        [
+          "Acopiara",
+          "Adequação, governança, conformidade e monitoramento",
+          "R$ 7.500 por mês · R$ 90.000"
+        ],
+        [
+          "Várzea Alegre",
+          "Direito digital e monitoramento em proteção de dados",
+          "R$ 10.000 por mês · R$ 120.000"
         ]
       ]
     ],
@@ -1228,6 +1336,11 @@
         "tipo": "Documento público",
         "titulo": "Apuração do reajuste para 2027",
         "url": "https://acopiaratransparente.com.br/noticia/aumento-assessores-camara-acopiara-2027/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara de Várzea Alegre · contrato 001-03.02.2026, preço e quantidade na pág. 2",
+        "url": "https://www.camaravarzeaalegre.ce.gov.br/contratos/166/00103.02.2026_2026_0000001.PDF#page=2"
       }
     ],
     "relacionados": [

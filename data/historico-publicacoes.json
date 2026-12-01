@@ -1563,8 +1563,8 @@
     },
     "caso/sede-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-12-01T07:03:55-03:00",
-      "contentHash": "1ae6f3febfc93c15cdb3125d6c82b944946aa75778bec641e4335e6319c742a1",
+      "updatedAt": "2026-12-01T11:47:34-03:00",
+      "contentHash": "18a7ff017b02b9570b16921deea081f42d81e2ac19a3df97bc20606658c67d96",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1581,13 +1581,17 @@
         {
           "at": "2026-12-01T07:03:55-03:00",
           "description": "Inclui o total de pagamentos identificados na manchete e detalha a construção desde 2023, a fiscalização, o aluguel, a preparação da sede e a inauguração."
+        },
+        {
+          "at": "2026-12-01T11:47:34-03:00",
+          "description": "Compara o preço inicial das obras com Várzea Alegre e documenta o aditivo e os pagamentos localizados."
         }
       ]
     },
     "caso/assessorias-juridicas-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-12-01T06:50:10-03:00",
-      "contentHash": "6ef14143e1b45e6e9f7674278a25ce1083f6fec0d0165bb2767c053014140da3",
+      "updatedAt": "2026-12-01T11:47:34-03:00",
+      "contentHash": "431964e54c7b83058292d48f123f851c23b5b127889d1ef1acbe61d29466dda0",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1612,13 +1616,17 @@
         {
           "at": "2026-12-01T06:50:10-03:00",
           "description": "Traz à manchete o total pago pelo contrato de assessoria jurídica geral."
+        },
+        {
+          "at": "2026-12-01T11:47:34-03:00",
+          "description": "Compara o preço mensal de assessoria jurídica geral em Acopiara, Massapê e Forquilha."
         }
       ]
     },
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
-      "updatedAt": "2026-12-01T00:06:17-03:00",
-      "contentHash": "d2a9e84d4ea0bfac699f14041e5106a7b59fbaf66cfe95dc76926c0f0a38817d",
+      "updatedAt": "2026-12-01T11:47:34-03:00",
+      "contentHash": "c0f87999445012661c1590c9f94082474a7d7caf0b4138da9feb5a037c39d492",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
@@ -1631,6 +1639,10 @@
         {
           "at": "2026-12-01T00:06:17-03:00",
           "description": "Acrescenta registro visual de empenho e identificação dos responsáveis."
+        },
+        {
+          "at": "2026-12-01T11:47:34-03:00",
+          "description": "Compara os valores pactuados para serviços jurídicos de proteção de dados em Acopiara e Várzea Alegre."
         }
       ]
     },
