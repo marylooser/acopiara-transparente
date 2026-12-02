@@ -1762,14 +1762,18 @@
     },
     "noticia/sessao-camara-mcmv-01-12-2026": {
       "registeredAt": "2026-12-02T14:27:08-03:00",
-      "updatedAt": "2026-12-02T14:27:08-03:00",
+      "updatedAt": "2026-12-02T15:06:26-03:00",
       "events": [
         {
           "at": "2026-12-02T14:27:08-03:00",
           "description": "Publicação do recorte das 40 casas na 35ª Sessão Ordinária (01/12/2026), com minutos do vídeo oficial."
+        },
+        {
+          "at": "2026-12-02T15:06:26-03:00",
+          "description": "Corrige a proporção entre vagas e famílias aptas: uma casa para aproximadamente 19 famílias, não probabilidade individual. Atualiza também o quadro de números e o PDF editorial."
         }
       ],
-      "contentHash": "6c4a566578bea8c4f5f63e8b4e6acefdbec35c8456e3b0065e8d163777851d78"
+      "contentHash": "87194344f58b143a3b6cad5b93dffe798cc12cf81b477c9c94ea5e7356534c83"
     }
   }
 }
