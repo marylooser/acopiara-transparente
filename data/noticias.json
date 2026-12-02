@@ -1,5 +1,648 @@
 [
   {
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y",
+    "sessao": true,
+    "recortes": [],
+    "id": "mcmv-segunda-sessao-camara-2026",
+    "cena": "Habitação",
+    "tags": [
+      "Habitação",
+      "Câmara",
+      "Transparência"
+    ],
+    "titulo": "40 casas, 746 aptos e nenhuma pontuação na lista: famílias voltam à Câmara de Acopiara",
+    "subtitulo": "Vereador anuncia cobrança ao Ministério Público; diferença de R$ 350 entre o teto do edital e a faixa federal continua sem explicação documentada.",
+    "fato": "A seleção das 40 moradias voltou à Câmara em 1º de dezembro, pela segunda sessão consecutiva, conforme os trechos transcritos disponíveis. O Diário Oficial confirma 746 candidatos aptos, mas a lista final consultada não mostra as notas nem a ordem por pontuação.",
+    "contexto": [
+      "A errata publicada em 25/11 confirma 728 aptos iniciais e 18 recursos deferidos. A lista de 19/11 identifica 40 selecionados, sem notas publicadas nesse ato. A Prefeitura descreve seleção municipal seguida de validação cadastral pela Caixa.",
+      "A investigação anterior identificou no item 3.1.2 do edital teto de R$ 2.850; a Portaria MCID 333/2026 atualizou a Faixa Urbano 1 para R$ 3.200. A diferença é de R$ 350. Ainda falta identificar quantas famílias foram indeferidas exclusivamente por essa diferença.",
+      "Nota de verificação: as referências à sessão provêm dos trechos de transcrição disponíveis à apuração, com minutagem indicada. A reprodução independente da gravação e a ata ainda precisam ser conferidas."
+    ],
+    "numeros": [
+      {
+        "n": "746",
+        "t": "aptos confirmados na errata"
+      },
+      {
+        "n": "40",
+        "t": "moradias"
+      },
+      {
+        "n": "706",
+        "t": "diferença entre aptos e vagas"
+      },
+      {
+        "n": "R$ 350",
+        "t": "diferença entre os limites"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "20:46 • Jeffinho",
+        "d": "Segundo o trecho transcrito, disse que os presentes estavam num lugar de pouca iniciativa e afirmou que nenhum vereador contrataria advogado para investigar a seleção. A fala não demonstra que houve sorteio.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1246s"
+      },
+      {
+        "t": "28:27 • Sheila",
+        "d": "A líder do governo lembrou que o secretário já comparecera à Câmara e orientou os presentes a procurar a STDS.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1707s"
+      },
+      {
+        "t": "32:04 • Tiago do Umari",
+        "d": "Questionou os limites de renda, cobrou a classificação, atribuiu à Prefeitura as indicações e anunciou que pediria ao Ministério Público a planilha de pontos. A promessa não comprova que a representação foi protocolada.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1924s"
+      }
+    ],
+    "analise": [
+      "O resultado publicado não permite reconstruir a seleção por notas. A responsabilidade de demonstrar como a classificação foi feita não pode ser transferida às famílias ou à Caixa, pois o próprio resultado distingue seleção municipal e validação federal.",
+      "A diferença entre os tetos exige auditoria dos indeferimentos por renda, sem presumir que todas as famílias nessa faixa tenham direito automático à moradia. A seleção também depende de outros critérios e prioridades.",
+      "A STDS deve apresentar pontuação, cotas, desempates, recursos e protocolos da Caixa, preservando dados pessoais. A Câmara deve informar quais pedidos foram formalizados. O espaço permanece aberto às explicações da Prefeitura, dos vereadores e da Caixa."
+    ],
+    "perguntas": [
+      "Qual a planilha anonimizada de pontos dos 746 aptos?",
+      "Quantos indeferimentos ocorreram exclusivamente pela diferença de renda?",
+      "Qual o número de protocolo do pedido ao MP anunciado por Tiago?"
+    ],
+    "casos": [
+      "mcmv-40-familias"
+    ],
+    "agentes": [
+      "Tiago do Umari",
+      "Jeffinho",
+      "Sheila",
+      "Secretaria do Trabalho e Desenvolvimento Social",
+      "Caixa Econômica Federal"
+    ],
+    "documentos": [
+      {
+        "t": "Sessão de 01/12 • Jeffinho, 20:46",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1246s"
+      },
+      {
+        "t": "Sheila, 28:27",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1707s"
+      },
+      {
+        "t": "Tiago do Umari, 32:04",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1924s"
+      },
+      {
+        "t": "Errata de 25/11",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
+      },
+      {
+        "t": "Resultado de 19/11",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/DE2B90F1"
+      },
+      {
+        "t": "Regulamentação federal",
+        "u": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-fnhis-sub-50-1/regulamentacao-do-minha-casa-minha-vida-fnhis-sub-50"
+      }
+    ],
+    "materia": {
+      "intro": "A seleção das 40 moradias voltou à Câmara em 1º de dezembro, pela segunda sessão consecutiva, conforme os trechos transcritos disponíveis. O Diário Oficial confirma 746 candidatos aptos, mas a lista final consultada não mostra as notas nem a ordem por pontuação.",
+      "problema": "O resultado publicado não permite reconstruir a seleção por notas. A responsabilidade de demonstrar como a classificação foi feita não pode ser transferida às famílias ou à Caixa, pois o próprio resultado distingue seleção municipal e validação federal.",
+      "direitos": [],
+      "efeitos_coletivos": "A diferença entre os tetos exige auditoria dos indeferimentos por renda, sem presumir que todas as famílias nessa faixa tenham direito automático à moradia. A seleção também depende de outros critérios e prioridades.",
+      "efeitos_bem_publico": "A STDS deve apresentar pontuação, cotas, desempates, recursos e protocolos da Caixa, preservando dados pessoais. A Câmara deve informar quais pedidos foram formalizados. O espaço permanece aberto às explicações da Prefeitura, dos vereadores e da Caixa.",
+      "consequencias": "A conclusão sobre eventual irregularidade depende dos documentos indicados e da manifestação dos responsáveis.",
+      "tomadas": [],
+      "cabiveis": [
+        "Qual a planilha anonimizada de pontos dos 746 aptos?",
+        "Quantos indeferimentos ocorreram exclusivamente pela diferença de renda?",
+        "Qual o número de protocolo do pedido ao MP anunciado por Tiago?"
+      ],
+      "conclusao": "A STDS deve apresentar pontuação, cotas, desempates, recursos e protocolos da Caixa, preservando dados pessoais. A Câmara deve informar quais pedidos foram formalizados. O espaço permanece aberto às explicações da Prefeitura, dos vereadores e da Caixa.",
+      "destino_recursos": {
+        "titulo": "Para onde deveria ir o dinheiro?",
+        "paragrafos": [
+          "O financiamento do FNHIS Sub 50 destina-se à provisão habitacional. A classificação auditável permite verificar se as unidades chegam às famílias conforme os critérios do programa; não há novo pagamento apurado nesta atualização."
+        ]
+      }
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y",
+    "sessao": true,
+    "recortes": [],
+    "id": "codigo-etica-camara-acopiara-2026",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara",
+      "Contratos",
+      "Ética"
+    ],
+    "titulo": "Câmara contrata elaboração de Código de Ética por R$ 55,9 mil: quem escreveu o texto aprovado?",
+    "subtitulo": "Contrato de outubro de 2026 com Renato Novais; os R$ 145 mil pagos a Rodrigues & Rocha em 2025 correspondem a outros objetos identificados.",
+    "fato": "O trecho de 43:16 da sessão indica aprovação do Projeto de Resolução 006/2026. O portal da Câmara identifica contratação específica de Renato Novais Sociedade Individual de Advocacia em 08/10/2026, processo 0000120260921000142, dispensa 10.01.2026-13, contrato 202610080001/2026.",
+    "contexto": [
+      "Espelhos dos dados do PNCP indicam R$ 58.050 estimados e R$ 55.900 homologados/contratados. O valor precisa ser reconciliado com o instrumento original e as notas de pagamento. O contrato cadastrado tem vigência até 31/12/2026.",
+      "A apuração anterior identificou R$ 145 mil pagos a Rodrigues & Rocha em 2025: R$ 60 mil por práticas de gestão, R$ 49 mil pelo Plano de Integridade e R$ 36 mil por gestão por competências. São objetos distintos; não foi localizada contratação específica de Código de Ética em 2025.",
+      "Nota de verificação: as referências à sessão provêm dos trechos de transcrição disponíveis à apuração, com minutagem indicada. A reprodução independente da gravação e a ata ainda precisam ser conferidas."
+    ],
+    "numeros": [
+      {
+        "n": "R$ 55,9 mil",
+        "t": "valor indicado no registro de contratação de 2026"
+      },
+      {
+        "n": "R$ 145 mil",
+        "t": "pagamentos anteriores a Rodrigues & Rocha por três objetos"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "43:16 • Projeto de Resolução 006/2026",
+        "d": "Trecho transcrito indica aprovação; falta conferir ata, texto aprovado e publicação.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=2596s"
+      },
+      {
+        "t": "Contrato específico",
+        "d": "A Câmara identifica Renato Novais como contratado para elaboração e formalização do Código de Ética. Contratado não equivale automaticamente a autor exclusivo do texto final.",
+        "fonte": "Portal de contratos da Câmara"
+      }
+    ],
+    "analise": [
+      "O Legislativo contratou consultoria para produzir uma norma que disciplina a própria atuação parlamentar. O cidadão tem direito a conhecer o produto entregue, o preço efetivo e as responsabilidades de cada participante.",
+      "O contrato de 2026 não pode ser confundido com os serviços de gestão de 2025 nem somado a pagamentos como se já estivesse quitado. O Plano de Integridade pode ter interface temática com o Código, mas sobreposição depende do cotejo de escopos e entregas.",
+      "A Câmara e os escritórios envolvidos podem esclarecer autoria, pareceres, atestes e eventual participação da assessoria jurídica permanente. Não se demonstrou duplicidade ou pagamento indevido."
+    ],
+    "perguntas": [
+      "Qual a íntegra assinada do contrato e o termo de referência?",
+      "Onde estão o texto entregue, as versões, os pareceres e o ateste?",
+      "Quais empenhos, liquidações e pagamentos correspondem ao contrato?",
+      "Qual foi a contribuição do Plano de Integridade de 2025?"
+    ],
+    "casos": [
+      "consultorias-camara-acopiara",
+      "assessorias-juridicas-camara-acopiara"
+    ],
+    "agentes": [
+      "Câmara Municipal",
+      "Renato Novais Sociedade Individual de Advocacia",
+      "Rodrigues & Rocha"
+    ],
+    "documentos": [
+      {
+        "t": "Sessão • 43:16",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=2596s"
+      },
+      {
+        "t": "Câmara • contrato 202610080001/2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/87/resumo/"
+      },
+      {
+        "t": "PNCP • contratação 13/2026",
+        "u": "https://pncp.gov.br/app/editais/06748321000155/2026/13"
+      },
+      {
+        "t": "Espelho do valor contratual",
+        "u": "https://olhobr.com.br/municipio/2300309-acopiara-ce"
+      }
+    ],
+    "materia": {
+      "intro": "O trecho de 43:16 da sessão indica aprovação do Projeto de Resolução 006/2026. O portal da Câmara identifica contratação específica de Renato Novais Sociedade Individual de Advocacia em 08/10/2026, processo 0000120260921000142, dispensa 10.01.2026-13, contrato 202610080001/2026.",
+      "problema": "O Legislativo contratou consultoria para produzir uma norma que disciplina a própria atuação parlamentar. O cidadão tem direito a conhecer o produto entregue, o preço efetivo e as responsabilidades de cada participante.",
+      "direitos": [],
+      "efeitos_coletivos": "O contrato de 2026 não pode ser confundido com os serviços de gestão de 2025 nem somado a pagamentos como se já estivesse quitado. O Plano de Integridade pode ter interface temática com o Código, mas sobreposição depende do cotejo de escopos e entregas.",
+      "efeitos_bem_publico": "A Câmara e os escritórios envolvidos podem esclarecer autoria, pareceres, atestes e eventual participação da assessoria jurídica permanente. Não se demonstrou duplicidade ou pagamento indevido.",
+      "consequencias": "A conclusão sobre eventual irregularidade depende dos documentos indicados e da manifestação dos responsáveis.",
+      "tomadas": [],
+      "cabiveis": [
+        "Qual a íntegra assinada do contrato e o termo de referência?",
+        "Onde estão o texto entregue, as versões, os pareceres e o ateste?",
+        "Quais empenhos, liquidações e pagamentos correspondem ao contrato?",
+        "Qual foi a contribuição do Plano de Integridade de 2025?"
+      ],
+      "conclusao": "A Câmara e os escritórios envolvidos podem esclarecer autoria, pareceres, atestes e eventual participação da assessoria jurídica permanente. Não se demonstrou duplicidade ou pagamento indevido.",
+      "destino_recursos": {
+        "titulo": "Para onde deveria ir o dinheiro?",
+        "paragrafos": [
+          "O valor contratado se refere à elaboração e formalização do Código de Ética da Câmara. A entrega deve ser demonstrada pelo texto, produtos e atestes do contrato; pagamento ainda não conciliado."
+        ]
+      }
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y",
+    "sessao": true,
+    "recortes": [],
+    "id": "vaquejada-haras-calendario-acopiara-2026",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Cultura",
+      "Câmara",
+      "Transparência"
+    ],
+    "titulo": "Projeto inclui vaquejada de parque no calendário de Acopiara: quem organiza e haverá dinheiro público?",
+    "fato": "Aos 4:18 da sessão, a transcrição indica leitura do PL 024/2026, atribuído à presidente Simone Félix, sobre inclusão da vaquejada Parque Haras Manoel Camilo no calendário oficial.",
+    "contexto": [
+      "A íntegra do projeto, a situação legislativa, a titularidade do parque e a identidade do organizador não foram confirmadas. Não foi localizado instrumento de repasse específico nesta pesquisa.",
+      "Nota de verificação: as referências à sessão provêm dos trechos de transcrição disponíveis à apuração, com minutagem indicada. A reprodução independente da gravação e a ata ainda precisam ser conferidas."
+    ],
+    "numeros": [
+      {
+        "n": "024/2026",
+        "t": "projeto citado"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "4:18 • leitura do projeto",
+        "d": "O registro transcrito identifica o evento proposto; não comprova aprovação, propriedade ou subsídio.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=258s"
+      }
+    ],
+    "analise": [
+      "Incluir um evento no calendário não equivale, por si só, a autorizar repasse. O interesse público exige que sejam identificados o promotor e os critérios de apoio municipal.",
+      "A Câmara pode apresentar o projeto e a justificativa, e a Prefeitura deve informar se haverá custeio, cessão de estrutura, pessoal ou patrocínio. Não há prova de beneficiário privado ou gasto neste recorte."
+    ],
+    "perguntas": [
+      "Quem é o proprietário e quem promove o evento?",
+      "O projeto contém previsão de despesas?",
+      "Há contrato, convênio, patrocínio ou cessão de serviços?"
+    ],
+    "casos": [
+      "festeja-2025",
+      "festeja-2026-pop-som"
+    ],
+    "agentes": [
+      "Simone Félix",
+      "Câmara Municipal"
+    ],
+    "documentos": [
+      {
+        "t": "Sessão • 4:18",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=258s"
+      },
+      {
+        "t": "Portal legislativo",
+        "u": "https://camaraacopiara.ce.gov.br/"
+      },
+      {
+        "t": "PNCP",
+        "u": "https://pncp.gov.br/"
+      }
+    ],
+    "materia": {
+      "intro": "Aos 4:18 da sessão, a transcrição indica leitura do PL 024/2026, atribuído à presidente Simone Félix, sobre inclusão da vaquejada Parque Haras Manoel Camilo no calendário oficial.",
+      "problema": "Incluir um evento no calendário não equivale, por si só, a autorizar repasse. O interesse público exige que sejam identificados o promotor e os critérios de apoio municipal.",
+      "direitos": [],
+      "efeitos_coletivos": "A Câmara pode apresentar o projeto e a justificativa, e a Prefeitura deve informar se haverá custeio, cessão de estrutura, pessoal ou patrocínio. Não há prova de beneficiário privado ou gasto neste recorte.",
+      "efeitos_bem_publico": "A Câmara pode apresentar o projeto e a justificativa, e a Prefeitura deve informar se haverá custeio, cessão de estrutura, pessoal ou patrocínio. Não há prova de beneficiário privado ou gasto neste recorte.",
+      "consequencias": "A conclusão sobre eventual irregularidade depende dos documentos indicados e da manifestação dos responsáveis.",
+      "tomadas": [],
+      "cabiveis": [
+        "Quem é o proprietário e quem promove o evento?",
+        "O projeto contém previsão de despesas?",
+        "Há contrato, convênio, patrocínio ou cessão de serviços?"
+      ],
+      "conclusao": "A Câmara pode apresentar o projeto e a justificativa, e a Prefeitura deve informar se haverá custeio, cessão de estrutura, pessoal ou patrocínio. Não há prova de beneficiário privado ou gasto neste recorte."
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y",
+    "sessao": true,
+    "recortes": [],
+    "id": "calcamento-cacimbas-noe-trussu-2026",
+    "cena": "Obras e infraestrutura",
+    "tags": [
+      "Obras",
+      "Trussu",
+      "Saneamento"
+    ],
+    "titulo": "TCE registra R$ 124 mil para calçamento em Cacimbas do Noé; vereador cobra obra inacabada no distrito",
+    "subtitulo": "A contratação por dispensa foi divulgada em maio; ainda é preciso confirmar se corresponde ao trecho citado na tribuna.",
+    "fato": "Aos 18:16, Mundoca relata calçamento inacabado, ausência de meio-fio e preocupação com as chuvas na localidade identificada na transcrição como Vila Casas dos Noé. Também cobra esgotos em São Paulino e Trussu. O TCE registra obra de pavimentação em Vila Cacimbas do Noé, distrito de Trussu.",
+    "contexto": [
+      "A ficha DE-010/2026 identifica Real Serviços Eireli, CNPJ 37.452.665/0001-46, por R$ 124.029,39, ordenador Francisco Rubens Félix Martins e responsável pela dispensa José Willian Pereira da Silva. O aviso foi publicado em 26/05.",
+      "O PNCP, por espelho de dados, indica MAPP 3493 e estimativa de R$ 126.565,80. O contrato 202606120001/2026 aparece em espelhos com data de 12/06; falta conferir instrumento, prazo e medições. A equivalência entre os nomes da localidade ainda precisa ser validada.",
+      "Nota de verificação: as referências à sessão provêm dos trechos de transcrição disponíveis à apuração, com minutagem indicada. A reprodução independente da gravação e a ata ainda precisam ser conferidas."
+    ],
+    "numeros": [
+      {
+        "n": "R$ 124.029,39",
+        "t": "valor registrado no TCE"
+      },
+      {
+        "n": "DE-010/2026",
+        "t": "processo administrativo"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "18:16 • Mundoca",
+        "d": "Relatou obra incompleta e problemas de esgoto, sem que o estado físico tenha sido vistoriado pela apuração.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1096s"
+      },
+      {
+        "t": "TCE-CE",
+        "d": "Ficha identifica empresa, objeto, valor e responsáveis pela dispensa.",
+        "fonte": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/269217/licit/54718"
+      }
+    ],
+    "analise": [
+      "A existência de contratação para pavimentação não prova que a obra mencionada é a mesma nem que há atraso contratual. A ordem de serviço, projeto e medições precisam localizar as ruas e os serviços previstos, inclusive meio-fio.",
+      "Se confirmada a correspondência, a Secretaria e a empresa devem esclarecer cronograma, percentual executado, providências antes das chuvas e pagamentos efetivos. Os esgotos citados exigem identificação de intervenções próprias; não foram vinculados automaticamente ao contrato de calçamento."
+    ],
+    "perguntas": [
+      "Qual a ordem de serviço e prazo vigente?",
+      "Quais ruas e quantidades constam do projeto?",
+      "Quanto foi medido, liquidado e pago?",
+      "Quem fiscalizou e quais providências foram tomadas para os esgotos?"
+    ],
+    "casos": [],
+    "agentes": [
+      "Mundoca",
+      "Francisco Rubens Félix Martins",
+      "José Willian Pereira da Silva",
+      "Real Serviços Eireli"
+    ],
+    "documentos": [
+      {
+        "t": "Sessão • 18:16",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1096s"
+      },
+      {
+        "t": "TCE-CE • DE-010/2026",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/269217/licit/54718"
+      },
+      {
+        "t": "PNCP • aviso de contratação",
+        "u": "https://pncp.gov.br/app/editais/07847379000119/2026/42"
+      },
+      {
+        "t": "Espelho do aviso e MAPP 3493",
+        "u": "https://buscarlicitacao.com.br/licitacao/ce/acopiara/07847379000119-1-000042/2026/aviso-de-contratacao-direta-no-de-010-2026-2026"
+      }
+    ],
+    "materia": {
+      "intro": "Aos 18:16, Mundoca relata calçamento inacabado, ausência de meio-fio e preocupação com as chuvas na localidade identificada na transcrição como Vila Casas dos Noé. Também cobra esgotos em São Paulino e Trussu. O TCE registra obra de pavimentação em Vila Cacimbas do Noé, distrito de Trussu.",
+      "problema": "A existência de contratação para pavimentação não prova que a obra mencionada é a mesma nem que há atraso contratual. A ordem de serviço, projeto e medições precisam localizar as ruas e os serviços previstos, inclusive meio-fio.",
+      "direitos": [],
+      "efeitos_coletivos": "Se confirmada a correspondência, a Secretaria e a empresa devem esclarecer cronograma, percentual executado, providências antes das chuvas e pagamentos efetivos. Os esgotos citados exigem identificação de intervenções próprias; não foram vinculados automaticamente ao contrato de calçamento.",
+      "efeitos_bem_publico": "Se confirmada a correspondência, a Secretaria e a empresa devem esclarecer cronograma, percentual executado, providências antes das chuvas e pagamentos efetivos. Os esgotos citados exigem identificação de intervenções próprias; não foram vinculados automaticamente ao contrato de calçamento.",
+      "consequencias": "A conclusão sobre eventual irregularidade depende dos documentos indicados e da manifestação dos responsáveis.",
+      "tomadas": [],
+      "cabiveis": [
+        "Qual a ordem de serviço e prazo vigente?",
+        "Quais ruas e quantidades constam do projeto?",
+        "Quanto foi medido, liquidado e pago?",
+        "Quem fiscalizou e quais providências foram tomadas para os esgotos?"
+      ],
+      "conclusao": "Se confirmada a correspondência, a Secretaria e a empresa devem esclarecer cronograma, percentual executado, providências antes das chuvas e pagamentos efetivos. Os esgotos citados exigem identificação de intervenções próprias; não foram vinculados automaticamente ao contrato de calçamento.",
+      "destino_recursos": {
+        "titulo": "Para onde deveria ir o dinheiro?",
+        "paragrafos": [
+          "O objeto registrado é pavimentação em paralelepípedo na Vila Cacimbas do Noé. O valor cadastrado não comprova pagamento ou execução. O projeto básico deve definir os itens e as quantidades financiadas."
+        ]
+      }
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y",
+    "sessao": true,
+    "recortes": [],
+    "id": "drenagem-vila-esperanca-mutiroes-2026",
+    "cena": "Obras e infraestrutura",
+    "tags": [
+      "Saneamento",
+      "Câmara",
+      "Infraestrutura"
+    ],
+    "titulo": "Mutirões 4 e 5 da Vila Esperança: vereadores cobram drenagem e governo diz que serviço está em execução",
+    "fato": "Nos trechos de 55:42 e 58:25, a transcrição identifica cobranças de Charles e Maninho sobre drenagem e esgoto da Vila Esperança e manifestação de Robério de que o serviço estaria em execução.",
+    "contexto": [
+      "O TCE registra a concorrência CE-018/2025 para manutenção viária, esgotos e passagens molhadas na sede e distritos, com valor de R$ 4.263.442,70 repetido em registros de fornecedores. O dado é pista de pesquisa, não comprovação de que o objeto atende aos mutirões; não se somam os registros repetidos.",
+      "Nota de verificação: as referências à sessão provêm dos trechos de transcrição disponíveis à apuração, com minutagem indicada. A reprodução independente da gravação e a ata ainda precisam ser conferidas."
+    ],
+    "numeros": [
+      {
+        "n": "4 e 5",
+        "t": "mutirões mencionados"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "55:42 e 58:25 • debate",
+        "d": "Os trechos registram cobrança e resposta de execução; a atribuição minuto a minuto e o estágio físico devem ser conferidos.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=3342s"
+      }
+    ],
+    "analise": [
+      "A população precisa saber quais ruas serão atendidas, quando o serviço ficará pronto e se a intervenção é drenagem pluvial ou esgotamento sanitário. São sistemas diferentes e podem envolver órgãos distintos.",
+      "A declaração de execução é contraponto relevante, mas não substitui ordem de serviço, cronograma, medições ou vistoria. A Prefeitura e a prestadora competente podem indicar o contrato e as entregas."
+    ],
+    "perguntas": [
+      "Qual o projeto, contrato e responsável pela obra?",
+      "Quais vias e prazos foram definidos?",
+      "Qual o percentual de execução e o registro de fiscalização?"
+    ],
+    "casos": [],
+    "agentes": [
+      "Robério",
+      "Charles",
+      "Maninho",
+      "Secretaria de Infraestrutura"
+    ],
+    "documentos": [
+      {
+        "t": "Sessão • 55:42",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=3342s"
+      },
+      {
+        "t": "Sessão • 58:25",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=3505s"
+      },
+      {
+        "t": "TCE-CE • CE-018/2025, referência a verificar",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/252188/licit/178915"
+      }
+    ],
+    "materia": {
+      "intro": "Nos trechos de 55:42 e 58:25, a transcrição identifica cobranças de Charles e Maninho sobre drenagem e esgoto da Vila Esperança e manifestação de Robério de que o serviço estaria em execução.",
+      "problema": "A população precisa saber quais ruas serão atendidas, quando o serviço ficará pronto e se a intervenção é drenagem pluvial ou esgotamento sanitário. São sistemas diferentes e podem envolver órgãos distintos.",
+      "direitos": [],
+      "efeitos_coletivos": "A declaração de execução é contraponto relevante, mas não substitui ordem de serviço, cronograma, medições ou vistoria. A Prefeitura e a prestadora competente podem indicar o contrato e as entregas.",
+      "efeitos_bem_publico": "A declaração de execução é contraponto relevante, mas não substitui ordem de serviço, cronograma, medições ou vistoria. A Prefeitura e a prestadora competente podem indicar o contrato e as entregas.",
+      "consequencias": "A conclusão sobre eventual irregularidade depende dos documentos indicados e da manifestação dos responsáveis.",
+      "tomadas": [],
+      "cabiveis": [
+        "Qual o projeto, contrato e responsável pela obra?",
+        "Quais vias e prazos foram definidos?",
+        "Qual o percentual de execução e o registro de fiscalização?"
+      ],
+      "conclusao": "A declaração de execução é contraponto relevante, mas não substitui ordem de serviço, cronograma, medições ou vistoria. A Prefeitura e a prestadora competente podem indicar o contrato e as entregas."
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y",
+    "sessao": true,
+    "recortes": [],
+    "id": "quedas-energia-enel-acopiara-dezembro-2026",
+    "cena": "Estradas e ruas",
+    "tags": [
+      "Energia",
+      "Serviços públicos",
+      "Câmara"
+    ],
+    "titulo": "Vereador relata quedas diárias de energia entre 18h e 19h e perda de leite em Acopiara",
+    "fato": "Aos 10:08, Dênis cobra a Enel por interrupções recorrentes no início da noite e relata perda de leite, segundo o trecho transcrito.",
+    "contexto": [
+      "A frequência e os prejuízos ainda não foram aferidos por protocolos, registros da concessionária ou comprovantes de perdas.",
+      "Nota de verificação: as referências à sessão provêm dos trechos de transcrição disponíveis à apuração, com minutagem indicada. A reprodução independente da gravação e a ata ainda precisam ser conferidas."
+    ],
+    "numeros": [
+      {
+        "n": "18h–19h",
+        "t": "horário mencionado pelo vereador"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "10:08 • Dênis",
+        "d": "Relata interrupções e impacto sobre a produção de leite.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=608s"
+      }
+    ],
+    "analise": [
+      "Interrupções de energia podem comprometer a refrigeração e a atividade dos produtores. A Enel deve informar ocorrências, causas e providências no recorte e nas localidades apontadas.",
+      "A fiscalização deve cruzar protocolos, indicadores de continuidade DEC/FEC e registros individualizados de interrupção. Não foi quantificado dano nem atribuída causa técnica."
+    ],
+    "perguntas": [
+      "Quais localidades foram atingidas?",
+      "Quais protocolos e registros comprovam a frequência?",
+      "Qual a resposta da Enel e o plano de correção?"
+    ],
+    "casos": [],
+    "agentes": [
+      "Dênis",
+      "Enel"
+    ],
+    "documentos": [
+      {
+        "t": "Sessão • 10:08",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=608s"
+      },
+      {
+        "t": "ANEEL",
+        "u": "https://www.gov.br/aneel/pt-br"
+      }
+    ],
+    "materia": {
+      "intro": "Aos 10:08, Dênis cobra a Enel por interrupções recorrentes no início da noite e relata perda de leite, segundo o trecho transcrito.",
+      "problema": "Interrupções de energia podem comprometer a refrigeração e a atividade dos produtores. A Enel deve informar ocorrências, causas e providências no recorte e nas localidades apontadas.",
+      "direitos": [],
+      "efeitos_coletivos": "A fiscalização deve cruzar protocolos, indicadores de continuidade DEC/FEC e registros individualizados de interrupção. Não foi quantificado dano nem atribuída causa técnica.",
+      "efeitos_bem_publico": "A fiscalização deve cruzar protocolos, indicadores de continuidade DEC/FEC e registros individualizados de interrupção. Não foi quantificado dano nem atribuída causa técnica.",
+      "consequencias": "A conclusão sobre eventual irregularidade depende dos documentos indicados e da manifestação dos responsáveis.",
+      "tomadas": [],
+      "cabiveis": [
+        "Quais localidades foram atingidas?",
+        "Quais protocolos e registros comprovam a frequência?",
+        "Qual a resposta da Enel e o plano de correção?"
+      ],
+      "conclusao": "A fiscalização deve cruzar protocolos, indicadores de continuidade DEC/FEC e registros individualizados de interrupção. Não foi quantificado dano nem atribuída causa técnica."
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y",
+    "sessao": true,
+    "recortes": [],
+    "id": "balancetes-outubro-camara-acopiara-2026",
+    "cena": "Dinheiro",
+    "tags": [
+      "Câmara",
+      "Contas públicas",
+      "Transparência"
+    ],
+    "titulo": "Prefeitura encaminha balancetes de outubro à Câmara em mídia digital: onde o cidadão pode conferir?",
+    "fato": "Aos 4:41, a transcrição indica comunicação do envio de receitas, despesas, balancetes e extratos municipais de outubro de 2026 em mídia digital à Câmara.",
+    "contexto": [
+      "O envio foi mencionado na sessão. O ofício, protocolo e arquivos não foram obtidos; não é possível verificar seu conteúdo, integridade ou disponibilidade pública.",
+      "Nota de verificação: as referências à sessão provêm dos trechos de transcrição disponíveis à apuração, com minutagem indicada. A reprodução independente da gravação e a ata ainda precisam ser conferidas."
+    ],
+    "numeros": [
+      {
+        "n": "Out./2026",
+        "t": "competência referida"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "4:41 • expediente",
+        "d": "Comunicação sobre documentos contábeis encaminhados ao Legislativo.",
+        "fonte": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=281s"
+      }
+    ],
+    "analise": [
+      "A entrega de documentos ao Legislativo é uma etapa de prestação de contas, não demonstra sozinha a conferência das despesas ou a publicidade ao cidadão.",
+      "A Câmara deve indicar onde consultar o material, preservando dados protegidos, e informar se houve encaminhamento à comissão competente. A apuração deve confrontar os demonstrativos com o SIM/TCE-CE e a execução do município, sem presumir divergência."
+    ],
+    "perguntas": [
+      "Qual o número de protocolo e a íntegra do ofício?",
+      "Onde estão os arquivos em formato pesquisável?",
+      "Há parecer ou encaminhamento da comissão competente?"
+    ],
+    "casos": [
+      "quanto-veio-para-onde-foi"
+    ],
+    "agentes": [
+      "Prefeitura Municipal",
+      "Câmara Municipal"
+    ],
+    "documentos": [
+      {
+        "t": "Sessão • 4:41",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=281s"
+      },
+      {
+        "t": "Portal da Câmara",
+        "u": "https://camaraacopiara.ce.gov.br/"
+      },
+      {
+        "t": "Dados abertos TCE-CE",
+        "u": "https://www.tce.ce.gov.br/"
+      }
+    ],
+    "materia": {
+      "intro": "Aos 4:41, a transcrição indica comunicação do envio de receitas, despesas, balancetes e extratos municipais de outubro de 2026 em mídia digital à Câmara.",
+      "problema": "A entrega de documentos ao Legislativo é uma etapa de prestação de contas, não demonstra sozinha a conferência das despesas ou a publicidade ao cidadão.",
+      "direitos": [],
+      "efeitos_coletivos": "A Câmara deve indicar onde consultar o material, preservando dados protegidos, e informar se houve encaminhamento à comissão competente. A apuração deve confrontar os demonstrativos com o SIM/TCE-CE e a execução do município, sem presumir divergência.",
+      "efeitos_bem_publico": "A Câmara deve indicar onde consultar o material, preservando dados protegidos, e informar se houve encaminhamento à comissão competente. A apuração deve confrontar os demonstrativos com o SIM/TCE-CE e a execução do município, sem presumir divergência.",
+      "consequencias": "A conclusão sobre eventual irregularidade depende dos documentos indicados e da manifestação dos responsáveis.",
+      "tomadas": [],
+      "cabiveis": [
+        "Qual o número de protocolo e a íntegra do ofício?",
+        "Onde estão os arquivos em formato pesquisável?",
+        "Há parecer ou encaminhamento da comissão competente?"
+      ],
+      "conclusao": "A Câmara deve indicar onde consultar o material, preservando dados protegidos, e informar se houve encaminhamento à comissão competente. A apuração deve confrontar os demonstrativos com o SIM/TCE-CE e a execução do município, sem presumir divergência."
+    }
+  },
+  {
     "id": "contratos-clinicas-exames-acopiara-2026",
     "data": "2026-12-01",
     "fonte_data": "2026-12-01",
@@ -4298,7 +4941,8 @@
     "contexto": [
       "O Requerimento 218/2026, do vereador Ricardo Costa, levou à Câmara perguntas sobre os critérios da seleção.",
       "O aditivo previa divulgação em 13/11. A lista saiu em 19/11. Na sessão, o secretário atribuiu a espera à validação cadastral pela Caixa. Os protocolos da remessa e do retorno não foram localizados.",
-      "A errata, publicada em 25/11 e datada de 23/11, confirmou 746 aptos, incluídos os 18 recursos deferidos. O texto da errata antecede a sessão. A data da publicação, por si só, não explica o motivo administrativo da sua divulgação naquele dia."
+      "A errata, publicada em 25/11 e datada de 23/11, confirmou 746 aptos, incluídos os 18 recursos deferidos. O texto da errata antecede a sessão. A data da publicação, por si só, não explica o motivo administrativo da sua divulgação naquele dia.",
+      "Atualização de 02/12: o tema voltou à sessão de 01/12, com cobranças de Tiago do Umari (32:04), manifestação de Jeffinho (20:46) e orientação de Sheila (28:27), conforme trechos transcritos ainda sujeitos a conferência independente. A nova notícia detalha o debate sem identificar as famílias."
     ],
     "numeros": [
       {
@@ -4390,6 +5034,10 @@
       {
         "t": "Errata publicada em 25/11",
         "u": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
+      },
+      {
+        "t": "35ª sessão • 32:04",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1924s"
       }
     ],
     "sessao": true,
