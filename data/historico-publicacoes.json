@@ -1747,14 +1747,29 @@
     },
     "noticia/sessao-camara-35a-dezembro-2026": {
       "registeredAt": "2026-12-02T14:08:02-03:00",
-      "updatedAt": "2026-12-02T14:08:02-03:00",
-      "contentHash": "c3cff5329da6284c3b490beed2cf517b6bd6a3749c42d6fd2d17fd4da3960a58",
+      "updatedAt": "2026-12-02T14:27:08-03:00",
+      "contentHash": "1bead9b94fb4c91838ddf600840e71b0d47f5fec79bce2abd779093018da2a59",
       "events": [
         {
           "at": "2026-12-02T14:08:02-03:00",
           "description": "Primeira publicação, com conferência dos resultados nominais e registros da 35ª sessão ordinária."
+        },
+        {
+          "at": "2026-12-02T14:27:08-03:00",
+          "description": "Revisão da manchete, com destaque ao Código de Ética, às quatro ladeiras e à classificação das 40 casas. URL e primeira publicação preservadas."
         }
       ]
+    },
+    "noticia/sessao-camara-mcmv-01-12-2026": {
+      "registeredAt": "2026-12-02T14:27:08-03:00",
+      "updatedAt": "2026-12-02T14:27:08-03:00",
+      "events": [
+        {
+          "at": "2026-12-02T14:27:08-03:00",
+          "description": "Publicação do recorte das 40 casas na 35ª Sessão Ordinária (01/12/2026), com minutos do vídeo oficial."
+        }
+      ],
+      "contentHash": "6c4a566578bea8c4f5f63e8b4e6acefdbec35c8456e3b0065e8d163777851d78"
     }
   }
 }

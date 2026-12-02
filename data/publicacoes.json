@@ -2,6 +2,17 @@
   "updated": "2026-12-02",
   "publications": [
     {
+      "id": "sessao-camara-mcmv-01-12-2026",
+      "kind": "noticia",
+      "title": "Famílias das 40 casas voltam à Câmara e ouvem de um vereador: \"vocês estão num lugar de pouca iniciativa\"",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-01-12-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-mcmv-01-12-2026.pdf",
+      "pages": 5,
+      "bytes": 32996,
+      "sha256": "0c432e9dad0efc5848d26f893b8a892b29f89a743ae4b3b661274df7d95de0c9",
+      "exported": "2026-12-02"
+    },
+    {
       "id": "sessao-camara-35a-dezembro-2026",
       "kind": "noticia",
       "title": "Câmara de Acopiara cobra reparo em quatro ladeiras rurais. Falta a Prefeitura dizer quando",

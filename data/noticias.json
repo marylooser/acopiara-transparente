@@ -1,9 +1,201 @@
 [
   {
+    "id": "sessao-camara-mcmv-01-12-2026",
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "veiculo": "Câmara Municipal de Acopiara (vídeo oficial)",
+    "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y",
+    "cena": "Habitação",
+    "tags": [
+      "Habitação",
+      "Câmara"
+    ],
+    "titulo": "Famílias das 40 casas voltam à Câmara e ouvem de um vereador: \"vocês estão num lugar de pouca iniciativa\"",
+    "subtitulo": "Na sessão de 01/12, a tribuna apontou o teto de renda menor que o da Caixa (R$ 2.850 contra R$ 3.200) e cobrou a classificação dos 746 aptos. A líder do governo respondeu: \"procurem a STDS\".",
+    "fato": "Na 35ª Sessão Ordinária, em 01/12/2026, famílias que ficaram fora das 40 casas do Minha Casa, Minha Vida voltaram ao plenário pela segunda sessão seguida. Um vereador mostrou que o edital usou um teto de renda abaixo do aceito pela Caixa e que a pontuação dos 746 aptos nunca foi publicada. Outro disse às famílias que nenhum dos 13 vereadores vai pagar advogado para investigar a seleção.",
+    "contexto": [
+      "Em 24/11, o secretário responsável pela seleção foi à Câmara, explicou etapas e cotas, mas não apresentou a classificação por pontos (ver notícia da sessão de 24/11).",
+      "A errata publicada em 25/11 confirmou 746 famílias aptas (728 iniciais e 18 recursos deferidos) para 40 casas: 5,4% de chance para cada apta.",
+      "O edital fixou renda máxima de R$ 2.850. A faixa urbana 1 do programa federal aceita até R$ 3.200, como já mostrado no caso das 40 famílias.",
+      "Na mesma sessão, a Câmara aprovou o Projeto de Resolução 3/2026, que institui o Código de Ética e Disciplina Parlamentar, e leu o PL 024/2026, da presidente, que inclui uma vaquejada no calendário oficial do município.",
+      "A cobertura completa da sessão, com o resultado nominal das votações, está na notícia \"Câmara de Acopiara cobra reparo em quatro ladeiras rurais\"."
+    ],
+    "numeros": [
+      {
+        "n": "746",
+        "t": "famílias aptas"
+      },
+      {
+        "n": "40",
+        "t": "casas"
+      },
+      {
+        "n": "R$ 350",
+        "t": "de renda mensal abaixo do teto federal"
+      },
+      {
+        "n": "0",
+        "t": "notas publicadas"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "Teto de renda menor que o da Caixa",
+        "d": "Na tribuna, o vereador Tiago do Umari comparou o teto do edital, R$ 2.850, com o teto atual da Caixa, R$ 3.200. Uma família com renda entre esses valores cabe no programa federal, mas não no edital municipal.",
+        "fonte": "Vídeo oficial, 32:04"
+      },
+      {
+        "t": "746 aptos e nenhuma nota",
+        "d": "O mesmo vereador cobrou a pontuação de cada um dos 746 aptos e disse que vai pedir ao Ministério Público uma planilha pública com os pontos.",
+        "fonte": "Vídeo oficial, 32:41 a 35:53"
+      },
+      {
+        "t": "Quem escolhe é a Prefeitura",
+        "d": "\"A Caixa não escolhe\", disse o vereador: ela confere a documentação; as indicações são feitas pela Prefeitura, e \"o prefeito e o secretário têm tudo a ver\". O próprio secretário já tinha descrito esse fluxo na sessão de 24/11.",
+        "fonte": "Vídeo oficial, 33:27 a 34:18; sessão de 24/11, 28:56"
+      },
+      {
+        "t": "A própria Câmara admite que não vai investigar",
+        "d": "O vereador Jeffinho disse às famílias que estão \"num lugar de pouca iniciativa\" e que nenhum vereador vai \"contratar um advogado\" para \"investigar como foi o sorteio dessas casas\". Recomendou procurar o Ministério Público.",
+        "fonte": "Vídeo oficial, 20:46 a 23:57"
+      },
+      {
+        "t": "A resposta do governo",
+        "d": "A líder do governo, vereadora Sheila, lembrou que o secretário já esteve na Câmara e orientou: \"qualquer dúvida procure a STDS\".",
+        "fonte": "Vídeo oficial, 28:27"
+      }
+    ],
+    "analise": [
+      "A segunda sessão seguida com as famílias no plenário mostra que a explicação de 24/11 não resolveu a dúvida central: qual foi a nota de cada família e por que as 40 escolhidas ficaram à frente das outras 706. Sem a planilha, nem o Legislativo consegue conferir a seleção que deveria fiscalizar.",
+      "O teto de R$ 2.850 é um fato do edital, não uma opinião de tribuna. Se o programa federal admite renda de até R$ 3.200, a regra municipal pode ter tirado da disputa famílias que o dinheiro federal aceitaria. Isso só se esclarece com o número de inscrições indeferidas por renda, que a Prefeitura ainda não publicou.",
+      "A fala de que a Câmara é \"lugar de pouca iniciativa\" partiu de um vereador, diante das famílias. Ela expõe o problema: a fiscalização da seleção está sendo empurrada para a STDS, que conduziu a própria seleção, e para o Ministério Público. Os pedidos formais de informação e as respostas da Prefeitura passam a ser a prova de que a Câmara fez ou não o seu papel."
+    ],
+    "perguntas": [
+      "Quantas famílias foram indeferidas por renda entre R$ 2.850 e R$ 3.200?",
+      "Qual a pontuação de cada uma das 746 famílias aptas, sem dados sensíveis?",
+      "A Câmara vai aprovar requerimento formal pedindo a planilha de classificação?",
+      "A Prefeitura vai reabrir prazo de recurso depois de publicar as notas?",
+      "Quem elaborou o Código de Ética aprovado em 01/12 e quanto a Câmara pagou por isso?"
+    ],
+    "casos": [
+      "mcmv-40-familias",
+      "modo-de-operar"
+    ],
+    "agentes": [
+      "Antonio Leandro Florentino Brito",
+      "Francisco Vilmar Félix Martins"
+    ],
+    "documentos": [
+      {
+        "t": "Vídeo oficial da 35ª Sessão Ordinária (01/12/2026)",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y"
+      },
+      {
+        "t": "Acopiara Transparente · cobertura geral da 35ª sessão",
+        "u": "https://acopiaratransparente.com.br/noticia/sessao-camara-35a-dezembro-2026/"
+      },
+      {
+        "t": "Câmara · resumo oficial da 35ª sessão",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/308/resumo/"
+      },
+      {
+        "t": "Teto de renda e classificação, a partir de 32:04",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1924s"
+      },
+      {
+        "t": "\"Lugar de pouca iniciativa\", a partir de 20:46",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1246s"
+      },
+      {
+        "t": "Resposta da líder do governo, a partir de 28:27",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1707s"
+      },
+      {
+        "t": "Aprovação do Código de Ética, a partir de 43:16",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=2596s"
+      },
+      {
+        "t": "Errata publicada em 25/11",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
+      },
+      {
+        "t": "Resultado final, publicado em 19/11",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/DE2B90F1"
+      },
+      {
+        "t": "Vídeo da sessão de 24/11 com o secretário",
+        "u": "https://www.youtube.com/watch?v=9BaP5VVZYb8"
+      }
+    ],
+    "sessao": true,
+    "materia": {
+      "intro": "As famílias que ficaram fora das 40 casas do Minha Casa, Minha Vida voltaram à Câmara em 01/12. Ouviram de um vereador que o edital usou um teto de renda abaixo do aceito pela Caixa e que a nota dos 746 aptos nunca foi publicada. De outro, ouviram que a Câmara é \"um lugar de pouca iniciativa\".",
+      "problema": "A seleção decide quem recebe uma casa paga com dinheiro federal, mas até hoje ninguém mostrou a nota de nenhuma família. O teto municipal de R$ 2.850 ficou R$ 350 abaixo do teto federal. Sem a planilha, as 706 famílias que ficaram de fora não conseguem saber se perderam pela regra, pela nota ou por erro.",
+      "direitos": [
+        {
+          "t": "Direito à moradia",
+          "d": "Constituição, art. 6º: a moradia é direito social, e o programa existe para quem não tem onde morar."
+        },
+        {
+          "t": "Impessoalidade e publicidade",
+          "d": "Constituição, art. 37: a escolha precisa seguir regra objetiva, igual para todos, e ser publicada de forma que possa ser conferida."
+        },
+        {
+          "t": "Acesso à informação",
+          "d": "Lei 12.527/2011: qualquer família pode pedir sua própria avaliação e os critérios aplicados, preservados os dados sensíveis das demais."
+        },
+        {
+          "t": "Fiscalização pelo Legislativo",
+          "d": "Constituição, art. 31: a Câmara fiscaliza o Executivo e pode requisitar informações sobre a seleção."
+        }
+      ],
+      "efeitos_coletivos": "Cada vaga mal decidida é uma família com direito que fica sem casa. Quando o plenário diz que não vai investigar, a cobrança volta inteira para as próprias famílias.",
+      "efeitos_bem_publico": "As 40 casas são pagas com recursos federais do FNHIS. Se a regra municipal excluiu quem a regra federal aceitaria, o dinheiro pode estar chegando a um público menor do que o programa prevê.",
+      "consequencias": "O vereador Tiago do Umari anunciou que vai pedir ao Ministério Público a planilha pública de pontos. Não houve votação de requerimento sobre a seleção nesta sessão.",
+      "tomadas": [
+        "Segunda sessão seguida com as famílias no plenário (24/11 e 01/12).",
+        "Anúncio de pedido ao Ministério Público pela planilha de pontuação."
+      ],
+      "cabiveis": [
+        "Requerimento da Câmara pedindo a classificação anonimizada dos 746 aptos e o número de indeferidos por renda.",
+        "Pedido individual de cada família à STDS, pela Lei de Acesso à Informação, de sua própria nota.",
+        "Representação ao Ministério Público para conferir o teto de renda e a ordem de classificação."
+      ],
+      "conclusao": "Duas sessões, nenhuma nota. Enquanto a planilha não aparecer, a seleção das 40 casas continua impossível de conferir, inclusive pela Câmara.",
+      "fatos_editoriais": [
+        "Na 35ª Sessão Ordinária, em 01/12/2026, as famílias voltaram ao plenário pela segunda sessão seguida.",
+        "32:04 — o vereador Tiago do Umari comparou o teto do edital (R$ 2.850) com o da Caixa (R$ 3.200) e cobrou a pontuação dos 746 aptos.",
+        "20:46 — o vereador Jeffinho disse que a Câmara é \"um lugar de pouca iniciativa\" e que nenhum vereador vai contratar advogado para investigar a seleção.",
+        "28:27 — a líder do governo, vereadora Sheila, orientou as famílias a procurar a STDS.",
+        "43:16 — a Câmara aprovou o Projeto de Resolução 3/2026, Código de Ética e Disciplina Parlamentar."
+      ],
+      "leitura_editorial": {
+        "titulo": "Duas sessões, nenhuma nota.",
+        "paragrafos": [
+          "A explicação já foi dada duas vezes; a prova ainda não. O próximo passo verificável é a planilha de classificação, e quem tem o poder de pedi-la formalmente é a própria Câmara."
+        ]
+      },
+      "impactos_editoriais": {
+        "populacao": "Cada vaga mal decidida é uma família com direito que fica sem casa. Quando o plenário diz que não vai investigar, a cobrança volta inteira para as próprias famílias.",
+        "patrimonio": "As 40 casas são pagas com recursos federais do FNHIS. Se a regra municipal excluiu quem a regra federal aceitaria, o dinheiro pode estar chegando a um público menor do que o programa prevê."
+      },
+      "destino_recursos": {
+        "previsto": "A concorrência CE-002/2026 registra R$ 5.740.951,61 para construir 40 moradias com recursos do Fundo Nacional de Habitação de Interesse Social (FNHIS). O dinheiro deve chegar a famílias de baixa renda selecionadas por critérios objetivos e conferíveis.",
+        "usos": "Para conferir a entrega, é preciso juntar duas coisas: as medições e pagamentos da obra e a classificação que define quem recebe cada unidade. Hoje só a primeira parte tem registros públicos.",
+        "fontes": [
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "sessao-camara-35a-dezembro-2026",
     "data": "2026-12-02",
     "fonte_data": "2026-12-01",
-    "titulo": "Câmara de Acopiara cobra reparo em quatro ladeiras rurais. Falta a Prefeitura dizer quando",
+    "titulo": "Câmara aprova projeto do Código de Ética e pede conserto de quatro ladeiras. As notas das 40 casas continuam sem aparecer",
     "subtitulo": "Na sessão de 1º de dezembro, os vereadores aprovaram o pedido de reparos e o projeto do Código de Ética. A iluminação de São Paulinho e a seleção das 40 casas também voltaram ao debate.",
     "veiculo": "Câmara Municipal de Acopiara",
     "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/308/resumo/",
