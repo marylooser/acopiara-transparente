@@ -183,7 +183,8 @@
         "titulo": "Saúde: financiamento, consórcio e prestadores selecionados",
         "paragrafos": [
           "De janeiro de 2025 a setembro de 2026, R$ 47.496.617,00 da União e R$ 5.740.108,01 do Estado para saúde, R$ 53.236.725,01 no total. No mesmo recorte, R$ 7.971.258,78 pagos a seis prestadores privados; com R$ 1.652.002,77 do consórcio e R$ 39.200,00 de raio-X, somam R$ 9.662.461,55. Não somar receitas e despesas, nem esses pagamentos ao agregado por nota sem conciliação individual.",
-          "A atualização de 01/12/2026 conferiu os registros e não acrescentou notas de pagamento. A base geral cobre 897 empenhos únicos associados a 18 dos 41 casos, corte 30/09/2026. Não representa toda a despesa municipal. Os casos de clínicas e exames regionais detalham os recortes."
+          "A atualização de 01/12/2026 conferiu os registros e não acrescentou notas de pagamento. A base geral cobre 897 empenhos únicos associados a 18 dos 41 casos, corte 30/09/2026. Não representa toda a despesa municipal. Os casos de clínicas e exames regionais detalham os recortes.",
+          "Na revisão da notícia de clínicas, a folha de 2025 registra R$ 384.110 de remuneração dos três filhos identificados no perfil oficial do prefeito. Esse recorte funcional não foi somado aos pagamentos de prestadores nem ao total conciliado por nota; não há novos pagamentos individualizados nesta revisão."
         ]
       },
       {
@@ -577,7 +578,7 @@
     "padrao": [
       {
         "t": "Saúde: contratos, rede regional e atendimento",
-        "d": "De jan./2025 a set./2026, R$ 53,24 milhões de receitas federais e estaduais para saúde e R$ 9,66 milhões de pagamentos selecionados a prestadores, consórcio e raio-X. Recortes distintos, não somáveis. O atendimento deve ser confrontado com cotas, produção e filas.",
+        "d": "De jan./2025 a set./2026, R$ 53,24 milhões de receitas federais e estaduais para saúde e R$ 9,66 milhões de pagamentos selecionados a prestadores, consórcio e raio-X. Recortes distintos, não somáveis. O atendimento deve ser confrontado com cotas, produção e filas. O cruzamento da folha de 2025 com o perfil oficial identifica R$ 384.110 em remunerações de três filhos do prefeito, recorte distinto dos fornecedores.",
         "casos": [
           "donos-das-clinicas",
           "exames-do-estado",
