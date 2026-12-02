@@ -221,6 +221,36 @@
         ]
       },
       {
+        "titulo": "Três filhos do prefeito: remunerações identificadas na folha de 2025 (recorte do caso Família no poder)",
+        "linhas": [
+          [
+            "Profissional",
+            "Período",
+            "Valor da folha"
+          ],
+          [
+            "Vilmar Filho",
+            "fev.–ago./2025",
+            "R$ 110.000,00"
+          ],
+          [
+            "Gustavo Gomes Martins",
+            "fev.–ago./2025",
+            "R$ 192.610,00"
+          ],
+          [
+            "Larissa Gomes Martins Vasconcelos",
+            "abr.–ago./2025",
+            "R$ 81.500,00"
+          ],
+          [
+            "Total do recorte (não somar a fornecedores)",
+            "2025",
+            "R$ 384.110,00"
+          ]
+        ]
+      },
+      {
         "titulo": "Pagamentos e empenhos dos seis prestadores",
         "linhas": [
           [
@@ -495,36 +525,6 @@
             "240.116"
           ]
         ]
-      },
-      {
-        "titulo": "Três filhos do prefeito: remunerações identificadas na folha de 2025 (recorte do caso Família no poder)",
-        "linhas": [
-          [
-            "Profissional",
-            "Período",
-            "Valor da folha"
-          ],
-          [
-            "Vilmar Filho",
-            "fev.–ago./2025",
-            "R$ 110.000,00"
-          ],
-          [
-            "Gustavo Gomes Martins",
-            "fev.–ago./2025",
-            "R$ 192.610,00"
-          ],
-          [
-            "Larissa Gomes Martins Vasconcelos",
-            "abr.–ago./2025",
-            "R$ 81.500,00"
-          ],
-          [
-            "Total do recorte (não somar a fornecedores)",
-            "2025",
-            "R$ 384.110,00"
-          ]
-        ]
       }
     ],
     "recortes": [
@@ -533,35 +533,35 @@
         "legenda": "Seleção textual de campos do extrato de 17/03/2026; não é captura. Confira a página 2 do original.",
         "doc": "Diário Oficial de 17/03/2026, edição 3926, p. 2, extrato 2026.03.13.01, código 8B3DA2F1",
         "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/2EF65BE7#page=2",
-        "apos": 1
+        "apos": 2
       },
       {
         "img": "img/recortes/saude-jerry-contrato-agosto-campos.svg",
         "legenda": "Seleção textual de campos da listagem municipal; não é captura.",
         "doc": "Prefeitura, listagem do contrato 2026.08.28.01, CNPJ 44.526.353/0001-03",
         "url": "https://www.acopiara.ce.gov.br/contratos.php",
-        "apos": 2
-      },
-      {
-        "img": "img/recortes/saude-ana-paula-portaria-campos.svg",
-        "legenda": "Seleção textual de campos da portaria; não é captura. Confira a página 3 do original.",
-        "doc": "Diário Oficial de 15/01/2026, edição 3884, p. 3, portaria da comissão de óbitos, código B7ECFF7C",
-        "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116743_2026-01-14_f9d353c48c8ab4aae183740e69e9e089.pdf&m=sigpub.publicacao#page=3",
-        "apos": 8
+        "apos": 3
       },
       {
         "img": "img/recortes/oftalmologia-contrato-2025-05-07-01.png",
         "legenda": "Ficha do contrato original da oftalmologia com a Clínica José Lucena. O portal informa R$ 2.062.948,55. A vigência exibida nesse recorte é a do instrumento inicial. A prorrogação consta em ficha própria.",
         "doc": "Portal da Prefeitura de Acopiara · contrato 2025.05.07.01",
         "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2380",
-        "apos": 12
+        "apos": 7
+      },
+      {
+        "img": "img/recortes/saude-ana-paula-portaria-campos.svg",
+        "legenda": "Seleção textual de campos da portaria; não é captura. Confira a página 3 do original.",
+        "doc": "Diário Oficial de 15/01/2026, edição 3884, p. 3, portaria da comissão de óbitos, código B7ECFF7C",
+        "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116743_2026-01-14_f9d353c48c8ab4aae183740e69e9e089.pdf&m=sigpub.publicacao#page=3",
+        "apos": 11
       },
       {
         "img": "img/recortes/familia-no-poder-11.jpg",
         "legenda": "Recorte de CNES de 26/11/2026 preservado no caso Família no poder: vínculo temporário de Vilmar Filho em Acopiara e outros registros profissionais. Não demonstra presença física ou execução de jornada.",
         "doc": "Extrato CNES/DataSUS, 26/11/2026",
         "url": "https://cnes.datasus.gov.br/pages/profissionais/consulta.jsp",
-        "apos": 27
+        "apos": 14
       }
     ],
     "cruzamentos": [
@@ -581,52 +581,59 @@
         "fonte": "Diário Oficial e CNES"
       },
       {
-        "t": "Receitas × despesas × produção",
-        "d": "R$ 53,24 milhões de receitas e R$ 9,66 milhões de pagamentos selecionados não se somam; produção e cotas são necessárias para analisar cobertura.",
-        "fonte": "SIM/TCE e transferências"
-      },
-      {
         "t": "Biografia oficial × folha × CNES",
         "d": "Vilmar Filho, Gustavo e Larissa são identificados como filhos no perfil oficial. R$ 384.110 em remunerações do recorte da folha de 2025, conforme o caso relacionado. Larissa também consta no cadastro da Climedmulher; não há comprovação de repasse à clínica.",
         "fonte": "Prefeitura, folha municipal e CNES; caso Família no poder"
+      },
+      {
+        "t": "Receitas × despesas × produção",
+        "d": "R$ 53,24 milhões de receitas e R$ 9,66 milhões de pagamentos selecionados não se somam; produção e cotas são necessárias para analisar cobertura.",
+        "fonte": "SIM/TCE e transferências"
       }
     ],
     "materia": {
-      "intro": "A Prefeitura de Acopiara pagou R$ 1.064.434,70 a dois prestadores privados de saúde no recorte até setembro de 2026: R$ 455.934,00 ao Centro Dr. Jerry Moreira e R$ 608.500,70 à Clínica de Olhos José Lucena. Jerry é apontado por fonte local como irmão do vereador Jeffim do Moreirão; o sócio da clínica de olhos consta no cadastro do hospital municipal. A investigação também cruza os dois contratos laboratoriais, que somam nominalmente R$ 1.138.885,00, e as contratações temporárias de três filhos do prefeito identificados no perfil oficial. São relações diferentes, que exigem verificação específica dos responsáveis pela seleção, fiscalização e entrega dos atendimentos.",
-      "problema": "A Prefeitura tem a obrigação de demonstrar a necessidade das contratações, a regularidade da seleção e a entrega dos serviços. O parentesco dos três filhos do prefeito é sustentado pelo perfil oficial; os vínculos familiares informados sobre Jerry, Jeffim, Ana Paula e Tales não foram confirmados por documentação independente. Não se localizou pagamento à Climedmulher.",
+      "intro": "Até setembro de 2026, a Prefeitura de Acopiara pagou R$ 1.064.434,70 a dois prestadores privados de saúde: R$ 455.934,00 ao Centro Dr. Jerry Moreira e R$ 608.500,70 à Clínica de Olhos José Lucena. A investigação cruza os contratos com os cadastros empresariais e profissionais: o primeiro prestador é ligado ao vereador Jeffim do Moreirão por parentesco informado ao portal; o sócio da segunda empresa consta no cadastro do hospital municipal. A partir desses dois casos, a apuração identifica outros vínculos entre a saúde pública, clínicas particulares e a família do prefeito, e examina como as despesas se relacionam com a oferta regional de exames.",
+      "problema": "A compra de serviços privados deve corresponder a uma necessidade demonstrada da população. Os vínculos identificados tornam importante conhecer os responsáveis pelas decisões e pela fiscalização. O cruzamento dos contratos com a oferta do SUS e a produção realizada ainda depende de dados de execução.",
       "fatos_editoriais": [
-        "a. Dois contratos de laboratório",
+        "a. O laboratório: dois contratos, uma empresa e o vínculo com a Câmara",
+        "Jerry Kont Alves Moreira, identificado no cadastro empresarial como sócio-administrador do Centro de Consultas e Exames Médicos Dr. Jerry Moreira Ltda. (CNPJ 44.526.353/0001-03), é apontado na apuração local como irmão de Jeffeson Kont Alves Moreira, o vereador Jeffim do Moreirão. O parlamentar consta da folha da Câmara de setembro de 2026. Essa relação torna especialmente relevante identificar quem exerceu a fiscalização dos contratos, sem presumir participação do vereador no procedimento.",
         "Em 13 de março de 2026, a Secretaria Municipal da Saúde celebrou o contrato 2026.03.13.01 com o Centro de Consultas e Exames Médicos Dr. Jerry Moreira Ltda. (CNPJ 44.526.353/0001-03), representado por Jerry Kont Alves Moreira. O extrato da edição 3926 do Diário Oficial, publicado quatro dias depois, fixa R$ 569.442,50 e vigência de 12 meses. A secretária Antonia Norma Teclane Marques Lima assina pela administração. As dotações registram recursos próprios vinculados à saúde e transferências do SUS, fontes 1500100200 e 1600000000.",
         "O PE-004/2026, aberto em fevereiro, teve estimativa de R$ 1.628.946,76 e proposta de R$ 1.139.025,00 registrada no TCE. No portal municipal, outro contrato original, 2026.08.28.01, aparece datado de 28 de agosto, também por R$ 569.442,50, com vigência até 28/08/2027. Os instrumentos somam nominalmente R$ 1.138.885,00, apenas R$ 140,00 abaixo da proposta. É necessário verificar eventual substituição, quantidades remanescentes e vínculo das notas à ata. Não se trata de R$ 1,14 milhão pago.",
         "As 18 notas de empenho da empresa até setembro somam R$ 609.176,50, sem anulações parciais identificadas, com R$ 455.934,00 em pagamentos válidos. O quadro mensal agrupa pagamentos pelo mês do empenho, não da saída de caixa. A proposta unitária e os documentos integrais de execução não foram recuperados. A quantidade, preço e ateste de cada exame ainda precisam ser conferidos.",
-        "b. Quem é Jerry e os vínculos em apuração",
-        "Jerry Kont Alves Moreira consta como sócio-administrador da empresa laboratorial desde dezembro de 2021 no espelho do cadastro empresarial, e representante legal no extrato oficial. O dossiê identifica um segundo estabelecimento, Centro de Diagnóstico Dr. Jerry Moreira Ltda. (CNPJ 64.797.241/0001-96, CNES 8502331), aberto em janeiro de 2026. O cadastro consultado anteriormente identifica Jerry como administrador; não foi localizado contrato municipal ou pagamento a esse segundo CNPJ. Os instrumentos da primeira empresa são de laboratório, não de ressonância ou tomografia.",
-        "Jeffeson Kont Alves Moreira, conhecido como Jeffim do Moreirão, consta da folha da Câmara de setembro de 2026 como vereador. Fonte local ouvida pelo portal reafirma que Jerry e Jeffeson são irmãos e descreve a relação como de conhecimento público na cidade. Os registros oficiais identificam ambos com o sobrenome composto Kont Alves Moreira. A coincidência nominal é compatível com o relato, mas não comprova filiação comum. Não se localizou documento independente que confirme o parentesco nem ato que demonstre participação do vereador na licitação ou fiscalização. Não se afirma favorecimento. O Legislativo e a Prefeitura podem esclarecer a relação e os controles aplicáveis.",
-        "c. Ana Paula, o hospital e a Climedmulher",
-        "Em 8 de janeiro de 2026, a Secretaria de Saúde instituiu uma comissão municipal de prevenção de óbitos maternos, infantis e fetais. No art. 3º, inciso IV, da portaria publicada em 15 de janeiro, Ana Paula Bezerra da Silva Florentino aparece como médica obstetra representante do Hospital Municipal de Acopiara. O ato comprova a atuação institucional, não a modalidade do vínculo, jornada ou remuneração.",
-        "A Climedmulher (CNES 4825586) está cadastrada sob a razão social Ana Paula Bezerra da Silva Ltda., CNPJ 29.164.395/0001-40, aberta em novembro de 2017. O cadastro anteriormente consultado indicava atendimento particular e ultrassonografia. Não foi encontrado contrato ou pagamento municipal à clínica. Tales Martins Teixeira Florentino aparece em ato de nomeação e no portal como secretário do Meio Ambiente. Fonte local reafirma que Ana Paula e Tales são casados e informa parentesco de Tales com o prefeito. O nome Florentino consta também da portaria da médica, o que é compatível com o relato, mas não comprova casamento nem o grau de parentesco com o prefeito. Cargo, portaria e empresa são verificáveis; os vínculos familiares relatados não tiveram comprovação independente.",
-        "Trabalhar na rede pública e exercer medicina particular não constituem por si uma ilegalidade. Para avaliar potenciais conflitos, é necessário verificar quem decide os encaminhamentos, quem fiscaliza, quais jornadas são cumpridas e se prestadores privados participam de decisões que possam beneficiá-los. Não se atribui a Ana Paula contrato, pagamento à Climedmulher ou participação no pregão de Jerry.",
-        "d. Clínica oftalmológica contratada e vínculo no CNES",
+        "Há ainda uma segunda empresa de Jerry, o Centro de Diagnóstico Dr. Jerry Moreira Ltda. (CNPJ 64.797.241/0001-96, CNES 8502331), aberto em janeiro de 2026. Não foi localizado contrato municipal ou pagamento a esse segundo CNPJ. Os dois instrumentos acima dizem respeito ao primeiro CNPJ e a exames laboratoriais, não a tomografias ou ressonâncias.",
+        "b. A clínica de olhos: o sócio da contratada aparece no cadastro do hospital",
         "A Clínica de Olhos José Lucena da Rocha Ltda., de Brejo Santo, CNPJ 36.114.656/0001-82, assinou em 7 de maio de 2025 o contrato 2025.05.07.01, decorrente da CE-012/2025, por R$ 2.062.948,55, com prorrogação registrada em maio de 2026. Os sócios identificados são Davyson Sampaio Braga e Isabela Rocha de Lucena; Davyson representou a empresa. O CNES de novembro de 2026 registrava o profissional como oftalmologista temporário público no hospital municipal, com dez horas ambulatoriais e dez hospitalares. A empresa recebeu R$ 608.500,70 no recorte. É necessário esclarecer a modalidade e vigência do vínculo, se decorre do contrato empresarial e quem autorizou e atestou os serviços.",
-        "e. Os demais prestadores",
+        "Os casos do laboratório e da clínica oftalmológica têm um ponto comum: são empresas remuneradas pelo Município para atender pacientes do SUS e ligadas a pessoas próximas ou integrantes da estrutura pública. A natureza dos vínculos, entretanto, é diferente. No primeiro, a questão é a fiscalização legislativa diante do parentesco relatado; no segundo, é a coexistência do vínculo profissional cadastrado e da representação da contratada. Não se pode presumir que o médico receba duas vezes pela mesma atividade: isso depende dos instrumentos, escalas e atestes.",
+        "c. Da clínica de olhos à Climedmulher: onde os vínculos com o hospital e a família do prefeito se cruzam",
+        "A investigação dos profissionais com atuação simultânea na rede pública e privada levou a outro estabelecimento de Acopiara, a Climedmulher. Diferentemente das duas empresas da manchete, não foi localizado pagamento municipal a essa clínica. Sua relevância decorre do cruzamento dos profissionais cadastrados, não de um contrato empresarial comprovado.",
+        "Em 8 de janeiro de 2026, a Secretaria de Saúde instituiu uma comissão municipal de prevenção de óbitos maternos, infantis e fetais. No art. 3º, inciso IV, da portaria publicada em 15 de janeiro, Ana Paula Bezerra da Silva Florentino aparece como médica obstetra representante do Hospital Municipal de Acopiara. O ato comprova a atuação institucional, não a modalidade do vínculo, jornada ou remuneração.",
+        "A Climedmulher (CNES 4825586) está cadastrada sob a razão social Ana Paula Bezerra da Silva Ltda., CNPJ 29.164.395/0001-40, aberta em novembro de 2017, com atendimento particular e ultrassonografia no cadastro consultado. Ana Paula é identificada na apuração local como esposa de Tales Martins Teixeira Florentino, secretário municipal do Meio Ambiente, cujo parentesco com o prefeito também foi informado ao portal. Os atos oficiais documentam os cargos e o nome da médica; a confirmação local das relações familiares não equivale a certidão ou outra prova documental independente.",
+        "O elo seguinte é direto: Larissa Gomes Martins Vasconcelos, filha do prefeito, consta no CNES de novembro de 2026 como oftalmologista tanto no Hospital Municipal quanto na Climedmulher. Assim, a médica que atua na rede pública e na clínica particular conecta a apuração da Climedmulher ao levantamento dos vínculos familiares na saúde municipal. O cadastro não comprova que a clínica tenha recebido recursos públicos, que pacientes do SUS tenham sido encaminhados a ela ou que as jornadas sejam incompatíveis.",
+        "O perfil oficial de Francisco Vilmar Félix Martins identifica três filhos: Vilmar Filho, Gustavo e Larissa. A folha de 2025 e o CNES de novembro de 2026 registram vínculos na saúde municipal. No recorte da folha, os três contratos temporários correspondem a R$ 384.110,00 de remunerações: R$ 110 mil de Vilmar Filho (fevereiro a agosto), R$ 192.610 de Gustavo (fevereiro a agosto) e R$ 81.500 de Larissa (abril a agosto). O quadro amplia o contexto do vínculo de Larissa; não se atribui aos outros dois filhos participação nos contratos empresariais examinados. São remunerações funcionais, não pagamentos às clínicas, e não entram no total dos prestadores.",
+        "d. O tamanho da contratação privada: quanto o Município pagou e a quem",
+        "Os dois prestadores da manchete receberam juntos R$ 1.064.434,70 até 30/09/2026. Para dimensionar esse recorte dentro da contratação privada de saúde, o levantamento inclui outros quatro fornecedores. O universo selecionado não representa a totalidade do gasto municipal, nem todos os fornecedores prestam exclusivamente exames.",
         "O consolidado SIM/TCE com corte em 30/09/2026 identificou R$ 7.971.258,78 pagos a seis prestadores privados. R$ 5.923.442,78 correspondem ao Grupo Integra Med, que reúne plantões, cirurgias, especialistas e atenção básica. José Vanderley de Aguiar Filho e Leonardo Jácome de Azevedo foram identificados no cruzamento anterior; o primeiro consta no CNES municipal com vínculo pessoa jurídica. O laboratório Dr. Manoel Carlos de Gouveia, de Iguatu, recebeu R$ 764.959,00, relacionado a contratação de 2024. Os sócios identificados são Felipe Bezerra Sobreira e Francisco Marcelo Sobreira Filho.",
         "A Digest, de Fortaleza, recebeu R$ 209.922,30 por endoscopia e colonoscopia, após conciliação de R$ 476.652,80 em empenhos brutos e R$ 210.084,80 em anulações. O levantamento identificou Miguel Ângelo Nobre e Souza, Tarciso Daniel dos Santos da Rocha e Marina Arrais Nobre Marçal na sociedade ou administração. Não foi encontrada coincidência nominal com a folha/CNES municipal. O Hospital de Olhos Dr. Renê Barreira recebeu R$ 8.500,00 por procedimento intravítreo; o CNPJ da nota e o quadro societário ainda precisam de confirmação. Os seis prestadores não representam todo o gasto municipal.",
-        "f. A relação entre o financiamento, o consórcio e os atendimentos",
+        "Dos pagamentos selecionados, R$ 2.047.816,00 correspondem a cinco prestadores de diagnóstico e procedimentos mistos, incluindo consultas e cirurgias oftalmológicas. O Grupo Integra Med concentra os outros R$ 5.923.442,78 em serviços médicos de objetos diversos. A separação permite comparar serviços equivalentes e evita tratar plantões ou cirurgias como se fossem exames laboratoriais.",
+        "e. Se existe oferta pública regional, por que contratar fora dela?",
         "Entre janeiro de 2025 e setembro de 2026, as bases identificam R$ 47.496.617,00 em transferências federais para saúde e R$ 5.740.108,01 em repasses estaduais para hospital e rede municipal, totalizando R$ 53.236.725,01. São receitas com diferentes destinações, não recursos exclusivos para exames. De janeiro a setembro de 2026, a União transferiu R$ 5.650.140,37 para média e alta complexidade e incremento hospitalar/ambulatorial, 40,62% acima dos R$ 4.017.969,22 no mesmo período de 2025.",
         "O Município pagou R$ 1.652.002,77 ao Consórcio de Saúde de Iguatu, que mantém consultas, exames de imagem, endoscopia e outras atividades regionais, incluindo odontologia. Foram identificados R$ 39.200,00 pagos pela locação e manutenção de raio-X. Somados aos seis prestadores, são R$ 9.662.461,55 em pagamentos selecionados. As receitas não devem ser somadas a despesas que podem ter sido financiadas por elas. Não se conhece a cota de cada exame destinada a Acopiara nem a utilização. Exames de rotina podem justificar contratação laboratorial mesmo havendo policlínica.",
         "A Câmara discutiu a descentralização da marcação de exames e cirurgias para UBS e distritos, em indicação registrada em 2025. É uma pauta legislativa sobre acesso, não prova de ausência de prestação. O planejamento da compra complementar deve demonstrar insuficiência da oferta pública e necessidade clínica.",
-        "g. Quanto representam os valores em exames",
+        "Essa é a questão de planejamento que une as contratações examinadas à discussão sobre acesso ao SUS: a Prefeitura precisa demonstrar qual demanda não estava coberta pela rede própria ou regional, qual quantidade contratou para supri-la e o que efetivamente entregou. O consórcio não é substituto automático dos laboratórios, pois mantém serviços diferentes e pode ter cotas insuficientes.",
+        "f. Para onde deveria ir o dinheiro?",
+        "Os recursos destinados à saúde devem financiar os atendimentos previstos nas dotações, contratos e instrumentos de rateio, conforme a finalidade de cada fonte. No caso do laboratório, o extrato prevê exames para usuários do SUS, com recursos próprios vinculados e transferências federais. Na oftalmologia, o objeto reúne atendimento especializado. Os pagamentos do consórcio financiam obrigações regionais variadas.",
         "Jucás publicou em 2026 referências de R$ 490,00 para ressonância com laudo, R$ 180,00 para tomografia simples e R$ 90,00 para ultrassonografia com laudo. R$ 1 milhão equivaleria a 2.040 ressonâncias, 5.555 tomografias ou 11.111 ultrassonografias, separadamente. Isso não significa que o dinheiro vinculado possa ser redirecionado ou que sejam preços de Acopiara. As tarifas SIGTAP de R$ 4,11 para hemograma e R$ 6,88 para radiografia de tórax PA são remunerações de referência do SUS, não custos integrais. As equivalências detalhadas estão na tabela.",
         "Não é possível converter os R$ 1,22 milhão pagos aos dois laboratórios em quantidade realizada sem os preços e a produção por item. O mesmo vale para os R$ 1,65 milhão do consórcio, que mantém serviços diversos. A série mensal por tipo de exame, estabelecimento e residência ainda não foi recuperada.",
-        "h. O que diz a lei e o que deve ser esclarecido",
+        "g. Análise crítica: quem decide, quem fiscaliza e quem comprova o atendimento?",
+        "O problema de controle não é a existência de clínicas particulares ou de profissionais que também trabalham no SUS. É a necessidade de distinguir funções públicas, interesses privados e atos de contratação, sobretudo quando existem vínculos familiares e profissionais que podem exigir controles específicos. A pergunta deve ser feita separadamente a cada envolvido: quem definiu a necessidade, quem escolheu o fornecedor, quem autorizou a despesa, quem regulou o atendimento e quem conferiu a execução?",
         "O art. 24 da Lei 8.080/1990 admite participação complementar da iniciativa privada quando a oferta pública é insuficiente. A Lei 14.133/2021 exige planejamento e disciplina, nos arts. 9º e 14, impedimentos e participação de agentes públicos. Eventual conflito deve ser demonstrado pelos vínculos relevantes, atribuições, participação nas decisões, normas municipais e procedimento. Não há impedimento automático por sobrenomes semelhantes, mandato ou atividade particular.",
-        "A entrega precisa ser comprovada com cotas, filas, requisições, produção por código, autorizações, notas fiscais e atestes. A comparação correta é entre demanda, vagas públicas, atendimento e compra complementar no mesmo período. Prefeitura, prestadores, consórcio e agentes citados podem esclarecer os pontos. Não houve solicitação direta de manifestação nesta rodada.",
-        "i. Três filhos do prefeito contratados na saúde: o que a própria Prefeitura confirma",
-        "O perfil oficial de Francisco Vilmar Félix Martins, na página de gestores da Prefeitura, identifica Vilmar Filho, Larissa e Gustavo como seus filhos. O caso Família no poder cruzou esse registro com as folhas municipais de 2025 e o CNES de novembro de 2026. Os valores do recorte de remuneração dos três contratos temporários somam R$ 384.110,00: R$ 110 mil de Vilmar Filho (fevereiro a agosto), R$ 192.610 de Gustavo (fevereiro a agosto) e R$ 81.500 de Larissa (abril a agosto). São valores da folha levantada, não contratos de exames nem pagamentos a clínicas. Não devem ser adicionados aos R$ 7,97 milhões dos fornecedores.",
-        "O cadastro de novembro de 2026 registrava Larissa Gomes Martins Vasconcelos como oftalmologista no Hospital Municipal e na Climedmulher, clínica particular. Vilmar Filho e Gustavo também aparecem no cadastro de saúde municipal. O vínculo profissional de Larissa com a clínica é um cruzamento adicional; não demonstra que a clínica recebeu recursos municipais. O ingresso, a necessidade do vínculo temporário, as jornadas, a remuneração e o efetivo atendimento precisam ser conferidos nos respectivos processos e escalas.",
-        "j. Como verificar se a compra de exames atendeu à população",
+        "O caso dos filhos do prefeito requer exame próprio dos processos de admissão temporária, das justificativas de necessidade excepcional, das jornadas e dos serviços prestados. A análise dos contratos empresariais exige edital, estudo técnico preliminar, proposta unitária, instrumentos vigentes, designação de fiscais, ordens de serviço, notas fiscais e atestes. São regimes diferentes; não se pode concluir automaticamente por nepotismo ou favorecimento.",
         "O controle deve começar pela demanda: quantas pessoas foram encaminhadas, quantas vagas estavam disponíveis na rede própria e no consórcio, quantas foram utilizadas e quantas precisaram de atendimento privado. Depois, confrontar as ordens de serviço com a produção agregada por procedimento, o preço unitário, os atestes e as notas fiscais. Os R$ 455.934 pagos ao laboratório não informam, por si, quantos exames de cada tipo foram entregues. A administração pode publicar esses dados sem identificar pacientes.",
-        "Para as relações familiares confirmadas, a Prefeitura deve demonstrar o fundamento jurídico de cada ingresso e a compatibilidade das jornadas. Para os parentescos informados mas não demonstrados, a cobrança é por esclarecimento e documentação, não por presunção de ilegalidade. O art. 37 da Constituição impõe impessoalidade e moralidade; a Lei 14.133/2021 exige examinar os impedimentos aplicáveis às contratações e a Lei 8.080/1990 disciplina a participação complementar privada. A existência de relação familiar ou profissional não basta, isoladamente, para imputar desvio."
+        "Para comparar a compra privada à oferta regional, é preciso obter a programação de cotas da policlínica, as filas de espera e a produção por procedimento, mês e prestador. O Município pode divulgar dados agregados sem expor pacientes. Sem essa conciliação, não é possível medir duplicidade de serviços, insuficiência de vagas, eventual desperdício ou atraso no atendimento.",
+        "h. Conclusão: os contratos precisam ser ligados aos atendimentos",
+        "O levantamento identifica R$ 1.064.434,70 pagos aos dois prestadores da manchete e R$ 7.971.258,78 pagos aos seis prestadores selecionados. Mostra também vínculos profissionais entre a rede municipal e estabelecimentos particulares, além das remunerações dos três filhos do prefeito no recorte da folha. Esses achados justificam pedidos concretos de transparência e fiscalização, mas não comprovam desvio de recursos nem ausência de atendimento.",
+        "Para o cidadão, a resposta que importa é quantos exames e procedimentos foram realizados, em quanto tempo e a que custo. A Prefeitura, a Câmara, o consórcio e as empresas podem apresentar os documentos que liguem cada pagamento à entrega prevista e esclareçam os vínculos relevantes. O espaço permanece aberto para manifestação; não houve pedido direto de resposta nesta revisão.",
+        "Nota de apuração: os vínculos de Jerry e Jeffim como irmãos e de Ana Paula e Tales como casal foram reiterados por fonte local que afirma conhecê-los. Não foram encontradas provas documentais independentes dessas relações. Os atos oficiais, cadastros e registros financeiros são apresentados com suas fontes, sem confundir relato de parentesco com prova de interferência em licitações."
       ],
       "direitos": [
         {
@@ -650,25 +657,20 @@
       },
       "consequencias": "A Lei 8.080/1990 admite participação complementar. Os arts. 9º, 14 e 18 da Lei 14.133/2021 exigem examinar vínculos, papéis e planejamento. Não se afirma nepotismo, fraude, sobrepreço ou desvio.",
       "tomadas": [
-        "Conferidos os dois registros de contratos, o extrato oficial de março e a portaria de janeiro.",
-        "Reaproveitado recorte original da oftalmologia; novos quadros são seleções de campos, não fotografias.",
-        "Cruzados registros financeiros, societários e CNES existentes, sem duplicar pagamentos.",
-        "Reabertas visualmente a página 2 da edição 3926 e a página 3 da edição 3884; confirmados o extrato de Jerry e a portaria de Ana Paula. Reaproveitado o recorte CNES do caso Família no poder. As seleções de campos continuam identificadas como tais.",
-        "Nova conferência visual das páginas originais do Diário Oficial (edições 3926, página 2, e 3884, página 3). A fonte local reiterou os vínculos familiares informados. Não houve confirmação independente dos parentescos; a tentativa de baixar os PDFs para gerar recortes adicionais falhou."
+        "Cruzados contratos, notas, registros de empresas, folha municipal e CNES, preservadas as fontes e a distinção entre atos oficiais e relatos locais.",
+        "Mantidos os cinco recortes e as seleções de campos identificadas como tais. A tentativa anterior de recuperar os PDFs originais não gerou novos recortes."
       ],
       "cabiveis": [
-        "Publicar ata, proposta unitária, contratos e eventual substituição do PE-004/2026.",
-        "Divulgar produção por exame, unidade, prestador e residência sem nomes de pacientes.",
-        "Apresentar cotas, filas, tempos de espera e justificativas das compras.",
-        "Esclarecer vínculos funcionais, jornadas e critérios de prevenção de conflitos, com responsáveis pelos atos."
+        "Publicar ata, proposta unitária, instrumentos vigentes, designação dos fiscais e eventual substituição do PE-004/2026.",
+        "Divulgar produção por exame, unidade, prestador e residência, sem nomes de pacientes, com notas fiscais e atestes.",
+        "Apresentar cotas, filas, tempos de espera e justificativas das compras complementares.",
+        "Esclarecer vínculos funcionais, jornadas, admissões temporárias e medidas de impedimento aplicáveis."
       ],
       "leitura_editorial": {
-        "titulo": "A fiscalização precisa comparar dinheiro, oferta e atendimento",
+        "titulo": "O controle começa pela entrega do serviço",
         "paragrafos": [
-          "A ligação entre recursos e atendimento precisa ser demonstrada por documentos de execução, não apenas por anúncios. O quadro de familiares da folha é separado do quadro de fornecedores. A população tem direito de conhecer as justificativas dos vínculos e os mecanismos de controle.",
-          "A população deve acompanhar o que foi comprado, entregue e o que precisa ser complementado. Os contratos, pagamentos e cadastros são verificáveis; o restante exige as peças especificadas.",
-          "Outro lado: espaço aberto à Prefeitura, Secretaria de Saúde, consórcio, empresas e agentes citados. Não houve solicitação direta nesta rodada. Parentesco não confirmado, favorecimento e ausência de entrega não são apresentados como fatos.",
-          "Relato de fonte local e prova documental têm pesos distintos. A identificação dos sobrenomes e dos atos oficiais não permite, por si, concluir pela existência de parentesco, impedimento legal ou favorecimento. O portal preserva a fonte e mantém aberto o espaço para esclarecimentos."
+          "Os valores dos contratos, os pagamentos e a folha são etapas e objetos distintos. O interesse público está em identificar a necessidade da contratação, a impessoalidade das decisões e a efetiva entrega dos serviços.",
+          "Os documentos indicam quais prestadores foram remunerados e quais profissionais aparecem no cadastro público. O cruzamento com a produção e as cotas regionais permitirá medir a cobertura efetiva do atendimento."
         ]
       },
       "destino_recursos": {
@@ -715,13 +717,11 @@
       }
     },
     "perguntas": [
-      "Quantos exames por código foram autorizados, realizados e pagos?",
+      "Quem decidiu, autorizou, fiscalizou e atestou cada contrato?",
       "Os dois contratos de Jerry são simultâneos, complementares ou substitutivos?",
-      "Quais cotas de exames Acopiara recebe e usa por mês?",
-      "Quem regula, fiscaliza e atesta as contratações?",
-      "Qual o vínculo, jornada e remuneração dos profissionais? Existe contratação da Climedmulher?",
-      "Qual foi o fundamento dos três contratos temporários de filhos do prefeito e como foram verificadas suas jornadas?",
-      "Quais medidas de impedimento e independência fiscalizatória foram adotadas, se aplicáveis?"
+      "Qual a natureza do vínculo de Davyson com o hospital e como se distingue do contrato da clínica?",
+      "Quais são as justificativas de admissão e as jornadas dos três filhos do prefeito?",
+      "Quantos exames por código foram autorizados, realizados e pagos, e quais cotas públicas Acopiara utilizou?"
     ]
   },
   {
