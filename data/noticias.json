@@ -1,5 +1,183 @@
 [
   {
+    "id": "sessao-camara-35a-dezembro-2026",
+    "data": "2026-12-02",
+    "fonte_data": "2026-12-01",
+    "titulo": "Câmara de Acopiara cobra reparo em quatro ladeiras rurais. Falta a Prefeitura dizer quando",
+    "subtitulo": "Na sessão de 1º de dezembro, os vereadores aprovaram o pedido de reparos e o projeto do Código de Ética. A iluminação de São Paulinho e a seleção das 40 casas também voltaram ao debate.",
+    "veiculo": "Câmara Municipal de Acopiara",
+    "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/308/resumo/",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara Municipal",
+      "Estradas vicinais",
+      "Iluminação pública",
+      "Habitação"
+    ],
+    "fato": "A Câmara aprovou o pedido de reparo das ladeiras de Timbaúba, Tatu, Juá e Tataíra por nove votos a favor e duas abstenções, em 1º de dezembro. O processo aguardava encaminhamento na consulta de 2 de dezembro. Também foi aprovado o projeto do Código de Ética, com 11 votos favoráveis.",
+    "casos": [
+      "mcmv-40-familias",
+      "assessorias-juridicas-camara-acopiara"
+    ],
+    "documentos": [
+      {
+        "t": "Câmara · resumo da 35ª sessão",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/308/resumo/"
+      },
+      {
+        "t": "Câmara · gravação oficial da 35ª sessão, 1º de dezembro",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y"
+      },
+      {
+        "t": "Câmara · leitura do pedido de reparos, 05:52",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=352s"
+      },
+      {
+        "t": "Câmara · votação nominal do Requerimento 224/2026, p. 1",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/308/resultados/pdf/?tipo=ordem&id=1440"
+      },
+      {
+        "t": "Câmara · processo do pedido de reparos",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/processos-legislativos/processo-legislativo/1434/tramitacao/"
+      },
+      {
+        "t": "TCE-CE · licitação do trecho entre a sede e Timbaúba entre os serviços previstos",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/260337/licit/182855"
+      },
+      {
+        "t": "Diário Oficial · extrato do Contrato 2026.02.19.01, p. 3",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/A037FE60#page=3"
+      },
+      {
+        "t": "Câmara · anúncio da aprovação do projeto do Código, 44:12",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=2652s"
+      },
+      {
+        "t": "Câmara · votação nominal do Projeto de Resolução 3/2026, p. 1",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/308/resultados/pdf/?tipo=ordem&id=1441"
+      },
+      {
+        "t": "Câmara · processo do Código de Ética",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/processos-legislativos/processo-legislativo/1435/tramitacao/"
+      },
+      {
+        "t": "Diário Oficial · art. 237 do Regimento Interno, p. 48",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/8F5A963D#page=48"
+      },
+      {
+        "t": "Diário Oficial · Lei Orgânica de Acopiara, competência sobre estradas municipais",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+      },
+      {
+        "t": "Câmara · cobrança sobre São Paulinho, 15:50",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=950s"
+      },
+      {
+        "t": "Câmara · respostas sobre São Paulinho, 50:21 a 53:28",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=3021s"
+      },
+      {
+        "t": "Câmara · cobrança da pontuação das 40 casas, 32:04",
+        "u": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=1924s"
+      },
+      {
+        "t": "Acopiara Transparente · apuração sobre as estradas vicinais",
+        "u": "https://acopiaratransparente.com.br/noticia/repasses-estradas-vicinais-2026/"
+      },
+      {
+        "t": "Acopiara Transparente · cobertura anterior sobre as 40 casas",
+        "u": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-2026/"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/camara-2026-12-01-pedido.webp",
+        "legenda": "Votação oficial do pedido de conserto das quatro ladeiras. O painel registra nove votos a favor e duas abstenções.",
+        "doc": "Câmara de Acopiara · seleção da p. 1 do resultado nominal",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/308/resultados/pdf/?tipo=ordem&id=1440",
+        "apos": 1
+      },
+      {
+        "img": "/img/recortes/camara-2026-12-01-codigo.webp",
+        "legenda": "Votação oficial do projeto do Código de Ética. O painel registra 11 votos favoráveis.",
+        "doc": "Câmara de Acopiara · seleção da p. 1 do resultado nominal",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/308/resultados/pdf/?tipo=ordem&id=1441",
+        "apos": 4
+      },
+      {
+        "img": "/img/recortes/camara-2026-12-01-plenario.webp",
+        "legenda": "A Presidência anuncia a aprovação do projeto do Código de Ética na 35ª sessão ordinária.",
+        "doc": "Transmissão oficial · 44:23 de 1º/12/2026",
+        "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=2663s",
+        "apos": 4
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "O que foi votado na 35ª sessão ordinária",
+        "linhas": [
+          [
+            "Matéria",
+            "Votos a favor",
+            "Votos contrários",
+            "Abstenções"
+          ],
+          [
+            "Requerimento 224/2026 · reparo das ladeiras",
+            "9",
+            "0",
+            "2"
+          ],
+          [
+            "Projeto de Resolução 3/2026 · Código de Ética",
+            "11",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "materia": {
+      "intro": "Timbaúba, Tatu, Juá e Tataíra entraram na pauta da 35ª sessão ordinária da Câmara de Acopiara em 1º de dezembro. Os vereadores aprovaram, por nove votos a favor, um pedido de reparo nas ladeiras que servem a essas localidades. A consulta ao processo em 2 de dezembro mostrava a deliberação e o encaminhamento ainda pendente.",
+      "problema": "Os moradores precisam saber quais trechos serão atendidos, quando as equipes vão chegar e como cobrar se o serviço não for feito. A votação dá ao pedido um registro oficial para acompanhar a resposta da Prefeitura.",
+      "fatos_editoriais": [
+        "a) Quatro ladeiras rurais aguardam resposta da Prefeitura",
+        "O vereador Robério Leite pediu reparos nas ladeiras de Timbaúba, Tatu, Juá e Tataíra. A leitura do Requerimento 224/2026 começa aos 5min52s. No texto lido, o vereador pediu o envio de ofício ao gabinete do prefeito e à Secretaria de Infraestrutura e relatou transtornos para os moradores. O painel registra nove votos favoráveis, nenhum contrário e duas abstenções, de Dênis Bastos e Zé Estênio.",
+        "Na consulta de 2 de dezembro, o processo aguardava o encaminhamento final. A Prefeitura já tem um contrato de pavimentação que menciona o trecho entre a sede do município e Timbaúba. Para saber se ele cobre a ladeira citada em plenário, é preciso confrontar a localização do pedido com o projeto, a ordem de serviço e as medições. Para os quatro pontos, falta uma resposta pública com o serviço previsto e o prazo.",
+        "b) Câmara aprova o projeto do Código de Ética",
+        "O painel oficial registra 11 votos a favor e zero votos contrários ao Projeto de Resolução 3/2026, de autoria da presidente Simone Félix. A proclamação no vídeo está a partir de 44min12s. O art. 237 do Regimento Interno publicado em setembro prevê a aprovação de um Código de Ética por resolução complementar. A ficha pública confirmava a aprovação em turno único e o processo ainda aguardava o autógrafo, a versão final oficial. A íntegra da resolução promulgada e sua publicação não foram localizadas na consulta.",
+        "c) Iluminação em São Paulinho vira ponto de divergência",
+        "Mundoca relatou falta de iluminação na sede de São Paulinho e cobrou reparos em vias e na rede de esgoto, também no Trussu. Nas explicações pessoais, Dênis Bastos afirmou que a iluminação da sede de São Paulinho havia sido recuperada naquele dia. Mundoca disse que ainda tentava confirmar e retomou a cobrança dos buracos. Simone Félix afirmou ter recebido fotos do serviço. As falas registram as versões apresentadas. A lista de ruas atendidas e as ordens de serviço permitem verificar a extensão do reparo.",
+        "d) Moradores voltam à Câmara pela seleção das 40 casas",
+        "Tiago do Umari voltou a cobrar acesso à planilha de pontuação da seleção e disse que buscaria esclarecimentos do Ministério Público. A gravação, a partir de 32min04s, registra a manifestação. O protocolo de um eventual pedido e a memória de cálculo da classificação ainda precisam ser localizados. A apuração anterior do portal reúne o edital, a lista e a errata."
+      ],
+      "direitos": [
+        {
+          "t": "Acesso às vias e à informação",
+          "d": "A Lei Orgânica atribui ao município a manutenção de suas estradas e vias. Conhecer as ordens de serviço e os trechos atendidos permite cobrar prazos e verificar a execução."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "Quem usa as ladeiras para circular entre as localidades precisa de uma previsão de atendimento por trecho. Em São Paulinho, a lista de ruas atendidas permitiria aos moradores verificar se o reparo da iluminação alcançou o endereço que motivou a reclamação.",
+        "patrimonio": "Identificar cada trecho no projeto e no boletim de medição ajuda a verificar o que foi executado pela Prefeitura, por equipe própria ou por contrato. Essa trilha também permite conferir quem atestou a entrega."
+      },
+      "consequencias": "O requerimento segue para encaminhamento. A entrada em vigor do Código de Ética deve ser acompanhada pela publicação oficial e pelo texto definitivo.",
+      "tomadas": [
+        "A Câmara publicou a votação nominal das duas matérias e o andamento de cada processo."
+      ],
+      "cabiveis": [
+        "Publicar o ofício de encaminhamento, a resposta da Prefeitura e os trechos com prazo de atendimento.",
+        "Disponibilizar o texto definitivo do Código de Ética e a ata assinada da sessão."
+      ],
+      "leitura_editorial": {
+        "titulo": "O que cobrar agora",
+        "paragrafos": [
+          "Os moradores das quatro localidades podem acompanhar a resposta pelo Requerimento 224/2026. A Prefeitura tem como informar quais serviços serão executados em cada ladeira, a previsão de início e a data de conclusão."
+        ]
+      }
+    }
+  },
+  {
     "id": "contratos-clinicas-exames-acopiara-2026",
     "data": "2026-12-01",
     "fonte_data": "2026-12-01",

@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "publications": [
+    {
+      "id": "sessao-camara-35a-dezembro-2026",
+      "kind": "noticia",
+      "title": "Câmara de Acopiara cobra reparo em quatro ladeiras rurais. Falta a Prefeitura dizer quando",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-35a-dezembro-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-35a-dezembro-2026.pdf",
+      "pages": 4,
+      "bytes": 766417,
+      "sha256": "392a891a26facd1d5ddf1d186489fea9edecf19d17cbf568daf670f3411a75c8",
+      "exported": "2026-12-02"
+    },
     {
       "id": "camara-acopiara-repasses-folha-contratos",
       "kind": "noticia",
