@@ -868,5 +868,55 @@
       "Condução da seleção municipal",
       "Secretaria do Trabalho e Desenvolvimento Social e comissão municipal de seleção"
     ]
+  ],
+  "saude-gastos-atendimento-2024-2026": [
+    [
+      "Gestão municipal",
+      "Secretaria Municipal da Saúde"
+    ],
+    [
+      "Oferta regional",
+      "Consórcio Público de Saúde da Microrregião de Iguatu"
+    ],
+    [
+      "Atendimento móvel",
+      "Ministério da Saúde"
+    ],
+    [
+      "Execução e fiscalização das despesas",
+      "Responsáveis por empenho e contrato a identificar"
+    ]
+  ],
+  "hospital-cremec-acao-civil": [
+    [
+      "Autor da ação",
+      "Ministério Público do Estado do Ceará"
+    ],
+    [
+      "Réu",
+      "Município de Acopiara"
+    ],
+    [
+      "Fiscalizações",
+      "CREMEC"
+    ],
+    [
+      "Manifestação municipal de 20/03/2026",
+      "Jaydann Maciel Leite, Procurador do Município"
+    ]
+  ],
+  "medicamentos-estoque-desatualizado": [
+    [
+      "Gestão dos estoques",
+      "Secretaria Municipal da Saúde"
+    ],
+    [
+      "Publicação das informações",
+      "Prefeitura de Acopiara"
+    ],
+    [
+      "Atualização e distribuição",
+      "Responsáveis específicos a identificar"
+    ]
   ]
 }

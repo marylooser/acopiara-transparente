@@ -1668,6 +1668,39 @@
           "description": "Alinha os indicadores de abertura à comparação de repasses e folha."
         }
       ]
+    },
+    "caso/saude-gastos-atendimento-2024-2026": {
+      "registeredAt": "2026-12-01T21:47:59-03:00",
+      "updatedAt": "2026-12-01T21:47:59-03:00",
+      "contentHash": "f61e0cf99fcc526bf5493a63a76115032ac09c33e68cfad9c54b028c1e76d8c7",
+      "events": [
+        {
+          "at": "2026-12-01T21:47:59-03:00",
+          "description": "Primeira edição documental, com fontes, comparação temporal e pendências de apuração."
+        }
+      ]
+    },
+    "caso/hospital-cremec-acao-civil": {
+      "registeredAt": "2026-12-01T21:47:59-03:00",
+      "updatedAt": "2026-12-01T21:47:59-03:00",
+      "contentHash": "89ba18a67c13cf9ecfc67158e4f02ac5399619cd66cbd323ad8a933aa726b7be",
+      "events": [
+        {
+          "at": "2026-12-01T21:47:59-03:00",
+          "description": "Primeira edição documental, com fontes, comparação temporal e pendências de apuração."
+        }
+      ]
+    },
+    "noticia/medicamentos-estoque-desatualizado": {
+      "registeredAt": "2026-12-01T21:47:59-03:00",
+      "updatedAt": "2026-12-01T21:47:59-03:00",
+      "contentHash": "00b57ea0cc910c8adb0698428c6848f0ba2d6785249097f411d764e64b089669",
+      "events": [
+        {
+          "at": "2026-12-01T21:47:59-03:00",
+          "description": "Primeira edição documental, com fontes, comparação temporal e pendências de apuração."
+        }
+      ]
     }
   }
 }

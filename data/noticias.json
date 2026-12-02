@@ -1,5 +1,144 @@
 [
   {
+    "id": "medicamentos-estoque-desatualizado",
+    "data": "2026-12-01",
+    "fonte_data": "2026-12-01",
+    "titulo": "Portal de medicamentos de Acopiara informa estoque com dados de novembro de 2023",
+    "subtitulo": "Em 1º de dezembro de 2026, a página exibia um único registro com quantidade zero. A legislação exige atualização quinzenal.",
+    "veiculo": "Portal da Prefeitura de Acopiara",
+    "url": "https://www.acopiara.ce.gov.br/medicamentoslista.php?tipo=farmacia_basica",
+    "cena": "Saúde",
+    "tags": [
+      "Saúde",
+      "Medicamentos",
+      "Transparência"
+    ],
+    "fato": "Em 01/12/2026, a página pública de medicamentos indicava última atualização em 01/11/2023, às 12:11:31, e apenas um registro de ibuprofeno 600 mg com quantidade zero. Isso não demonstra o estoque físico atual.",
+    "numeros": [
+      {
+        "n": "01/11/2023",
+        "t": "última atualização exibida"
+      },
+      {
+        "n": "15 dias",
+        "t": "periodicidade legal"
+      },
+      {
+        "n": "1 registro",
+        "t": "na página consultada"
+      }
+    ],
+    "casos": [
+      "saude-gastos-atendimento-2024-2026",
+      "hospital-cremec-acao-civil"
+    ],
+    "documentos": [
+      {
+        "t": "Prefeitura — estoques da farmácia básica, consulta em 01/12/2026",
+        "u": "https://www.acopiara.ce.gov.br/medicamentoslista.php?tipo=farmacia_basica"
+      },
+      {
+        "t": "Lei 14.654/2023, art. 6º-A da Lei 8.080/1990",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14654.htm"
+      },
+      {
+        "t": "Termo de referência emergencial de 2024, p. 1",
+        "u": "https://www.acopiara.ce.gov.br/dispensanova/13/edital_202405130001.pdf#page=1"
+      },
+      {
+        "t": "TCE-CE — Dispensa 2024.05.08.02",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/232769/licit/41731"
+      },
+      {
+        "t": "TCE-CE — Pregão 020/2025",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/250137/licit/177950"
+      },
+      {
+        "t": "Diário Oficial — aviso PE-039/2026-SMS",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/38AA62D6#page=2"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Informação exibida em 01/12/2026",
+        "linhas": [
+          [
+            "Medicamento",
+            "Atualização",
+            "Quantidade",
+            "Disponibilidade"
+          ],
+          [
+            "Ibuprofeno 600 mg",
+            "01/11/2023",
+            "0 comprimidos",
+            "Sem estoque"
+          ]
+        ]
+      }
+    ],
+    "materia": {
+      "intro": "Quem consulta a página municipal de medicamentos não encontra um inventário atual da farmácia básica. A data exibida tem mais de três anos, embora o portal mencione a lei que exige atualização periódica.",
+      "problema": "A página não permite verificar a disponibilidade contemporânea. Não é possível concluir que só exista um medicamento nem que o ibuprofeno esteja atualmente em falta.",
+      "fatos_editoriais": [
+        "Na consulta de 01/12/2026, o portal indicava atualização em 01/11/2023 e exibia ibuprofeno 600 mg, com quantidade zero. O art. 6º-A da Lei 8.080/1990, inserido pela Lei 14.654/2023, estabelece atualização quinzenal em página acessível à população.",
+        "A questão tem antecedentes anteriores à gestão atual. A justificativa de uma dispensa emergencial de 2024 mencionava riscos decorrentes da falta de medicamentos. O TCE registra R$ 205 mil no procedimento 2024.05.08.02 em favor da Supermed. Em 2025, houve pregão para registro de preços de medicamentos e insumos; em novembro de 2026 foi publicado novo aviso. Esses atos não comprovam a entrega às farmácias.",
+        "A verificação deve cruzar notas fiscais, entradas no almoxarifado, distribuição, dispensação e datas de indisponibilidade. A existência de eventual outro canal oficial atualizado precisa ser esclarecida."
+      ],
+      "direitos": [
+        {
+          "t": "Informação acessível sobre estoques",
+          "d": "A Lei 14.654/2023 exige divulgação quinzenal dos estoques das farmácias públicas geridas pelo SUS."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "O cidadão não consegue consultar a página examinada para saber onde há medicamento disponível antes de se deslocar.",
+        "patrimonio": "Compras precisam ser conciliadas com estoques e distribuição, sem confundir valores de licitação com pagamentos."
+      },
+      "consequencias": "A desatualização da página é verificável; faltas físicas dependem de registros próprios.",
+      "tomadas": [
+        "Consulta ao portal e à legislação.",
+        "Levantamento de procedimentos de compra de 2024 a 2026."
+      ],
+      "cabiveis": [
+        "Indicar canal atualizado e acessível.",
+        "Divulgar estoques por item e unidade, entradas, saídas e períodos de indisponibilidade."
+      ],
+      "leitura_editorial": {
+        "titulo": "A página precisa informar o estoque de hoje",
+        "paragrafos": [
+          "Outro lado: a Prefeitura e a Secretaria de Saúde podem indicar outro canal atualizado, apresentar inventários e explicar as compras e entregas. O espaço está aberto a esclarecimentos."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "Os procedimentos de aquisição identificados destinam-se a medicamentos e, conforme edital, materiais hospitalares e outros insumos.",
+        "usos": "A entrega depende de documentos de recebimento e registros de distribuição. O valor de R$ 205 mil de 2024 é registrado no procedimento, não pagamento comprovado.",
+        "fontes": [
+          {
+            "titulo": "Termo de referência emergencial de 2024, p. 1",
+            "url": "https://www.acopiara.ce.gov.br/dispensanova/13/edital_202405130001.pdf#page=1",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "TCE-CE — Dispensa 2024.05.08.02",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/232769/licit/41731",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "TCE-CE — Pregão 020/2025",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/250137/licit/177950",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Diário Oficial — aviso PE-039/2026-SMS",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/38AA62D6#page=2",
+            "tipo": "documento oficial"
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "camara-acopiara-repasses-folha-contratos",
     "data": "2026-11-30",
     "titulo": "Repasses à Câmara de Acopiara subiram 23% em 2025, e a folha total pouco mudou",

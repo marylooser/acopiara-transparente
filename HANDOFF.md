@@ -45,3 +45,7 @@
 - A seção Quem está envolvido carrega os papéis por publicação em data/envolvidos.json. Os recortes de fonte em img/recortes/camara-*.webp são reproduções de trechos públicos ou campos selecionados do SIM. A propriedade apos vincula cada imagem ao parágrafo que ela documenta. URLs, PDFs históricos com-fontes e registros de publicação originais foram preservados.
 - A revisão cruzada distinguiu o contrato municipal de Presley do serviço de fiscalização da Câmara no caso original. As manchetes de diárias da Câmara e da Prefeitura passam a dar o valor e o recorte de pagamentos, respectivamente.
 - A última leitura alinhou os indicadores da notícia de folha ao recorte de 2024–2025. O extrato estadual 119/2026 permitiu completar, em outra notícia, os nomes de quem contratou e quem foi contratado para a CE-166.
+
+## Saúde · edição de 01/12/2026
+
+- Acrescenta dois casos e uma notícia sobre execução orçamentária da saúde, ação civil pública do hospital e estoque de medicamentos. Fontes, papéis, cronologia e recorte temporal registrados; usa ilustrações editoriais existentes. Pendentes: séries de produção, preços unitários, andamento judicial posterior a agosto, PDFs editoriais e recortes autênticos. Nenhum PDF com fontes foi alterado. Investigação do concurso não publicada.
