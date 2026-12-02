@@ -72,3 +72,7 @@
 
 - Mantida URL e data da notícia. Incluído cruzamento do perfil oficial do prefeito com folha e CNES, R$ 384.110 de remunerações dos três filhos no recorte de 2025 (não somado a fornecedores), recorte CNES preexistente e quadro de verificação da entrega dos exames. Reabertas visualmente as páginas oficiais de março e janeiro. Parentescos Jerry/Jeffim e Ana Paula/Tales/prefeito permanecem sem confirmação independente, e não se demonstrou pagamento à Climedmulher.
 - Conferidos 41 casos, 20 notícias, 897 notas únicas de 18 casos, R$ 44.268.948,83 pagos, corte 30/09/2026. Balanço e O dinheiro revisados sem acrescentar valores ao agregado. Nenhum PDF com fontes alterado. Recortes autênticos novos e PDF editorial ainda pendentes; download original das páginas oficiais indisponível no ambiente. Implantação pública a confirmar.
+
+## Reconferência das fontes · 01/12/2026
+
+- Fonte local reiterou os vínculos familiares de Jerry e Jeffeson e de Ana Paula e Tales. Relato atribuído, sem identificação da fonte; sobrenomes não constituem prova independente. Conferidas as imagens das páginas 2 da edição 3926 e 3 da edição 3884. Download dos originais novamente indisponível; mantidas as seleções textuais identificadas, sem simular capturas. Nenhum dado financeiro alterado. A validação do domínio público não foi possível pelo ambiente de consulta.
