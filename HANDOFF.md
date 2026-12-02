@@ -62,3 +62,8 @@
 
 - A partir desta revisão, aplicar obrigatoriamente a seção “Regra obrigatória de fechamento de publicação: início, balanço e dinheiro” de DIRETRIZES_EDITORIAIS.md a cada publicação financeira nova ou substancialmente atualizada.
 - Ponto de partida da conferência: 41 casos, 19 notícias, 15 processos; base financeira de 897 notas únicas associadas a 18 casos, com corte em 30/09/2026. A base de notas não abrange todos os casos publicados. Os cruzamentos recentes da saúde devem ser conciliados por nota e fonte antes de alterar os indicadores agregados. Não somar o total de receitas da saúde aos pagamentos dos prestadores. Esta edição registra a regra, não uma nova conciliação dos indicadores ou uma alteração da página inicial.
+
+## Notícia sobre clínicas e exames · 01/12/2026
+
+- Publicação contratos-clinicas-exames-acopiara-2026 sintetiza casos existentes sem presumir parentescos informados, pagamento à Climedmulher ou favorecimento. Reaproveita recorte original de oftalmologia; três seleções de campos SVG identificadas como não capturas. Páginas oficiais de março e janeiro conferidas visualmente; download original bloqueado. PDF editorial, recortes autênticos adicionais e manifesto de PDFs pendentes.
+- Fechamento financeiro: 41 casos, 20 notícias, 897 notas únicas de 18 casos, R$ 44.268.948,83 pagos, corte 30/09/2026. Não acrescenta pagamentos; preserva agregado. Atualiza destaques, balanço e O dinheiro com receitas e despesas separadas. Cobertura por nota continua parcial.

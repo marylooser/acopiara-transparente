@@ -1733,6 +1733,17 @@
           "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
         }
       ]
+    },
+    "noticia/contratos-clinicas-exames-acopiara-2026": {
+      "registeredAt": "2026-12-02T01:40:16.680Z",
+      "updatedAt": "2026-12-02T01:40:16.680Z",
+      "contentHash": "0d86c57e20e8e29caa70635ac88acba8d8ac63b84415d98894f112e389273e0f",
+      "events": [
+        {
+          "at": "2026-12-02T01:40:16.680Z",
+          "description": "Primeira edição: contratos, prestadores, vínculos institucionais e financiamento."
+        }
+      ]
     }
   }
 }

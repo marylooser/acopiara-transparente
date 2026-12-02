@@ -1,5 +1,664 @@
 [
   {
+    "id": "contratos-clinicas-exames-acopiara-2026",
+    "data": "2026-12-01",
+    "fonte_data": "2026-12-01",
+    "titulo": "Laboratório de Jerry soma R$ 1,14 milhão em contratos; clínica de olhos contratada tem sócio cadastrado no hospital",
+    "subtitulo": "Acopiara pagou R$ 7,97 milhões a seis prestadores privados até setembro de 2026. A apuração cruza empresas, vínculos de profissionais, recursos do SUS e oferta regional de exames.",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/2EF65BE7#page=2",
+    "cena": "Saúde",
+    "tags": [
+      "Saúde",
+      "Licitações",
+      "Exames",
+      "Transparência"
+    ],
+    "fato": "A Secretaria de Saúde registrou dois instrumentos laboratoriais de R$ 569.442,50 com o Centro Dr. Jerry Moreira em 2026. Os pagamentos identificados até setembro foram de R$ 455.934,00; o valor nominal dos instrumentos é de R$ 1.138.885,00, sujeito à conciliação.",
+    "numeros": [
+      {
+        "n": "R$ 1,14 mi",
+        "t": "soma nominal dos dois contratos de Jerry"
+      },
+      {
+        "n": "R$ 455,9 mil",
+        "t": "pagos ao laboratório até setembro"
+      },
+      {
+        "n": "R$ 7,97 mi",
+        "t": "pagos a seis prestadores selecionados"
+      },
+      {
+        "n": "R$ 53,24 mi",
+        "t": "receitas federais e estaduais da saúde"
+      }
+    ],
+    "casos": [
+      "donos-das-clinicas",
+      "exames-do-estado",
+      "saude-gastos-atendimento-2024-2026",
+      "familia-no-poder",
+      "plantoes-integra-med",
+      "hospital-cremec-acao-civil"
+    ],
+    "documentos": [
+      {
+        "t": "Diário Oficial de 17/03/2026, edição 3926, p. 2, extrato 2026.03.13.01, código 8B3DA2F1",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/2EF65BE7#page=2"
+      },
+      {
+        "t": "Prefeitura, listagem do contrato 2026.08.28.01, CNPJ 44.526.353/0001-03",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php"
+      },
+      {
+        "t": "TCE-CE, PE-004/2026, exames laboratoriais",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263942/licit/184518"
+      },
+      {
+        "t": "Quadro societário, CNPJ 44.526.353/0001-03, espelho cadastral",
+        "u": "https://casadosdados.com.br/solucao/cnpj/centro-de-consultas-e-exames-medicos-dr-jerry-moreira-ltda-44526353000103"
+      },
+      {
+        "t": "Câmara, folha de setembro de 2026, vereador Jeffeson Kont Alves Moreira",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-recursos-humanos/?cdpage=1&page=4&tab=concursos"
+      },
+      {
+        "t": "Diário Oficial de 15/01/2026, edição 3884, p. 3, portaria da comissão de óbitos, código B7ECFF7C",
+        "u": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116743_2026-01-14_f9d353c48c8ab4aae183740e69e9e089.pdf&m=sigpub.publicacao#page=3"
+      },
+      {
+        "t": "Prefeitura, Secretaria do Meio Ambiente",
+        "u": "https://www.acopiara.ce.gov.br/secretaria.php?sec=3"
+      },
+      {
+        "t": "CNES 4825586, Climedmulher, espelho de cadastro federal",
+        "u": "https://consultacnes.com/estabelecimento/4825586-climedmulher-acopiara-ce"
+      },
+      {
+        "t": "Cadastro da Climedmulher, CNPJ 29.164.395/0001-40",
+        "u": "https://casadosdados.com.br/solucao/cnpj/ana-paula-bezerra-da-silva-ltda-29164395000140"
+      },
+      {
+        "t": "Prefeitura, contrato de oftalmologia 2025.05.07.01",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?id=2380"
+      },
+      {
+        "t": "TCE-CE, concorrência CE-012/2025, oftalmologia",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/246193/licit/175969"
+      },
+      {
+        "t": "CNES, consulta de profissionais",
+        "u": "https://cnes.datasus.gov.br/pages/profissionais/consulta.jsp"
+      },
+      {
+        "t": "Consolidado de fornecedores, SIM/TCE, corte 30/09/2026",
+        "u": "https://acopiaratransparente.com.br/data/dinheiro.json"
+      },
+      {
+        "t": "Transferências federais mensais",
+        "u": "https://acopiaratransparente.com.br/data/transferencias-federais-resumo.csv"
+      },
+      {
+        "t": "Repasses estaduais, talões individualizados",
+        "u": "https://acopiaratransparente.com.br/data/repasses-estaduais-acopiara-2025-2026.csv"
+      },
+      {
+        "t": "Comparativo de prestadores",
+        "u": "https://acopiaratransparente.com.br/data/saude-prestadores-2025-2026.csv"
+      },
+      {
+        "t": "Comparativo de financiamento",
+        "u": "https://acopiaratransparente.com.br/data/saude-financiamento-2025-2026.csv"
+      },
+      {
+        "t": "Consórcio de Iguatu, serviços da policlínica",
+        "u": "https://www.cpsmig.ce.gov.br/index.php/menu-transparencia/policlinica/servicos-da-policlinica"
+      },
+      {
+        "t": "Decreto 010/2026 de Jucás, p. 6",
+        "u": "https://jucas.ce.gov.br/wp-content/uploads/2026/05/DECRETO-No-010_2026_REGULAMENTA-CREDENCIAMENTO-SERVICOS-COMPLEMENTARES-SAUDE.pdf#page=6"
+      },
+      {
+        "t": "Equivalências de exames",
+        "u": "https://acopiaratransparente.com.br/data/saude-equivalencias-exames.csv"
+      },
+      {
+        "t": "Lei 8.080/1990, art. 24",
+        "u": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm#art24"
+      },
+      {
+        "t": "Lei 14.133/2021, arts. 9º, 14 e 18",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "t": "Câmara, indicação de descentralização da marcação de exames",
+        "u": "https://camaraacopiara.ce.gov.br/detalhe-noticia/251"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Contratos de Jerry",
+        "linhas": [
+          [
+            "Contrato de Jerry",
+            "Valor nominal"
+          ],
+          [
+            "2026.03.13.01",
+            "R$ 569.442,50"
+          ],
+          [
+            "2026.08.28.01",
+            "R$ 569.442,50"
+          ],
+          [
+            "Soma dos instrumentos, sujeita à conciliação",
+            "R$ 1.138.885,00"
+          ],
+          [
+            "Proposta do PE-004/2026",
+            "R$ 1.139.025,00"
+          ]
+        ]
+      },
+      {
+        "titulo": "Laboratório Jerry: notas por mês do empenho",
+        "linhas": [
+          [
+            "Mês do empenho",
+            "Notas",
+            "Empenhado bruto",
+            "Pagamentos vinculados às notas no recorte"
+          ],
+          [
+            "2026-04",
+            "5",
+            "R$ 112.859,50",
+            "R$ 112.859,50"
+          ],
+          [
+            "2026-06",
+            "3",
+            "R$ 114.137,00",
+            "R$ 114.137,00"
+          ],
+          [
+            "2026-07",
+            "3",
+            "R$ 126.772,00",
+            "R$ 126.772,00"
+          ],
+          [
+            "2026-08",
+            "3",
+            "R$ 127.038,50",
+            "R$ 102.165,50"
+          ],
+          [
+            "2026-09",
+            "4",
+            "R$ 128.369,50",
+            "R$ 0,00"
+          ],
+          [
+            "Total",
+            "18",
+            "R$ 609.176,50",
+            "R$ 455.934,00"
+          ]
+        ]
+      },
+      {
+        "titulo": "Pagamentos e empenhos dos seis prestadores",
+        "linhas": [
+          [
+            "Prestador privado",
+            "Objeto",
+            "Bruto",
+            "Anulado",
+            "Líquido",
+            "Pago"
+          ],
+          [
+            "Grupo Integra Med S.A.",
+            "Plantões, especialistas, cirurgias e PSF",
+            "R$ 8.439.901,20",
+            "R$ 928.415,23",
+            "R$ 7.511.485,97",
+            "R$ 5.923.442,78"
+          ],
+          [
+            "Laboratório Dr. Manoel Carlos de Gouveia",
+            "Apoio laboratorial",
+            "R$ 926.659,00",
+            "R$ 0,00",
+            "R$ 926.659,00",
+            "R$ 764.959,00"
+          ],
+          [
+            "Clínica José Lucena",
+            "Oftalmologia",
+            "R$ 664.112,55",
+            "R$ 0,00",
+            "R$ 664.112,55",
+            "R$ 608.500,70"
+          ],
+          [
+            "Centro Dr. Jerry Moreira",
+            "Exames laboratoriais",
+            "R$ 609.176,50",
+            "R$ 0,00",
+            "R$ 609.176,50",
+            "R$ 455.934,00"
+          ],
+          [
+            "Digest",
+            "Colonoscopia e endoscopia",
+            "R$ 476.652,80",
+            "R$ 210.084,80",
+            "R$ 266.568,00",
+            "R$ 209.922,30"
+          ],
+          [
+            "Hospital de Olhos Dr. Renê Barreira",
+            "Injeção intravítrea",
+            "R$ 8.500,00",
+            "R$ 0,00",
+            "R$ 8.500,00",
+            "R$ 8.500,00"
+          ],
+          [
+            "Total de seis",
+            "Serviços selecionados",
+            "R$ 11.125.002,05",
+            "R$ 1.138.500,03",
+            "R$ 9.986.502,02",
+            "R$ 7.971.258,78"
+          ]
+        ]
+      },
+      {
+        "titulo": "Sócios e administradores identificados",
+        "linhas": [
+          [
+            "Prestador",
+            "Sócios/administradores identificados ou situação"
+          ],
+          [
+            "Grupo Integra Med S.A.",
+            "José Vanderley de Aguiar Filho; Leonardo Jácome de Azevedo"
+          ],
+          [
+            "Laboratório Dr. Manoel Carlos de Gouveia",
+            "Felipe Bezerra Sobreira; Francisco Marcelo Sobreira Filho"
+          ],
+          [
+            "Clínica José Lucena",
+            "Davyson Sampaio Braga; Isabela Rocha de Lucena"
+          ],
+          [
+            "Centro Dr. Jerry Moreira",
+            "Jerry Kont Alves Moreira"
+          ],
+          [
+            "Digest",
+            "Miguel Ângelo Nobre e Souza; Tarciso Daniel dos Santos da Rocha; Marina Arrais Nobre Marçal (administradora)"
+          ],
+          [
+            "Hospital de Olhos Dr. Renê Barreira",
+            "Quadro societário do CNPJ da nota a confirmar"
+          ]
+        ]
+      },
+      {
+        "titulo": "Recursos recebidos pela saúde",
+        "linhas": [
+          [
+            "Origem / finalidade",
+            "2025 completo",
+            "2026 jan.–set.",
+            "Total até set./2026"
+          ],
+          [
+            "União — todas as ações de saúde identificadas",
+            "R$ 26.429.058,16",
+            "R$ 21.067.558,84",
+            "R$ 47.496.617,00"
+          ],
+          [
+            "Dentro do total federal: MAC + incremento hospitalar/ambulatorial",
+            "R$ 6.343.260,68",
+            "R$ 5.650.140,37",
+            "R$ 11.993.401,05"
+          ],
+          [
+            "Estado — hospital",
+            "R$ 1.821.868,01",
+            "R$ 2.718.240,00",
+            "R$ 4.540.108,01"
+          ],
+          [
+            "Estado — convênio 107/2026 (rede)",
+            "R$ 0,00",
+            "R$ 1.200.000,00",
+            "R$ 1.200.000,00"
+          ],
+          [
+            "Total federal + estadual identificado (sem duplicar MAC)",
+            "R$ 28.250.926,17",
+            "R$ 24.985.798,84",
+            "R$ 53.236.725,01"
+          ]
+        ]
+      },
+      {
+        "titulo": "Comparação federal em períodos equivalentes",
+        "linhas": [
+          [
+            "Comparação federal de janeiro a setembro",
+            "2025",
+            "2026",
+            "Variação"
+          ],
+          [
+            "Saúde (todas as ações identificadas)",
+            "R$ 18.379.775,68",
+            "R$ 21.067.558,84",
+            "14,62%"
+          ],
+          [
+            "MAC + incremento hospitalar/ambulatorial",
+            "R$ 4.017.969,22",
+            "R$ 5.650.140,37",
+            "40,62%"
+          ]
+        ]
+      },
+      {
+        "titulo": "Pagamentos selecionados a consórcio, prestadores e equipamentos",
+        "linhas": [
+          [
+            "Pagamentos municipais selecionados",
+            "R$ até 30/09/2026"
+          ],
+          [
+            "Laboratório Jerry",
+            "R$ 455.934,00"
+          ],
+          [
+            "Laboratório Gouveia",
+            "R$ 764.959,00"
+          ],
+          [
+            "Digest",
+            "R$ 209.922,30"
+          ],
+          [
+            "Subtotal de laboratório e endoscopia/colonoscopia",
+            "R$ 1.430.815,30"
+          ],
+          [
+            "Clínica de olhos José Lucena (consultas, exames e cirurgias)",
+            "R$ 608.500,70"
+          ],
+          [
+            "Hospital de olhos Renê (procedimento)",
+            "R$ 8.500,00"
+          ],
+          [
+            "Subtotal privado diagnóstico/procedimentos mistos",
+            "R$ 2.047.816,00"
+          ],
+          [
+            "Consórcio Iguatu (rateio de múltiplas atividades)",
+            "R$ 1.652.002,77"
+          ],
+          [
+            "Locação e manutenção de raio-X (não exames faturados)",
+            "R$ 39.200,00"
+          ],
+          [
+            "Subtotal selecionado sem Integra Med",
+            "R$ 3.739.018,77"
+          ],
+          [
+            "Grupo Integra Med (serviços médicos mistos)",
+            "R$ 5.923.442,78"
+          ],
+          [
+            "Total selecionado, sem duplicações",
+            "R$ 9.662.461,55"
+          ]
+        ]
+      },
+      {
+        "titulo": "Equivalências financeiras hipotéticas de exames",
+        "linhas": [
+          [
+            "Exame / referência",
+            "Unitário",
+            "Equivalência de R$ 1 milhão",
+            "Equivalência do rateio pago (R$ 1,65 mi)"
+          ],
+          [
+            "Ressonância com laudo – Jucás",
+            "R$ 490,00",
+            "2.040",
+            "3.371"
+          ],
+          [
+            "Tomografia simples com laudo – Jucás",
+            "R$ 180,00",
+            "5.555",
+            "9.177"
+          ],
+          [
+            "Ultrassom com laudo – Jucás",
+            "R$ 90,00",
+            "11.111",
+            "18.355"
+          ],
+          [
+            "Radiografia panorâmica MMII – Jucás",
+            "R$ 230,00",
+            "4.347",
+            "7.182"
+          ],
+          [
+            "Endoscopia alta – Jucás",
+            "R$ 195,00",
+            "5.128",
+            "8.471"
+          ],
+          [
+            "Hemograma – SIGTAP (valor de tabela, não custo total)",
+            "R$ 4,11",
+            "243.309",
+            "401.947"
+          ],
+          [
+            "Raio-X tórax PA – SIGTAP (valor de tabela, não custo total)",
+            "R$ 6,88",
+            "145.348",
+            "240.116"
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/saude-jerry-contrato-marco-campos.svg",
+        "legenda": "Seleção textual de campos do extrato de 17/03/2026; não é captura. Confira a página 2 do original.",
+        "doc": "Diário Oficial de 17/03/2026, edição 3926, p. 2, extrato 2026.03.13.01, código 8B3DA2F1",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/2EF65BE7#page=2",
+        "apos": 1
+      },
+      {
+        "img": "img/recortes/saude-jerry-contrato-agosto-campos.svg",
+        "legenda": "Seleção textual de campos da listagem municipal; não é captura.",
+        "doc": "Prefeitura, listagem do contrato 2026.08.28.01, CNPJ 44.526.353/0001-03",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php",
+        "apos": 2
+      },
+      {
+        "img": "img/recortes/saude-ana-paula-portaria-campos.svg",
+        "legenda": "Seleção textual de campos da portaria; não é captura. Confira a página 3 do original.",
+        "doc": "Diário Oficial de 15/01/2026, edição 3884, p. 3, portaria da comissão de óbitos, código B7ECFF7C",
+        "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116743_2026-01-14_f9d353c48c8ab4aae183740e69e9e089.pdf&m=sigpub.publicacao#page=3",
+        "apos": 8
+      },
+      {
+        "img": "img/recortes/oftalmologia-contrato-2025-05-07-01.png",
+        "legenda": "Ficha do contrato original da oftalmologia com a Clínica José Lucena. O portal informa R$ 2.062.948,55. A vigência exibida nesse recorte é a do instrumento inicial. A prorrogação consta em ficha própria.",
+        "doc": "Portal da Prefeitura de Acopiara · contrato 2025.05.07.01",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2380",
+        "apos": 12
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "Contratos × empenhos",
+        "d": "Dois instrumentos no mesmo CNPJ, R$ 1.138.885,00 nominais; R$ 609.176,50 empenhados e R$ 455.934,00 pagos. Falta conciliar ata e notas.",
+        "fonte": "Diário Oficial, Prefeitura, SIM/TCE"
+      },
+      {
+        "t": "Clínica de olhos × CNES",
+        "d": "Davyson representou a contratada e consta como temporário público no hospital; modalidade e vigência precisam ser esclarecidas.",
+        "fonte": "Contrato e CNES"
+      },
+      {
+        "t": "Portaria × cadastro",
+        "d": "Ana Paula representa o hospital na comissão de óbitos; Climedmulher é particular. Não se localizou pagamento à clínica.",
+        "fonte": "Diário Oficial e CNES"
+      },
+      {
+        "t": "Receitas × despesas × produção",
+        "d": "R$ 53,24 milhões de receitas e R$ 9,66 milhões de pagamentos selecionados não se somam; produção e cotas são necessárias para analisar cobertura.",
+        "fonte": "SIM/TCE e transferências"
+      }
+    ],
+    "materia": {
+      "intro": "Acopiara registrou dois contratos laboratoriais com a empresa de Jerry Kont Alves Moreira, somando R$ 1.138.885,00 em valores nominais. O levantamento encontrou também uma clínica oftalmológica contratada cujo sócio consta no cadastro do hospital municipal. Identifica R$ 7,97 milhões pagos a seis prestadores e cruza os registros com financiamento e oferta regional.",
+      "problema": "Contratos, receitas e vínculos cadastrais são documentados. Produção, utilização de cotas e independência dos encaminhamentos exigem provas adicionais. Parentescos informados não foram comprovados de forma independente; não se encontrou pagamento à Climedmulher.",
+      "fatos_editoriais": [
+        "a. Dois contratos de laboratório",
+        "Em 13 de março de 2026, a Secretaria Municipal da Saúde celebrou o contrato 2026.03.13.01 com o Centro de Consultas e Exames Médicos Dr. Jerry Moreira Ltda. (CNPJ 44.526.353/0001-03), representado por Jerry Kont Alves Moreira. O extrato da edição 3926 do Diário Oficial, publicado quatro dias depois, fixa R$ 569.442,50 e vigência de 12 meses. A secretária Antonia Norma Teclane Marques Lima assina pela administração. As dotações registram recursos próprios vinculados à saúde e transferências do SUS, fontes 1500100200 e 1600000000.",
+        "O PE-004/2026, aberto em fevereiro, teve estimativa de R$ 1.628.946,76 e proposta de R$ 1.139.025,00 registrada no TCE. No portal municipal, outro contrato original, 2026.08.28.01, aparece datado de 28 de agosto, também por R$ 569.442,50, com vigência até 28/08/2027. Os instrumentos somam nominalmente R$ 1.138.885,00, apenas R$ 140,00 abaixo da proposta. É necessário verificar eventual substituição, quantidades remanescentes e vínculo das notas à ata. Não se trata de R$ 1,14 milhão pago.",
+        "As 18 notas de empenho da empresa até setembro somam R$ 609.176,50, sem anulações parciais identificadas, com R$ 455.934,00 em pagamentos válidos. O quadro mensal agrupa pagamentos pelo mês do empenho, não da saída de caixa. A proposta unitária e os documentos integrais de execução não foram recuperados. A quantidade, preço e ateste de cada exame ainda precisam ser conferidos.",
+        "b. Quem é Jerry e os vínculos em apuração",
+        "Jerry Kont Alves Moreira consta como sócio-administrador da empresa laboratorial desde dezembro de 2021 no espelho do cadastro empresarial, e representante legal no extrato oficial. O dossiê identifica um segundo estabelecimento, Centro de Diagnóstico Dr. Jerry Moreira Ltda. (CNPJ 64.797.241/0001-96, CNES 8502331), aberto em janeiro de 2026. O cadastro consultado anteriormente identifica Jerry como administrador; não foi localizado contrato municipal ou pagamento a esse segundo CNPJ. Os instrumentos da primeira empresa são de laboratório, não de ressonância ou tomografia.",
+        "Jeffeson Kont Alves Moreira, conhecido como Jeffim do Moreirão, consta da folha da Câmara de setembro de 2026 como vereador. O portal recebeu informação de que seria irmão de Jerry. Não foi localizada comprovação independente suficiente do parentesco, nem ato que demonstre participação do vereador na licitação ou fiscalização. Não se afirma favorecimento. O Legislativo e a Prefeitura podem esclarecer os controles de impedimento e os atos fiscalizatórios.",
+        "c. Ana Paula, o hospital e a Climedmulher",
+        "Em 8 de janeiro de 2026, a Secretaria de Saúde instituiu uma comissão municipal de prevenção de óbitos maternos, infantis e fetais. No art. 3º, inciso IV, da portaria publicada em 15 de janeiro, Ana Paula Bezerra da Silva Florentino aparece como médica obstetra representante do Hospital Municipal de Acopiara. O ato comprova a atuação institucional, não a modalidade do vínculo, jornada ou remuneração.",
+        "A Climedmulher (CNES 4825586) está cadastrada sob a razão social Ana Paula Bezerra da Silva Ltda., CNPJ 29.164.395/0001-40, aberta em novembro de 2017. O cadastro anteriormente consultado indicava atendimento particular e ultrassonografia. Não foi encontrado contrato ou pagamento municipal à clínica. Tales Martins Teixeira Florentino aparece em ato de nomeação e no portal como secretário do Meio Ambiente. O portal recebeu a informação de que seria esposo da médica e parente do prefeito, mas não obteve comprovação independente suficiente. Cargo, portaria e empresa são verificáveis; o parentesco permanece em apuração.",
+        "Trabalhar na rede pública e exercer medicina particular não constituem por si uma ilegalidade. Para avaliar potenciais conflitos, é necessário verificar quem decide os encaminhamentos, quem fiscaliza, quais jornadas são cumpridas e se prestadores privados participam de decisões que possam beneficiá-los. Não se atribui a Ana Paula contrato, pagamento à Climedmulher ou participação no pregão de Jerry.",
+        "d. Clínica oftalmológica contratada e vínculo no CNES",
+        "A Clínica de Olhos José Lucena da Rocha Ltda., de Brejo Santo, CNPJ 36.114.656/0001-82, assinou em 7 de maio de 2025 o contrato 2025.05.07.01, decorrente da CE-012/2025, por R$ 2.062.948,55, com prorrogação registrada em maio de 2026. Os sócios identificados são Davyson Sampaio Braga e Isabela Rocha de Lucena; Davyson representou a empresa. O CNES de novembro de 2026 registrava o profissional como oftalmologista temporário público no hospital municipal, com dez horas ambulatoriais e dez hospitalares. A empresa recebeu R$ 608.500,70 no recorte. É necessário esclarecer a modalidade e vigência do vínculo, se decorre do contrato empresarial e quem autorizou e atestou os serviços.",
+        "e. Os demais prestadores",
+        "O consolidado SIM/TCE com corte em 30/09/2026 identificou R$ 7.971.258,78 pagos a seis prestadores privados. R$ 5.923.442,78 correspondem ao Grupo Integra Med, que reúne plantões, cirurgias, especialistas e atenção básica. José Vanderley de Aguiar Filho e Leonardo Jácome de Azevedo foram identificados no cruzamento anterior; o primeiro consta no CNES municipal com vínculo pessoa jurídica. O laboratório Dr. Manoel Carlos de Gouveia, de Iguatu, recebeu R$ 764.959,00, relacionado a contratação de 2024. Os sócios identificados são Felipe Bezerra Sobreira e Francisco Marcelo Sobreira Filho.",
+        "A Digest, de Fortaleza, recebeu R$ 209.922,30 por endoscopia e colonoscopia, após conciliação de R$ 476.652,80 em empenhos brutos e R$ 210.084,80 em anulações. O levantamento identificou Miguel Ângelo Nobre e Souza, Tarciso Daniel dos Santos da Rocha e Marina Arrais Nobre Marçal na sociedade ou administração. Não foi encontrada coincidência nominal com a folha/CNES municipal. O Hospital de Olhos Dr. Renê Barreira recebeu R$ 8.500,00 por procedimento intravítreo; o CNPJ da nota e o quadro societário ainda precisam de confirmação. Os seis prestadores não representam todo o gasto municipal.",
+        "f. A relação entre o financiamento, o consórcio e os atendimentos",
+        "Entre janeiro de 2025 e setembro de 2026, as bases identificam R$ 47.496.617,00 em transferências federais para saúde e R$ 5.740.108,01 em repasses estaduais para hospital e rede municipal, totalizando R$ 53.236.725,01. São receitas com diferentes destinações, não recursos exclusivos para exames. De janeiro a setembro de 2026, a União transferiu R$ 5.650.140,37 para média e alta complexidade e incremento hospitalar/ambulatorial, 40,62% acima dos R$ 4.017.969,22 no mesmo período de 2025.",
+        "O Município pagou R$ 1.652.002,77 ao Consórcio de Saúde de Iguatu, que mantém consultas, exames de imagem, endoscopia e outras atividades regionais, incluindo odontologia. Foram identificados R$ 39.200,00 pagos pela locação e manutenção de raio-X. Somados aos seis prestadores, são R$ 9.662.461,55 em pagamentos selecionados. As receitas não devem ser somadas a despesas que podem ter sido financiadas por elas. Não se conhece a cota de cada exame destinada a Acopiara nem a utilização. Exames de rotina podem justificar contratação laboratorial mesmo havendo policlínica.",
+        "A Câmara discutiu a descentralização da marcação de exames e cirurgias para UBS e distritos, em indicação registrada em 2025. É uma pauta legislativa sobre acesso, não prova de ausência de prestação. O planejamento da compra complementar deve demonstrar insuficiência da oferta pública e necessidade clínica.",
+        "g. Quanto representam os valores em exames",
+        "Jucás publicou em 2026 referências de R$ 490,00 para ressonância com laudo, R$ 180,00 para tomografia simples e R$ 90,00 para ultrassonografia com laudo. R$ 1 milhão equivaleria a 2.040 ressonâncias, 5.555 tomografias ou 11.111 ultrassonografias, separadamente. Isso não significa que o dinheiro vinculado possa ser redirecionado ou que sejam preços de Acopiara. As tarifas SIGTAP de R$ 4,11 para hemograma e R$ 6,88 para radiografia de tórax PA são remunerações de referência do SUS, não custos integrais. As equivalências detalhadas estão na tabela.",
+        "Não é possível converter os R$ 1,22 milhão pagos aos dois laboratórios em quantidade realizada sem os preços e a produção por item. O mesmo vale para os R$ 1,65 milhão do consórcio, que mantém serviços diversos. A série mensal por tipo de exame, estabelecimento e residência ainda não foi recuperada.",
+        "h. O que diz a lei e o que deve ser esclarecido",
+        "O art. 24 da Lei 8.080/1990 admite participação complementar da iniciativa privada quando a oferta pública é insuficiente. A Lei 14.133/2021 exige planejamento e disciplina, nos arts. 9º e 14, impedimentos e participação de agentes públicos. Eventual conflito deve ser demonstrado pelos vínculos relevantes, atribuições, participação nas decisões, normas municipais e procedimento. Não há impedimento automático por sobrenomes semelhantes, mandato ou atividade particular.",
+        "A entrega precisa ser comprovada com cotas, filas, requisições, produção por código, autorizações, notas fiscais e atestes. A comparação correta é entre demanda, vagas públicas, atendimento e compra complementar no mesmo período. Prefeitura, prestadores, consórcio e agentes citados podem esclarecer os pontos. Não houve solicitação direta de manifestação nesta rodada."
+      ],
+      "direitos": [
+        {
+          "t": "Acesso universal e igualitário",
+          "d": "Assistência conforme necessidade clínica, com regulação impessoal e transparência."
+        },
+        {
+          "t": "Planejamento e fiscalização",
+          "d": "Documentar quantidades, fiscalização, ateste e pagamentos."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": [
+          "Quem precisa de exame deve saber se há vaga na rede municipal ou regional e o prazo de atendimento. A indicação discutida pela Câmara em 2025 evidencia a relevância da marcação descentralizada.",
+          "A série de cotas, filas e produção permitiria identificar gargalos. A ausência da série na apuração não demonstra falta de prestação."
+        ],
+        "patrimonio": [
+          "Conciliar despesa, oferta, estudo técnico, contratos, produção, notas e pagamentos. Compra duplicada, preço incompatível ou pagamento sem entrega exigem prova específica.",
+          "Os pagamentos selecionados já constam dos levantamentos; não são nova despesa a acrescentar ao balanço."
+        ]
+      },
+      "consequencias": "A Lei 8.080/1990 admite participação complementar. Os arts. 9º, 14 e 18 da Lei 14.133/2021 exigem examinar vínculos, papéis e planejamento. Não se afirma nepotismo, fraude, sobrepreço ou desvio.",
+      "tomadas": [
+        "Conferidos os dois registros de contratos, o extrato oficial de março e a portaria de janeiro.",
+        "Reaproveitado recorte original da oftalmologia; novos quadros são seleções de campos, não fotografias.",
+        "Cruzados registros financeiros, societários e CNES existentes, sem duplicar pagamentos."
+      ],
+      "cabiveis": [
+        "Publicar ata, proposta unitária, contratos e eventual substituição do PE-004/2026.",
+        "Divulgar produção por exame, unidade, prestador e residência sem nomes de pacientes.",
+        "Apresentar cotas, filas, tempos de espera e justificativas das compras.",
+        "Esclarecer vínculos funcionais, jornadas e critérios de prevenção de conflitos, com responsáveis pelos atos."
+      ],
+      "leitura_editorial": {
+        "titulo": "A fiscalização precisa comparar dinheiro, oferta e atendimento",
+        "paragrafos": [
+          "A população deve acompanhar o que foi comprado, entregue e o que precisa ser complementado. Os contratos, pagamentos e cadastros são verificáveis; o restante exige as peças especificadas.",
+          "Outro lado: espaço aberto à Prefeitura, Secretaria de Saúde, consórcio, empresas e agentes citados. Não houve solicitação direta nesta rodada. Parentesco não confirmado, favorecimento e ausência de entrega não são apresentados como fatos."
+        ]
+      },
+      "destino_recursos": {
+        "previsto": "Contratos laboratoriais para exames SUS; oftalmologia para consultas, diagnósticos e cirurgias; rateios para atividades regionais diversas. Transferências vinculadas aos programas.",
+        "usos": "Conferir quantitativos, preços, produção, notas e atestes, comparando demanda e cotas. Não somar receitas e despesas.",
+        "fontes": [
+          {
+            "titulo": "Diário Oficial de 17/03/2026, edição 3926, p. 2, extrato 2026.03.13.01, código 8B3DA2F1",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/2EF65BE7#page=2"
+          },
+          {
+            "titulo": "Prefeitura, listagem do contrato 2026.08.28.01, CNPJ 44.526.353/0001-03",
+            "url": "https://www.acopiara.ce.gov.br/contratos.php"
+          },
+          {
+            "titulo": "TCE-CE, PE-004/2026, exames laboratoriais",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263942/licit/184518"
+          },
+          {
+            "titulo": "TCE-CE, concorrência CE-012/2025, oftalmologia",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/246193/licit/175969"
+          },
+          {
+            "titulo": "Transferências federais mensais",
+            "url": "https://acopiaratransparente.com.br/data/transferencias-federais-resumo.csv"
+          },
+          {
+            "titulo": "Repasses estaduais, talões individualizados",
+            "url": "https://acopiaratransparente.com.br/data/repasses-estaduais-acopiara-2025-2026.csv"
+          },
+          {
+            "titulo": "Consórcio de Iguatu, serviços da policlínica",
+            "url": "https://www.cpsmig.ce.gov.br/index.php/menu-transparencia/policlinica/servicos-da-policlinica"
+          },
+          {
+            "titulo": "Lei 8.080/1990, art. 24",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm#art24"
+          },
+          {
+            "titulo": "Lei 14.133/2021, arts. 9º, 14 e 18",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      }
+    },
+    "perguntas": [
+      "Quantos exames por código foram autorizados, realizados e pagos?",
+      "Os dois contratos de Jerry são simultâneos, complementares ou substitutivos?",
+      "Quais cotas de exames Acopiara recebe e usa por mês?",
+      "Quem regula, fiscaliza e atesta as contratações?",
+      "Qual o vínculo, jornada e remuneração dos profissionais? Existe contratação da Climedmulher?"
+    ]
+  },
+  {
     "id": "medicamentos-estoque-desatualizado",
     "data": "2026-12-01",
     "fonte_data": "2026-12-01",
