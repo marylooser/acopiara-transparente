@@ -30,7 +30,9 @@
     ],
     "casos": [
       "saude-gastos-atendimento-2024-2026",
-      "hospital-cremec-acao-civil"
+      "hospital-cremec-acao-civil",
+      "exames-do-estado",
+      "donos-das-clinicas"
     ],
     "documentos": [
       {
@@ -75,15 +77,65 @@
             "Sem estoque"
           ]
         ]
+      },
+      {
+        "titulo": "PE-020/2025 — valores de lotes selecionados (não são pagamentos)",
+        "linhas": [
+          [
+            "Lote",
+            "Empresa",
+            "Valor registrado"
+          ],
+          [
+            "V — Medicamentos",
+            "Nort Med",
+            "R$ 1.300.000,00"
+          ],
+          [
+            "III — Controle especial",
+            "Supermed",
+            "R$ 297.800,00"
+          ],
+          [
+            "VI — Comprimidos e solução oral",
+            "Supermed",
+            "R$ 178.800,00"
+          ],
+          [
+            "VII — Soluções",
+            "Supermed",
+            "R$ 99.799,90"
+          ],
+          [
+            "XI — Soros",
+            "Supermed",
+            "R$ 388.883,00"
+          ],
+          [
+            "XVI — Anestésicos",
+            "Supermed",
+            "R$ 39.799,60"
+          ],
+          [
+            "Todos os 17 lotes (objetos mistos)",
+            "Diversas",
+            "R$ 5.609.740,84"
+          ]
+        ]
       }
     ],
     "materia": {
-      "intro": "Quem consulta a página municipal de medicamentos não encontra um inventário atual da farmácia básica. A data exibida tem mais de três anos, embora o portal mencione a lei que exige atualização periódica.",
+      "intro": "Quem consulta a página municipal de medicamentos não encontra um inventário atual da farmácia básica. A data exibida tem mais de três anos, embora o portal mencione a lei que exige atualização periódica. Para quem depende do SUS, a informação não é um detalhe administrativo: um remédio de uso contínuo pode exigir visitas repetidas à farmácia ou deslocamentos para outras unidades. A página examinada não oferece elementos para planejar essa busca.",
       "problema": "A página não permite verificar a disponibilidade contemporânea. Não é possível concluir que só exista um medicamento nem que o ibuprofeno esteja atualmente em falta.",
       "fatos_editoriais": [
         "Na consulta de 01/12/2026, o portal indicava atualização em 01/11/2023 e exibia ibuprofeno 600 mg, com quantidade zero. O art. 6º-A da Lei 8.080/1990, inserido pela Lei 14.654/2023, estabelece atualização quinzenal em página acessível à população.",
         "A questão tem antecedentes anteriores à gestão atual. A justificativa de uma dispensa emergencial de 2024 mencionava riscos decorrentes da falta de medicamentos. O TCE registra R$ 205 mil no procedimento 2024.05.08.02 em favor da Supermed. Em 2025, houve pregão para registro de preços de medicamentos e insumos; em novembro de 2026 foi publicado novo aviso. Esses atos não comprovam a entrega às farmácias.",
-        "A verificação deve cruzar notas fiscais, entradas no almoxarifado, distribuição, dispensação e datas de indisponibilidade. A existência de eventual outro canal oficial atualizado precisa ser esclarecida."
+        "A verificação deve cruzar notas fiscais, entradas no almoxarifado, distribuição, dispensação e datas de indisponibilidade. A existência de eventual outro canal oficial atualizado precisa ser esclarecida.",
+        "O histórico da compra de 2025 é mais detalhado. O PE-020/2025, aberto em 9 de junho, abrange 17 lotes. O TCE lista R$ 5.609.740,84 em valores dos lotes, reunindo medicamentos, material hospitalar, odontologia, equipamentos de proteção e suplementos. Somente o lote V, de medicamentos em geral, registra R$ 1,3 milhão, em favor da Nort Med. A Supermed aparece nos lotes de medicamentos de controle especial (R$ 297.800), comprimidos e solução oral (R$ 178.800), soluções (R$ 99.799,90), soros (R$ 388.883) e anestésicos (R$ 39.799,60). O TCE identifica Claudenisia Felix da Silva Vale como ordenadora da despesa do procedimento. Não se trata de uma soma de pagamentos, nem exclusivamente de medicamentos da farmácia básica.",
+        "O caso dos exames do Estado registra ainda R$ 1.734.222 em empenhos de 2025 e 2026 relacionados à pactuação de compra centralizada de medicamentos. Essa via de financiamento precisa ser distinguida do pregão municipal, para que se consiga verificar o que foi encomendado por cada mecanismo, o que chegou ao almoxarifado e o que foi distribuído. Não se deve somar os montantes como prejuízo ou gasto pago.",
+        "A assistência farmacêutica não termina na licitação. O caminho passa pela estimativa de demanda, compra, recebimento, armazenamento, controle de validade, distribuição para unidades e entrega ao paciente. Uma nota fiscal comprova uma etapa da operação; não necessariamente o acesso de quem precisa do medicamento. O inventário por item, unidade e data permite acompanhar o serviço sem expor os usuários.",
+        "O art. 6º-A da Lei 8.080/1990 prevê divulgação eletrônica dos estoques das farmácias públicas geridas pelo SUS, com atualização quinzenal. Em uma página com data de 2023, o leitor não consegue saber se a quantidade zero é histórica ou atual. A consulta também não comprova que o Município não tenha outro canal atualizado. Cabe solicitar a indicação pública desse canal, se existir, e os registros que demonstrem a regularidade da atualização.",
+        "A verificação de falta real exige saber quais itens da relação municipal de medicamentos essenciais estavam disponíveis, em que unidades, durante quantos dias e em quais quantidades. Para medicamentos de uso contínuo, é importante conhecer a regularidade de abastecimento, não apenas a existência de uma compra eventual. A apuração não dispõe desses dados e, por isso, não atribui a nenhum fornecedor a falta física de medicamento."
       ],
       "direitos": [
         {
@@ -92,8 +144,8 @@
         }
       ],
       "impactos_editoriais": {
-        "populacao": "O cidadão não consegue consultar a página examinada para saber onde há medicamento disponível antes de se deslocar.",
-        "patrimonio": "Compras precisam ser conciliadas com estoques e distribuição, sem confundir valores de licitação com pagamentos."
+        "populacao": "O cidadão não consegue usar a página examinada para verificar disponibilidade antes de sair de casa. Esse problema é particularmente relevante para quem mora distante da sede, usa medicamentos de forma contínua ou precisa retornar à unidade após uma prescrição. A publicação atualizada das informações reduziria deslocamentos desnecessários e permitiria ao Conselho de Saúde identificar falhas de abastecimento.",
+        "patrimonio": "A aquisição deve ser conciliada com recebimento, validade, distribuição e dispensação. Isso permite detectar perdas, vencimentos ou desabastecimento, quando existirem, sem pressupor irregularidade pelo simples tamanho de um edital."
       },
       "consequencias": "A desatualização da página é verificável; faltas físicas dependem de registros próprios.",
       "tomadas": [
@@ -102,12 +154,16 @@
       ],
       "cabiveis": [
         "Indicar canal atualizado e acessível.",
-        "Divulgar estoques por item e unidade, entradas, saídas e períodos de indisponibilidade."
+        "Divulgar estoques por item e unidade, entradas, saídas e períodos de indisponibilidade.",
+        "Divulgar a relação municipal de medicamentos essenciais, estoques por unidade e períodos de indisponibilidade.",
+        "Conciliar os lotes de 2025 e as compras de 2026 com notas fiscais, ordens de fornecimento e registros do almoxarifado.",
+        "Explicar as medidas adotadas para atualizar a página e, se houver, indicar o endereço do canal oficial atualizado."
       ],
       "leitura_editorial": {
         "titulo": "A página precisa informar o estoque de hoje",
         "paragrafos": [
-          "Outro lado: a Prefeitura e a Secretaria de Saúde podem indicar outro canal atualizado, apresentar inventários e explicar as compras e entregas. O espaço está aberto a esclarecimentos."
+          "Outro lado: a Prefeitura e a Secretaria de Saúde podem indicar outro canal atualizado, apresentar inventários e explicar as compras e entregas. O espaço está aberto a esclarecimentos.",
+          "A Prefeitura pode esclarecer o estoque atual, o cronograma de abastecimento e os documentos de entrega das empresas. A consulta do dia 1º de dezembro de 2026 é um registro de transparência, não um inventário físico."
         ]
       },
       "destino_recursos": {

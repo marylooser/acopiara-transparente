@@ -882,8 +882,8 @@
     },
     "caso/donos-das-clinicas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T14:38:35-03:00",
-      "contentHash": "96b638f9c70217244643ace559df2de2caacc35aa440d79538925da2c5a7638b",
+      "updatedAt": "2026-12-01T22:03:33-03:00",
+      "contentHash": "cd4ecd79c880a00c481343c3948265123ed867d7c7bb5b8af685fc4986fc3dc2",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -912,6 +912,10 @@
         {
           "at": "2026-11-30T14:38:35-03:00",
           "description": "Corrige o valor do contrato de oftalmologia, discrimina empenhos e pagamentos e acrescenta contrato, aditivo e confirmação do quadro societário."
+        },
+        {
+          "at": "2026-12-01T22:03:33-03:00",
+          "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
         }
       ]
     },
@@ -952,8 +956,8 @@
     },
     "caso/exames-do-estado": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "dd32d8149db6ab1eaa1899d6da9837b4224e9dbc65097499ba95470b0062f7b8",
+      "updatedAt": "2026-12-01T22:03:33-03:00",
+      "contentHash": "fecd8359de1ecfc003d724b1ac5c7acc1cdfc1af961fd4a53eac97f8cf5e68cf",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -978,6 +982,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-01T22:03:33-03:00",
+          "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
         }
       ]
     },
@@ -1671,34 +1679,46 @@
     },
     "caso/saude-gastos-atendimento-2024-2026": {
       "registeredAt": "2026-12-01T21:47:59-03:00",
-      "updatedAt": "2026-12-01T21:47:59-03:00",
-      "contentHash": "f61e0cf99fcc526bf5493a63a76115032ac09c33e68cfad9c54b028c1e76d8c7",
+      "updatedAt": "2026-12-01T22:03:33-03:00",
+      "contentHash": "46f2fb368b9197c8432ee241b92ede2a92ebb15c1a1fce55d9af7f1a6728ea00",
       "events": [
         {
           "at": "2026-12-01T21:47:59-03:00",
           "description": "Primeira edição documental, com fontes, comparação temporal e pendências de apuração."
+        },
+        {
+          "at": "2026-12-01T22:03:33-03:00",
+          "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
         }
       ]
     },
     "caso/hospital-cremec-acao-civil": {
       "registeredAt": "2026-12-01T21:47:59-03:00",
-      "updatedAt": "2026-12-01T21:47:59-03:00",
-      "contentHash": "89ba18a67c13cf9ecfc67158e4f02ac5399619cd66cbd323ad8a933aa726b7be",
+      "updatedAt": "2026-12-01T22:03:33-03:00",
+      "contentHash": "bed05a46aee1e875b98296450e381c7bcf8307c35360b1b124dc655a566d1063",
       "events": [
         {
           "at": "2026-12-01T21:47:59-03:00",
           "description": "Primeira edição documental, com fontes, comparação temporal e pendências de apuração."
+        },
+        {
+          "at": "2026-12-01T22:03:33-03:00",
+          "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
         }
       ]
     },
     "noticia/medicamentos-estoque-desatualizado": {
       "registeredAt": "2026-12-01T21:47:59-03:00",
-      "updatedAt": "2026-12-01T21:47:59-03:00",
-      "contentHash": "00b57ea0cc910c8adb0698428c6848f0ba2d6785249097f411d764e64b089669",
+      "updatedAt": "2026-12-01T22:03:33-03:00",
+      "contentHash": "d623e38a2cfccd464152c5662a8f780b97068d79d923e38855f2c3d9553e6853",
       "events": [
         {
           "at": "2026-12-01T21:47:59-03:00",
           "description": "Primeira edição documental, com fontes, comparação temporal e pendências de apuração."
+        },
+        {
+          "at": "2026-12-01T22:03:33-03:00",
+          "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
         }
       ]
     }

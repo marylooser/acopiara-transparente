@@ -49,3 +49,7 @@
 ## Saúde · edição de 01/12/2026
 
 - Acrescenta dois casos e uma notícia sobre execução orçamentária da saúde, ação civil pública do hospital e estoque de medicamentos. Fontes, papéis, cronologia e recorte temporal registrados; usa ilustrações editoriais existentes. Pendentes: séries de produção, preços unitários, andamento judicial posterior a agosto, PDFs editoriais e recortes autênticos. Nenhum PDF com fontes foi alterado. Investigação do concurso não publicada.
+
+## Saúde · ampliação de 01/12/2026
+
+- Amplia os casos de saúde, hospital, clínicas e consórcio e a notícia de medicamentos. Inclui contrato laboratorial de Jerry Moreira, valores e notas agrupados pelo mês do empenho, os dois CNPJs de diagnóstico, ato oficial de Ana Paula, CNES da Climedmulher, preços de Jucás, Iguatu e referência particular, produção hospitalar parcial e lotes de medicamentos. Não atribui parentesco não demonstrado, contratos à Climedmulher ou ao segundo CNPJ de Jerry, nem sobrepreço sem preços equivalentes. Corrige o rótulo do consórcio. Mantém URLs e PDFs anteriores; PDFs editoriais atualizados e recortes autênticos pendentes. Concurso permanece não publicado.
