@@ -6,6 +6,8 @@ Portal estático publicado no GitHub Pages, no domínio `acopiaratransparente.co
 
 Os dados ficam em `data/`. A redação deve seguir `DIRETRIZES_EDITORIAIS.md`: linguagem clara, crítica forte, análise fundamentada e distinção entre fatos, inferências e lacunas de prova. Valores previstos, contratados, recebidos, empenhados e pagos não são equivalentes. A nota sobre automação e limites de precisão está em Sobre e correções e tem referência no rodapé.
 
+**Fechamento obrigatório de publicação financeira:** revisar e conciliar, na mesma entrega, os indicadores da página inicial, o balanço geral e a seção O dinheiro, inclusive em atualizações substanciais de matérias já publicadas. Deduplicar notas e separar fases de execução e fontes de financiamento; registrar período, cobertura e data de conferência. Seguir a lista de verificação em `DIRETRIZES_EDITORIAIS.md` e registrar pendências em `HANDOFF.md`.
+
 ## Compartilhamento e movimento
 
 O portal compartilha páginas, perfis e trechos, com links para as seções, artes e legendas. Os trechos preservam a classificação do caso. Stories oferecem link; feed oferece legenda. Há cópia, WhatsApp e compartilhamento nativo quando suportado.

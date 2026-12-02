@@ -57,3 +57,8 @@
 ## Saúde · financiamento e prestadores
 
 - Atualiza casos de exames do Estado, clínicas e gastos de saúde. Separa receitas de pagamentos, rateio regional de municipal, referências de preços e produção. Registra segundo instrumento de Jerry e correção da Digest, vínculos familiares informados sem confirmação, seis prestadores e três CSVs de apoio. Não presume desnecessidade da contratação nem ausência de atendimento sem cotas e produção. Nenhum PDF com fontes alterado; PDFs editoriais e recortes originais seguem pendentes.
+
+## Fechamento editorial e atualização do início · regra permanente
+
+- A partir desta revisão, aplicar obrigatoriamente a seção “Regra obrigatória de fechamento de publicação: início, balanço e dinheiro” de DIRETRIZES_EDITORIAIS.md a cada publicação financeira nova ou substancialmente atualizada.
+- Ponto de partida da conferência: 41 casos, 19 notícias, 15 processos; base financeira de 897 notas únicas associadas a 18 casos, com corte em 30/09/2026. A base de notas não abrange todos os casos publicados. Os cruzamentos recentes da saúde devem ser conciliados por nota e fonte antes de alterar os indicadores agregados. Não somar o total de receitas da saúde aos pagamentos dos prestadores. Esta edição registra a regra, não uma nova conciliação dos indicadores ou uma alteração da página inicial.
