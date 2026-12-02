@@ -728,8 +728,8 @@
     "id": "medicamentos-estoque-desatualizado",
     "data": "2026-12-01",
     "fonte_data": "2026-12-01",
-    "titulo": "Portal de medicamentos de Acopiara informa estoque com dados de novembro de 2023",
-    "subtitulo": "Em 1º de dezembro de 2026, a página exibia um único registro com quantidade zero. A legislação exige atualização quinzenal.",
+    "titulo": "Sem atualização há 1.126 dias, portal da farmácia básica de Acopiara registra zero medicamentos disponíveis em dezembro de 2026",
+    "subtitulo": "Em 1º de dezembro de 2026, o portal exibia apenas ibuprofeno 600 mg, com zero comprimidos em estoque. A lei exige atualização quinzenal; o registro não comprova o estoque físico atual.",
     "veiculo": "Portal da Prefeitura de Acopiara",
     "url": "https://www.acopiara.ce.gov.br/medicamentoslista.php?tipo=farmacia_basica",
     "cena": "Saúde",
@@ -738,19 +738,19 @@
       "Medicamentos",
       "Transparência"
     ],
-    "fato": "Em 01/12/2026, a página pública de medicamentos indicava última atualização em 01/11/2023, às 12:11:31, e apenas um registro de ibuprofeno 600 mg com quantidade zero. Isso não demonstra o estoque físico atual.",
+    "fato": "Em 01/12/2026, 1.126 dias após a última atualização exibida (01/11/2023, às 12:11:31), a página pública da farmácia básica apresentava apenas um registro de ibuprofeno 600 mg, com quantidade zero e situação Sem Estoque. Isso não demonstra o estoque físico atual.",
     "numeros": [
       {
-        "n": "01/11/2023",
-        "t": "última atualização exibida"
+        "n": "1.126 dias",
+        "t": "desde a última atualização exibida, em 01/11/2023"
+      },
+      {
+        "n": "0 comprimidos",
+        "t": "quantidade informada no único registro"
       },
       {
         "n": "15 dias",
         "t": "periodicidade legal"
-      },
-      {
-        "n": "1 registro",
-        "t": "na página consultada"
       }
     ],
     "casos": [
@@ -850,10 +850,10 @@
       }
     ],
     "materia": {
-      "intro": "Quem consulta a página municipal de medicamentos não encontra um inventário atual da farmácia básica. A data exibida tem mais de três anos, embora o portal mencione a lei que exige atualização periódica. Para quem depende do SUS, a informação não é um detalhe administrativo: um remédio de uso contínuo pode exigir visitas repetidas à farmácia ou deslocamentos para outras unidades. A página examinada não oferece elementos para planejar essa busca.",
+      "intro": "Em 1º de dezembro de 2026, a página da farmácia básica de Acopiara indicava zero comprimidos no único registro disponível, ibuprofeno 600 mg, e exibia como última atualização 1º de novembro de 2023. São 1.126 dias entre as duas datas, embora a legislação exija atualização quinzenal. Para quem depende do SUS, a página não permite saber quais medicamentos estão realmente disponíveis antes de sair de casa.",
       "problema": "A página não permite verificar a disponibilidade contemporânea. Não é possível concluir que só exista um medicamento nem que o ibuprofeno esteja atualmente em falta.",
       "fatos_editoriais": [
-        "Na consulta de 01/12/2026, o portal indicava atualização em 01/11/2023 e exibia ibuprofeno 600 mg, com quantidade zero. O art. 6º-A da Lei 8.080/1990, inserido pela Lei 14.654/2023, estabelece atualização quinzenal em página acessível à população.",
+        "Na nova consulta de 01/12/2026, o portal indicava última atualização em 01/11/2023 às 12:11:31, 1.126 dias antes, e exibia apenas ibuprofeno 600 mg, com quantidade zero e situação Sem Estoque. O art. 6º-A da Lei 8.080/1990, inserido pela Lei 14.654/2023, estabelece atualização quinzenal em página acessível à população.",
         "A questão tem antecedentes anteriores à gestão atual. A justificativa de uma dispensa emergencial de 2024 mencionava riscos decorrentes da falta de medicamentos. O TCE registra R$ 205 mil no procedimento 2024.05.08.02 em favor da Supermed. Em 2025, houve pregão para registro de preços de medicamentos e insumos; em novembro de 2026 foi publicado novo aviso. Esses atos não comprovam a entrega às farmácias.",
         "A verificação deve cruzar notas fiscais, entradas no almoxarifado, distribuição, dispensação e datas de indisponibilidade. A existência de eventual outro canal oficial atualizado precisa ser esclarecida.",
         "O histórico da compra de 2025 é mais detalhado. O PE-020/2025, aberto em 9 de junho, abrange 17 lotes. O TCE lista R$ 5.609.740,84 em valores dos lotes, reunindo medicamentos, material hospitalar, odontologia, equipamentos de proteção e suplementos. Somente o lote V, de medicamentos em geral, registra R$ 1,3 milhão, em favor da Nort Med. A Supermed aparece nos lotes de medicamentos de controle especial (R$ 297.800), comprimidos e solução oral (R$ 178.800), soluções (R$ 99.799,90), soros (R$ 388.883) e anestésicos (R$ 39.799,60). O TCE identifica Claudenisia Felix da Silva Vale como ordenadora da despesa do procedimento. Não se trata de uma soma de pagamentos, nem exclusivamente de medicamentos da farmácia básica.",
