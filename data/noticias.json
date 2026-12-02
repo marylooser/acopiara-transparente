@@ -133,6 +133,18 @@
       {
         "t": "Câmara, indicação de descentralização da marcação de exames",
         "u": "https://camaraacopiara.ce.gov.br/detalhe-noticia/251"
+      },
+      {
+        "t": "Prefeitura de Acopiara, perfil oficial do prefeito e identificação dos três filhos",
+        "u": "https://www.acopiara.ce.gov.br/gestores.php"
+      },
+      {
+        "t": "Prefeitura, folhas de pagamento e vínculos municipais",
+        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php"
+      },
+      {
+        "t": "Dossiê Família no poder: quadro de remunerações, parentescos e CNES",
+        "u": "https://acopiaratransparente.com.br/caso/familia-no-poder/"
       }
     ],
     "quadros_dados": [
@@ -483,6 +495,36 @@
             "240.116"
           ]
         ]
+      },
+      {
+        "titulo": "Três filhos do prefeito: remunerações identificadas na folha de 2025 (recorte do caso Família no poder)",
+        "linhas": [
+          [
+            "Profissional",
+            "Período",
+            "Valor da folha"
+          ],
+          [
+            "Vilmar Filho",
+            "fev.–ago./2025",
+            "R$ 110.000,00"
+          ],
+          [
+            "Gustavo Gomes Martins",
+            "fev.–ago./2025",
+            "R$ 192.610,00"
+          ],
+          [
+            "Larissa Gomes Martins Vasconcelos",
+            "abr.–ago./2025",
+            "R$ 81.500,00"
+          ],
+          [
+            "Total do recorte (não somar a fornecedores)",
+            "2025",
+            "R$ 384.110,00"
+          ]
+        ]
       }
     ],
     "recortes": [
@@ -513,6 +555,13 @@
         "doc": "Portal da Prefeitura de Acopiara · contrato 2025.05.07.01",
         "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2380",
         "apos": 12
+      },
+      {
+        "img": "img/recortes/familia-no-poder-11.jpg",
+        "legenda": "Recorte de CNES de 26/11/2026 preservado no caso Família no poder: vínculo temporário de Vilmar Filho em Acopiara e outros registros profissionais. Não demonstra presença física ou execução de jornada.",
+        "doc": "Extrato CNES/DataSUS, 26/11/2026",
+        "url": "https://cnes.datasus.gov.br/pages/profissionais/consulta.jsp",
+        "apos": 27
       }
     ],
     "cruzamentos": [
@@ -535,11 +584,16 @@
         "t": "Receitas × despesas × produção",
         "d": "R$ 53,24 milhões de receitas e R$ 9,66 milhões de pagamentos selecionados não se somam; produção e cotas são necessárias para analisar cobertura.",
         "fonte": "SIM/TCE e transferências"
+      },
+      {
+        "t": "Biografia oficial × folha × CNES",
+        "d": "Vilmar Filho, Gustavo e Larissa são identificados como filhos no perfil oficial. R$ 384.110 em remunerações do recorte da folha de 2025, conforme o caso relacionado. Larissa também consta no cadastro da Climedmulher; não há comprovação de repasse à clínica.",
+        "fonte": "Prefeitura, folha municipal e CNES; caso Família no poder"
       }
     ],
     "materia": {
-      "intro": "Acopiara registrou dois contratos laboratoriais com a empresa de Jerry Kont Alves Moreira, somando R$ 1.138.885,00 em valores nominais. O levantamento encontrou também uma clínica oftalmológica contratada cujo sócio consta no cadastro do hospital municipal. Identifica R$ 7,97 milhões pagos a seis prestadores e cruza os registros com financiamento e oferta regional.",
-      "problema": "Contratos, receitas e vínculos cadastrais são documentados. Produção, utilização de cotas e independência dos encaminhamentos exigem provas adicionais. Parentescos informados não foram comprovados de forma independente; não se encontrou pagamento à Climedmulher.",
+      "intro": "Dois contratos de exames laboratoriais com o Centro Dr. Jerry Moreira somam R$ 1.138.885,00 em valores nominais; até setembro de 2026, R$ 455.934,00 foram pagos à empresa. A investigação também cruza a contratação de uma clínica oftalmológica com o cadastro do hospital municipal e as contratações temporárias de três filhos do prefeito, identificados na biografia oficial da Prefeitura. São relações diferentes: contratos empresariais, vínculos funcionais e relações familiares. O desafio é saber quem decide, quem fiscaliza e quais atendimentos a população efetivamente recebeu.",
+      "problema": "A Prefeitura tem a obrigação de demonstrar a necessidade das contratações, a regularidade da seleção e a entrega dos serviços. O parentesco dos três filhos do prefeito é sustentado pelo perfil oficial; os vínculos familiares informados sobre Jerry, Jeffim, Ana Paula e Tales não foram confirmados por documentação independente. Não se localizou pagamento à Climedmulher.",
       "fatos_editoriais": [
         "a. Dois contratos de laboratório",
         "Em 13 de março de 2026, a Secretaria Municipal da Saúde celebrou o contrato 2026.03.13.01 com o Centro de Consultas e Exames Médicos Dr. Jerry Moreira Ltda. (CNPJ 44.526.353/0001-03), representado por Jerry Kont Alves Moreira. O extrato da edição 3926 do Diário Oficial, publicado quatro dias depois, fixa R$ 569.442,50 e vigência de 12 meses. A secretária Antonia Norma Teclane Marques Lima assina pela administração. As dotações registram recursos próprios vinculados à saúde e transferências do SUS, fontes 1500100200 e 1600000000.",
@@ -566,7 +620,13 @@
         "Não é possível converter os R$ 1,22 milhão pagos aos dois laboratórios em quantidade realizada sem os preços e a produção por item. O mesmo vale para os R$ 1,65 milhão do consórcio, que mantém serviços diversos. A série mensal por tipo de exame, estabelecimento e residência ainda não foi recuperada.",
         "h. O que diz a lei e o que deve ser esclarecido",
         "O art. 24 da Lei 8.080/1990 admite participação complementar da iniciativa privada quando a oferta pública é insuficiente. A Lei 14.133/2021 exige planejamento e disciplina, nos arts. 9º e 14, impedimentos e participação de agentes públicos. Eventual conflito deve ser demonstrado pelos vínculos relevantes, atribuições, participação nas decisões, normas municipais e procedimento. Não há impedimento automático por sobrenomes semelhantes, mandato ou atividade particular.",
-        "A entrega precisa ser comprovada com cotas, filas, requisições, produção por código, autorizações, notas fiscais e atestes. A comparação correta é entre demanda, vagas públicas, atendimento e compra complementar no mesmo período. Prefeitura, prestadores, consórcio e agentes citados podem esclarecer os pontos. Não houve solicitação direta de manifestação nesta rodada."
+        "A entrega precisa ser comprovada com cotas, filas, requisições, produção por código, autorizações, notas fiscais e atestes. A comparação correta é entre demanda, vagas públicas, atendimento e compra complementar no mesmo período. Prefeitura, prestadores, consórcio e agentes citados podem esclarecer os pontos. Não houve solicitação direta de manifestação nesta rodada.",
+        "i. Três filhos do prefeito contratados na saúde: o que a própria Prefeitura confirma",
+        "O perfil oficial de Francisco Vilmar Félix Martins, na página de gestores da Prefeitura, identifica Vilmar Filho, Larissa e Gustavo como seus filhos. O caso Família no poder cruzou esse registro com as folhas municipais de 2025 e o CNES de novembro de 2026. Os valores do recorte de remuneração dos três contratos temporários somam R$ 384.110,00: R$ 110 mil de Vilmar Filho (fevereiro a agosto), R$ 192.610 de Gustavo (fevereiro a agosto) e R$ 81.500 de Larissa (abril a agosto). São valores da folha levantada, não contratos de exames nem pagamentos a clínicas. Não devem ser adicionados aos R$ 7,97 milhões dos fornecedores.",
+        "O cadastro de novembro de 2026 registrava Larissa Gomes Martins Vasconcelos como oftalmologista no Hospital Municipal e na Climedmulher, clínica particular. Vilmar Filho e Gustavo também aparecem no cadastro de saúde municipal. O vínculo profissional de Larissa com a clínica é um cruzamento adicional; não demonstra que a clínica recebeu recursos municipais. O ingresso, a necessidade do vínculo temporário, as jornadas, a remuneração e o efetivo atendimento precisam ser conferidos nos respectivos processos e escalas.",
+        "j. Como verificar se a compra de exames atendeu à população",
+        "O controle deve começar pela demanda: quantas pessoas foram encaminhadas, quantas vagas estavam disponíveis na rede própria e no consórcio, quantas foram utilizadas e quantas precisaram de atendimento privado. Depois, confrontar as ordens de serviço com a produção agregada por procedimento, o preço unitário, os atestes e as notas fiscais. Os R$ 455.934 pagos ao laboratório não informam, por si, quantos exames de cada tipo foram entregues. A administração pode publicar esses dados sem identificar pacientes.",
+        "Para as relações familiares confirmadas, a Prefeitura deve demonstrar o fundamento jurídico de cada ingresso e a compatibilidade das jornadas. Para os parentescos informados mas não demonstrados, a cobrança é por esclarecimento e documentação, não por presunção de ilegalidade. O art. 37 da Constituição impõe impessoalidade e moralidade; a Lei 14.133/2021 exige examinar os impedimentos aplicáveis às contratações e a Lei 8.080/1990 disciplina a participação complementar privada. A existência de relação familiar ou profissional não basta, isoladamente, para imputar desvio."
       ],
       "direitos": [
         {
@@ -592,7 +652,8 @@
       "tomadas": [
         "Conferidos os dois registros de contratos, o extrato oficial de março e a portaria de janeiro.",
         "Reaproveitado recorte original da oftalmologia; novos quadros são seleções de campos, não fotografias.",
-        "Cruzados registros financeiros, societários e CNES existentes, sem duplicar pagamentos."
+        "Cruzados registros financeiros, societários e CNES existentes, sem duplicar pagamentos.",
+        "Reabertas visualmente a página 2 da edição 3926 e a página 3 da edição 3884; confirmados o extrato de Jerry e a portaria de Ana Paula. Reaproveitado o recorte CNES do caso Família no poder. As seleções de campos continuam identificadas como tais."
       ],
       "cabiveis": [
         "Publicar ata, proposta unitária, contratos e eventual substituição do PE-004/2026.",
@@ -603,6 +664,7 @@
       "leitura_editorial": {
         "titulo": "A fiscalização precisa comparar dinheiro, oferta e atendimento",
         "paragrafos": [
+          "A ligação entre recursos e atendimento precisa ser demonstrada por documentos de execução, não apenas por anúncios. O quadro de familiares da folha é separado do quadro de fornecedores. A população tem direito de conhecer as justificativas dos vínculos e os mecanismos de controle.",
           "A população deve acompanhar o que foi comprado, entregue e o que precisa ser complementado. Os contratos, pagamentos e cadastros são verificáveis; o restante exige as peças especificadas.",
           "Outro lado: espaço aberto à Prefeitura, Secretaria de Saúde, consórcio, empresas e agentes citados. Não houve solicitação direta nesta rodada. Parentesco não confirmado, favorecimento e ausência de entrega não são apresentados como fatos."
         ]
@@ -655,7 +717,9 @@
       "Os dois contratos de Jerry são simultâneos, complementares ou substitutivos?",
       "Quais cotas de exames Acopiara recebe e usa por mês?",
       "Quem regula, fiscaliza e atesta as contratações?",
-      "Qual o vínculo, jornada e remuneração dos profissionais? Existe contratação da Climedmulher?"
+      "Qual o vínculo, jornada e remuneração dos profissionais? Existe contratação da Climedmulher?",
+      "Qual foi o fundamento dos três contratos temporários de filhos do prefeito e como foram verificadas suas jornadas?",
+      "Quais medidas de impedimento e independência fiscalizatória foram adotadas, se aplicáveis?"
     ]
   },
   {
