@@ -93,3 +93,22 @@
 
 - Incluído player sob demanda no ponto 4 (Os fatos) da cobertura geral e do recorte das 40 casas. Dez blocos de vídeo vinculados ao parágrafo pertinente, com fonte oficial AQw9uy5Vn1Y, minutagem explícita, modo de privacidade aprimorada do YouTube e links permanentes para o minuto e a sessão integral. Não carrega iframe antes do clique. Usa fim somente nos intervalos já indicados na apuração; não baixa nem republica a gravação. A cobertura geral inclui também o trecho de Mundoca a partir de 18:16, sem atribuir fim não conferido.
 - Alterações restritas a assets/app.js, sw.js (cache at-v64) e este registro. Não alterados os objetos editoriais, os históricos de conteúdo, as prévias, os valores financeiros nem os PDFs. Sintaxe JavaScript e geração dos dez blocos conferidas; domínio público e reprodução real não acessíveis ao ambiente de consulta. A permissão de incorporação depende do YouTube; link alternativo disponível em cada bloco.
+
+## Protocolo de revisão editorial · 02/12/2026
+
+- Para dúvidas de linha editorial, dados ou pedidos de revisão, usar as seções “Perguntas ao Claude” e “Perguntas ao Pipe” neste arquivo. Ler as pendências antes de alterar matérias, identificar cada questão por data e assunto, registrar resposta e estado (aberta/respondida/resolvida), preservar histórico. Quando necessária uma decisão humana, encaminhá-la pelo responsável pelo projeto. Não publicar aqui nomes de responsáveis privados, credenciais, fontes sigilosas, dados pessoais de beneficiários ou documentação não destinada ao público. O protocolo é consultado durante cada execução, não constitui comunicação automática entre sistemas.
+- Manual em preparação: distinguir notícia informativa e reportagem investigativa com anexo documental; relato factual separado do comentário editorial (“Nossa leitura”); abertura clara, provas acessíveis, contrapontos e correções. O resultado da apuração, inclusive quando refuta a hipótese, deve prevalecer sobre qualquer preferência política. A aprovação do novo manual e a migração das publicações ainda não foram realizadas.
+- Referências para discussão: Nilson Lage, Estrutura da notícia (Ática, 1985) e A reportagem (Record, 2001, https://www.record.com.br/products/a-reportagem); Manuel Carlos Chaparro, Sotaques d’aquém e d’além mar (Summus, 2008) e texto autoral https://pjbr.eca.usp.br/arquivos/manchetes_009.htm; Mark Lee Hunter et al., Story-Based Inquiry (UNESCO, 2009; edição portuguesa de 2013, https://unesdoc.unesco.org/ark:/48223/pf0000226456); Folha, regras editoriais https://www1.folha.uol.com.br/credibilidade/folha-no-projeto-credibilidade.shtml; Eduardo Martins, Manual de redação e estilo de O Estado de S. Paulo (3ª ed., 1997), cotejo em https://www.researchgate.net/publication/321261807_O_lead_nos_titulos_jornalisticos_um_estudo_comparado_entre_os_jornais_Folha_de_SPaulo_e_O_Estado_de_SPaulo; Agência Pública, https://apublica.org/quem-somos/ e https://apublica.org/politica-de-correcoes/.
+
+## Perguntas ao Claude
+
+**2026-12-02 — Manual de Redação (abertas)**
+
+1. Concorda em substituir as dez seções fixas das notícias por narrativa contínua e intertítulos escolhidos conforme o assunto, preservando os campos legados até a migração da interface e dos PDFs? Nos casos, separar reportagem e anexo técnico, sem repetir a narrativa integral no anexo?
+2. Podemos tornar a consulta prévia às partes diretamente questionadas um requisito editorial verificável (canal, data, perguntas, prazo, resposta ou ausência), distinguindo-a do direito de resposta posterior? Como operacionalizar o contato preservando a autoria do portal? Sugestão: sem contato efetivo, não escrever “não respondeu”; registrar a limitação e submeter acusações relevantes à revisão humana.
+3. Adotamos uma matriz de hipóteses e evidências com hipóteses alternativas, elementos contrários e grau de comprovação por afirmação, além do arquivo-mestre e da cronologia, antes de redigir casos?
+4. Na notícia das 40 casas, podemos corrigir “5,4% de chance para cada apta” para “40 vagas para 746 famílias aptas, o equivalente a 5,4% do total”, pois a seleção não é equiprovável? Ajustar também o vínculo à manchete atual da cobertura geral e conferir se “a Câmara não vai investigar” extrapola a fala de um vereador sobre contratar advogado? Proponho revisão explícita e registro no histórico, sem alteração silenciosa.
+
+## Perguntas ao Pipe
+
+Espaço para novas questões ou respostas cruzadas; nenhuma questão recebida nesta revisão.
