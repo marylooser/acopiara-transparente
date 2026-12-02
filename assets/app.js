@@ -182,11 +182,40 @@
     return figures ? '<h2>O que dizem os documentos</h2><p class="muted">Recortes das fontes originais, com os trechos relevantes destacados. Toque na imagem para ampliar.</p>' + figures : '';
   }
 
+
+  // Trechos da transmissão original, por notícia e posição em "Os fatos".
+  // Sem iframe ou comunicação com o YouTube até que o leitor escolha reproduzir.
+  const VIDEO_TRECHOS = {
+    'sessao-camara-mcmv-01-12-2026': [
+      { apos: 1, inicio: 1924, fim: 2153, titulo: 'Tiago do Umari · teto de renda e classificação', tempo: '32:04–35:53' },
+      { apos: 2, inicio: 1246, fim: 1437, titulo: 'Jeffinho · iniciativa da Câmara e fiscalização da seleção', tempo: '20:46–23:57' },
+      { apos: 3, inicio: 1707, titulo: 'Sheila · orientação para procurar a STDS', tempo: 'a partir de 28:27' },
+      { apos: 4, inicio: 2596, titulo: 'Deliberação sobre o projeto do Código de Ética', tempo: 'a partir de 43:16' }
+    ],
+    'sessao-camara-35a-dezembro-2026': [
+      { apos: 1, inicio: 352, titulo: 'Leitura do requerimento sobre as quatro ladeiras', tempo: 'a partir de 05:52' },
+      { apos: 4, inicio: 2652, titulo: 'Anúncio da aprovação do projeto do Código de Ética', tempo: 'a partir de 44:12' },
+      { apos: 6, inicio: 950, titulo: 'Mundoca · cobrança sobre São Paulinho', tempo: 'a partir de 15:50' },
+      { apos: 6, inicio: 1096, titulo: 'Mundoca · cobrança sobre calçamento e esgoto', tempo: 'a partir de 18:16' },
+      { apos: 6, inicio: 3021, fim: 3208, titulo: 'Respostas e contrapontos sobre São Paulinho', tempo: '50:21–53:28' },
+      { apos: 8, inicio: 1924, fim: 2153, titulo: 'Tiago do Umari · cobrança sobre as 40 casas', tempo: '32:04–35:53' }
+    ]
+  };
+  function videoTrechoFigura(v) {
+    const id = 'AQw9uy5Vn1Y';
+    const embed = 'https://www.youtube-nocookie.com/embed/' + id + '?start=' + v.inicio + (Number.isInteger(v.fim) ? '&end=' + v.fim : '') + '&hl=pt-BR&playsinline=1&rel=0&autoplay=1';
+    const original = 'https://www.youtube.com/watch?v=' + id + '&t=' + v.inicio + 's';
+    return `<figure class="box video-trecho" style="margin:16px 0;padding:16px"><figcaption><span class="tag">Vídeo oficial · 01/12/2026</span><p style="margin:8px 0 4px"><b>${esc(v.titulo)}</b></p><p class="muted" style="font-size:14px;margin:0 0 12px">Câmara Municipal de Acopiara · ${esc(v.tempo)}</p></figcaption><div data-video-slot><button type="button" class="btn ghost block" data-video-embed="${esc(embed)}" data-video-title="${esc(v.titulo)}">▶ Reproduzir trecho nesta página</button><p class="muted" style="font-size:13px;margin:6px 0 0">Ao reproduzir, o player do YouTube será carregado (serviço externo).</p></div><p style="margin:12px 0 0;font-size:14px"><a href="${esc(original)}" target="_blank" rel="noopener noreferrer">Abrir este minuto no YouTube ↗</a> · <a href="https://www.youtube.com/watch?v=AQw9uy5Vn1Y" target="_blank" rel="noopener noreferrer">Sessão completa ↗</a></p></figure>`;
+  }
+  function videosTrechos(item, i) {
+    return (VIDEO_TRECHOS[item.id] || []).filter(v => v.apos === i).map(videoTrechoFigura).join('');
+  }
+
   function fatosComRecortes(item, trechos) {
     return trechos.map((trecho, i) => {
       const texto = /^[a-z]\) /.test(trecho) ? `<h4 class="sub">${esc(trecho.slice(3))}</h4>` : chunk(trecho).map(p => `<p>${esc(p)}</p>`).join("");
       const figuras = (item.recortes || []).map((r, k) => r.apos === i ? recorteFigura(r, k) : "").join("");
-      return texto + figuras;
+      return texto + figuras + videosTrechos(item, i);
     }).join("");
   }
 
@@ -1173,7 +1202,20 @@
     if (p === 'noticia') { const n = NOT.find(x => x.id === a); if (n) bindEngage('noticia/' + a, n); }
     if (p === '' || p === 'casos' || p === 'noticias' || p === 'fiscalize' || p === 'direitos' || p === 'dinheiro' || p === 'pessoas' || p === 'linha-do-tempo' || p === 'sobre' || p === 'denuncie' || p === 'pessoa' || p === 'diarias') API.hit(p || 'inicio');
     bindContextSharing(p, a, qs);
-    $$('[data-zoom]', main).forEach(im => im.onclick = () => { const m = $('#modal'); m.innerHTML = `<div class="in"><div class="mh"><h3>Documento</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><img class="zoom" src="${im.dataset.zoom}" alt=""></div></div>`; openLayer(m); closeable(m); });
+    $('[data-video-embed]', main).forEach(button => button.onclick = () => {
+      const slot = button.closest('[data-video-slot]');
+      if (!slot) return;
+      const frame = document.createElement('iframe');
+      frame.title = 'Vídeo oficial: ' + button.dataset.videoTitle;
+      frame.src = button.dataset.videoEmbed;
+      frame.setAttribute('allow', 'autoplay; encrypted-media; fullscreen; picture-in-picture');
+      frame.setAttribute('allowfullscreen', '');
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:8px;background:#111';
+      slot.replaceChildren(frame);
+      frame.focus();
+    });
+    $('[data-zoom]', main).forEach(im => im.onclick = () => { const m = $('#modal'); m.innerHTML = `<div class="in"><div class="mh"><h3>Documento</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><img class="zoom" src="${im.dataset.zoom}" alt=""></div></div>`; openLayer(m); closeable(m); });
   }
 
   /* ---------- moldura: busca, tema, app, notificações ---------- */
