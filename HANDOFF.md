@@ -76,3 +76,8 @@
 ## Reconferência das fontes · 01/12/2026
 
 - Fonte local reiterou os vínculos familiares de Jerry e Jeffeson e de Ana Paula e Tales. Relato atribuído, sem identificação da fonte; sobrenomes não constituem prova independente. Conferidas as imagens das páginas 2 da edição 3926 e 3 da edição 3884. Download dos originais novamente indisponível; mantidas as seleções textuais identificadas, sem simular capturas. Nenhum dado financeiro alterado. A validação do domínio público não foi possível pelo ambiente de consulta.
+
+## Reorganização narrativa da notícia de clínicas · 01/12/2026
+
+- Preserva manchete, URL, data e valores. O desenvolvimento passa pelos dois prestadores da abertura; segue a ligação hospital–Climedmulher–Larissa, contextualiza os três filhos do prefeito, dimensiona fornecedores e financiamento, explica destinação, fiscalização e conclusão. A confirmação local dos parentescos é atribuída na apuração; não equivale a confirmação documental independente. Não há comprovação de pagamento à Climedmulher ou participação de Jeffim na contratação.
+- Reposicionados os cinco recortes conforme os parágrafos, reorganizados cruzamentos e quadros, alinhado o cadastro de envolvidos. Catálogo e metadados verificados. Conferidos 41 casos, 20 notícias, 897 notas únicas associadas a 18 casos, R$ 44.268.948,83 pagos. Início, balanço e O dinheiro conferidos; sem fatos financeiros novos, indicadores mantidos. PDF editorial e recortes autênticos adicionais seguem pendentes; nenhum PDF com fontes alterado. O domínio público retornou erro na tentativa de abertura, implantação não validada.
