@@ -882,8 +882,8 @@
     },
     "caso/donos-das-clinicas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-12-01T22:03:33-03:00",
-      "contentHash": "cd4ecd79c880a00c481343c3948265123ed867d7c7bb5b8af685fc4986fc3dc2",
+      "updatedAt": "2026-12-02T01:21:03.507Z",
+      "contentHash": "1bdb9520ac6311562368abe35e6f222bde0398e22c2c762d763b3060e1d89583",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -916,6 +916,10 @@
         {
           "at": "2026-12-01T22:03:33-03:00",
           "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
+        },
+        {
+          "at": "2026-12-02T01:21:03.507Z",
+          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial."
         }
       ]
     },
@@ -956,8 +960,8 @@
     },
     "caso/exames-do-estado": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-12-01T22:03:33-03:00",
-      "contentHash": "fecd8359de1ecfc003d724b1ac5c7acc1cdfc1af961fd4a53eac97f8cf5e68cf",
+      "updatedAt": "2026-12-02T01:21:03.507Z",
+      "contentHash": "a51d361cd15276038ff6fd3309b76fa47c3aee23b2ea276d041367ade4da2677",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -986,6 +990,10 @@
         {
           "at": "2026-12-01T22:03:33-03:00",
           "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
+        },
+        {
+          "at": "2026-12-02T01:21:03.507Z",
+          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial."
         }
       ]
     },
@@ -1679,8 +1687,8 @@
     },
     "caso/saude-gastos-atendimento-2024-2026": {
       "registeredAt": "2026-12-01T21:47:59-03:00",
-      "updatedAt": "2026-12-01T22:03:33-03:00",
-      "contentHash": "46f2fb368b9197c8432ee241b92ede2a92ebb15c1a1fce55d9af7f1a6728ea00",
+      "updatedAt": "2026-12-02T01:21:03.507Z",
+      "contentHash": "e5f0802f5d3d489287901094073d2e792fa6933fe37d922d7b51209daf4d66f2",
       "events": [
         {
           "at": "2026-12-01T21:47:59-03:00",
@@ -1689,6 +1697,10 @@
         {
           "at": "2026-12-01T22:03:33-03:00",
           "description": "Amplia apuração documental, tabelas e contextualização; diferencia vínculos comprovados, produção e questões pendentes."
+        },
+        {
+          "at": "2026-12-02T01:21:03.507Z",
+          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial."
         }
       ]
     },

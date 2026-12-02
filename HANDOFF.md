@@ -53,3 +53,7 @@
 ## Saúde · ampliação de 01/12/2026
 
 - Amplia os casos de saúde, hospital, clínicas e consórcio e a notícia de medicamentos. Inclui contrato laboratorial de Jerry Moreira, valores e notas agrupados pelo mês do empenho, os dois CNPJs de diagnóstico, ato oficial de Ana Paula, CNES da Climedmulher, preços de Jucás, Iguatu e referência particular, produção hospitalar parcial e lotes de medicamentos. Não atribui parentesco não demonstrado, contratos à Climedmulher ou ao segundo CNPJ de Jerry, nem sobrepreço sem preços equivalentes. Corrige o rótulo do consórcio. Mantém URLs e PDFs anteriores; PDFs editoriais atualizados e recortes autênticos pendentes. Concurso permanece não publicado.
+
+## Saúde · financiamento e prestadores
+
+- Atualiza casos de exames do Estado, clínicas e gastos de saúde. Separa receitas de pagamentos, rateio regional de municipal, referências de preços e produção. Registra segundo instrumento de Jerry e correção da Digest, vínculos familiares informados sem confirmação, seis prestadores e três CSVs de apoio. Não presume desnecessidade da contratação nem ausência de atendimento sem cotas e produção. Nenhum PDF com fontes alterado; PDFs editoriais e recortes originais seguem pendentes.
