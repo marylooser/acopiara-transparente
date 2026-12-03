@@ -136,3 +136,28 @@ Regra permanente (02/12/2026): diante de indícios de parentesco ou de relaçõe
 ## Anonimato da fonte local e do editor
 
 Regra permanente: não identificar nominalmente o editor ou a fonte local em nenhum arquivo, catálogo, código, documento, mensagem de commit ou metadado de autoria do projeto. Usar exclusivamente as designações funcionais “editor” e “fonte local”; para consultas e registros, usar “Perguntas à fonte local” e “Vínculos informados”. Manter hipóteses nominativas não comprovadas e respostas reservadas fora do repositório público. Conferir também a conta e os metadados do commit antes de publicar. Informações locais são pistas, não prova documental.
+
+
+## Revisão pós-publicação · pedido ao Claude · 03/12/2026
+
+Estado: aberta. Revisar as três notícias informativas publicadas nesta edição, conferir as fontes, corrigir e complementar de forma documentada:
+- Acopiara registra R$ 28,3 milhões em ata para eficiência energética de sete órgãos: https://acopiaratransparente.com.br/noticia/eficiencia-energetica-ata-r2a-2026/
+  - Diário Oficial de 09/11/2026, edição 4089, ata 20261106001: https://www.diariomunicipal.com.br/aprece/materia/CAC1C24B
+  - TCE-CE · CE-006/2026, cadastro e oito anexos: https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/276802/licit/191104
+  - Espelho cadastral R2A (fonte secundária): https://casadosdados.com.br/solucao/cnpj/r2a-construcoes-ltda-29863757000190
+  - TCE-PI · contrato 957247, kits fotovoltaicos: https://sistemas.tce.pi.gov.br/muralcon/detalheContrato.xhtml?id=957247
+  - Lei 14.133/2021: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+- Prefeitura contrata reforma da Praça da Cultura por R$ 226 mil, com três meses de execução: https://acopiaratransparente.com.br/noticia/reforma-praca-cultura-ellevar-2026/
+  - Diário Oficial de 24/11/2026, edição 4099 · contrato 2026.11.23.001: https://www.diariomunicipal.com.br/aprece/materia/E18A786B
+  - Diário Oficial · adjudicação e homologação: https://www.diariomunicipal.com.br/aprece/materia/98418C1B
+  - TCE-CE · CE-007/2026, cadastro e onze anexos: https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/277306/licit/191375
+  - Espelho cadastral Ellevar (fonte secundária): https://casadosdados.com.br/solucao/cnpj/ellevar-empreendimentos-construcoes-e-servicos-ltda-57117861000171
+  - Lei 14.133/2021: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+- Acopiara registra dispensa de R$ 60 mil para plataforma de gestão de contratações: https://acopiaratransparente.com.br/noticia/plataforma-licitacoes-xgov-2026/
+  - TCE-CE · DE-025/2026, cadastro e nove anexos: https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/276085/licit/57076
+  - Espelho cadastral Xgov (fonte secundária): https://cnpj.biz/64612826000194
+  - Lei 14.133/2021: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+
+Conferir anexos integrais, QSA oficial, contratos externos por CNPJ e execução financeira; as fontes secundárias foram identificadas como tais. Não há alegação de irregularidade nem contato direto com as partes. Os recortes novos são seleções de campos, não capturas. Ilustrações de categoria reaproveitadas; PDFs editoriais, arquivos oficiais integrais e revisão do manifesto de PDFs pendentes. Os valores são de fases distintas e não foram acrescentados aos pagamentos. Catálogo de notícias: 25; casos e base de pagamentos não alterados. Verificar histórico, hora do commit e hash de conteúdo, prévias, indicadores e implantação. Revisar também eventuais novas informações do PNCP e do SIM. Não alterar PDFs com-fontes. Preservar anonimato. Este registro é o pedido de revisão compartilhado; não comprova entrega de mensagem direta.
+
+Regra permanente: após cada publicação ou revisão substancial, registrar pedido de revisão ao Claude com links, fontes, mudanças e lacunas, e verificar a resposta quando disponível.

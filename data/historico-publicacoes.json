@@ -1774,6 +1774,36 @@
         }
       ],
       "contentHash": "87194344f58b143a3b6cad5b93dffe798cc12cf81b477c9c94ea5e7356534c83"
+    },
+    "noticia/eficiencia-energetica-ata-r2a-2026": {
+      "registeredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "events": [
+        {
+          "at": "2026-12-03",
+          "description": "Primeira notícia documental. Registro de data; hora não aferida."
+        }
+      ]
+    },
+    "noticia/reforma-praca-cultura-ellevar-2026": {
+      "registeredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "events": [
+        {
+          "at": "2026-12-03",
+          "description": "Primeira notícia documental. Registro de data; hora não aferida."
+        }
+      ]
+    },
+    "noticia/plataforma-licitacoes-xgov-2026": {
+      "registeredAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "events": [
+        {
+          "at": "2026-12-03",
+          "description": "Primeira notícia documental. Registro de data; hora não aferida."
+        }
+      ]
     }
   }
 }

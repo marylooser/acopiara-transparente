@@ -1,5 +1,411 @@
 [
   {
+    "id": "plataforma-licitacoes-xgov-2026",
+    "data": "2026-12-03",
+    "fonte_data": "2026-10-19",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/276085/licit/57076",
+    "cena": "Administração",
+    "tags": [
+      "Administração",
+      "Licitações",
+      "Tecnologia"
+    ],
+    "titulo": "Acopiara registra dispensa de R$ 60 mil para plataforma de gestão de contratações",
+    "subtitulo": "A Xgov Soluções, de Caxias (MA), aparece como fornecedora no TCE-CE. O processo prevê licença, implantação, treinamento, suporte e manutenção.",
+    "fato": "A ficha DE-025/2026 do TCE-CE identifica a Xgov Soluções Ltda. como fornecedora de uma plataforma de gerenciamento de contratações públicas da Prefeitura de Acopiara, pelo valor de R$ 60 mil. O aviso foi publicado em 19 de outubro de 2026.",
+    "contexto": [
+      "O objeto reúne licença de software, implantação, treinamento, suporte, manutenção e atualização. A ferramenta se destina a integrar o planejamento das compras, as licitações e os contratos municipais.",
+      "A Secretaria de Administração e Finanças é o órgão informado no TCE. Maria Simone da Silva consta como ordenadora da despesa e José Willian Pereira da Silva como responsável pela dispensa.",
+      "A Xgov Soluções Ltda. (CNPJ 64.612.826/0001-94) aparece em espelho cadastral secundário como empresa aberta em 20/01/2026 em Caxias, Maranhão, com Hydan Wakta Neres da Silva na condição de sócio-administrador. A confirmação mediante QSA oficial é uma etapa complementar. A idade da empresa não comprova incapacidade técnica ou irregularidade.",
+      "A ficha informa a Lei 14.133/2021 como fundamento e lista nove documentos, entre eles estudo técnico, processo administrativo, proposta, ata, adjudicação e homologação. A justificativa específica da dispensa, o período da licença e a pesquisa de preços devem ser conferidos nesses documentos. A ficha não comprova pagamento."
+    ],
+    "numeros": [
+      {
+        "n": "R$ 60 mil",
+        "t": "valor registrado no procedimento"
+      },
+      {
+        "n": "9",
+        "t": "anexos listados pelo TCE"
+      },
+      {
+        "n": "19/10/2026",
+        "t": "publicação do aviso"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "Documento oficial",
+        "d": "A ficha DE-025/2026 do TCE-CE identifica a Xgov Soluções Ltda. como fornecedora de uma plataforma de gerenciamento de contratações públicas da Prefeitura de Acopiara, pelo valor de R$ 60 mil. O aviso foi publicado em 19 de outubro de 2026.",
+        "fonte": "TCE-CE · DE-025/2026, cadastro e nove anexos"
+      }
+    ],
+    "analise": [
+      "O controle exige identificar por que o município precisa de mais essa solução, quais funcionalidades foram contratadas e se há sobreposição com outros sistemas de compras e contratos. Não há base para afirmar duplicidade antes desse confronto."
+    ],
+    "perguntas": [
+      "Qual hipótese legal de dispensa foi adotada e como foi justificada?",
+      "Qual o período da licença e o preço por módulo ou usuário?",
+      "Quais sistemas anteriores coexistem com a nova solução?",
+      "Qual a prova da implantação, do treinamento, dos atestes e dos pagamentos?"
+    ],
+    "casos": [],
+    "agentes": [],
+    "documentos": [
+      {
+        "t": "TCE-CE · DE-025/2026, cadastro e nove anexos",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/276085/licit/57076"
+      },
+      {
+        "t": "Espelho cadastral Xgov (fonte secundária)",
+        "u": "https://cnpj.biz/64612826000194"
+      },
+      {
+        "t": "Lei 14.133/2021",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/plataforma-licitacoes-xgov-2026-campos.svg",
+        "legenda": "Seleção de campos da fonte, não captura do original. Consulte o documento pelo link.",
+        "doc": "TCE-CE · DE-025/2026, cadastro e nove anexos",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/276085/licit/57076",
+        "apos": 1
+      }
+    ],
+    "materia": {
+      "intro": "A ficha DE-025/2026 do TCE-CE identifica a Xgov Soluções Ltda. como fornecedora de uma plataforma de gerenciamento de contratações públicas da Prefeitura de Acopiara, pelo valor de R$ 60 mil. O aviso foi publicado em 19 de outubro de 2026.",
+      "problema": "O controle exige identificar por que o município precisa de mais essa solução, quais funcionalidades foram contratadas e se há sobreposição com outros sistemas de compras e contratos. Não há base para afirmar duplicidade antes desse confronto.",
+      "fatos_editoriais": [
+        "O objeto reúne licença de software, implantação, treinamento, suporte, manutenção e atualização. A ferramenta se destina a integrar o planejamento das compras, as licitações e os contratos municipais.",
+        "A Secretaria de Administração e Finanças é o órgão informado no TCE. Maria Simone da Silva consta como ordenadora da despesa e José Willian Pereira da Silva como responsável pela dispensa.",
+        "A Xgov Soluções Ltda. (CNPJ 64.612.826/0001-94) aparece em espelho cadastral secundário como empresa aberta em 20/01/2026 em Caxias, Maranhão, com Hydan Wakta Neres da Silva na condição de sócio-administrador. A confirmação mediante QSA oficial é uma etapa complementar. A idade da empresa não comprova incapacidade técnica ou irregularidade.",
+        "A ficha informa a Lei 14.133/2021 como fundamento e lista nove documentos, entre eles estudo técnico, processo administrativo, proposta, ata, adjudicação e homologação. A justificativa específica da dispensa, o período da licença e a pesquisa de preços devem ser conferidos nesses documentos. A ficha não comprova pagamento."
+      ],
+      "direitos": [
+        {
+          "t": "Transparência e fiscalização",
+          "d": "Lei 14.133/2021: o planejamento, os atos do procedimento e a execução contratual devem permitir controle público."
+        }
+      ],
+      "efeitos_coletivos": "Licença e serviços de tecnologia para a gestão administrativa das contratações. A dotação específica, a duração contratual e a execução financeira precisam ser confirmadas no instrumento e nos registros contábeis.",
+      "efeitos_bem_publico": "O controle exige identificar por que o município precisa de mais essa solução, quais funcionalidades foram contratadas e se há sobreposição com outros sistemas de compras e contratos. Não há base para afirmar duplicidade antes desse confronto.",
+      "consequencias": "Os atos registram valores de etapas específicas da contratação; não demonstram pagamentos nem irregularidade. Não houve contato direto com as partes nesta apuração; o portal permanece aberto a esclarecimentos e correções.",
+      "tomadas": [
+        "Conferidos os registros públicos indicados nas fontes."
+      ],
+      "cabiveis": [
+        "Solicitar à Prefeitura: Qual hipótese legal de dispensa foi adotada e como foi justificada?",
+        "Solicitar à Prefeitura: Qual o período da licença e o preço por módulo ou usuário?",
+        "Solicitar à Prefeitura: Quais sistemas anteriores coexistem com a nova solução?",
+        "Solicitar à Prefeitura: Qual a prova da implantação, do treinamento, dos atestes e dos pagamentos?"
+      ],
+      "conclusao": "A documentação inicial permite acompanhar a contratação. A análise da execução depende dos instrumentos, preços, atestes e registros financeiros correspondentes.",
+      "destino_recursos": {
+        "previsto": "Licença e serviços de tecnologia para a gestão administrativa das contratações. A dotação específica, a duração contratual e a execução financeira precisam ser confirmadas no instrumento e nos registros contábeis.",
+        "usos": "Conferir a execução mediante os documentos e registros financeiros; comparar valores de mesma fase e escopo.",
+        "fontes": [
+          {
+            "titulo": "TCE-CE · DE-025/2026, cadastro e nove anexos",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/276085/licit/57076"
+          },
+          {
+            "titulo": "Espelho cadastral Xgov (fonte secundária)",
+            "url": "https://cnpj.biz/64612826000194"
+          },
+          {
+            "titulo": "Lei 14.133/2021",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "reforma-praca-cultura-ellevar-2026",
+    "data": "2026-12-03",
+    "fonte_data": "2026-11-24",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.diariomunicipal.com.br/aprece/materia/E18A786B",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Cultura",
+      "Obras",
+      "Licitações"
+    ],
+    "titulo": "Prefeitura contrata reforma da Praça da Cultura por R$ 226 mil, com três meses de execução",
+    "subtitulo": "A Ellevar, sediada em Acopiara, assinou o contrato de R$ 226.178,27. Acompanhe o cronograma, as medições e a entrega da praça.",
+    "fato": "A Secretaria Municipal da Cultura, Esporte e Juventude contratou a Ellevar Empreendimentos Construções e Serviços Ltda. por R$ 226.178,27 para reformar a Praça da Cultura, na Nova Acopiara. O contrato 2026.11.23.001 foi assinado em 23 de novembro e publicado no dia seguinte.",
+    "contexto": [
+      "O processo CE-007/2026 teve aviso em 03/11 e abertura em 19/11. A ficha do TCE registra a Ellevar (CNPJ 57.117.861/0001-71), a contratação pelo menor preço e onze peças, incluindo projeto, proposta, ata e relatório fotográfico.",
+      "O secretário Gleirton Dias Figueredo assinou pela administração e Eduardo Uchoa de Albuquerque pela empresa. O espelho cadastral secundário informa que a Ellevar abriu em 02/09/2024, em Acopiara, com capital social de R$ 100 mil e atividade principal de construção de edifícios. O representante é identificado no extrato oficial; o quadro societário oficial ainda deve ser confirmado.",
+      "O extrato identifica a dotação 11.02, ação 27.812.2702.1.039.0000, elemento 4.4.90.51.00, e as fontes 1.719.0000.00 e 17480000000. A origem específica dos recursos e eventual vínculo com repasses estaduais ou federais dependem de conciliação com o orçamento e os instrumentos de transferência.",
+      "A vigência de doze meses não equivale ao prazo de execução de três meses. A data da ordem de serviço e o cronograma físico-financeiro são necessários para calcular o prazo efetivo da obra."
+    ],
+    "numeros": [
+      {
+        "n": "R$ 226.178,27",
+        "t": "valor contratual"
+      },
+      {
+        "n": "3 meses",
+        "t": "prazo de execução"
+      },
+      {
+        "n": "12 meses",
+        "t": "vigência contratual"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "Documento oficial",
+        "d": "A Secretaria Municipal da Cultura, Esporte e Juventude contratou a Ellevar Empreendimentos Construções e Serviços Ltda. por R$ 226.178,27 para reformar a Praça da Cultura, na Nova Acopiara. O contrato 2026.11.23.001 foi assinado em 23 de novembro e publicado no dia seguinte.",
+        "fonte": "Diário Oficial de 24/11/2026, edição 4099 · contrato 2026.11.23.001"
+      }
+    ],
+    "analise": [
+      "O contrato informa o preço global e o prazo, mas para fiscalizar a execução são necessários o detalhamento do projeto, os quantitativos, o início autorizado e as medições."
+    ],
+    "perguntas": [
+      "Quando foi emitida a ordem de serviço?",
+      "Quais itens da praça serão reformados, em que quantidades e por quais preços?",
+      "Quem fiscaliza a obra e quais são os boletins de medição e pagamentos?",
+      "Qual a origem efetiva de cada fonte orçamentária?"
+    ],
+    "casos": [],
+    "agentes": [],
+    "documentos": [
+      {
+        "t": "Diário Oficial de 24/11/2026, edição 4099 · contrato 2026.11.23.001",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/E18A786B"
+      },
+      {
+        "t": "Diário Oficial · adjudicação e homologação",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/98418C1B"
+      },
+      {
+        "t": "TCE-CE · CE-007/2026, cadastro e onze anexos",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/277306/licit/191375"
+      },
+      {
+        "t": "Espelho cadastral Ellevar (fonte secundária)",
+        "u": "https://casadosdados.com.br/solucao/cnpj/ellevar-empreendimentos-construcoes-e-servicos-ltda-57117861000171"
+      },
+      {
+        "t": "Lei 14.133/2021",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/reforma-praca-cultura-ellevar-2026-campos.svg",
+        "legenda": "Seleção de campos da fonte, não captura do original. Consulte o documento pelo link.",
+        "doc": "Diário Oficial de 24/11/2026, edição 4099 · contrato 2026.11.23.001",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/E18A786B",
+        "apos": 1
+      }
+    ],
+    "materia": {
+      "intro": "A Secretaria Municipal da Cultura, Esporte e Juventude contratou a Ellevar Empreendimentos Construções e Serviços Ltda. por R$ 226.178,27 para reformar a Praça da Cultura, na Nova Acopiara. O contrato 2026.11.23.001 foi assinado em 23 de novembro e publicado no dia seguinte.",
+      "problema": "O contrato informa o preço global e o prazo, mas para fiscalizar a execução são necessários o detalhamento do projeto, os quantitativos, o início autorizado e as medições.",
+      "fatos_editoriais": [
+        "O processo CE-007/2026 teve aviso em 03/11 e abertura em 19/11. A ficha do TCE registra a Ellevar (CNPJ 57.117.861/0001-71), a contratação pelo menor preço e onze peças, incluindo projeto, proposta, ata e relatório fotográfico.",
+        "O secretário Gleirton Dias Figueredo assinou pela administração e Eduardo Uchoa de Albuquerque pela empresa. O espelho cadastral secundário informa que a Ellevar abriu em 02/09/2024, em Acopiara, com capital social de R$ 100 mil e atividade principal de construção de edifícios. O representante é identificado no extrato oficial; o quadro societário oficial ainda deve ser confirmado.",
+        "O extrato identifica a dotação 11.02, ação 27.812.2702.1.039.0000, elemento 4.4.90.51.00, e as fontes 1.719.0000.00 e 17480000000. A origem específica dos recursos e eventual vínculo com repasses estaduais ou federais dependem de conciliação com o orçamento e os instrumentos de transferência.",
+        "A vigência de doze meses não equivale ao prazo de execução de três meses. A data da ordem de serviço e o cronograma físico-financeiro são necessários para calcular o prazo efetivo da obra."
+      ],
+      "direitos": [
+        {
+          "t": "Transparência e fiscalização",
+          "d": "Lei 14.133/2021: o planejamento, os atos do procedimento e a execução contratual devem permitir controle público."
+        }
+      ],
+      "efeitos_coletivos": "Reforma da Praça da Cultura na Nova Acopiara, conforme projeto e cronograma. Os R$ 226.178,27 correspondem ao preço do contrato, não a pagamentos comprovados.",
+      "efeitos_bem_publico": "O contrato informa o preço global e o prazo, mas para fiscalizar a execução são necessários o detalhamento do projeto, os quantitativos, o início autorizado e as medições.",
+      "consequencias": "Os atos registram valores de etapas específicas da contratação; não demonstram pagamentos nem irregularidade. Não houve contato direto com as partes nesta apuração; o portal permanece aberto a esclarecimentos e correções.",
+      "tomadas": [
+        "Conferidos os registros públicos indicados nas fontes."
+      ],
+      "cabiveis": [
+        "Solicitar à Prefeitura: Quando foi emitida a ordem de serviço?",
+        "Solicitar à Prefeitura: Quais itens da praça serão reformados, em que quantidades e por quais preços?",
+        "Solicitar à Prefeitura: Quem fiscaliza a obra e quais são os boletins de medição e pagamentos?",
+        "Solicitar à Prefeitura: Qual a origem efetiva de cada fonte orçamentária?"
+      ],
+      "conclusao": "A documentação inicial permite acompanhar a contratação. A análise da execução depende dos instrumentos, preços, atestes e registros financeiros correspondentes.",
+      "destino_recursos": {
+        "previsto": "Reforma da Praça da Cultura na Nova Acopiara, conforme projeto e cronograma. Os R$ 226.178,27 correspondem ao preço do contrato, não a pagamentos comprovados.",
+        "usos": "Conferir a execução mediante os documentos e registros financeiros; comparar valores de mesma fase e escopo.",
+        "fontes": [
+          {
+            "titulo": "Diário Oficial de 24/11/2026, edição 4099 · contrato 2026.11.23.001",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/E18A786B"
+          },
+          {
+            "titulo": "Diário Oficial · adjudicação e homologação",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/98418C1B"
+          },
+          {
+            "titulo": "TCE-CE · CE-007/2026, cadastro e onze anexos",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/277306/licit/191375"
+          },
+          {
+            "titulo": "Espelho cadastral Ellevar (fonte secundária)",
+            "url": "https://casadosdados.com.br/solucao/cnpj/ellevar-empreendimentos-construcoes-e-servicos-ltda-57117861000171"
+          },
+          {
+            "titulo": "Lei 14.133/2021",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "eficiencia-energetica-ata-r2a-2026",
+    "data": "2026-12-03",
+    "fonte_data": "2026-11-09",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.diariomunicipal.com.br/aprece/materia/CAC1C24B",
+    "cena": "Obras e infraestrutura",
+    "tags": [
+      "Energia",
+      "Licitações",
+      "Infraestrutura"
+    ],
+    "titulo": "Acopiara registra R$ 28,3 milhões em ata para eficiência energética de sete órgãos",
+    "subtitulo": "A R2A Construções venceu o lote único. A ata prevê serviços de geração distribuída e redução de consumo; a economia efetiva e os contratos derivados precisam ser demonstrados.",
+    "fato": "A Prefeitura de Acopiara registrou R$ 28.334.733,91 em uma ata de preços para futura contratação de soluções energéticas. O instrumento foi assinado em 6 de novembro de 2026 e publicado em 9 de novembro. A Secretaria de Infraestrutura administra a ata, que tem vigência inicial de um ano.",
+    "contexto": [
+      "A concorrência CE-006/2026 teve aviso em 16/10 e abertura em 05/11. A ficha do TCE-CE identifica a R2A Construções Ltda. (CNPJ 29.863.757/0001-90) como licitante relacionada ao lote único. A ficha, isoladamente, não demonstra quantas propostas foram apresentadas ou desclassificadas.",
+      "A solução inclui levantamento do consumo, projeto, instalação e gestão de sistemas de eficiência energética, geração distribuída e eletromobilidade. A licitação abrange infraestrutura, educação, saúde, assistência social, cultura, trânsito e administração.",
+      "O secretário Francisco Rubens Félix Martins assinou a ata pelo município e Raimundo Edivaldo Filho representou a R2A. O cadastro empresarial secundário informa abertura em março de 2018 e identifica Raimundo como sócio-administrador. O próprio TCE do Piauí também o identifica nessa função.",
+      "O mesmo CNPJ aparece em contrato de R$ 158.271,54 com a Secretaria de Agricultura Familiar do Piauí, assinado em 12/06/2026, para kits fotovoltaicos. O registro confirma atuação anterior no setor, mas não demonstra equivalência de escopo ou preços com Acopiara.",
+      "A ata registra um teto de futuras contratações, não uma dívida integral ou pagamento. A Lei 14.133/2021, art. 83, estabelece que o registro não obriga a administração a contratar. Os instrumentos efetivamente celebrados, os empenhos e os pagamentos precisam ser individualizados."
+    ],
+    "numeros": [
+      {
+        "n": "R$ 28,33 mi",
+        "t": "valor global registrado, não pagamento"
+      },
+      {
+        "n": "7",
+        "t": "órgãos na ficha do TCE-CE"
+      },
+      {
+        "n": "1",
+        "t": "lote único"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "Documento oficial",
+        "d": "A Prefeitura de Acopiara registrou R$ 28.334.733,91 em uma ata de preços para futura contratação de soluções energéticas. O instrumento foi assinado em 6 de novembro de 2026 e publicado em 9 de novembro. A Secretaria de Infraestrutura administra a ata, que tem vigência inicial de um ano.",
+        "fonte": "Diário Oficial de 09/11/2026, edição 4089, ata 20261106001"
+      }
+    ],
+    "analise": [
+      "Sem o orçamento por unidade, as faturas de energia anteriores, a potência instalada e a projeção de economia, não é possível avaliar o retorno do investimento ou comparar preços equivalentes."
+    ],
+    "perguntas": [
+      "Quais unidades receberão equipamentos e quais quantidades e preços unitários foram registrados?",
+      "Qual o consumo histórico e a economia esperada por unidade?",
+      "Quais contratos, ordens de serviço, empenhos e pagamentos decorreram da ata?",
+      "Quais propostas foram recebidas e quais atestados técnicos fundamentaram a habilitação?"
+    ],
+    "casos": [],
+    "agentes": [],
+    "documentos": [
+      {
+        "t": "Diário Oficial de 09/11/2026, edição 4089, ata 20261106001",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/CAC1C24B"
+      },
+      {
+        "t": "TCE-CE · CE-006/2026, cadastro e oito anexos",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/276802/licit/191104"
+      },
+      {
+        "t": "Espelho cadastral R2A (fonte secundária)",
+        "u": "https://casadosdados.com.br/solucao/cnpj/r2a-construcoes-ltda-29863757000190"
+      },
+      {
+        "t": "TCE-PI · contrato 957247, kits fotovoltaicos",
+        "u": "https://sistemas.tce.pi.gov.br/muralcon/detalheContrato.xhtml?id=957247"
+      },
+      {
+        "t": "Lei 14.133/2021",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/eficiencia-energetica-ata-r2a-2026-campos.svg",
+        "legenda": "Seleção de campos da fonte, não captura do original. Consulte o documento pelo link.",
+        "doc": "Diário Oficial de 09/11/2026, edição 4089, ata 20261106001",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/CAC1C24B",
+        "apos": 1
+      }
+    ],
+    "materia": {
+      "intro": "A Prefeitura de Acopiara registrou R$ 28.334.733,91 em uma ata de preços para futura contratação de soluções energéticas. O instrumento foi assinado em 6 de novembro de 2026 e publicado em 9 de novembro. A Secretaria de Infraestrutura administra a ata, que tem vigência inicial de um ano.",
+      "problema": "Sem o orçamento por unidade, as faturas de energia anteriores, a potência instalada e a projeção de economia, não é possível avaliar o retorno do investimento ou comparar preços equivalentes.",
+      "fatos_editoriais": [
+        "A concorrência CE-006/2026 teve aviso em 16/10 e abertura em 05/11. A ficha do TCE-CE identifica a R2A Construções Ltda. (CNPJ 29.863.757/0001-90) como licitante relacionada ao lote único. A ficha, isoladamente, não demonstra quantas propostas foram apresentadas ou desclassificadas.",
+        "A solução inclui levantamento do consumo, projeto, instalação e gestão de sistemas de eficiência energética, geração distribuída e eletromobilidade. A licitação abrange infraestrutura, educação, saúde, assistência social, cultura, trânsito e administração.",
+        "O secretário Francisco Rubens Félix Martins assinou a ata pelo município e Raimundo Edivaldo Filho representou a R2A. O cadastro empresarial secundário informa abertura em março de 2018 e identifica Raimundo como sócio-administrador. O próprio TCE do Piauí também o identifica nessa função.",
+        "O mesmo CNPJ aparece em contrato de R$ 158.271,54 com a Secretaria de Agricultura Familiar do Piauí, assinado em 12/06/2026, para kits fotovoltaicos. O registro confirma atuação anterior no setor, mas não demonstra equivalência de escopo ou preços com Acopiara.",
+        "A ata registra um teto de futuras contratações, não uma dívida integral ou pagamento. A Lei 14.133/2021, art. 83, estabelece que o registro não obriga a administração a contratar. Os instrumentos efetivamente celebrados, os empenhos e os pagamentos precisam ser individualizados."
+      ],
+      "direitos": [
+        {
+          "t": "Transparência e fiscalização",
+          "d": "Lei 14.133/2021: o planejamento, os atos do procedimento e a execução contratual devem permitir controle público."
+        }
+      ],
+      "efeitos_coletivos": "Os recursos devem financiar os serviços energéticos efetivamente contratados para a rede municipal. A origem detalhada das dotações e os valores por órgão dependem dos instrumentos derivados.",
+      "efeitos_bem_publico": "Sem o orçamento por unidade, as faturas de energia anteriores, a potência instalada e a projeção de economia, não é possível avaliar o retorno do investimento ou comparar preços equivalentes.",
+      "consequencias": "Os atos registram valores de etapas específicas da contratação; não demonstram pagamentos nem irregularidade. Não houve contato direto com as partes nesta apuração; o portal permanece aberto a esclarecimentos e correções.",
+      "tomadas": [
+        "Conferidos os registros públicos indicados nas fontes."
+      ],
+      "cabiveis": [
+        "Solicitar à Prefeitura: Quais unidades receberão equipamentos e quais quantidades e preços unitários foram registrados?",
+        "Solicitar à Prefeitura: Qual o consumo histórico e a economia esperada por unidade?",
+        "Solicitar à Prefeitura: Quais contratos, ordens de serviço, empenhos e pagamentos decorreram da ata?",
+        "Solicitar à Prefeitura: Quais propostas foram recebidas e quais atestados técnicos fundamentaram a habilitação?"
+      ],
+      "conclusao": "A documentação inicial permite acompanhar a contratação. A análise da execução depende dos instrumentos, preços, atestes e registros financeiros correspondentes.",
+      "destino_recursos": {
+        "previsto": "Os recursos devem financiar os serviços energéticos efetivamente contratados para a rede municipal. A origem detalhada das dotações e os valores por órgão dependem dos instrumentos derivados.",
+        "usos": "Conferir a execução mediante os documentos e registros financeiros; comparar valores de mesma fase e escopo.",
+        "fontes": [
+          {
+            "titulo": "Diário Oficial de 09/11/2026, edição 4089, ata 20261106001",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/CAC1C24B"
+          },
+          {
+            "titulo": "TCE-CE · CE-006/2026, cadastro e oito anexos",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/276802/licit/191104"
+          },
+          {
+            "titulo": "Espelho cadastral R2A (fonte secundária)",
+            "url": "https://casadosdados.com.br/solucao/cnpj/r2a-construcoes-ltda-29863757000190"
+          },
+          {
+            "titulo": "TCE-PI · contrato 957247, kits fotovoltaicos",
+            "url": "https://sistemas.tce.pi.gov.br/muralcon/detalheContrato.xhtml?id=957247"
+          },
+          {
+            "titulo": "Lei 14.133/2021",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "sessao-camara-mcmv-01-12-2026",
     "data": "2026-12-02",
     "fonte_data": "2026-12-01",
@@ -3425,6 +3831,189 @@
     ]
   },
   {
+    "id": "sessao-camara-mcmv-2026",
+    "data": "2026-11-24",
+    "veiculo": "Câmara Municipal de Acopiara (vídeo oficial)",
+    "url": "https://www.youtube.com/watch?v=9BaP5VVZYb8",
+    "cena": "Habitação",
+    "tags": [
+      "Habitação",
+      "Câmara"
+    ],
+    "titulo": "O secretário levou os números das 40 casas à Câmara. A classificação ficou de fora",
+    "fato": "Na sessão de 24/11, o secretário explicou etapas, cotas e números da seleção das 40 casas. A classificação por pontos não foi apresentada durante o debate.",
+    "contexto": [
+      "O Requerimento 218/2026, do vereador Ricardo Costa, levou à Câmara perguntas sobre os critérios da seleção.",
+      "O aditivo previa divulgação em 13/11. A lista saiu em 19/11. Na sessão, o secretário atribuiu a espera à validação cadastral pela Caixa. Os protocolos da remessa e do retorno não foram localizados.",
+      "A errata, publicada em 25/11 e datada de 23/11, confirmou 746 aptos, incluídos os 18 recursos deferidos. O texto da errata antecede a sessão. A data da publicação, por si só, não explica o motivo administrativo da sua divulgação naquele dia."
+    ],
+    "numeros": [
+      {
+        "n": "746",
+        "t": "famílias aptas"
+      },
+      {
+        "n": "40",
+        "t": "casas"
+      },
+      {
+        "n": "706",
+        "t": "aptas que ficam sem casa"
+      },
+      {
+        "n": "0",
+        "t": "notas publicadas"
+      }
+    ],
+    "cruzamentos": [
+      {
+        "t": "O edital promete classificação por pontos",
+        "d": "O item 7.1.1 manda selecionar por \"classificação por pontuação\" e o Anexo IV traz a folha de pontos. Nenhuma publicação mostra a nota de qualquer família.",
+        "fonte": "Edital de Chamamento 01/2026 (DOM)"
+      },
+      {
+        "t": "A Lei 2.316/2026 exige critério auditável",
+        "d": "A lei municipal manda que os critérios sejam objetivos e passíveis de auditoria, com publicidade dos resultados. Sem nota, não há auditoria possível.",
+        "fonte": "Lei municipal 2.316/2026"
+      },
+      {
+        "t": "A Caixa confere, não classifica",
+        "d": "Na tribuna, vereadores atribuíram a escolha à Caixa em Juazeiro do Norte. Pelo próprio relato do Secretário, a Caixa recebe a lista já ordenada pelo Município e verifica impedimentos federais.",
+        "fonte": "Transcrição da sessão, 28:56 a 30:40"
+      },
+      {
+        "t": "A comissão é da própria Secretaria",
+        "d": "Sete dos dez membros da comissão de seleção são contratados temporários da STDS, nomeados depois do início das inscrições.",
+        "fonte": "Portaria 0381/2026 e folha de outubro de 2026"
+      },
+      {
+        "t": "O atraso é documentado",
+        "d": "O ato marcou a divulgação para 13/11. O resultado saiu em 19/11 e o secretário atribuiu a espera à análise cadastral.",
+        "fonte": "Aditivo, Diário Oficial e sessão de 24/11."
+      },
+      {
+        "t": "746 aptos confirmados",
+        "d": "A errata confirma a soma de 728 aptos iniciais e 18 recursos deferidos.",
+        "fonte": "Diário Oficial, 25/11, código 3D0C7896."
+      }
+    ],
+    "analise": [
+      "A sessão colocou o responsável pela seleção diante das famílias e do Legislativo, mas a prestação de contas precisa chegar aos registros do resultado. A apresentação de cotas e etapas esclarece a regra geral; a verificação da escolha depende das notas e da ordem de classificação. A pergunta sobre a posição de cada inscrito continua exigindo documento. A comissão e a Prefeitura devem demonstrar como os critérios produziram os nomes publicados.",
+      "As manifestações de vereadores e os relatos de moradores sobre possível favorecimento justificam apuração, preservando sua condição de relatos. A planilha e os registros da avaliação são os instrumentos para testar essa suspeita. A cobrança deve proteger as famílias e concentrar a responsabilidade em quem conduziu a seleção. Expor beneficiários ou substituir a conferência por acusações sobre pessoas comuns não resolve a deficiência de transparência do procedimento.",
+      "A referência à atuação da Caixa precisa ser ligada às atribuições efetivas de cada ente. A conferência de requisitos federais e a ordenação municipal da seleção não são a mesma decisão. A Prefeitura deve apresentar os atos que praticou e as avaliações de sua comissão. O Legislativo deve acompanhar essa resposta e cobrar documentos que permitam verificar notas, cotas, desempates e análise dos recursos."
+    ],
+    "perguntas": [
+      "Qual a pontuação de cada uma das 746 famílias aptas, sem dados sensíveis?",
+      "Qual a posição de cada família dentro de sua cota?",
+      "Como foram desfeitos os empates na linha de corte?",
+      "Por que a comissão foi nomeada depois do início das inscrições?",
+      "A Prefeitura vai reabrir prazo de recurso depois de publicar as notas?"
+    ],
+    "casos": [
+      "mcmv-40-familias",
+      "modo-de-operar"
+    ],
+    "agentes": [
+      "Antonio Leandro Florentino Brito",
+      "Francisco Vilmar Félix Martins"
+    ],
+    "documentos": [
+      {
+        "t": "Vídeo oficial da 34ª Sessão Ordinária (24/11/2026)",
+        "u": "https://www.youtube.com/watch?v=9BaP5VVZYb8"
+      },
+      {
+        "t": "Aditivo, cronograma revisto",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/78C83014"
+      },
+      {
+        "t": "Resultado final, publicado em 19/11",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/DE2B90F1"
+      },
+      {
+        "t": "Explicação sobre a Caixa, a partir de 28:08",
+        "u": "https://www.youtube.com/watch?v=9BaP5VVZYb8&t=1688s"
+      },
+      {
+        "t": "Errata publicada em 25/11",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
+      }
+    ],
+    "sessao": true,
+    "materia": {
+      "intro": "Na sessão de 24/11, o secretário explicou etapas, cotas e números da seleção das 40 casas. A classificação por pontos não foi apresentada durante o debate.",
+      "problema": "A explicação do procedimento não supre a prova de como ele foi aplicado. Sem pontuação, classificação e critérios de desempate verificáveis, as famílias não conseguem reconstruir o resultado. A Prefeitura deve apresentar a documentação da comissão responsável e responder aos pedidos de esclarecimento com dados da própria seleção.",
+      "direitos": [
+        {
+          "t": "Direito à moradia",
+          "d": "Constituição, art. 6º; a moradia é direito social e o programa habitacional existe para quem não tem onde morar."
+        },
+        {
+          "t": "Igualdade e impessoalidade",
+          "d": "Constituição, arts. 5º e 37: o poder público não pode escolher quem favorece; a regra vale para todos ou não vale para ninguém."
+        },
+        {
+          "t": "Publicidade e acesso à informação",
+          "d": "Constituição, arts. 5º, XXXIII, e 37; Lei 12.527/2011: o que é público deve ser mostrado sem que o cidadão precise pedir."
+        },
+        {
+          "t": "Participação e controle social",
+          "d": "Constituição, arts. 1º, parágrafo único, 5º, XXXIV, e 31, § 3º: todo poder emana do povo, que tem o direito de fiscalizar."
+        }
+      ],
+      "efeitos_coletivos": "Cada família que ficou de fora sem saber por quê perde mais que uma casa: perde a confiança de que a regra vale para todos. Quando a escolha não pode ser conferida, a vizinhança desconfia da vizinhança, e quem tem padrinho passa a valer mais do que quem tem necessidade.",
+      "efeitos_bem_publico": "As casas são pagas com dinheiro federal e municipal. Entregues sem critério verificável, deixam de corrigir a desigualdade e passam a reproduzi-la; o patrimônio público vira moeda de troca.",
+      "consequencias": "Se confirmados, os fatos podem levar à anulação dos atos e contratos (Lei 14.133/2021, arts. 147 a 150), ao ressarcimento do que foi pago indevidamente, a multa e glosa pelo Tribunal de Contas do Estado, e a responsabilização por improbidade (Lei 8.429/1992, arts. 10 e 11), que exige dolo e é apurada com direito de defesa. Qualquer eleitor pode propor ação popular (Lei 4.717/1965) para anular ato lesivo ao patrimônio público; a Câmara tem o dever de fiscalizar (Constituição, art. 31).",
+      "tomadas": [],
+      "cabiveis": [
+        "Pedido de informação pela Lei de Acesso (prazo de 20 dias, prorrogável por 10) para obter os documentos que faltam.",
+        "Representação ao Ministério Público do Ceará e ao Tribunal de Contas do Estado, e ao Ministério Público Federal quando houver dinheiro da União.",
+        "Requerimento de informações e convocação do secretário pela Câmara Municipal.",
+        "Ação popular, por qualquer eleitor, para anular o ato e obter o ressarcimento."
+      ],
+      "conclusao": "O acompanhamento da Câmara deve ser verificável por pedidos, respostas, prazos e providências. A divergência sobre eventual sorteio não apaga a obrigação de cumprir e demonstrar os critérios adotados na seleção realizada. A cobrança precisa manter o foco no procedimento efetivo e em seus responsáveis. As famílias têm direito a uma explicação individual de sua avaliação e a um resultado que possa ser conferido sem exposição indevida de seus dados.",
+      "leitura_editorial": {
+        "titulo": "A audiência pública precisa resultar na apresentação da classificação",
+        "paragrafos": [
+          "O resultado da fiscalização deve ser acesso aos registros e resposta fundamentada às famílias. A sessão oferece um marco para acompanhar quais documentos foram cobrados e quais foram entregues depois dela. A Prefeitura deve demonstrar a aplicação dos critérios e permitir a revisão dos pontos contestados. O debate público não pode terminar apenas na repetição de explicações gerais sobre o programa enquanto a classificação permanece sem comprovação suficiente para os interessados.",
+          "O acompanhamento da Câmara deve ser verificável por pedidos, respostas, prazos e providências. A divergência sobre eventual sorteio não apaga a obrigação de cumprir e demonstrar os critérios adotados na seleção realizada. A cobrança precisa manter o foco no procedimento efetivo e em seus responsáveis. As famílias têm direito a uma explicação individual de sua avaliação e a um resultado que possa ser conferido sem exposição indevida de seus dados."
+        ]
+      },
+      "impactos_editoriais": {
+        "populacao": "A sessão dá às famílias a oportunidade de conhecer explicações sobre cotas, visitas e etapas da seleção. Para resolver a dúvida de quem ficou de fora, o debate precisa avançar até a classificação dentro de cada grupo. A compreensão do procedimento depende de informações verificáveis, e não da proximidade de cada família com os participantes da discussão.",
+        "patrimonio": "O controle da destinação das casas ganha consistência quando os questionamentos da Câmara produzem documentos e respostas que possam ser acompanhados. A fiscalização precisa distinguir o papel da comissão municipal e o das verificações posteriores. Essa divisão de responsabilidades ajuda a examinar a seleção sem tratar uma etapa como substituta das demais."
+      },
+      "fatos_editoriais": [
+        "Na sessão de 24/11, o secretário explicou etapas, cotas e números da seleção das 40 casas. A classificação por pontos não foi apresentada durante o debate.",
+        "O Requerimento 218/2026, do vereador Ricardo Costa, levou à Câmara perguntas sobre os critérios da seleção.",
+        "O aditivo previa divulgação em 13/11. A lista saiu em 19/11. Na sessão, o secretário atribuiu a espera à validação cadastral pela Caixa. Os protocolos da remessa e do retorno não foram localizados.",
+        "A errata, publicada em 25/11 e datada de 23/11, confirmou 746 aptos, incluídos os 18 recursos deferidos. O texto da errata antecede a sessão. A data da publicação, por si só, não explica o motivo administrativo da sua divulgação naquele dia."
+      ],
+      "destino_recursos": {
+        "previsto": "O debate na Câmara foi sobre a seleção das 40 famílias. O financiamento do Fundo Nacional de Habitação de Interesse Social identificado na concorrência CE-002/2026 destina-se à construção das 40 unidades e tem valor de R$ 5.740.951,61 no cadastro da licitação.",
+        "usos": "As contas da obra precisam mostrar o avanço e o pagamento de cada etapa. A comissão de seleção deve mostrar quais famílias ficaram habilitadas pelas regras. Juntar essas informações permite saber de que forma o investimento em moradia vai alcançar as pessoas a que se destina.",
+        "fontes": [
+          {
+            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
+          },
+          {
+            "titulo": "Ministério das Cidades · documentos do FNHIS Sub 50",
+            "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-fnhis-sub-50-1/arquivos-fnhis-sub-50?b_start%3Aint=20"
+          }
+        ]
+      }
+    },
+    "recortes": [
+      {
+        "img": "img/recortes/mcmv-errata-20261125.webp",
+        "legenda": "A Secretaria corrige o título da lista de 09/11 e esclarece que 18 recursos levaram o total de aptos a 746.",
+        "doc": "Diário Oficial dos Municípios · edição 4100 · código 3D0C7896",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
+      }
+    ]
+  },
+  {
     "id": "diesel-acima-da-bomba",
     "data": "2026-09-30",
     "veiculo": "Levantamento Acopiara Transparente (TCE-CE e ANP)",
@@ -4652,188 +5241,5 @@
         ]
       }
     }
-  },
-  {
-    "id": "sessao-camara-mcmv-2026",
-    "data": "2026-11-24",
-    "veiculo": "Câmara Municipal de Acopiara (vídeo oficial)",
-    "url": "https://www.youtube.com/watch?v=9BaP5VVZYb8",
-    "cena": "Habitação",
-    "tags": [
-      "Habitação",
-      "Câmara"
-    ],
-    "titulo": "O secretário levou os números das 40 casas à Câmara. A classificação ficou de fora",
-    "fato": "Na sessão de 24/11, o secretário explicou etapas, cotas e números da seleção das 40 casas. A classificação por pontos não foi apresentada durante o debate.",
-    "contexto": [
-      "O Requerimento 218/2026, do vereador Ricardo Costa, levou à Câmara perguntas sobre os critérios da seleção.",
-      "O aditivo previa divulgação em 13/11. A lista saiu em 19/11. Na sessão, o secretário atribuiu a espera à validação cadastral pela Caixa. Os protocolos da remessa e do retorno não foram localizados.",
-      "A errata, publicada em 25/11 e datada de 23/11, confirmou 746 aptos, incluídos os 18 recursos deferidos. O texto da errata antecede a sessão. A data da publicação, por si só, não explica o motivo administrativo da sua divulgação naquele dia."
-    ],
-    "numeros": [
-      {
-        "n": "746",
-        "t": "famílias aptas"
-      },
-      {
-        "n": "40",
-        "t": "casas"
-      },
-      {
-        "n": "706",
-        "t": "aptas que ficam sem casa"
-      },
-      {
-        "n": "0",
-        "t": "notas publicadas"
-      }
-    ],
-    "cruzamentos": [
-      {
-        "t": "O edital promete classificação por pontos",
-        "d": "O item 7.1.1 manda selecionar por \"classificação por pontuação\" e o Anexo IV traz a folha de pontos. Nenhuma publicação mostra a nota de qualquer família.",
-        "fonte": "Edital de Chamamento 01/2026 (DOM)"
-      },
-      {
-        "t": "A Lei 2.316/2026 exige critério auditável",
-        "d": "A lei municipal manda que os critérios sejam objetivos e passíveis de auditoria, com publicidade dos resultados. Sem nota, não há auditoria possível.",
-        "fonte": "Lei municipal 2.316/2026"
-      },
-      {
-        "t": "A Caixa confere, não classifica",
-        "d": "Na tribuna, vereadores atribuíram a escolha à Caixa em Juazeiro do Norte. Pelo próprio relato do Secretário, a Caixa recebe a lista já ordenada pelo Município e verifica impedimentos federais.",
-        "fonte": "Transcrição da sessão, 28:56 a 30:40"
-      },
-      {
-        "t": "A comissão é da própria Secretaria",
-        "d": "Sete dos dez membros da comissão de seleção são contratados temporários da STDS, nomeados depois do início das inscrições.",
-        "fonte": "Portaria 0381/2026 e folha de outubro de 2026"
-      },
-      {
-        "t": "O atraso é documentado",
-        "d": "O ato marcou a divulgação para 13/11. O resultado saiu em 19/11 e o secretário atribuiu a espera à análise cadastral.",
-        "fonte": "Aditivo, Diário Oficial e sessão de 24/11."
-      },
-      {
-        "t": "746 aptos confirmados",
-        "d": "A errata confirma a soma de 728 aptos iniciais e 18 recursos deferidos.",
-        "fonte": "Diário Oficial, 25/11, código 3D0C7896."
-      }
-    ],
-    "analise": [
-      "A sessão colocou o responsável pela seleção diante das famílias e do Legislativo, mas a prestação de contas precisa chegar aos registros do resultado. A apresentação de cotas e etapas esclarece a regra geral; a verificação da escolha depende das notas e da ordem de classificação. A pergunta sobre a posição de cada inscrito continua exigindo documento. A comissão e a Prefeitura devem demonstrar como os critérios produziram os nomes publicados.",
-      "As manifestações de vereadores e os relatos de moradores sobre possível favorecimento justificam apuração, preservando sua condição de relatos. A planilha e os registros da avaliação são os instrumentos para testar essa suspeita. A cobrança deve proteger as famílias e concentrar a responsabilidade em quem conduziu a seleção. Expor beneficiários ou substituir a conferência por acusações sobre pessoas comuns não resolve a deficiência de transparência do procedimento.",
-      "A referência à atuação da Caixa precisa ser ligada às atribuições efetivas de cada ente. A conferência de requisitos federais e a ordenação municipal da seleção não são a mesma decisão. A Prefeitura deve apresentar os atos que praticou e as avaliações de sua comissão. O Legislativo deve acompanhar essa resposta e cobrar documentos que permitam verificar notas, cotas, desempates e análise dos recursos."
-    ],
-    "perguntas": [
-      "Qual a pontuação de cada uma das 746 famílias aptas, sem dados sensíveis?",
-      "Qual a posição de cada família dentro de sua cota?",
-      "Como foram desfeitos os empates na linha de corte?",
-      "Por que a comissão foi nomeada depois do início das inscrições?",
-      "A Prefeitura vai reabrir prazo de recurso depois de publicar as notas?"
-    ],
-    "casos": [
-      "mcmv-40-familias",
-      "modo-de-operar"
-    ],
-    "agentes": [
-      "Antonio Leandro Florentino Brito",
-      "Francisco Vilmar Félix Martins"
-    ],
-    "documentos": [
-      {
-        "t": "Vídeo oficial da 34ª Sessão Ordinária (24/11/2026)",
-        "u": "https://www.youtube.com/watch?v=9BaP5VVZYb8"
-      },
-      {
-        "t": "Aditivo, cronograma revisto",
-        "u": "https://www.diariomunicipal.com.br/aprece/materia/78C83014"
-      },
-      {
-        "t": "Resultado final, publicado em 19/11",
-        "u": "https://www.diariomunicipal.com.br/aprece/materia/DE2B90F1"
-      },
-      {
-        "t": "Explicação sobre a Caixa, a partir de 28:08",
-        "u": "https://www.youtube.com/watch?v=9BaP5VVZYb8&t=1688s"
-      },
-      {
-        "t": "Errata publicada em 25/11",
-        "u": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
-      }
-    ],
-    "sessao": true,
-    "materia": {
-      "intro": "Na sessão de 24/11, o secretário explicou etapas, cotas e números da seleção das 40 casas. A classificação por pontos não foi apresentada durante o debate.",
-      "problema": "A explicação do procedimento não supre a prova de como ele foi aplicado. Sem pontuação, classificação e critérios de desempate verificáveis, as famílias não conseguem reconstruir o resultado. A Prefeitura deve apresentar a documentação da comissão responsável e responder aos pedidos de esclarecimento com dados da própria seleção.",
-      "direitos": [
-        {
-          "t": "Direito à moradia",
-          "d": "Constituição, art. 6º; a moradia é direito social e o programa habitacional existe para quem não tem onde morar."
-        },
-        {
-          "t": "Igualdade e impessoalidade",
-          "d": "Constituição, arts. 5º e 37: o poder público não pode escolher quem favorece; a regra vale para todos ou não vale para ninguém."
-        },
-        {
-          "t": "Publicidade e acesso à informação",
-          "d": "Constituição, arts. 5º, XXXIII, e 37; Lei 12.527/2011: o que é público deve ser mostrado sem que o cidadão precise pedir."
-        },
-        {
-          "t": "Participação e controle social",
-          "d": "Constituição, arts. 1º, parágrafo único, 5º, XXXIV, e 31, § 3º: todo poder emana do povo, que tem o direito de fiscalizar."
-        }
-      ],
-      "efeitos_coletivos": "Cada família que ficou de fora sem saber por quê perde mais que uma casa: perde a confiança de que a regra vale para todos. Quando a escolha não pode ser conferida, a vizinhança desconfia da vizinhança, e quem tem padrinho passa a valer mais do que quem tem necessidade.",
-      "efeitos_bem_publico": "As casas são pagas com dinheiro federal e municipal. Entregues sem critério verificável, deixam de corrigir a desigualdade e passam a reproduzi-la; o patrimônio público vira moeda de troca.",
-      "consequencias": "Se confirmados, os fatos podem levar à anulação dos atos e contratos (Lei 14.133/2021, arts. 147 a 150), ao ressarcimento do que foi pago indevidamente, a multa e glosa pelo Tribunal de Contas do Estado, e a responsabilização por improbidade (Lei 8.429/1992, arts. 10 e 11), que exige dolo e é apurada com direito de defesa. Qualquer eleitor pode propor ação popular (Lei 4.717/1965) para anular ato lesivo ao patrimônio público; a Câmara tem o dever de fiscalizar (Constituição, art. 31).",
-      "tomadas": [],
-      "cabiveis": [
-        "Pedido de informação pela Lei de Acesso (prazo de 20 dias, prorrogável por 10) para obter os documentos que faltam.",
-        "Representação ao Ministério Público do Ceará e ao Tribunal de Contas do Estado, e ao Ministério Público Federal quando houver dinheiro da União.",
-        "Requerimento de informações e convocação do secretário pela Câmara Municipal.",
-        "Ação popular, por qualquer eleitor, para anular o ato e obter o ressarcimento."
-      ],
-      "conclusao": "O acompanhamento da Câmara deve ser verificável por pedidos, respostas, prazos e providências. A divergência sobre eventual sorteio não apaga a obrigação de cumprir e demonstrar os critérios adotados na seleção realizada. A cobrança precisa manter o foco no procedimento efetivo e em seus responsáveis. As famílias têm direito a uma explicação individual de sua avaliação e a um resultado que possa ser conferido sem exposição indevida de seus dados.",
-      "leitura_editorial": {
-        "titulo": "A audiência pública precisa resultar na apresentação da classificação",
-        "paragrafos": [
-          "O resultado da fiscalização deve ser acesso aos registros e resposta fundamentada às famílias. A sessão oferece um marco para acompanhar quais documentos foram cobrados e quais foram entregues depois dela. A Prefeitura deve demonstrar a aplicação dos critérios e permitir a revisão dos pontos contestados. O debate público não pode terminar apenas na repetição de explicações gerais sobre o programa enquanto a classificação permanece sem comprovação suficiente para os interessados.",
-          "O acompanhamento da Câmara deve ser verificável por pedidos, respostas, prazos e providências. A divergência sobre eventual sorteio não apaga a obrigação de cumprir e demonstrar os critérios adotados na seleção realizada. A cobrança precisa manter o foco no procedimento efetivo e em seus responsáveis. As famílias têm direito a uma explicação individual de sua avaliação e a um resultado que possa ser conferido sem exposição indevida de seus dados."
-        ]
-      },
-      "impactos_editoriais": {
-        "populacao": "A sessão dá às famílias a oportunidade de conhecer explicações sobre cotas, visitas e etapas da seleção. Para resolver a dúvida de quem ficou de fora, o debate precisa avançar até a classificação dentro de cada grupo. A compreensão do procedimento depende de informações verificáveis, e não da proximidade de cada família com os participantes da discussão.",
-        "patrimonio": "O controle da destinação das casas ganha consistência quando os questionamentos da Câmara produzem documentos e respostas que possam ser acompanhados. A fiscalização precisa distinguir o papel da comissão municipal e o das verificações posteriores. Essa divisão de responsabilidades ajuda a examinar a seleção sem tratar uma etapa como substituta das demais."
-      },
-      "fatos_editoriais": [
-        "Na sessão de 24/11, o secretário explicou etapas, cotas e números da seleção das 40 casas. A classificação por pontos não foi apresentada durante o debate.",
-        "O Requerimento 218/2026, do vereador Ricardo Costa, levou à Câmara perguntas sobre os critérios da seleção.",
-        "O aditivo previa divulgação em 13/11. A lista saiu em 19/11. Na sessão, o secretário atribuiu a espera à validação cadastral pela Caixa. Os protocolos da remessa e do retorno não foram localizados.",
-        "A errata, publicada em 25/11 e datada de 23/11, confirmou 746 aptos, incluídos os 18 recursos deferidos. O texto da errata antecede a sessão. A data da publicação, por si só, não explica o motivo administrativo da sua divulgação naquele dia."
-      ],
-      "destino_recursos": {
-        "previsto": "O debate na Câmara foi sobre a seleção das 40 famílias. O financiamento do Fundo Nacional de Habitação de Interesse Social identificado na concorrência CE-002/2026 destina-se à construção das 40 unidades e tem valor de R$ 5.740.951,61 no cadastro da licitação.",
-        "usos": "As contas da obra precisam mostrar o avanço e o pagamento de cada etapa. A comissão de seleção deve mostrar quais famílias ficaram habilitadas pelas regras. Juntar essas informações permite saber de que forma o investimento em moradia vai alcançar as pessoas a que se destina.",
-        "fontes": [
-          {
-            "titulo": "TCE-CE · concorrência CE-002/2026 e valor informado para as 40 moradias",
-            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263404/licit/184281"
-          },
-          {
-            "titulo": "Ministério das Cidades · documentos do FNHIS Sub 50",
-            "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-fnhis-sub-50-1/arquivos-fnhis-sub-50?b_start%3Aint=20"
-          }
-        ]
-      }
-    },
-    "recortes": [
-      {
-        "img": "img/recortes/mcmv-errata-20261125.webp",
-        "legenda": "A Secretaria corrige o título da lista de 09/11 e esclarece que 18 recursos levaram o total de aptos a 746.",
-        "doc": "Diário Oficial dos Municípios · edição 4100 · código 3D0C7896",
-        "url": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
-      }
-    ]
   }
 ]
