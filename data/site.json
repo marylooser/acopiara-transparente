@@ -759,7 +759,8 @@
         "titulo": "De que se trata",
         "paragrafos": [
           "Este site reúne, em linguagem acessível, o conteúdo do Dossiê da Reconstrução, um levantamento sobre o dinheiro público de Acopiara em 2025 e 2026: o que veio da União e do Estado, como foi contratado e pago, e o que foi divulgado.",
-          "O objetivo é simples: que qualquer pessoa de Acopiara possa entender o que acontece com o dinheiro da cidade, conferir as provas e cobrar explicações."
+          "O objetivo é simples: que qualquer pessoa de Acopiara possa entender o que acontece com o dinheiro da cidade, conferir as provas e cobrar explicações.",
+          "Defendemos que transparência não se resume a divulgar documentos. É preciso torná-los compreensíveis ao cidadão comum, sem perder a precisão ou a possibilidade de conferir as fontes. Chamamos esse compromisso de princípio da didaticidade da transparência pública, explicado em nossa Linha editorial."
         ]
       },
       {
@@ -835,6 +836,48 @@
           "A força está no povo organizado, pela palavra, pela lei, pelo voto e pela fiscalização. Nunca pela violência."
         ],
         "paragrafos": []
+      },
+      {
+        "titulo": "Os princípios da Administração Pública",
+        "paragrafos": [
+          "Defendemos a legalidade, a impessoalidade, a moralidade, a publicidade e a eficiência, previstos no art. 37 da Constituição. A lei deve valer para todos, o interesse público deve prevalecer sobre interesses particulares e a gestão deve demonstrar o que entrega à população. Esses compromissos valem para qualquer governo, independentemente de quem esteja no poder.",
+          "A publicidade é um ponto de partida. A transparência só cumpre plenamente sua função democrática quando a informação pode ser encontrada, compreendida e conferida por quem tem o direito de fiscalizar."
+        ]
+      },
+      {
+        "titulo": "O princípio da didaticidade",
+        "paragrafos": [
+          "Transparência não é apenas publicar. É fazer compreender.",
+          "Chamamos de princípio da didaticidade da transparência pública o dever de organizar, apresentar e explicar as informações de modo que o cidadão comum possa entendê-las, sem precisar ser advogado, contador ou especialista em administração pública.",
+          "Uma prestação de contas deve permitir saber quanto dinheiro entrou, de onde veio, para que se destina, quanto foi contratado e pago, quem recebeu e o que foi efetivamente entregue. Explicar as diferenças entre essas etapas é parte da transparência.",
+          "A didaticidade é uma formulação que defendemos a partir de deveres jurídicos já existentes, não um princípio expressamente nominado na Constituição. A Lei de Acesso à Informação (Lei nº 12.527/2011, arts. 5º e 8º) exige informação clara e de fácil compreensão. A Lei de Responsabilidade Fiscal (LC nº 101/2000, art. 48) prevê versões simplificadas dos instrumentos de transparência fiscal. A Lei nº 15.263/2025 institui a Política Nacional de Linguagem Simples, inclusive nos municípios.",
+          "Simplificar não é omitir nem substituir a fonte original. É explicar sem perder a precisão, preservando documentos, dados e meios de conferência."
+        ]
+      },
+      {
+        "titulo": "Os princípios da transparência pública efetiva",
+        "paragrafos": [
+          "A didaticidade integra um conjunto de critérios que defendemos para avaliar a qualidade da transparência pública. Eles orientam também a forma como o próprio portal apresenta as informações."
+        ],
+        "lista": [
+          "Didaticidade: explicar termos técnicos, números e procedimentos em linguagem simples, com exemplos e recursos visuais quando úteis.",
+          "Acessibilidade e usabilidade: facilitar a busca, a leitura por pessoas com deficiência e o acesso a dados pesquisáveis e reutilizáveis, inclusive pelo celular.",
+          "Integralidade: publicar informações completas e preservar os documentos originais, respeitando a privacidade e as hipóteses legais de sigilo.",
+          "Tempestividade: atualizar os dados em tempo útil para a fiscalização e informar o período e a data de atualização.",
+          "Contextualização e comparabilidade: identificar a origem, a finalidade e a fase de cada valor, permitindo comparações equivalentes entre períodos e órgãos.",
+          "Rastreabilidade e verificabilidade: indicar as fontes, os documentos, os critérios e os cálculos para que o cidadão possa conferir a informação.",
+          "Responsividade: responder a pedidos de informação, esclarecer dúvidas e corrigir erros identificados.",
+          "Materialidade e participação cidadã: mostrar não só atos e despesas, mas também as entregas e os resultados, oferecendo meios para acompanhar e fiscalizar."
+        ]
+      },
+      {
+        "titulo": "Um compromisso nosso e uma proposta aos órgãos públicos",
+        "paragrafos": [
+          "Cobramos da Administração Pública o mesmo cuidado que buscamos aplicar às nossas publicações: clareza, fontes conferíveis, distinção entre fato e hipótese, respeito à privacidade, direito de resposta e correção de erros.",
+          "Convidamos prefeituras, câmaras, estados e demais órgãos públicos a transformar seus portais em instrumentos de cidadania. Além dos demonstrativos oficiais, defendemos resumos em linguagem simples, explicação das fases da despesa, tabelas comparáveis, dados abertos, links aos documentos e indicadores de entrega, com as limitações de cada informação.",
+          "A Lei nº 15.263/2025 prevê, em seu art. 8º, que os Poderes de cada ente definam diretrizes complementares e formas de aplicar a Política Nacional de Linguagem Simples. A proposta é que os entes desenvolvam essas medidas também na apresentação das contas públicas.",
+          "O dinheiro é público. A informação também. O direito de compreendê-la deve ser de todos."
+        ]
       },
       {
         "titulo": "Como cada matéria é escrita",
