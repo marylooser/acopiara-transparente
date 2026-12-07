@@ -1831,8 +1831,14 @@
         {
           "at": "2026-12-07T22:19:01.795Z",
           "description": "Primeira edição documental; validação pública e PDF pendentes."
+        },
+        {
+          "at": "2026-12-07",
+          "description": "Retirada do catálogo de notícias por duplicação integral do caso; endereço redirecionado para o dossiê canônico. Fontes e histórico preservados."
         }
-      ]
+      ],
+      "status": "consolidada",
+      "canonical": "caso/aldir-blanc-acopiara-execucao"
     },
     "noticia/comissao-cultura-viva-edital-2025-2026": {
       "registeredAt": "2026-12-07T22:19:01.795Z",
@@ -1841,8 +1847,14 @@
         {
           "at": "2026-12-07T22:19:01.795Z",
           "description": "Primeira edição documental; validação pública e PDF pendentes."
+        },
+        {
+          "at": "2026-12-07",
+          "description": "Retirada do catálogo de notícias por duplicação integral do caso; endereço redirecionado para o dossiê canônico. Fontes e histórico preservados."
         }
-      ]
+      ],
+      "status": "consolidada",
+      "canonical": "caso/editais-comissoes-cultura-acopiara"
     },
     "noticia/pop-som-pagamentos-ata-acopiara": {
       "registeredAt": "2026-12-07T22:19:01.795Z",
@@ -1851,8 +1863,14 @@
         {
           "at": "2026-12-07T22:19:01.795Z",
           "description": "Primeira edição documental; validação pública e PDF pendentes."
+        },
+        {
+          "at": "2026-12-07",
+          "description": "Retirada do catálogo de notícias por duplicação integral do caso; endereço redirecionado para o dossiê canônico. Fontes e histórico preservados."
         }
-      ]
+      ],
+      "status": "consolidada",
+      "canonical": "caso/pop-som-ata-regional-acopiara"
     },
     "caso/aldir-blanc-acopiara-execucao": {
       "registeredAt": "2026-12-07T22:19:01.795Z",
@@ -1891,8 +1909,14 @@
         {
           "at": "2026-12-07T22:37:02.173Z",
           "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        },
+        {
+          "at": "2026-12-07",
+          "description": "Retirada do catálogo de notícias por duplicação integral do caso; endereço redirecionado para o dossiê canônico. Fontes e histórico preservados."
         }
-      ]
+      ],
+      "status": "consolidada",
+      "canonical": "caso/previdencia-parcelamentos-acopiara"
     },
     "noticia/previdencia-despesas-administrativas-2026": {
       "registeredAt": "2026-12-07T22:37:02.173Z",
@@ -1901,8 +1925,14 @@
         {
           "at": "2026-12-07T22:37:02.173Z",
           "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        },
+        {
+          "at": "2026-12-07",
+          "description": "Retirada do catálogo de notícias por duplicação integral do caso; endereço redirecionado para o dossiê canônico. Fontes e histórico preservados."
         }
-      ]
+      ],
+      "status": "consolidada",
+      "canonical": "caso/previdencia-despesas-administrativas"
     },
     "noticia/execucao-orcamentaria-acopiara-2025-2026": {
       "registeredAt": "2026-12-07T22:37:02.173Z",
@@ -1931,8 +1961,14 @@
         {
           "at": "2026-12-07T22:37:02.173Z",
           "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        },
+        {
+          "at": "2026-12-07",
+          "description": "Retirada do catálogo de notícias por duplicação integral do caso; endereço redirecionado para o dossiê canônico. Fontes e histórico preservados."
         }
-      ]
+      ],
+      "status": "consolidada",
+      "canonical": "caso/oxigenio-medicinal-contrato-acopiara"
     },
     "noticia/codigo-etica-parlamentar-acopiara-2026": {
       "registeredAt": "2026-12-07T22:37:02.173Z",

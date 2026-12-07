@@ -926,6 +926,13 @@
         ]
       },
       {
+        "titulo": "Casos e notícias",
+        "paragrafos": [
+          "Um caso é um dossiê investigativo permanente, que reúne documentos, cronologia, fatos, perguntas e resultados da apuração. A notícia conta uma história específica, com enfoque, título e desenvolvimento próprios, sobre uma descoberta ou desdobramento. Pode remeter a um ou mais casos, sem reproduzi-los integralmente.",
+          "Não publicamos a mesma matéria nas duas categorias. Quando há duplicação, preservamos a versão adequada, as fontes e o histórico e encaminhamos o endereço antigo à publicação mantida."
+        ]
+      },
+      {
         "titulo": "Como cada matéria é escrita",
         "paragrafos": [
           "Todas as páginas seguem a mesma estrutura, para que qualquer pessoa encontre a informação no mesmo lugar:"

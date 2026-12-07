@@ -208,3 +208,14 @@ Estado: aberto. Conferir os seguintes registros e a atualização do caso das cr
 - https://acopiaratransparente.com.br/caso/previdencia-parcelamentos-acopiara/
 - https://acopiaratransparente.com.br/caso/previdencia-despesas-administrativas/
 - https://acopiaratransparente.com.br/caso/oxigenio-medicinal-contrato-acopiara/
+
+## Correção de duplicações editoriais · 07/12/2026
+
+- Por determinação do editor, retiradas seis notícias que reproduziam integralmente os respectivos casos, mantendo os dossiês canônicos, fontes, tabelas, envolvidos, recortes, datas e PDFs com fontes. Os títulos, textos de matéria, recortes, pessoas, fontes e tabelas foram cotejados. Endereços antigos redirecionam ao caso; histórico registra a consolidação. Catálogo: 47 casos e 30 notícias. Os dados financeiros não foram modificados. As regras e a linha editorial pública passam a distinguir caso de notícia; cache atualizado.
+- /noticia/parcelamentos-previdenciarios-acopiara-2026/ → /caso/previdencia-parcelamentos-acopiara/
+- /noticia/previdencia-despesas-administrativas-2026/ → /caso/previdencia-despesas-administrativas/
+- /noticia/oxigenio-medicinal-acopiara-2026/ → /caso/oxigenio-medicinal-contrato-acopiara/
+- /noticia/aldir-blanc-planos-cultura-acopiara/ → /caso/aldir-blanc-acopiara-execucao/
+- /noticia/comissao-cultura-viva-edital-2025-2026/ → /caso/editais-comissoes-cultura-acopiara/
+- /noticia/pop-som-pagamentos-ata-acopiara/ → /caso/pop-som-ata-regional-acopiara/
+- Validação pública da implantação pendente; conferir contagens e redirecionamentos após a publicação.
