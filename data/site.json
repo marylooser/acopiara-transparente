@@ -939,19 +939,15 @@
       {
         "titulo": "Como cada matéria é escrita",
         "paragrafos": [
-          "Todas as páginas seguem a mesma estrutura, para que qualquer pessoa encontre a informação no mesmo lugar:"
+          "A identidade visual e os compromissos de apuração são comuns, mas a estrutura é adaptada à finalidade jornalística de cada publicação. A informação mais relevante abre o texto; os intertítulos, os quadros e as provas seguem o assunto, não um formulário obrigatório."
         ],
         "lista": [
-          "Introdução: o fato em poucas linhas, do jeito que se contaria na calçada.",
-          "O problema: o que está errado e por quê.",
-          "Quem está envolvido: os agentes públicos responsáveis, com cargo e papel; cidadãos comuns não são expostos.",
-          "Os fatos: documentos, números, recortes, imagens e linha do tempo, com fonte.",
-          "Os direitos atingidos: o que a Constituição e as leis garantem e foi afetado, mesmo quando o direito é de todos e não de uma pessoa só.",
-          "O que isso causa à população: os efeitos coletivos, inclusive os que não aparecem de imediato.",
-          "O que isso causa ao patrimônio público: o dinheiro, os bens e a confiança que se perdem.",
-          "Consequências administrativas e jurídicas: o que a lei prevê, sem condenar antes da Justiça.",
-          "Medidas já tomadas e cabíveis: o que já foi feito por órgãos e cidadãos, e o que ainda pode ser feito por você.",
-          "Conclusão: nossa leitura crítica, clara e fundamentada."
+          "Notícia informativa: lide, fatos em ordem de importância, contexto, fontes e desdobramentos.",
+          "Reportagem explicativa e jurídica: fato principal, origem e contexto, explicação temática das normas, direitos, garantias e procedimentos, com orientação prática quando pertinente.",
+          "Reportagem de serviço: o que o cidadão precisa saber, requisitos, prazos, passos e canais oficiais de atendimento.",
+          "Investigação e fiscalização financeira: hipótese ou achado, prova, responsáveis identificados, valores e fases da despesa, impactos, contrapontos e lacunas.",
+          "Cobertura de processos, infrações e condutas: fato e fase processual, evidências, regras aplicáveis, versões e direito de defesa, consequências possíveis e próximos passos; sem presunção de culpa.",
+          "Análise e opinião: identificadas e separadas dos fatos; os argumentos devem ser verificáveis."
         ]
       },
       {

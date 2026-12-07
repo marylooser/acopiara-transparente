@@ -52,3 +52,20 @@ Regra institucional permanente: observar e defender os princípios constituciona
 - Notícia: narrativa jornalística autônoma de um fato, descoberta ou desdobramento concreto; título, enfoque, lide e desenvolvimento próprios. Relacionar os casos pertinentes, sem transcrever integralmente o dossiê. Nem todo caso exige notícia imediata.
 - Antes de publicar, comparar título, introdução, fatos, corpo, fontes e objeto com ambos os catálogos. Título diferente não basta para distinguir uma reprodução. Se houver duplicação, manter apenas a versão editorialmente adequada, consolidar eventuais informações exclusivas e redirecionar o endereço retirado, preservando fontes e histórico.
 - Conferir contagens, destaques, busca e vínculos após a consolidação. Não duplicar valores financeiros nem tratar retirada de duplicata como nova publicação.
+
+## Estruturas editoriais adaptáveis por gênero e finalidade
+
+A estrutura de dez seções é um modelo de apoio, não um roteiro obrigatório. A seleção de formato antecede a redação. Preservar o lide, as fontes próximas dos fatos, a contextualização, a clareza, a distinção entre prova e hipótese e o direito de defesa; não criar seções artificiais para preencher campos.
+
+| Formato | Estrutura indicativa |
+| --- | --- |
+| Notícia informativa | Título e linha fina; lide com o fato central; dados e contexto em ordem decrescente de relevância; próximos passos e fontes. |
+| Reportagem explicativa / institucional / jurídica | Lide; por que importa; origem e cronologia; intertítulos temáticos; explicação de normas, valores, princípios, direitos e garantias; procedimentos; situação atual e fontes. Para normas longas, sumário navegável, artigos e incisos separados, quadros junto ao assunto. |
+| Reportagem de serviço | Questão prática; quem pode exercer o direito; requisitos; etapas e prazos; documentos, canais oficiais e limites. |
+| Investigação / caso financeiro | Achado ou hipótese; documentos e cronologia; agentes e responsabilidades; valores separados por fase e destinação; comparação quando equivalente; consequências, contrapontos, lacunas, dossiê e fontes. A seção financeira somente entra quando material ao objeto. |
+| Condutas, infrações e processos | Fato e fase processual; evidências atribuídas; norma e elementos da infração; versões e defesa; limites da prova; decisões e próximos passos. Presunção de inocência, privacidade e ausência de condenação editorial. |
+| Análise / opinião | Fato e contexto verificados; argumentos e conclusão explicitamente identificados como leitura editorial. |
+
+No site, o formato temático é opt-in por publicação, com `formato_editorial` e `estrutura_editorial` (grupos contíguos de fatos, IDs estáveis, quadros por grupo e incisos estruturados). O esquema legado permanece como fallback. A redação pode adotar outro arranjo fundamentado sem mudar a identidade visual. Não duplicar a narrativa entre os blocos, nem encaixar artificialmente dinheiro, patrimônio, crime ou dano onde não sejam parte da pauta. Em matérias jurídicas, evitar equiparar denúncia a culpa; em pautas financeiras, manter a regra de conciliação.
+
+Referências: José Marques de Melo e Francisco de Assis, [Gêneros e formatos jornalísticos: um modelo classificatório](https://www.scielo.br/j/interc/a/YYXs6KPXhp8d7pRvJvnRjDR/?lang=pt), Intercom, 2016; [Manual de Comunicação do Senado — Qualidade da informação](https://www12.senado.leg.br/manualdecomunicacao/diretrizes/qualidade-da-informacao) e [Cobertura jornalística](https://www12.senado.leg.br/manualdecomunicacao/diretrizes/cobertura-jornalistica). A matriz é adaptação editorial própria, não reprodução literal da classificação acadêmica.

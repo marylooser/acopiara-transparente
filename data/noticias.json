@@ -770,6 +770,355 @@
         "O Código define condutas e fornece meios de apuração, mas a responsabilização depende de órgão composto, procedimento acessível, decisões motivadas e respeito à defesa. A fiscalização vale para todos os parlamentares, independentemente de partido.",
         "A instalação do Conselho e a publicação de seu funcionamento são verificáveis por atos e registros. Não foi comprovada sua inexistência, tampouco infração individual. O valor de R$ 58.050,00 é o da licitação divulgada, não um pagamento comprovado."
       ]
+    },
+    "formato_editorial": "explicativo",
+    "estrutura_editorial": {
+      "rotulo": "Reportagem explicativa · Guia do cidadão",
+      "grupos": [
+        {
+          "id": "origem",
+          "titulo": "Como o Código nasceu e foi aprovado",
+          "de": 0,
+          "ate": 4
+        },
+        {
+          "id": "deveres",
+          "titulo": "O Conselho, os princípios e os deveres do mandato",
+          "de": 5,
+          "ate": 10
+        },
+        {
+          "id": "infracoes",
+          "titulo": "O que configura infração ética ou quebra de decoro",
+          "de": 11,
+          "ate": 18
+        },
+        {
+          "id": "sancoes",
+          "titulo": "As punições e os votos necessários",
+          "de": 19,
+          "ate": 32,
+          "quadros": [
+            0
+          ]
+        },
+        {
+          "id": "representacao",
+          "titulo": "Como uma representação é investigada e julgada",
+          "de": 33,
+          "ate": 50,
+          "quadros": [
+            1
+          ]
+        },
+        {
+          "id": "cassacao",
+          "titulo": "O rito específico da cassação",
+          "de": 51,
+          "ate": 54,
+          "quadros": [
+            2
+          ]
+        },
+        {
+          "id": "vigencia",
+          "titulo": "Divulgação e entrada em vigor",
+          "de": 55,
+          "ate": 58
+        },
+        {
+          "id": "participacao",
+          "titulo": "Como acompanhar e exercer seus direitos",
+          "de": 59,
+          "ate": 62
+        }
+      ],
+      "incisos": {
+        "8": {
+          "antes": "Os dez princípios do art. 2º orientam o exercício das garantias parlamentares:",
+          "itens": [
+            {
+              "rotulo": "I",
+              "texto": "legalidade, agir dentro das normas;"
+            },
+            {
+              "rotulo": "II",
+              "texto": "moralidade, agir com integridade;"
+            },
+            {
+              "rotulo": "III",
+              "texto": "isonomia, não discriminar nem favorecer;"
+            },
+            {
+              "rotulo": "IV",
+              "texto": "transparência, prestar contas dos atos e recursos;"
+            },
+            {
+              "rotulo": "V",
+              "texto": "compromisso social, defender o interesse público e direitos, sobretudo de pessoas vulneráveis;"
+            },
+            {
+              "rotulo": "VI",
+              "texto": "respeito às decisões da maioria sem suprimir direitos das minorias;"
+            },
+            {
+              "rotulo": "VII",
+              "texto": "boa-fé nas relações institucionais;"
+            },
+            {
+              "rotulo": "VIII",
+              "texto": "responsabilidade pelas consequências dos atos;"
+            },
+            {
+              "rotulo": "IX",
+              "texto": "independência diante de pressões indevidas;"
+            },
+            {
+              "rotulo": "X",
+              "texto": "eficiência, produzindo boas normas e fiscalizando efetivamente."
+            }
+          ],
+          "depois": "O dispositivo não elimina a imunidade constitucional por opiniões, palavras e votos no exercício do mandato e na circunscrição do município (art. 29, VIII, da Constituição), nem transforma divergência política em infração automaticamente.",
+          "inicio": 1
+        },
+        "10": {
+          "antes": "São treze deveres:",
+          "itens": [
+            {
+              "rotulo": "I",
+              "texto": "cumprir o compromisso de posse, a Constituição, as leis e o Código, com igualdade e justiça;"
+            },
+            {
+              "rotulo": "II",
+              "texto": "proteger os interesses do município e os direitos do cidadão;"
+            },
+            {
+              "rotulo": "III",
+              "texto": "fiscalizar o Executivo;"
+            },
+            {
+              "rotulo": "IV",
+              "texto": "aprimorar a legislação e preservar as atribuições do Legislativo;"
+            },
+            {
+              "rotulo": "V",
+              "texto": "atuar com honestidade, independência e respeito à coisa pública;"
+            },
+            {
+              "rotulo": "VI",
+              "texto": "tratar as pessoas respeitosamente;"
+            },
+            {
+              "rotulo": "VII",
+              "texto": "não usar recursos públicos para objetivos privados;"
+            },
+            {
+              "rotulo": "VIII",
+              "texto": "agir de forma honrada;"
+            },
+            {
+              "rotulo": "IX",
+              "texto": "não aproveitar a influência do cargo para benefício próprio ou de terceiros;"
+            },
+            {
+              "rotulo": "X",
+              "texto": "comparecer pontualmente às sessões e reuniões das comissões de que participa;"
+            },
+            {
+              "rotulo": "XI",
+              "texto": "manter urbanidade nas manifestações;"
+            },
+            {
+              "rotulo": "XII",
+              "texto": "analisar e votar matérias pelo interesse público;"
+            },
+            {
+              "rotulo": "XIII",
+              "texto": "observar decisões legítimas da Casa."
+            }
+          ],
+          "depois": "Fiscalizar a Prefeitura, portanto, não é uma gentileza do vereador. É uma atribuição expressa. Uma omissão alegada deve ser examinada com os fatos, a regra específica e as garantias de defesa; o art. 3º não estabelece pena automática por discordância sobre a atuação parlamentar.",
+          "inicio": 1
+        },
+        "12": {
+          "antes": "",
+          "itens": [
+            {
+              "rotulo": "I",
+              "texto": "ferir a dignidade do mandato ou do Legislativo, inclusive incitando ódio, preconceito, discriminação ou violência."
+            },
+            {
+              "rotulo": "II",
+              "texto": "dificultar sem justificativa o acesso a informações públicas ou à transparência legislativa."
+            },
+            {
+              "rotulo": "III",
+              "texto": "restringir sem motivo legítimo o contraditório ou a participação popular em audiências, tribuna livre, reuniões e outros canais cívicos."
+            },
+            {
+              "rotulo": "IV",
+              "texto": "impedir injustificadamente a presença ou o acompanhamento do público nas atividades da Câmara."
+            }
+          ],
+          "depois": "Esses incisos protegem tanto a instituição como quem procura fiscalizá-la. Uma limitação de acesso prevista em lei e devidamente justificada não é automaticamente infração.",
+          "inicio": 1
+        },
+        "13": {
+          "antes": "",
+          "itens": [
+            {
+              "rotulo": "V",
+              "texto": "manipular o andamento de trabalhos legislativos para interferir no resultado de uma deliberação."
+            },
+            {
+              "rotulo": "VI",
+              "texto": "falsificar ou simular presença em sessões, comissões ou atos regimentais."
+            },
+            {
+              "rotulo": "VII",
+              "texto": "tirar vantagem indevida do mandato para si ou terceiros, inclusive mediante tráfico de influência, favorecimento político, nepotismo ou clientelismo."
+            },
+            {
+              "rotulo": "VIII",
+              "texto": "praticar, incitar ou encobrir assédio moral ou sexual, discriminação, intimidação, retaliação ou violência no exercício do mandato."
+            },
+            {
+              "rotulo": "IX",
+              "texto": "desviar bens, servidores, instalações ou recursos legislativos para finalidades particulares, comerciais, eleitorais, ideológicas ou partidárias."
+            }
+          ],
+          "depois": "",
+          "inicio": 5
+        },
+        "14": {
+          "antes": "",
+          "itens": [
+            {
+              "rotulo": "X",
+              "texto": "ocultar ou inserir informações falsas ou intencionalmente incompletas em documentos, declarações, requerimentos e outros instrumentos do mandato."
+            },
+            {
+              "rotulo": "XI",
+              "texto": "dirigir, administrar, controlar ou possuir empresa privada beneficiária de contrato, subvenção, incentivo ou benefício fiscal municipal durante o mandato."
+            },
+            {
+              "rotulo": "XII",
+              "texto": "divulgar informação legalmente protegida sem autorização."
+            },
+            {
+              "rotulo": "XIII",
+              "texto": "acumular funções públicas contrariando as regras constitucionais e legais."
+            },
+            {
+              "rotulo": "XIV",
+              "texto": "deixar de comunicar à Mesa impedimento ou incompatibilidade que surja durante o mandato."
+            },
+            {
+              "rotulo": "XV",
+              "texto": "ter condenação criminal definitiva pelos crimes dolosos especificados na norma ou por crime incompatível com a função."
+            },
+            {
+              "rotulo": "XVI",
+              "texto": "repetir infrações éticas, ainda que diferentes entre si."
+            }
+          ],
+          "depois": "Um vínculo empresarial ou familiar isolado não demonstra todos os elementos de uma infração; é necessário verificar participação, benefício, período e provas.",
+          "inicio": 10
+        },
+        "16": {
+          "antes": "Decoro diz respeito à dignidade e à conduta pessoal ou funcional compatível com a representação popular.",
+          "itens": [
+            {
+              "rotulo": "I",
+              "texto": "usar autoridade ou prerrogativa para coagir, constranger, assediar ou aliciar alguém em busca de benefício indevido, inclusive sexual."
+            },
+            {
+              "rotulo": "II",
+              "texto": "pedir, aceitar ou usufruir vantagens indevidas em razão da função."
+            },
+            {
+              "rotulo": "III",
+              "texto": "empregar estruturas, pessoal, dinheiro ou logística da Câmara ou da Prefeitura em fins particulares, eleitorais ou estranhos à atividade legislativa."
+            },
+            {
+              "rotulo": "IV",
+              "texto": "discriminar ou propagar intolerância, inclusive na internet, por raça, etnia, religião, gênero, orientação sexual, renda, idade, deficiência ou outro fator de exclusão."
+            },
+            {
+              "rotulo": "V",
+              "texto": "tumultuar ou perturbar reiteradamente a ordem dos trabalhos institucionais."
+            },
+            {
+              "rotulo": "VI",
+              "texto": "usar o mandato para praticar, facilitar ou encobrir corrupção, improbidade ou ilícitos contra a Administração."
+            }
+          ],
+          "depois": "",
+          "inicio": 1
+        },
+        "17": {
+          "antes": "",
+          "itens": [
+            {
+              "rotulo": "VII",
+              "texto": "ofender física ou moralmente pessoas na Câmara ou desacatar parlamentares, membros da Mesa, comissões ou servidores."
+            },
+            {
+              "rotulo": "VIII",
+              "texto": "desrespeitar a dignidade ou a manifestação legítima do cidadão que acompanha as atividades ou reivindica direitos."
+            },
+            {
+              "rotulo": "IX",
+              "texto": "praticar conduta tipificada como crime no exercício ou em razão das funções legislativas."
+            },
+            {
+              "rotulo": "X",
+              "texto": "aproveitar a autoridade para obter vantagem pessoal, política ou eleitoral em prejuízo do interesse público."
+            },
+            {
+              "rotulo": "XI",
+              "texto": "relatar, interceder ou votar proposição de interesse específico de financiador da campanha, ainda que sua contribuição tenha sido pequena, ressalvada a declaração pública e prévia de impedimento ou suspeição prevista no texto."
+            },
+            {
+              "rotulo": "XII",
+              "texto": "condicionar atuação parlamentar ou voto a vantagem oferecida por interessado."
+            }
+          ],
+          "depois": "",
+          "inicio": 7
+        },
+        "18": {
+          "antes": "",
+          "itens": [
+            {
+              "rotulo": "XIII",
+              "texto": "divulgar conscientemente informação falsa ou conteúdo manipulado ou descontextualizado com a finalidade lesiva descrita no Código."
+            },
+            {
+              "rotulo": "XIV",
+              "texto": "usar inteligência artificial ou outra tecnologia sem autorização para fabricar imagem, voz ou vídeo que atribua a alguém fato, fala ou ato que não praticou."
+            },
+            {
+              "rotulo": "XV",
+              "texto": "praticar violência política contra mulher em razão de sua condição feminina, conforme a Lei 14.192/2021."
+            },
+            {
+              "rotulo": "XVI",
+              "texto": "perseguir, intimidar ou expor alguém de forma vexatória por meios digitais, inclusive promovendo ataques coordenados."
+            },
+            {
+              "rotulo": "XVII",
+              "texto": "utilizar ou divulgar indevidamente dados pessoais obtidos por causa do mandato em desacordo com a LGPD."
+            },
+            {
+              "rotulo": "XVIII",
+              "texto": "usar perfis institucionais da Câmara para promoção pessoal, partidária ou eleitoral ou ataques pessoais."
+            }
+          ],
+          "depois": "Criticar uma decisão ou cobrar explicações não se confunde, por si só, com perseguição ou desinformação; contexto, intenção exigida pela norma e evidências precisam ser analisados.",
+          "inicio": 13
+        }
+      }
     }
   },
   {

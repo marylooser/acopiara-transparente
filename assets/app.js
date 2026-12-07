@@ -604,6 +604,31 @@
       <div class="chips" id="ntag" style="margin:var(--s3) 0"><button class="chip on" data-t="">Todas</button>${tags.map(t => `<button class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>
       <div id="nl">${list(NOT, cardNot)}</div></div></section>`;
   }
+
+  // Estrutura opt-in: reportagem explicativa, serviço ou outro formato temático.
+  // Os índices referem-se ao conteúdo original; preservar provas e minutagem.
+  function noticiaTematica(n) {
+    const e = n.estrutura_editorial || {}, m = n.materia || {}, fatos = m.fatos_editoriais || [n.fato, ...(n.contexto || [])];
+    const gs = e.grupos || [];
+    const covered = gs.flatMap(g => Array.from({length: Math.max(0, g.ate - g.de + 1)}, (_, k) => g.de + k));
+    if (!gs.length || covered.length !== fatos.length || covered.some((v, i) => v !== i)) return '';
+    const p = t => chunk(t).map(v => '<p>' + esc(v) + '</p>').join('');
+    const renderItem = (t, i, g) => {
+      const label = /^[a-z]\) /.test(t) ? t.slice(3) : '';
+      const b = e.incisos?.[i];
+      const body = label ? (i === g.de && label === g.titulo ? '' : '<h3 class="guia-intertitulo">' + esc(label) + '</h3>')
+        : b?.itens?.length ? (b.antes ? p(b.antes) : '') + '<ol class="guia-incisos" type="I" start="' + Number(b.inicio || 1) + '">' + b.itens.map(x => '<li>' + esc(x.texto) + '</li>').join('') + '</ol>' + (b.depois ? p(b.depois) : '')
+        : p(t);
+      return body + (n.recortes || []).map((r, k) => r.apos === i ? recorteFigura(r, k) : '').join('') + videosTrechos(n, i);
+    };
+    const nav = '<nav class="guia-sumario" aria-label="Sumário da reportagem"><strong>Nesta reportagem</strong><ol>' + gs.map(g => '<li><button type="button" data-read-jump="guia-' + esc(g.id) + '">' + esc(g.titulo) + '</button></li>').join('') + '</ol></nav>';
+    const kpis = n.numeros?.length ? '<div class="kpis guia-kpis">' + n.numeros.map(k => '<div class="kpi"><b>' + nb(k.n) + '</b><span>' + esc(k.t) + '</span></div>').join('') + '</div>' : '';
+    const groups = gs.map(g => '<section class="guia-capitulo"><h2 id="guia-' + esc(g.id) + '" tabindex="-1">' + esc(g.titulo) + '</h2>' + fatos.slice(g.de, g.ate + 1).map((t, k) => renderItem(t, g.de + k, g)).join('') + (g.quadros || []).map(i => {const q = n.quadros_dados?.[i]; return q ? '<div class="guia-quadro"><h3>' + esc(q.titulo) + '</h3>' + tabela(q.linhas) + '</div>' : '';}).join('') + '</section>').join('');
+    const leitura = n.leitura_editorial || m.leitura_editorial;
+    const analise = leitura?.paragrafos?.length ? '<section class="guia-capitulo"><h2 id="guia-leitura">Nossa leitura</h2>' + leitura.paragrafos.map(p).join('') + '</section>' : '';
+    return '<div class="prose materia materia-tematica"><div class="kicker">' + esc(e.rotulo || 'Reportagem') + '</div>' + '<div class="guia-lide">' + p(m.intro || n.fato) + '</div><p class="guia-fonte"><a href="' + esc(n.url) + '" target="_blank" rel="noopener">Consultar o documento original ↗</a></p>' + kpis + nav + reviewNotes(n) + groups + recortesBloco(n) + capturasBloco(n) + (m.direitos?.length ? '<section class="guia-capitulo"><h2 id="guia-garantias">Direitos e garantias</h2>' + direitosBloco(m.direitos) + '</section>' : '') + analise + (m.conclusao ? '<p class="guia-limites">' + esc(m.conclusao) + '</p>' : '') + '</div>';
+  }
+
   function noticia(id) {
     const n = NOT.find(x => x.id === id); if (!n) return `<section class="block"><div class="wrap"><h1>Notícia não encontrada</h1><a href="#/noticias">Voltar</a></div></section>`;
     const E = engage('noticia/' + id), rel = (n.casos || []).map(i => CASOS.find(c => c.id === i)).filter(Boolean);
@@ -617,7 +642,7 @@
       ${n.cruzamentos?.length ? `<h2>O que os documentos oficiais mostram</h2><div class="xgrid">${n.cruzamentos.map((x, i) => `<div class="xcard"><span class="xn">${i + 1}</span><h4>${esc(x.t)}</h4><p>${esc(x.d)}</p><small>Fonte: ${esc(x.fonte)}</small></div>`).join('')}</div>` : ''}
       ${recortesBloco(n)}
       ${capturasBloco(n)}`);
-    const art = `<div class="prose materia">${n.numeros?.length ? `<div class="kpis">${n.numeros.map(k => `<div class="kpi"><b>${nb(k.n)}</b><span>${esc(k.t)}</span></div>`).join('')}</div>` : ''}
+    const artPadrao = `<div class="prose materia">${n.numeros?.length ? `<div class="kpis">${n.numeros.map(k => `<div class="kpi"><b>${nb(k.n)}</b><span>${esc(k.t)}</span></div>`).join('')}</div>` : ''}
       ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || n.fato)}</p>`)}
       ${secao(2, 'O problema', `<p>${esc(m.problema || '')}</p>`)}
       ${destinoRecursos(m)}
@@ -629,9 +654,11 @@
       ${secao(8, 'Consequências administrativas e jurídicas', `<div class="lei"><p>${esc(m.consequencias || '')}</p></div>`)}
       ${secao(9, 'Medidas já tomadas e medidas cabíveis', `${n.perguntas?.length ? `<h3>O que ${esc(n.orgao_cobrado || 'a Prefeitura')} precisa responder</h3><ul class="q">${n.perguntas.map(q => `<li>${esc(q)}</li>`).join('')}</ul>` : ''}${medidasBloco(m)}`)}
     ${secao(10, 'Conclusão crítica', `<div class="analise">${(n.analise || []).map(p => `<p>${esc(p)}</p>`).join('')}</div>${leituraEditorial(n)}`)}
-      ${rel.length ? `<h2>Casos do dossiê ligados</h2>${list(rel, cardCaso, 'g2')}` : ''}
+</div>`;
+    const tematica = n.estrutura_editorial ? noticiaTematica(n) : '';
+    const art = (tematica || artPadrao).replace(/<\/div>$/, '') + `      ${rel.length ? `<h2>Casos do dossiê ligados</h2>${list(rel, cardCaso, 'g2')}` : ''}
       <div id="article-docs" class="article-docs"></div>
-      ${n.documentos?.length ? `<h2>Documentos e onde conferir</h2><ul class="src">${n.documentos.map(d => `<li><a href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.t)} ↗</a></li>`).join('')}</ul>` : ''}
+      ${n.documentos?.length ? `<h2 id="guia-fontes">Documentos e onde conferir</h2><ul class="src">${n.documentos.map(d => `<li><a href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.t)} ↗</a></li>`).join('')}</ul>` : ''}
       <p class="note">Esta página separa o fato, atribuído à fonte, da nossa opinião. Se você é citado e quer se manifestar, veja <a href="#/sobre">como pedir correção</a>.</p></div>`;
     return `<header class="casehead"><div class="wrap">${M ? `<div class="heroimg">${SCENES.item(n, true)}</div>` : ''}<div class="row"><div class="c8">
       <div class="chips"><a class="chip" href="#/noticias">← Notícias</a><span class="chip">${esc(fmtData(n.data))}</span><span class="chip">${esc(n.veiculo)}</span></div>
@@ -1188,7 +1215,13 @@
         if (target) { if (target.tagName === 'DETAILS') target.open = true; requestAnimationFrame(() => target.scrollIntoView({ block: 'start' })); }
       }
     }
-    $$('[data-open-search]', main).forEach(b => b.onclick = () => openSearch(''));
+    $('[data-open-search]', main).forEach(b => b.onclick = () => openSearch(''));
+    $('[data-read-jump]', main).forEach(b => b.onclick = () => {
+      const target = document.getElementById(b.dataset.readJump);
+      if (!target || !main.contains(target)) return;
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    });
     if (p === 'casos') bindFiltros(qs);
     if (p === 'linha-do-tempo') { const run = () => { const t = norm($('#tq').value), ar = $('#ta').value; $$('#tl .ev').forEach(e => e.hidden = !((!t || e.dataset.t.includes(t)) && (!ar || e.dataset.a === ar))); }; $('#tq').oninput = run; $('#ta').oninput = run; }
     if (p === 'pessoas') {

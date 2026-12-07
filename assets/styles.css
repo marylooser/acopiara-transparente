@@ -527,3 +527,27 @@ tr.mais{display:none}.tscroll.aberta tr.mais{display:table-row}
 
 .thumbs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .thumbs img.on{outline:3px solid var(--mark)}.thumbs img{height:84px;width:auto;border:1px solid var(--line);border-radius:var(--r);flex:none;cursor:pointer}
+
+/* Reportagem temática: usa a paleta e a tipografia existentes, sem afetar matérias legadas. */
+.materia-tematica{min-width:0;overflow-wrap:break-word}
+.materia-tematica .guia-lide{font:500 clamp(19px,2.2vw,23px)/1.6 var(--serif);color:var(--ink)}
+.materia-tematica .guia-lide p{margin-bottom:var(--s2)}
+.materia-tematica .guia-fonte{font-size:14px;margin:0 0 var(--s3)}
+.materia-tematica .guia-kpis{margin:var(--s3) 0}
+.materia-tematica .guia-sumario{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:var(--s2) var(--s3);margin:var(--s3) 0 var(--s5)}
+.materia-tematica .guia-sumario strong{display:block;font:800 20px/1.3 var(--serif);margin:0 0 var(--s1)}
+.materia-tematica .guia-sumario ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px;padding-left:20px;margin:0}
+.materia-tematica .guia-sumario button{background:none;border:0;color:var(--azul);text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 0;line-height:1.4;font-size:15px}
+.materia-tematica .guia-sumario button:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+.materia-tematica .guia-capitulo{margin:0 0 var(--s5)}
+.materia-tematica .guia-capitulo>h2{font-size:clamp(24px,3vw,30px);line-height:1.2;margin:0 0 var(--s3);padding-top:var(--s2);border-top:2px solid var(--verde);scroll-margin-top:calc(var(--top) + 24px)}
+.materia-tematica .guia-capitulo>h2:focus{outline:none}
+.materia-tematica .guia-intertitulo{font:800 clamp(19px,2vw,22px)/1.35 var(--serif);color:var(--ink);margin:var(--s4) 0 var(--s2);text-transform:none;letter-spacing:normal}
+.materia-tematica .guia-capitulo p{line-height:1.72}
+.materia-tematica .guia-incisos{list-style-type:upper-roman;padding-left:3.2rem;margin:var(--s2) 0 var(--s3)}
+.materia-tematica .guia-incisos li{padding-left:6px;margin:0 0 12px;line-height:1.55}
+.materia-tematica .guia-incisos li::marker{font-weight:700;color:var(--verde);font-size:.85em}
+.materia-tematica .guia-quadro{margin:var(--s4) 0;padding-top:var(--s2);border-top:1px solid var(--line)}
+.materia-tematica .guia-quadro h3{font-size:20px;margin-bottom:var(--s2)}
+.materia-tematica .guia-limites{font-size:14px;color:var(--muted);border-left:2px solid var(--line);padding-left:var(--s2);margin:var(--s3) 0}
+@media(max-width:640px){.materia-tematica .guia-sumario{padding:var(--s2)}.materia-tematica .guia-sumario ol{grid-template-columns:1fr;gap:2px}.materia-tematica .guia-incisos{padding-left:2.8rem}.materia-tematica .guia-capitulo{margin-bottom:var(--s4)}}
