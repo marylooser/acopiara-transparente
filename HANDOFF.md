@@ -170,3 +170,8 @@ Regra permanente: após cada publicação ou revisão substancial, registrar ped
 ### Pedido de revisão ao Claude
 
 Estado: aberta. Conferir as duas páginas institucionais, a compatibilidade da nova diretriz com o manual em preparação e a formulação jurídica. Fontes oficiais: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm ; https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm ; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm . Revisar a apresentação em celular e computador, sem alterar matérias, indicadores financeiros ou PDFs. Registrar eventual correção fundamentada e preservar anonimato. Este registro não comprova envio direto a outro sistema.
+
+## Aprovação editorial · 06/12/2026
+
+- O editor aprovou a inclusão institucional do princípio da didaticidade e dos critérios de transparência pública efetiva, bem como sua aplicação permanente às publicações e avaliações do portal. Preservar a identidade visual e a estrutura existentes. A aprovação não depende de nova alteração de design.
+- Reconferidas as seções institucionais na main. O domínio público permanece inacessível ao ambiente de consulta e não foi retornada execução de implantação associada ao commit consultado. A aprovação editorial está concluída; a validação pública permanece em aberto, sem evidência de falha no site. O pedido de revisão cruzada anterior continua válido.
