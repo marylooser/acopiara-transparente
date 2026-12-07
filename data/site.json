@@ -7,6 +7,9 @@
     "Em cada caso, os recortes de documentos trazem em <mark>amarelo</mark> o trecho que sustenta a informação, com o nome do documento e o caminho para conferir."
   ],
   "destaques": [
+    "previdencia-parcelamentos-acopiara",
+    "previdencia-despesas-administrativas",
+    "oxigenio-medicinal-contrato-acopiara",
     "aldir-blanc-acopiara-execucao",
     "editais-comissoes-cultura-acopiara",
     "pop-som-ata-regional-acopiara",
@@ -53,6 +56,10 @@
     {
       "data": "2026-12-07",
       "evento": "Apuração da Cultura: diárias, planos da Aldir Blanc, comissões de seleção e ata regional de eventos. Sem adição de pagamentos à base conciliada."
+    },
+    {
+      "data": "2026-12-07",
+      "evento": "Apuração de Previdência, execução fiscal, orçamento de 2027, oxigênio, Código de Ética e aditivos das creches. Sem novos pagamentos individualizados conciliados."
     }
   ],
   "fluxo": [
@@ -220,6 +227,13 @@
         "paragrafos": [
           "A base de diárias até 18/11 identifica R$ 31.479,70 pagos pela Cultura, já incluídos nos R$ 327.300,50 do Executivo. A base de fornecedores até setembro registra R$ 2.328.778,61 pagos à Pop Som. Nenhum pagamento novo foi conciliado nesta edição; os agregados por nota, receitas federais e saldos permanecem inalterados.",
           "A diferença de R$ 10.371,79 entre destinação federal e plano municipal de Cultura Viva é programática; não é prejuízo nem pagamento. A adesão de R$ 3.783.276,10 pertence a Pedra Branca, não à Prefeitura de Acopiara."
+        ]
+      },
+      {
+        "titulo": "Relatórios fiscais, orçamento e contratos: edição de 07/12/2026",
+        "paragrafos": [
+          "O RREO do quinto bimestre de 2026 informa R$ 213.058.180,27 de pagamentos totais, incluindo operações intraorçamentárias; sem essas operações, R$ 201.704.647,19. O orçamento previsto de 2027 é de R$ 333.133.600,00. Esses recortes globais não são novos pagamentos individualizados da base do portal.",
+          "O contrato de oxigênio tem valor de R$ 798.000,00. A lei previdenciária autoriza parcelamento, mas o estoque dos acordos não foi identificado. A base conciliada por nota e os totais de transferências permanecem inalterados; não se somam contratos, previsões e receitas aos pagamentos."
         ]
       }
     ],
@@ -690,6 +704,15 @@
           "aldir-blanc-acopiara-execucao",
           "editais-comissoes-cultura-acopiara",
           "pop-som-ata-regional-acopiara"
+        ]
+      },
+      {
+        "t": "Previdência e execução contratual",
+        "d": "A lei autoriza parcelamentos de até 300 meses; a rubrica administrativa do RREO exige conciliação. O contrato de oxigênio prevê R$ 798 mil, não pagamentos. São atos e demonstrativos de fases diferentes, sem acréscimo ao agregado por nota.",
+        "casos": [
+          "previdencia-parcelamentos-acopiara",
+          "previdencia-despesas-administrativas",
+          "oxigenio-medicinal-contrato-acopiara"
         ]
       }
     ],

@@ -155,8 +155,7 @@
     },
     "caso/creches-pro-infancia": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "7bdab2689b5d2f1a6b68a06f2b495a2da6f5f4f6538256e8a5c8c4c713841dd5",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -185,6 +184,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Complementa cronologia com anúncio de inauguração e aditivos individualizados de 03/11/2026."
         }
       ]
     },
@@ -1878,6 +1881,106 @@
         {
           "at": "2026-12-07T22:19:01.795Z",
           "description": "Primeira edição documental; validação pública e PDF pendentes."
+        }
+      ]
+    },
+    "noticia/parcelamentos-previdenciarios-acopiara-2026": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "noticia/previdencia-despesas-administrativas-2026": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "noticia/execucao-orcamentaria-acopiara-2025-2026": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "noticia/orcamento-acopiara-2027": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "noticia/oxigenio-medicinal-acopiara-2026": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "noticia/codigo-etica-parlamentar-acopiara-2026": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "noticia/creche-nova-acopiara-aditivo-2026": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "caso/previdencia-parcelamentos-acopiara": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "caso/previdencia-despesas-administrativas": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        }
+      ]
+    },
+    "caso/oxigenio-medicinal-contrato-acopiara": {
+      "registeredAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:37:02.173Z",
+          "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
         }
       ]
     }

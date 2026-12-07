@@ -189,3 +189,22 @@ Estado: aberta. Rever as sete páginas e os dois casos complementados, conferir 
 ## Ajuste de apresentação · diárias da Cultura · 07/12/2026
 
 - A pedido do editor, os 11 cartões de Quem está envolvido da notícia /noticia/diarias-cultura-acopiara-2025-2026/ exibem o total pago por credor e a quantidade de pagamentos. Valores recalculados diretamente de data/diarias-pagas.json, unidade Cultura, 44 notas, R$ 31.479,70. Nenhuma alteração de valor, recorte, indicadores, catálogo ou PDF. A imagem enviada pelo editor confirma a renderização pública anterior da matéria. Revisão ao Claude: conferir a legibilidade dos cartões no celular e a concordância com a tabela e o CSV existentes; preservar os demais conteúdos. Validação visual desta revisão ainda pendente.
+
+
+## Previdência, orçamento, Saúde e Câmara · edição 07/12/2026
+
+- Sete notícias novas e três casos novos; atualização de /caso/creches-pro-infancia/. Catálogos: 47 casos e 36 notícias. Fontes originais vinculadas; recortes SVG são seleções de campos, não capturas. Nenhuma imputação de irregularidade. O RREO de 2025, o contrato de oxigênio e termos das creches foram conferidos na rodada anterior, mas não reabriram nesta revisão; o RREO de 2026, a resolução, o anexo orçamentário, a lei de parcelamentos, o cadastro contratual e o anúncio da inauguração foram reconferidos. Sem contato direto com órgãos/contratada; direito de manifestação explícito. Sem pagamentos novos conciliados: preservados dados financeiros individualizados e PDFs com fontes. Início, balanço e O dinheiro atualizados com distinção de fases. A verificar: PDFs editoriais, recortes autênticos, hashes, implantação, Cadprev, classificação da despesa administrativa, numeração da LOA, comparáveis de oxigênio, instalação do Conselho e recebimento das creches. Pavimentação permanece em apuração.
+
+### Pedido de revisão ao Claude
+
+Estado: aberto. Conferir os seguintes registros e a atualização do caso das creches, fontes e limites, legibilidade, PDFs e implantação. Não somar contratos, receitas e pagamentos. Preservar anonimato.
+- https://acopiaratransparente.com.br/noticia/parcelamentos-previdenciarios-acopiara-2026/
+- https://acopiaratransparente.com.br/noticia/previdencia-despesas-administrativas-2026/
+- https://acopiaratransparente.com.br/noticia/execucao-orcamentaria-acopiara-2025-2026/
+- https://acopiaratransparente.com.br/noticia/orcamento-acopiara-2027/
+- https://acopiaratransparente.com.br/noticia/oxigenio-medicinal-acopiara-2026/
+- https://acopiaratransparente.com.br/noticia/codigo-etica-parlamentar-acopiara-2026/
+- https://acopiaratransparente.com.br/noticia/creche-nova-acopiara-aditivo-2026/
+- https://acopiaratransparente.com.br/caso/previdencia-parcelamentos-acopiara/
+- https://acopiaratransparente.com.br/caso/previdencia-despesas-administrativas/
+- https://acopiaratransparente.com.br/caso/oxigenio-medicinal-contrato-acopiara/

@@ -1,5 +1,470 @@
 [
   {
+    "id": "previdencia-parcelamentos-acopiara",
+    "secao": "Previdência",
+    "area": "Previdência",
+    "secretaria": "Prefeitura e Acopiara Prev",
+    "cena": "Administração",
+    "periodo": {
+      "inicio": "2025-11",
+      "fim": "2026-12"
+    },
+    "titulo": "Acopiara autorizou parcelar débitos previdenciários em até 25 anos; prazo de comprovação é 10 de dezembro",
+    "subtitulo": "Lei municipal prevê até 300 parcelas e retenção do FPM. A existência, o saldo e a regularidade de cada acordo ainda precisam ser demonstrados.",
+    "resumo": "A Lei Municipal nº 2.258/2025 autorizou o parcelamento especial de débitos de Acopiara com seu regime próprio de previdência em até 300 prestações mensais. O art. 8º da lei estabelece 10 de dezembro de 2026 como prazo para comprovar as condições dos acordos especiais.",
+    "status": "indício a apurar",
+    "valor": null,
+    "valor_rotulo": "valor a conciliar",
+    "pessoas": [],
+    "o_que_aconteceu": [
+      "A Lei Municipal nº 2.258/2025 autorizou o parcelamento especial de débitos de Acopiara com seu regime próprio de previdência em até 300 prestações mensais. O art. 8º da lei estabelece 10 de dezembro de 2026 como prazo para comprovar as condições dos acordos especiais.",
+      "O art. 1º abrange débitos de competências até agosto de 2025. A lei prevê formalização dos acordos especiais até 31 de agosto de 2026, condicionada à adesão ao programa de regularidade e às adequações previdenciárias exigidas.",
+      "O art. 2º admite até 60 prestações para determinados débitos patronais posteriores a agosto de 2025. O art. 6º prevê retenção de recursos do Fundo de Participação dos Municípios (FPM).",
+      "O art. 8º prevê suspensão dos acordos especiais caso não sejam comprovadas as condições exigidas até 10/12/2026. O prazo, portanto, diz respeito à comprovação das condições, não à quitação de toda a dívida.",
+      "A autorização legislativa não demonstra que os acordos foram celebrados, nem estabelece quanto o Município efetivamente deve. A previsão do orçamento de 2027 inclui receitas intraorçamentárias, que não são receitas externas novas."
+    ],
+    "tabelas": [
+      [
+        [
+          "Ato",
+          "Limite"
+        ],
+        [
+          "Parcelamento especial",
+          "300 meses"
+        ],
+        [
+          "Parcelamento patronal posterior",
+          "60 meses"
+        ],
+        [
+          "Comprovação",
+          "10/12/2026"
+        ]
+      ]
+    ],
+    "por_que_importa": "A regularidade dos repasses interessa aos servidores ativos, aposentados e pensionistas e afeta o planejamento financeiro do Município.",
+    "o_que_diz_a_lei": "Lei Municipal 2.258/2025, arts. 1º, 2º, 6º e 8º, e Emenda Constitucional 136/2025, conforme a própria lei.",
+    "avaliacao": "Não foi comprovado o estoque da dívida, a assinatura de acordos específicos ou o descumprimento da obrigação.",
+    "o_que_falta_explicar": [
+      "Quais termos foram assinados, com que saldo e competências?",
+      "Quais parcelas foram pagas e quais recursos do FPM foram vinculados?",
+      "Quais documentos comprovam as condições legais até 10/12/2026?"
+    ],
+    "datas": [
+      {
+        "data": "2025-11-03",
+        "evento": "Lei municipal sancionada"
+      },
+      {
+        "data": "2026-12-10",
+        "evento": "Prazo previsto de comprovação das condições"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Diário Oficial, edição 3836 de 05/11/2025, p. 5: Lei 2.258/2025",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/9BA953F1#page=5",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "Diário Oficial, 25/11/2026: anexo orçamentário de 2027",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/6859B7F5",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "Lei de Acesso à Informação, arts. 5º e 8º",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+        "tipo": "documento oficial"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/parcelamentos-previdenciarios-acopiara-2026-campos.svg",
+        "legenda": "Seleção editorial de dados de documentos públicos, não captura do original. Consulte as fontes para os valores e condições.",
+        "doc": "Diário Oficial, edição 3836 de 05/11/2025, p. 5: Lei 2.258/2025",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/9BA953F1#page=5",
+        "apos": 0
+      }
+    ],
+    "relacionados": [],
+    "conferencia": [
+      "Não foi comprovado o estoque da dívida, a assinatura de acordos específicos ou o descumprimento da obrigação.",
+      "Não houve pedido de manifestação encaminhado nesta apuração. O portal permanece aberto à resposta, à documentação complementar e à correção de fatos."
+    ],
+    "materia": {
+      "intro": "A Lei Municipal nº 2.258/2025 autorizou o parcelamento especial de débitos de Acopiara com seu regime próprio de previdência em até 300 prestações mensais. O art. 8º da lei estabelece 10 de dezembro de 2026 como prazo para comprovar as condições dos acordos especiais.",
+      "problema": "Acompanhar quais acordos foram efetivamente firmados, a dívida abrangida e o cumprimento das condições até 10 de dezembro.",
+      "fatos_editoriais": [
+        "O art. 1º abrange débitos de competências até agosto de 2025. A lei prevê formalização dos acordos especiais até 31 de agosto de 2026, condicionada à adesão ao programa de regularidade e às adequações previdenciárias exigidas.",
+        "O art. 2º admite até 60 prestações para determinados débitos patronais posteriores a agosto de 2025. O art. 6º prevê retenção de recursos do Fundo de Participação dos Municípios (FPM).",
+        "O art. 8º prevê suspensão dos acordos especiais caso não sejam comprovadas as condições exigidas até 10/12/2026. O prazo, portanto, diz respeito à comprovação das condições, não à quitação de toda a dívida.",
+        "A autorização legislativa não demonstra que os acordos foram celebrados, nem estabelece quanto o Município efetivamente deve. A previsão do orçamento de 2027 inclui receitas intraorçamentárias, que não são receitas externas novas."
+      ],
+      "direitos": [
+        {
+          "t": "Entenda a regra",
+          "d": "Lei Municipal 2.258/2025, arts. 1º, 2º, 6º e 8º, e Emenda Constitucional 136/2025, conforme a própria lei."
+        }
+      ],
+      "efeitos_coletivos": "A regularidade dos repasses interessa aos servidores ativos, aposentados e pensionistas e afeta o planejamento financeiro do Município.",
+      "efeitos_bem_publico": "Acompanhar quais acordos foram efetivamente firmados, a dívida abrangida e o cumprimento das condições até 10 de dezembro.",
+      "consequencias": "Não foi comprovado o estoque da dívida, a assinatura de acordos específicos ou o descumprimento da obrigação.",
+      "tomadas": [
+        "Conferência dos registros públicos indicados nas fontes."
+      ],
+      "cabiveis": [
+        "Quais termos foram assinados, com que saldo e competências?",
+        "Quais parcelas foram pagas e quais recursos do FPM foram vinculados?",
+        "Quais documentos comprovam as condições legais até 10/12/2026?"
+      ],
+      "conclusao": "Não foi comprovado o estoque da dívida, a assinatura de acordos específicos ou o descumprimento da obrigação. Não houve pedido de manifestação encaminhado nesta apuração. O portal permanece aberto à resposta, à documentação complementar e à correção de fatos.",
+      "destino_recursos": {
+        "previsto": "Os valores efetivamente parcelados devem ser destinados ao regime próprio, segundo os termos e condições legais; o montante contratado ainda não está identificado.",
+        "usos": "A regularidade dos repasses interessa aos servidores ativos, aposentados e pensionistas e afeta o planejamento financeiro do Município.",
+        "fontes": [
+          {
+            "titulo": "Diário Oficial, edição 3836 de 05/11/2025, p. 5: Lei 2.258/2025",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/9BA953F1#page=5",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Diário Oficial, 25/11/2026: anexo orçamentário de 2027",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/6859B7F5",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Lei de Acesso à Informação, arts. 5º e 8º",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+            "tipo": "documento oficial"
+          }
+        ]
+      }
+    },
+    "leitura_editorial": {
+      "titulo": "Nossa leitura",
+      "paragrafos": [
+        "Acompanhar quais acordos foram efetivamente firmados, a dívida abrangida e o cumprimento das condições até 10 de dezembro.",
+        "Não foi comprovado o estoque da dívida, a assinatura de acordos específicos ou o descumprimento da obrigação."
+      ]
+    }
+  },
+  {
+    "id": "previdencia-despesas-administrativas",
+    "secao": "Previdência",
+    "area": "Previdência",
+    "secretaria": "Prefeitura e Acopiara Prev",
+    "cena": "Administração",
+    "periodo": {
+      "inicio": "2026-11",
+      "fim": "2026-12"
+    },
+    "titulo": "Relatórios fiscais de Acopiara registram zero despesas administrativas da Previdência em 2025 e 2026",
+    "subtitulo": "O quadro específico apresenta zero; outras despesas previdenciárias pagas somam R$ 1,27 milhão e R$ 1,33 milhão nos recortes de janeiro a outubro.",
+    "resumo": "Os relatórios fiscais do quinto bimestre de 2025 e 2026 registram zero na rubrica específica de despesas administrativas do regime próprio. A informação, isoladamente, não explica o custo da gestão previdenciária.",
+    "status": "indício a apurar",
+    "valor": null,
+    "valor_rotulo": "valor a conciliar",
+    "pessoas": [],
+    "o_que_aconteceu": [
+      "Os relatórios fiscais do quinto bimestre de 2025 e 2026 registram zero na rubrica específica de despesas administrativas do regime próprio. A informação, isoladamente, não explica o custo da gestão previdenciária.",
+      "No fundo em capitalização, as receitas de janeiro a outubro foram de R$ 17.027.058,44 em 2025 e R$ 27.018.259,71 em 2026. Os benefícios pagos passaram de R$ 13.869.413,15 para R$ 15.993.897,25.",
+      "Outras despesas previdenciárias pagas passaram de R$ 1.273.311,55 para R$ 1.325.286,35. O caixa e equivalentes informado nos relatórios passou de R$ 77.202.309,51 para R$ 90.491.667,77.",
+      "O registro de zero não significa necessariamente que não houve gastos administrativos: é preciso conferir a classificação contábil, a unidade gestora e a taxa de administração. Disponibilidade financeira não equivale a superávit atuarial."
+    ],
+    "tabelas": [
+      [
+        [
+          "Janeiro a outubro",
+          "2025",
+          "2026"
+        ],
+        [
+          "Receitas do fundo em capitalização",
+          "R$ 17.027.058,44",
+          "R$ 27.018.259,71"
+        ],
+        [
+          "Benefícios pagos",
+          "R$ 13.869.413,15",
+          "R$ 15.993.897,25"
+        ],
+        [
+          "Outras despesas pagas",
+          "R$ 1.273.311,55",
+          "R$ 1.325.286,35"
+        ],
+        [
+          "Rubrica administrativa específica",
+          "R$ 0,00",
+          "R$ 0,00"
+        ],
+        [
+          "Caixa e equivalentes",
+          "R$ 77.202.309,51",
+          "R$ 90.491.667,77"
+        ]
+      ]
+    ],
+    "por_que_importa": "Servidores, aposentados e pensionistas precisam poder distinguir benefícios, gestão administrativa e disponibilidade financeira.",
+    "o_que_diz_a_lei": "Lei de Responsabilidade Fiscal, arts. 48, 52 e 53; demonstrativo previdenciário do RREO.",
+    "avaliacao": "O registro não comprova ausência de gastos, desvio ou classificação irregular. O demonstrativo de 2025 foi conferido na rodada anterior, mas não reabriu nesta revisão.",
+    "o_que_falta_explicar": [
+      "Em quais rubricas são contabilizados os gastos administrativos?",
+      "Quais notas de empenho e pagamento, contratos, folha e diárias compõem o custeio?",
+      "Como a unidade gestora concilia esses registros com o quadro previdenciário?"
+    ],
+    "datas": [
+      {
+        "data": "2026-11-30",
+        "evento": "Publicação do RREO do quinto bimestre de 2026"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Prefeitura: RREO do 5º bimestre de 2025",
+        "url": "https://www.acopiara.ce.gov.br/lrf.php?id=594",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "RREO do 5º bimestre de 2026, PDF oficial",
+        "url": "https://www.acopiara.ce.gov.br/arquivos/663/RREO__Relatorio_Resumido_da_Execucao_Orcamentaria_5_Bimestre_2026_0000001.pdf",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "Lei de Responsabilidade Fiscal, arts. 48, 52 e 53",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+        "tipo": "documento oficial"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/previdencia-despesas-administrativas-2026-campos.svg",
+        "legenda": "Seleção editorial de dados de documentos públicos, não captura do original. Consulte as fontes para os valores e condições.",
+        "doc": "Prefeitura: RREO do 5º bimestre de 2025",
+        "url": "https://www.acopiara.ce.gov.br/lrf.php?id=594",
+        "apos": 0
+      }
+    ],
+    "relacionados": [
+      "previdencia-parcelamentos-acopiara"
+    ],
+    "conferencia": [
+      "O registro não comprova ausência de gastos, desvio ou classificação irregular. O demonstrativo de 2025 foi conferido na rodada anterior, mas não reabriu nesta revisão.",
+      "Não houve pedido de manifestação encaminhado nesta apuração. O portal permanece aberto à resposta, à documentação complementar e à correção de fatos."
+    ],
+    "materia": {
+      "intro": "Os relatórios fiscais do quinto bimestre de 2025 e 2026 registram zero na rubrica específica de despesas administrativas do regime próprio. A informação, isoladamente, não explica o custo da gestão previdenciária.",
+      "problema": "O quadro não permite identificar sozinho quanto custa administrar o regime próprio nem explicar a composição de outras despesas previdenciárias.",
+      "fatos_editoriais": [
+        "No fundo em capitalização, as receitas de janeiro a outubro foram de R$ 17.027.058,44 em 2025 e R$ 27.018.259,71 em 2026. Os benefícios pagos passaram de R$ 13.869.413,15 para R$ 15.993.897,25.",
+        "Outras despesas previdenciárias pagas passaram de R$ 1.273.311,55 para R$ 1.325.286,35. O caixa e equivalentes informado nos relatórios passou de R$ 77.202.309,51 para R$ 90.491.667,77.",
+        "O registro de zero não significa necessariamente que não houve gastos administrativos: é preciso conferir a classificação contábil, a unidade gestora e a taxa de administração. Disponibilidade financeira não equivale a superávit atuarial."
+      ],
+      "direitos": [
+        {
+          "t": "Entenda a regra",
+          "d": "Lei de Responsabilidade Fiscal, arts. 48, 52 e 53; demonstrativo previdenciário do RREO."
+        }
+      ],
+      "efeitos_coletivos": "Servidores, aposentados e pensionistas precisam poder distinguir benefícios, gestão administrativa e disponibilidade financeira.",
+      "efeitos_bem_publico": "O quadro não permite identificar sozinho quanto custa administrar o regime próprio nem explicar a composição de outras despesas previdenciárias.",
+      "consequencias": "O registro não comprova ausência de gastos, desvio ou classificação irregular. O demonstrativo de 2025 foi conferido na rodada anterior, mas não reabriu nesta revisão.",
+      "tomadas": [
+        "Conferência dos registros públicos indicados nas fontes."
+      ],
+      "cabiveis": [
+        "Em quais rubricas são contabilizados os gastos administrativos?",
+        "Quais notas de empenho e pagamento, contratos, folha e diárias compõem o custeio?",
+        "Como a unidade gestora concilia esses registros com o quadro previdenciário?"
+      ],
+      "conclusao": "O registro não comprova ausência de gastos, desvio ou classificação irregular. O demonstrativo de 2025 foi conferido na rodada anterior, mas não reabriu nesta revisão. Não houve pedido de manifestação encaminhado nesta apuração. O portal permanece aberto à resposta, à documentação complementar e à correção de fatos.",
+      "destino_recursos": {
+        "previsto": "Contribuições e demais receitas do RPPS têm destinação previdenciária; a administração deve ser discriminada conforme as normas aplicáveis. A origem e composição dos gastos administrativos dependem dos registros analíticos.",
+        "usos": "Servidores, aposentados e pensionistas precisam poder distinguir benefícios, gestão administrativa e disponibilidade financeira.",
+        "fontes": [
+          {
+            "titulo": "Prefeitura: RREO do 5º bimestre de 2025",
+            "url": "https://www.acopiara.ce.gov.br/lrf.php?id=594",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "RREO do 5º bimestre de 2026, PDF oficial",
+            "url": "https://www.acopiara.ce.gov.br/arquivos/663/RREO__Relatorio_Resumido_da_Execucao_Orcamentaria_5_Bimestre_2026_0000001.pdf",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Lei de Responsabilidade Fiscal, arts. 48, 52 e 53",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+            "tipo": "documento oficial"
+          }
+        ]
+      }
+    },
+    "leitura_editorial": {
+      "titulo": "Nossa leitura",
+      "paragrafos": [
+        "O quadro não permite identificar sozinho quanto custa administrar o regime próprio nem explicar a composição de outras despesas previdenciárias.",
+        "O registro não comprova ausência de gastos, desvio ou classificação irregular. O demonstrativo de 2025 foi conferido na rodada anterior, mas não reabriu nesta revisão."
+      ]
+    }
+  },
+  {
+    "id": "oxigenio-medicinal-contrato-acopiara",
+    "secao": "Saúde",
+    "area": "Saúde",
+    "secretaria": "Secretaria Municipal de Saúde",
+    "cena": "Saúde",
+    "periodo": {
+      "inicio": "2026-09",
+      "fim": "2026-12"
+    },
+    "titulo": "Acopiara contrata até R$ 798 mil em oxigênio medicinal a R$ 38 por metro cúbico",
+    "subtitulo": "Contrato com Crajubar Gases prevê 21 mil metros cúbicos. Entregas e pagamentos precisam ser confrontados com as ordens de fornecimento.",
+    "resumo": "O contrato nº 2026.09.30.01, firmado em 30 de setembro de 2026 com Crajubar Gases Ltda., prevê até 21 mil metros cúbicos de oxigênio medicinal gasoso a R$ 38 por metro cúbico.",
+    "status": "indício a apurar",
+    "valor": 798000,
+    "valor_rotulo": "valor contratual, não pagamento",
+    "pessoas": [],
+    "o_que_aconteceu": [
+      "O contrato nº 2026.09.30.01, firmado em 30 de setembro de 2026 com Crajubar Gases Ltda., prevê até 21 mil metros cúbicos de oxigênio medicinal gasoso a R$ 38 por metro cúbico.",
+      "A atenção básica tem previsão de 1.000 m³, ou R$ 38.000; a média e alta complexidade, de 20.000 m³, ou R$ 760.000. A soma corresponde a R$ 798.000.",
+      "A cláusula 8ª prevê pagamento conforme entrega. O prazo de fornecimento informado é de até 24 horas após o recebimento da ordem de compra.",
+      "Uma referência preliminar de Sobral, empenho de 10/08/2026, registra R$ 30 por metro cúbico. A diferença nominal de 26,7% exige conferir cilindros, frete, comodato, prazo, volume e especificações. Empenho e contrato são fases distintas."
+    ],
+    "tabelas": [
+      [
+        [
+          "Destinação",
+          "Quantidade",
+          "Valor"
+        ],
+        [
+          "Atenção básica",
+          "1.000 m³",
+          "R$ 38.000"
+        ],
+        [
+          "Média e alta complexidade",
+          "20.000 m³",
+          "R$ 760.000"
+        ]
+      ]
+    ],
+    "por_que_importa": "O oxigênio medicinal é essencial ao atendimento de pacientes; a prestação de contas deve demonstrar o abastecimento e a regularidade das entregas.",
+    "o_que_diz_a_lei": "Lei 14.133/2021: planejamento, pesquisa de preços e fiscalização da execução contratual.",
+    "avaliacao": "Não há prova de sobrepreço ou falta de abastecimento. O PDF contratual foi conferido anteriormente e não reabriu nesta revisão; o cadastro oficial foi reconfirmado.",
+    "o_que_falta_explicar": [
+      "Quais propostas e referências fundamentaram a pesquisa de preços?",
+      "Quantos metros cúbicos foram solicitados, recebidos, atestados e pagos?",
+      "Quais condições de entrega e cilindros estão incluídas no preço?"
+    ],
+    "datas": [
+      {
+        "data": "2026-09-30",
+        "evento": "Contrato firmado"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Contrato de oxigênio nº 2026.09.30.01, PDF oficial",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3434/2026.09.30.01_2026_0000001.PDF",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "Cadastro municipal de contratos",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "Sobral: empenho 10080011, 10/08/2026",
+        "url": "https://transparencia.sobral.ce.gov.br/empenho/detail/numero%3A10080011/2026/2026/orgao%3A07/unidade%3A01",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "Lei 14.133/2021",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+        "tipo": "documento oficial"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/oxigenio-medicinal-acopiara-2026-campos.svg",
+        "legenda": "Seleção editorial de dados de documentos públicos, não captura do original. Consulte as fontes para os valores e condições.",
+        "doc": "Contrato de oxigênio nº 2026.09.30.01, PDF oficial",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3434/2026.09.30.01_2026_0000001.PDF",
+        "apos": 0
+      }
+    ],
+    "relacionados": [
+      "saude-gastos-atendimento-2024-2026"
+    ],
+    "conferencia": [
+      "Não há prova de sobrepreço ou falta de abastecimento. O PDF contratual foi conferido anteriormente e não reabriu nesta revisão; o cadastro oficial foi reconfirmado.",
+      "Não houve pedido de manifestação encaminhado nesta apuração. O portal permanece aberto à resposta, à documentação complementar e à correção de fatos."
+    ],
+    "materia": {
+      "intro": "O contrato nº 2026.09.30.01, firmado em 30 de setembro de 2026 com Crajubar Gases Ltda., prevê até 21 mil metros cúbicos de oxigênio medicinal gasoso a R$ 38 por metro cúbico.",
+      "problema": "O custo unitário permite fiscalização, mas é necessário comparar objetos equivalentes e verificar o volume efetivamente recebido.",
+      "fatos_editoriais": [
+        "A atenção básica tem previsão de 1.000 m³, ou R$ 38.000; a média e alta complexidade, de 20.000 m³, ou R$ 760.000. A soma corresponde a R$ 798.000.",
+        "A cláusula 8ª prevê pagamento conforme entrega. O prazo de fornecimento informado é de até 24 horas após o recebimento da ordem de compra.",
+        "Uma referência preliminar de Sobral, empenho de 10/08/2026, registra R$ 30 por metro cúbico. A diferença nominal de 26,7% exige conferir cilindros, frete, comodato, prazo, volume e especificações. Empenho e contrato são fases distintas."
+      ],
+      "direitos": [
+        {
+          "t": "Entenda a regra",
+          "d": "Lei 14.133/2021: planejamento, pesquisa de preços e fiscalização da execução contratual."
+        }
+      ],
+      "efeitos_coletivos": "O oxigênio medicinal é essencial ao atendimento de pacientes; a prestação de contas deve demonstrar o abastecimento e a regularidade das entregas.",
+      "efeitos_bem_publico": "O custo unitário permite fiscalização, mas é necessário comparar objetos equivalentes e verificar o volume efetivamente recebido.",
+      "consequencias": "Não há prova de sobrepreço ou falta de abastecimento. O PDF contratual foi conferido anteriormente e não reabriu nesta revisão; o cadastro oficial foi reconfirmado.",
+      "tomadas": [
+        "Conferência dos registros públicos indicados nas fontes."
+      ],
+      "cabiveis": [
+        "Quais propostas e referências fundamentaram a pesquisa de preços?",
+        "Quantos metros cúbicos foram solicitados, recebidos, atestados e pagos?",
+        "Quais condições de entrega e cilindros estão incluídas no preço?"
+      ],
+      "conclusao": "Não há prova de sobrepreço ou falta de abastecimento. O PDF contratual foi conferido anteriormente e não reabriu nesta revisão; o cadastro oficial foi reconfirmado. Não houve pedido de manifestação encaminhado nesta apuração. O portal permanece aberto à resposta, à documentação complementar e à correção de fatos.",
+      "destino_recursos": {
+        "previsto": "Recargas de oxigênio medicinal gasoso para atenção básica e média e alta complexidade. Os R$ 798 mil correspondem ao valor do instrumento, não a pagamento.",
+        "usos": "O oxigênio medicinal é essencial ao atendimento de pacientes; a prestação de contas deve demonstrar o abastecimento e a regularidade das entregas.",
+        "fontes": [
+          {
+            "titulo": "Contrato de oxigênio nº 2026.09.30.01, PDF oficial",
+            "url": "https://www.acopiara.ce.gov.br/contratos/3434/2026.09.30.01_2026_0000001.PDF",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Cadastro municipal de contratos",
+            "url": "https://www.acopiara.ce.gov.br/contratos.php",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Sobral: empenho 10080011, 10/08/2026",
+            "url": "https://transparencia.sobral.ce.gov.br/empenho/detail/numero%3A10080011/2026/2026/orgao%3A07/unidade%3A01",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Lei 14.133/2021",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "tipo": "documento oficial"
+          }
+        ]
+      }
+    },
+    "leitura_editorial": {
+      "titulo": "Nossa leitura",
+      "paragrafos": [
+        "O custo unitário permite fiscalização, mas é necessário comparar objetos equivalentes e verificar o volume efetivamente recebido.",
+        "Não há prova de sobrepreço ou falta de abastecimento. O PDF contratual foi conferido anteriormente e não reabriu nesta revisão; o cadastro oficial foi reconfirmado."
+      ]
+    }
+  },
+  {
     "id": "aldir-blanc-acopiara-execucao",
     "secao": "Cultura",
     "area": "Cultura",
@@ -5443,13 +5908,20 @@
       "O extrato do primeiro aditivo, assinado em 23/01/2026 e publicado no Diário Oficial de 27/01/2026, edição 3892, página 5, código E3E5E129, registra acréscimo de R$ 351.660,27 e novo valor global de R$ 3.299.903,15. O objeto do aditivo identifica a creche Pró-Infância do bairro Moreiras.",
       "O novo valor global informado nesse extrato não é o montante acrescentado. Também não pode ser comparado diretamente ao valor que reúne as três unidades sem conferir os contratos, os lotes e as planilhas de cada creche. Essa reconciliação deve identificar a base de cálculo, os serviços adicionados e o custo de cada unidade; com os documentos aqui conferidos, não há base suficiente para publicar um percentual de aumento do conjunto.",
       "Em 14/09/2026, o portal registra novo acréscimo sem valor publicado. O SIM registra um licitante e desconto inferior a 2%. Foram empenhados R$ 3.518.018,44 do FNDE e R$ 2.760.051,12 próprios.",
-      "Nota de revisão — 27/11/2026: corrigimos a leitura do campo do portal com base no extrato oficial do aditivo. O valor apresentado como novo total havia sido tratado como se fosse o acréscimo. A análise passa a distinguir os dois valores e a explicitar a necessidade de conferir a composição por unidade."
+      "Nota de revisão — 27/11/2026: corrigimos a leitura do campo do portal com base no extrato oficial do aditivo. O valor apresentado como novo total havia sido tratado como se fosse o acréscimo. A análise passa a distinguir os dois valores e a explicitar a necessidade de conferir a composição por unidade.",
+      "O intervalo entre a notícia oficial e o aditivo é de oito dias. A cronologia exige esclarecimento sobre serviços e obrigações remanescentes após a inauguração.",
+      "Na mesma data, outro termo aditivo prorrogou por 12 meses o contrato da creche da Vila Esperança. Os dois atos se referem a unidades individualizadas e não devem ser atribuídos indistintamente à creche de Moreiras.",
+      "A inauguração não equivale necessariamente ao recebimento definitivo da obra. A capacidade anunciada não é quantidade comprovada de matrículas."
     ],
     "tabelas": [],
     "por_que_importa": [],
     "o_que_diz_a_lei": "A análise de aditivos requer o objeto, a planilha e a justificativa da alteração. A Administração deve fiscalizar a execução e documentar o recebimento. A qualificação jurídica depende dos itens efetivamente alterados e do valor inicial correspondente.",
     "avaliacao": "A Prefeitura já publicou o valor do acréscimo. O exame completo depende de saber quais serviços mudaram e em qual unidade.",
-    "o_que_falta_explicar": [],
+    "o_que_falta_explicar": [
+      "Quais serviços permaneceram pendentes após a inauguração?",
+      "Quais justificativas fundamentaram os aditivos e quais medições foram realizadas?",
+      "Quando ocorreu o recebimento provisório e definitivo e quantas vagas foram ocupadas?"
+    ],
     "datas": [
       {
         "data": "2025-09-09",
@@ -5458,6 +5930,14 @@
       {
         "data": "2026-01-23",
         "evento": "1º aditivo: acréscimo de R$ 351.660,27 identificado no extrato de Moreiras"
+      },
+      {
+        "data": "2026-10-26",
+        "evento": "Prefeitura divulga inauguração da creche da Nova Acopiara"
+      },
+      {
+        "data": "2026-11-03",
+        "evento": "Aditivos da Nova Acopiara e Vila Esperança prorrogam execução e vigência por 12 meses"
       }
     ],
     "fontes": [
@@ -5474,6 +5954,21 @@
         "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
         "tipo": "norma",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "titulo": "Prefeitura, anúncio da inauguração da Nova Acopiara, 26/10/2026",
+        "url": "https://www.acopiara.ce.gov.br/informa/946/acopiara-ganha-nova-creche-com-capacidade-para-300",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "Segundo termo aditivo da Nova Acopiara, 03/11/2026",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3451/2025.11.03.02_2026_0000001.PDF",
+        "tipo": "documento oficial"
+      },
+      {
+        "titulo": "Primeiro termo aditivo da Vila Esperança, 03/11/2026",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3452/2025.11.03.01_2026_0000001.PDF",
+        "tipo": "documento oficial"
       }
     ],
     "recortes": [
@@ -5481,6 +5976,13 @@
         "img": "img/recortes/creches-aditivo-moreiras-20260123.jpg",
         "legenda": "Extrato do 1º aditivo: R$ 351.660,27 de acréscimo; R$ 3.299.903,15 é o novo valor global informado. O objeto identifica a creche de Moreiras.",
         "doc": "Diário Oficial dos Municípios · 27/01/2026 · edição 3892 · p. 5 · código E3E5E129"
+      },
+      {
+        "img": "img/recortes/creche-nova-acopiara-aditivo-2026-campos.svg",
+        "legenda": "Seleção editorial de dados de documentos públicos, não captura do original. Consulte as fontes para os valores e condições.",
+        "doc": "Prefeitura, anúncio da inauguração da Nova Acopiara, 26/10/2026",
+        "url": "https://www.acopiara.ce.gov.br/informa/946/acopiara-ganha-nova-creche-com-capacidade-para-300",
+        "apos": 0
       }
     ],
     "na_pratica": [],
@@ -5797,9 +6299,12 @@
       "cabiveis": [
         "Obter a planilha por creche e a justificativa do aditivo de Moreiras",
         "Conferir relatórios de engenharia, medições e termos de recebimento",
-        "Pedir previsão de vagas, matrículas e início do atendimento por unidade"
+        "Pedir previsão de vagas, matrículas e início do atendimento por unidade",
+        "Quais serviços permaneceram pendentes após a inauguração?",
+        "Quais justificativas fundamentaram os aditivos e quais medições foram realizadas?",
+        "Quando ocorreu o recebimento provisório e definitivo e quantas vagas foram ocupadas?"
       ],
-      "conclusao": "A Prefeitura já publicou o valor do acréscimo. O exame completo depende de saber quais serviços mudaram e em qual unidade.",
+      "conclusao": "A Prefeitura já publicou o valor do acréscimo. O exame completo depende de saber quais serviços mudaram e em qual unidade. Atualização de 07/12/2026: Em 26 de outubro de 2026, a Prefeitura divulgou a inauguração da creche da Nova Acopiara, com capacidade anunciada para 300 crianças. O segundo termo aditivo do contrato da unidade, de 3 de novembro, prorrogou os prazos de execução e vigência por 12 meses. Não há prova de atraso injustificado ou ausência de atendimento. Os termos foram conferidos na apuração anterior e não reabriram nesta revisão; o anúncio municipal foi reconfirmado.",
       "leitura_editorial": {
         "titulo": "O aditivo de Moreiras precisa ser explicado item por item",
         "paragrafos": [
@@ -5833,7 +6338,12 @@
             "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
           }
         ]
-      }
+      },
+      "fatos_editoriais": [
+        "O intervalo entre a notícia oficial e o aditivo é de oito dias. A cronologia exige esclarecimento sobre serviços e obrigações remanescentes após a inauguração.",
+        "Na mesma data, outro termo aditivo prorrogou por 12 meses o contrato da creche da Vila Esperança. Os dois atos se referem a unidades individualizadas e não devem ser atribuídos indistintamente à creche de Moreiras.",
+        "A inauguração não equivale necessariamente ao recebimento definitivo da obra. A capacidade anunciada não é quantidade comprovada de matrículas."
+      ]
     },
     "financeiro": {
       "bruto": 6278069.56,
@@ -5844,7 +6354,9 @@
       "base": "Notas de empenho do recorte publicado; excluídas as totalmente anuladas. Anulações parciais até 30/09/2026 e pagamentos sem estorno."
     },
     "conferencia": [
-      "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
+      "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas.",
+      "Não há prova de atraso injustificado ou ausência de atendimento. Os termos foram conferidos na apuração anterior e não reabriram nesta revisão; o anúncio municipal foi reconfirmado.",
+      "Não houve pedido de manifestação encaminhado nesta apuração. O portal permanece aberto à resposta, à documentação complementar e à correção de fatos."
     ]
   },
   {
