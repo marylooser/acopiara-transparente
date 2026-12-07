@@ -38,7 +38,7 @@
     DIARIAS_PAGAS = diarias;
     INDICADORES = indicadoresInicio(c, n, pr, X.dinheiro);
     loaded = true;
-    $('#footdoodle').innerHTML = SCENES.footer(); route(); animate($('.foot')); chrome();
+    $('#footdoodle').innerHTML = SCENES.footer(); route(); animate($('.foot'));
   });
   $('.skip').addEventListener('click', event => {
     event.preventDefault();
@@ -1215,8 +1215,8 @@
         if (target) { if (target.tagName === 'DETAILS') target.open = true; requestAnimationFrame(() => target.scrollIntoView({ block: 'start' })); }
       }
     }
-    $('[data-open-search]', main).forEach(b => b.onclick = () => openSearch(''));
-    $('[data-read-jump]', main).forEach(b => b.onclick = () => {
+    $$('[data-open-search]', main).forEach(b => b.onclick = () => openSearch(''));
+    $$('[data-read-jump]', main).forEach(b => b.onclick = () => {
       const target = document.getElementById(b.dataset.readJump);
       if (!target || !main.contains(target)) return;
       target.focus({preventScroll:true});
@@ -1238,7 +1238,7 @@
     if (p === 'noticia') { const n = NOT.find(x => x.id === a); if (n) bindEngage('noticia/' + a, n); }
     if (p === '' || p === 'casos' || p === 'noticias' || p === 'fiscalize' || p === 'direitos' || p === 'dinheiro' || p === 'pessoas' || p === 'linha-do-tempo' || p === 'sobre' || p === 'denuncie' || p === 'pessoa' || p === 'diarias') API.hit(p || 'inicio');
     bindContextSharing(p, a, qs);
-    $('[data-video-embed]', main).forEach(button => button.onclick = () => {
+    $$('[data-video-embed]', main).forEach(button => button.onclick = () => {
       const slot = button.closest('[data-video-slot]');
       if (!slot) return;
       const frame = document.createElement('iframe');
@@ -1251,7 +1251,7 @@
       slot.replaceChildren(frame);
       frame.focus();
     });
-    $('[data-zoom]', main).forEach(im => im.onclick = () => { const m = $('#modal'); m.innerHTML = `<div class="in"><div class="mh"><h3>Documento</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><img class="zoom" src="${im.dataset.zoom}" alt=""></div></div>`; openLayer(m); closeable(m); });
+    $$('[data-zoom]', main).forEach(im => im.onclick = () => { const m = $('#modal'); m.innerHTML = `<div class="in"><div class="mh"><h3>Documento</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><img class="zoom" src="${im.dataset.zoom}" alt=""></div></div>`; openLayer(m); closeable(m); });
   }
 
   /* ---------- moldura: busca, tema, app, notificações ---------- */
@@ -1284,4 +1284,7 @@
       if (e.key === '/' && !layer && !e.ctrlKey && !e.metaKey && !e.altKey && !/input|textarea|select/i.test(document.activeElement.tagName) && !document.activeElement.isContentEditable) { e.preventDefault(); openSearch(''); }
     }, true);
   }
+
+  // Controles da interface independentes da carga de dados e do roteamento.
+  chrome();
 })();
