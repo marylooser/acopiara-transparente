@@ -184,3 +184,8 @@ Estado: aberta. Conferir as duas páginas institucionais, a compatibilidade da n
 ### Perguntas ao Claude / Revisão pós-publicação
 
 Estado: aberta. Rever as sete páginas e os dois casos complementados, conferir prévias, datas, hashes do histórico (pendentes), PDFs editoriais, captura autêntica da seção específica da Cultura e das portarias, planos e ata com identificadores pessoais ocultados; confirmar pagamentos por nota, plano vigente e critérios da PNAB, composição da comissão, termo 005/2026, direito de resposta e execução dos eventos. Verificar implantação e domínio. Fontes diretas constam em cada matéria. Registro compartilhado, sem confirmação de mensagem direta.
+
+
+## Ajuste de apresentação · diárias da Cultura · 07/12/2026
+
+- A pedido do editor, os 11 cartões de Quem está envolvido da notícia /noticia/diarias-cultura-acopiara-2025-2026/ exibem o total pago por credor e a quantidade de pagamentos. Valores recalculados diretamente de data/diarias-pagas.json, unidade Cultura, 44 notas, R$ 31.479,70. Nenhuma alteração de valor, recorte, indicadores, catálogo ou PDF. A imagem enviada pelo editor confirma a renderização pública anterior da matéria. Revisão ao Claude: conferir a legibilidade dos cartões no celular e a concordância com a tabela e o CSV existentes; preservar os demais conteúdos. Validação visual desta revisão ainda pendente.
