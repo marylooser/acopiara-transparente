@@ -45,17 +45,34 @@
     main.focus();
     main.scrollIntoView();
   });
+  // A navegação interna usa um único histórico, sem recarregar o documento
+  // ao sair de uma matéria por um link #/ (o HTML tem <base href="/">).
+  function navigationTarget(pathname, search, hash, raw) {
+    const path = pathname.replace(/^\/|\/(?:index\.html)?$/g, '');
+    if (raw.startsWith('#/') || /^#(?:caso|noticia)\//.test(raw)) {
+      const route = raw.replace(/^#\/?/, '');
+      const [name, ...query] = route.split('?');
+      return articleRoute.test(name) ? '/' + name + '/' + (query.length ? '?' + query.join('?') : '') : '/#/' + route;
+    }
+    if (articleRoute.test(path)) return '/' + path + '/' + search + hash;
+    return null;
+  }
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest('a[href]');
-    if (!link || link.target || link.hasAttribute('download') || link.origin !== location.origin) return;
-    if (!articleRoute.test(link.pathname.slice(1).replace(/\/$/, ''))) return;
+    if (!loaded || !link || link.target || link.hasAttribute('download') || link.origin !== location.origin) return;
+    const raw = link.getAttribute('href') || '';
+    // Âncoras de seção e links manipulados pelo próprio componente permanecem nativos.
+    const target = navigationTarget(link.pathname, link.search, link.hash, raw);
+    if (target === null) return;
     event.preventDefault();
-    history.pushState(null, '', link.pathname + link.search + link.hash);
+    if (target !== location.pathname + location.search + location.hash) {
+      history.pushState(null, '', target);
+    }
     route();
   });
-  window.addEventListener('hashchange', route);
-  window.addEventListener('popstate', route);
+  window.addEventListener('hashchange', () => route());
+  window.addEventListener('popstate', () => route());
   mq.addEventListener ? mq.addEventListener('change', e => { M = e.matches; document.body.classList.toggle('m', M); route(true); }) : 0;
 
   /* ---------- roteador ---------- */
@@ -70,6 +87,11 @@
     const [path, qs] = h.split('?'); const [p, ...rest] = path.split('/');
     let a;
     try { a = decodeURIComponent(rest.join('/') || ''); } catch (_) { a = ''; }
+    const canonical = HISTORICO[p + '/' + a]?.canonical;
+    if (typeof canonical === 'string' && articleRoute.test(canonical) && canonical !== p + '/' + a) {
+      history.replaceState(null, '', '/' + canonical + '/' + (qs ? '?' + qs : ''));
+      return route(keep);
+    }
     const published = p === 'caso' ? CASOS.find(item => item.id === a) : p === 'noticia' ? NOT.find(item => item.id === a) : null;
     if (published && fromHash) {
       history.replaceState(null, '', '/' + p + '/' + a + '/' + (qs ? '?' + qs : location.search));
@@ -77,7 +99,6 @@
       history.replaceState(null, '', '/' + location.search + location.hash);
     }
     if (keep !== true && renderedRoute === h) return;
-    renderedRoute = h;
     const current = p === 'caso' ? 'casos' : p === 'noticia' ? 'noticias' : (p === 'pessoa' || p === 'diarias') ? 'pessoas' : p;
     $$('.nav a,.tabbar [data-r]').forEach(n => {
       const on = n.getAttribute('href') === '#/' + current;
@@ -88,8 +109,22 @@
     closeLayer($('#sheet'), false); closeLayer($('#modal'), false); document.body.classList.remove('has-mbar');
     const v = { '': home, casos, caso: () => caso(a), noticias, noticia: () => noticia(a), 'linha-do-tempo': tempo, dinheiro, pessoas, diarias: () => DIARIAS.render(DIARIAS_PAGAS), pessoa: () => pessoa(a), fiscalize, direitos, denuncie, sobre, processos, editorial, acervo, busca: () => { setTimeout(() => openSearch(new URLSearchParams(qs || '').get('q') || ''), 0); return home(); } }[p] || home;
     main.dataset.page = p || 'inicio';
-    main.innerHTML = v(); if (keep !== true) { window.scrollTo({ top: 0, behavior: 'instant' }); main.focus({ preventScroll: true }); }
-    after(p, a, qs); animate(main);
+    // Nunca conservar a matéria anterior quando o renderizador falha.
+    try {
+      main.innerHTML = v();
+      renderedRoute = h;
+    } catch (error) {
+      console.error('Erro ao renderizar rota', h, error);
+      renderedRoute = null;
+      const back = p === 'caso' ? 'casos' : p === 'noticia' ? 'noticias' : '';
+      main.innerHTML = '<section class="block"><div class="wrap"><h1>Não foi possível abrir esta página</h1>' + (published ? '<p>' + esc(published.titulo) + '</p>' : '') + '<p>Tente novamente ou volte à lista.</p><button class="btn ghost" data-retry-route>Recarregar página</button> <a href="#/' + back + '">Voltar à lista</a></div></section>';
+      $('[data-retry-route]', main).onclick = () => route(true);
+    }
+    if (keep !== true) { window.scrollTo({ top: 0, behavior: 'instant' }); main.focus({ preventScroll: true }); }
+    if (renderedRoute === h) {
+      try { after(p, a, qs); } catch (error) { console.error('Erro em controles da rota', h, error); }
+    }
+    animate(main);
     $('#footdoodle').innerHTML = SCENES.footer(); animate($('.foot'));
     const heading = $('h1', main)?.textContent || 'Acopiara Transparente';
     document.title = published ? published.titulo + ' | Acopiara Transparente' : heading.slice(0, 70) + (p ? ' · Acopiara Transparente' : '');
@@ -574,7 +609,7 @@
         ${secao(3, 'Quem está envolvido', envolvidos)}
         ${secao(4, 'Os fatos', (m.leitura_dos_registros ? `<p>${esc(m.leitura_dos_registros)}</p>` : '') + reviewNotes(c) + fatos)}
         ${secao(5, 'Os direitos atingidos', direitosBloco(m.direitos))}
-        ${secao(6, 'O que isso causa à população', `${impactoEditorial(c, 'populacao')}${(c.por_que_importa || []).flatMap(chunk).map(p => `<p>${esc(p)}</p>`).join('')}`)}
+        ${secao(6, 'O que isso causa à população', `${impactoEditorial(c, 'populacao')}${paragraphs(c.por_que_importa).flatMap(chunk).map(p => `<p>${esc(p)}</p>`).join('')}`)}
         ${secao(7, 'O que isso causa ao patrimônio público', `${impactoEditorial(c, 'patrimonio')}${c.valor ? `<p>Valor envolvido: <span class="mk">${brl(c.valor)}</span>${c.valor_rotulo ? ' (' + esc(c.valor_rotulo) + ')' : ''}.</p>` : ''}`)}
         ${secao(8, 'Consequências administrativas e jurídicas', `<div class="lei">${String(m.consequencias || '').split('\n').flatMap(chunk).map(p => `<p>${esc(p)}</p>`).join('')}</div>`)}
         ${secao(9, 'Medidas já tomadas e medidas cabíveis', medidasBloco(m))}
