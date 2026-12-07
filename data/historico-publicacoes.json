@@ -1972,11 +1972,15 @@
     },
     "noticia/codigo-etica-parlamentar-acopiara-2026": {
       "registeredAt": "2026-12-07T22:37:02.173Z",
-      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-07T20:07:00-03:00",
       "events": [
         {
           "at": "2026-12-07T22:37:02.173Z",
           "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        },
+        {
+          "at": "2026-12-07T20:07:00-03:00",
+          "description": "Ampliação integral: 24 artigos explicados, origem e aprovação, dispensa identificada, procedimento ordinário e cassação, participação e fontes. Mantida a primeira publicação."
         }
       ]
     },

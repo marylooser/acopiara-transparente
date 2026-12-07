@@ -192,6 +192,9 @@
       { apos: 3, inicio: 1707, titulo: 'Sheila · orientação para procurar a STDS', tempo: 'a partir de 28:27' },
       { apos: 4, inicio: 2596, titulo: 'Deliberação sobre o projeto do Código de Ética', tempo: 'a partir de 43:16' }
     ],
+    'codigo-etica-parlamentar-acopiara-2026': [
+      { apos: 3, inicio: 2652, titulo: 'Anúncio da aprovação do projeto do Código de Ética', tempo: 'a partir de 44:12' }
+    ],
     'sessao-camara-35a-dezembro-2026': [
       { apos: 1, inicio: 352, titulo: 'Leitura do requerimento sobre as quatro ladeiras', tempo: 'a partir de 05:52' },
       { apos: 4, inicio: 2652, titulo: 'Anúncio da aprovação do projeto do Código de Ética', tempo: 'a partir de 44:12' },

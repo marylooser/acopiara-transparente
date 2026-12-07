@@ -219,3 +219,7 @@ Estado: aberto. Conferir os seguintes registros e a atualização do caso das cr
 - /noticia/comissao-cultura-viva-edital-2025-2026/ → /caso/editais-comissoes-cultura-acopiara/
 - /noticia/pop-som-pagamentos-ata-acopiara/ → /caso/pop-som-ata-regional-acopiara/
 - Validação pública da implantação pendente; conferir contagens e redirecionamentos após a publicação.
+
+## Código de Ética · ampliação integral · 07/12/2026
+
+- Preserva URL, data inicial e catálogo de 47 casos e 30 notícias. Explica os 24 artigos, todos os incisos dos arts. 2º a 5º, sanções e quóruns, procedimento ordinário, rito próprio de perda de mandato, composição do Conselho e participação informada. Texto integral conferido no Diário Oficial 4106, pp. 2–5; Regimento 4062, pp. 45, 46 e 48. Acrescenta recortes de votação previamente preservados, player oficial a partir de 44:12 e fontes. Registros da votação e contrato não reabriram na consulta; R$ 58.050,00 é valor da lista da dispensa, não pagamento. Não alterados dados financeiros, PDFs com fontes, ou outras notícias. Pendentes: ato de indicação, contato com Câmara, contrato integral, PDF editorial e validação pública. Histórico atualizado; prévia corrigida.
