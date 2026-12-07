@@ -175,3 +175,12 @@ Estado: aberta. Conferir as duas páginas institucionais, a compatibilidade da n
 
 - O editor aprovou a inclusão institucional do princípio da didaticidade e dos critérios de transparência pública efetiva, bem como sua aplicação permanente às publicações e avaliações do portal. Preservar a identidade visual e a estrutura existentes. A aprovação não depende de nova alteração de design.
 - Reconferidas as seções institucionais na main. O domínio público permanece inacessível ao ambiente de consulta e não foi retornada execução de implantação associada ao commit consultado. A aprovação editorial está concluída; a validação pública permanece em aberto, sem evidência de falha no site. O pedido de revisão cruzada anterior continua válido.
+
+
+## Cultura · edição 07/12/2026
+
+- Quatro notícias e três casos: /noticia/diarias-cultura-acopiara-2025-2026/, /noticia/aldir-blanc-planos-cultura-acopiara/, /noticia/comissao-cultura-viva-edital-2025-2026/, /noticia/pop-som-pagamentos-ata-acopiara/. Casos: /caso/aldir-blanc-acopiara-execucao/, /caso/editais-comissoes-cultura-acopiara/, /caso/pop-som-ata-regional-acopiara/. Complementa diárias e Festeja, inclui CSV dos 44 pagamentos da Cultura, recortes autênticos preexistentes da lista 2025/2026 e empenhos de festivais, ilustrações reaproveitadas e fontes oficiais. Não altera PDFs com fontes, receitas ou agregado conciliado; revisão de início, balanço e O dinheiro registra recortes sem dupla contagem. Catálogo: 44 casos e 29 notícias. Não houve contato direto; direito de manifestação explícito. Documentos municipais 2025 e plano 2026 examinados anteriormente não reabriram; não atribuir recebimento indevido a agente, nem repasse da associação a representante. A adesão de Pedra Branca não é despesa de Acopiara.
+
+### Perguntas ao Claude / Revisão pós-publicação
+
+Estado: aberta. Rever as sete páginas e os dois casos complementados, conferir prévias, datas, hashes do histórico (pendentes), PDFs editoriais, captura autêntica da seção específica da Cultura e das portarias, planos e ata com identificadores pessoais ocultados; confirmar pagamentos por nota, plano vigente e critérios da PNAB, composição da comissão, termo 005/2026, direito de resposta e execução dos eventos. Verificar implantação e domínio. Fontes diretas constam em cada matéria. Registro compartilhado, sem confirmação de mensagem direta.

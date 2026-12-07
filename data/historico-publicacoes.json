@@ -78,8 +78,7 @@
     },
     "caso/festeja-2026-pop-som": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "f09ef529198894f2bc444308afb0c506a6dd0a7109b671eb131cf6f952933fbe",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -104,6 +103,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Complemento de apuração da Cultura, preservados dados anteriores."
         }
       ]
     },
@@ -1442,8 +1445,7 @@
     },
     "caso/diarias-prefeitura-acopiara": {
       "registeredAt": "2026-11-29T20:28:13-03:00",
-      "updatedAt": "2026-12-01T03:36:19-03:00",
-      "contentHash": "e6f84b2a4218413bd9ea0367992e9a309f4ce76f80201dc5eab93267472a697f",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
       "events": [
         {
           "at": "2026-11-29T20:28:13-03:00",
@@ -1464,6 +1466,10 @@
         {
           "at": "2026-12-01T03:36:19-03:00",
           "description": "Centraliza a manchete no pagamento ou na comparação que os registros comprovam."
+        },
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Complemento de apuração da Cultura, preservados dados anteriores."
         }
       ]
     },
@@ -1802,6 +1808,76 @@
         {
           "at": "2026-12-03",
           "description": "Primeira notícia documental. Registro de data; hora não aferida."
+        }
+      ]
+    },
+    "noticia/diarias-cultura-acopiara-2025-2026": {
+      "registeredAt": "2026-12-07T22:19:01.795Z",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Primeira edição documental; validação pública e PDF pendentes."
+        }
+      ]
+    },
+    "noticia/aldir-blanc-planos-cultura-acopiara": {
+      "registeredAt": "2026-12-07T22:19:01.795Z",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Primeira edição documental; validação pública e PDF pendentes."
+        }
+      ]
+    },
+    "noticia/comissao-cultura-viva-edital-2025-2026": {
+      "registeredAt": "2026-12-07T22:19:01.795Z",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Primeira edição documental; validação pública e PDF pendentes."
+        }
+      ]
+    },
+    "noticia/pop-som-pagamentos-ata-acopiara": {
+      "registeredAt": "2026-12-07T22:19:01.795Z",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Primeira edição documental; validação pública e PDF pendentes."
+        }
+      ]
+    },
+    "caso/aldir-blanc-acopiara-execucao": {
+      "registeredAt": "2026-12-07T22:19:01.795Z",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Primeira edição documental; validação pública e PDF pendentes."
+        }
+      ]
+    },
+    "caso/editais-comissoes-cultura-acopiara": {
+      "registeredAt": "2026-12-07T22:19:01.795Z",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Primeira edição documental; validação pública e PDF pendentes."
+        }
+      ]
+    },
+    "caso/pop-som-ata-regional-acopiara": {
+      "registeredAt": "2026-12-07T22:19:01.795Z",
+      "updatedAt": "2026-12-07T22:19:01.795Z",
+      "events": [
+        {
+          "at": "2026-12-07T22:19:01.795Z",
+          "description": "Primeira edição documental; validação pública e PDF pendentes."
         }
       ]
     }

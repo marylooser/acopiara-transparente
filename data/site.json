@@ -7,6 +7,9 @@
     "Em cada caso, os recortes de documentos trazem em <mark>amarelo</mark> o trecho que sustenta a informação, com o nome do documento e o caminho para conferir."
   ],
   "destaques": [
+    "aldir-blanc-acopiara-execucao",
+    "editais-comissoes-cultura-acopiara",
+    "pop-som-ata-regional-acopiara",
     "donos-das-clinicas",
     "exames-do-estado",
     "saude-gastos-atendimento-2024-2026",
@@ -46,6 +49,10 @@
     {
       "data": "2026-12-03",
       "evento": "Apuração documental da ata de eficiência energética, da reforma da Praça da Cultura e da dispensa para plataforma de contratações; valores de atos, sem novos pagamentos conciliados."
+    },
+    {
+      "data": "2026-12-07",
+      "evento": "Apuração da Cultura: diárias, planos da Aldir Blanc, comissões de seleção e ata regional de eventos. Sem adição de pagamentos à base conciliada."
     }
   ],
   "fluxo": [
@@ -206,6 +213,13 @@
         "paragrafos": [
           "A segunda é o contraste com o que o Município alega. Em juízo, ele afirma \"sérias dificuldades financeiras\" para não contratar psicólogos e assistentes sociais nas escolas nem regularizar o hospital (Anexos 12.01 e 12.10). Nos mesmos meses, há saldo federal da saúde sem gasto registrado, R$ 865 mil foram contratados para dois shows, e o Prefeito declarou publicamente que \"dinheiro tem\" (seção 6.20).",
           "Entre janeiro de 2025 e setembro de 2026, o Município recebeu da União, só nas áreas do quadro, mais de R$ 68,6 milhõeslhões. Cerca de R$ 12 milhões não têm gasto registrado com a fonte correspondente, sendo cerca de R$ 8,6 milhões na saúde. O dinheiro não falta. O que falta é demonstrar onde ele está e transformá-lo em serviço: as ambulâncias, os agentes de saúde, a merenda e as creches que esses valores pagariam."
+        ]
+      },
+      {
+        "titulo": "Cultura: recortes específicos da apuração de 07/12/2026",
+        "paragrafos": [
+          "A base de diárias até 18/11 identifica R$ 31.479,70 pagos pela Cultura, já incluídos nos R$ 327.300,50 do Executivo. A base de fornecedores até setembro registra R$ 2.328.778,61 pagos à Pop Som. Nenhum pagamento novo foi conciliado nesta edição; os agregados por nota, receitas federais e saldos permanecem inalterados.",
+          "A diferença de R$ 10.371,79 entre destinação federal e plano municipal de Cultura Viva é programática; não é prejuízo nem pagamento. A adesão de R$ 3.783.276,10 pertence a Pedra Branca, não à Prefeitura de Acopiara."
         ]
       }
     ],
@@ -667,6 +681,15 @@
         "d": "Treze procedimentos por desacato, desobediência e resistência na gestão atual, um a cada mês e meio.",
         "casos": [
           "desacato"
+        ]
+      },
+      {
+        "t": "Cultura: planos, diárias e serviços de eventos",
+        "d": "R$ 31.479,70 em diárias da pasta (até novembro de 2026) e R$ 2.328.778,61 pagos à Pop Som (até setembro), recortes já existentes na base; diferença programática da Cultura Viva de R$ 10.371,79, não dano apurado. Conferir seleção, execução e prestação de contas.",
+        "casos": [
+          "aldir-blanc-acopiara-execucao",
+          "editais-comissoes-cultura-acopiara",
+          "pop-som-ata-regional-acopiara"
         ]
       }
     ],

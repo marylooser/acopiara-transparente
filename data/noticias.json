@@ -1,5 +1,775 @@
 [
   {
+    "id": "diarias-cultura-acopiara-2025-2026",
+    "data": "2026-12-07",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.acopiara.ce.gov.br/diariaslista.php?secr=23",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Cultura",
+      "Transparência",
+      "Fiscalização"
+    ],
+    "titulo": "Cultura de Acopiara pagou R$ 31,4 mil em diárias, mas lista oficial exibe zero registros",
+    "subtitulo": "44 pagamentos a 11 pessoas foram localizados. Em 2026, até novembro, a despesa já superava a de todo 2025.",
+    "fato": "A Secretaria de Cultura, Esporte, Juventude e Turismo registrou R$ 31.479,70 em 44 pagamentos de diárias civis, de janeiro de 2025 a novembro de 2026. A lista específica de diárias da pasta, em consulta indexada recuperada em 7 de dezembro, exibe zero registros e atualização de 9 de julho de 2024.",
+    "contexto": [
+      "Em 2025, 15 pagamentos somaram R$ 13.810,80. Em 2026, 29 pagamentos somaram R$ 17.668,90 até o corte, aumento nominal de 27,93% em relação ao ano completo anterior. O conjunto do Executivo registra R$ 327.300,50 em 461 pagamentos até 18/11/2026, incluindo previdência.",
+      "Antônio Leandro Florentino Brito recebeu R$ 16.299,50 pela Cultura; Jair Braz Gonçalves, R$ 3.828,60; e Gleirton Dias Figueredo, R$ 3.242,00. O recorte exclui outras secretarias, mesmo quando o credor trabalhou nelas.",
+      "Em 2026, os festivais Sana (duas edições) e Agosto da Juventude somaram R$ 5.835,60. Os motivos declarados incluem ainda Salão do Turismo, formação cultural, seminários, reuniões e cerimônia de posse. A tabela reúne os 44 pagamentos; os históricos abreviados permanecem assim identificados.",
+      "Os quatro pagamentos de Gleirton são R$ 810,50 cada: Sana (10/07), Festival Agosto da Juventude (12/08), formação nos territórios da cultura (14/09) e seminário estadual (04/11). As três primeiras notas explicam os R$ 2.431,50 do recorte até setembro, sem confundi-los com fomento."
+    ],
+    "numeros": [
+      {
+        "n": "R$ 31.479,70",
+        "t": "pagos pela Cultura"
+      },
+      {
+        "n": 44,
+        "t": "pagamentos"
+      },
+      {
+        "n": "R$ 5.835,60",
+        "t": "festivais em 2026"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Beneficiários da Cultura",
+        "linhas": [
+          [
+            "Nome",
+            "Pagamentos",
+            "Total"
+          ],
+          [
+            "Antonio Leandro Florentino Brito",
+            "16",
+            "R$ 16.299,50"
+          ],
+          [
+            "Jair Braz Gonçalves",
+            "7",
+            "R$ 3.828,60"
+          ],
+          [
+            "Gleirton Dias Figueredo",
+            "4",
+            "R$ 3.242,00"
+          ],
+          [
+            "Venicius Alves Teixeira",
+            "5",
+            "R$ 1.902,00"
+          ],
+          [
+            "Genilson Pereira da Silva",
+            "3",
+            "R$ 1.883,40"
+          ],
+          [
+            "Ludmilla Teixeira Peixoto",
+            "1",
+            "R$ 972,60"
+          ],
+          [
+            "Jardel Fernandes Coelho",
+            "3",
+            "R$ 951,00"
+          ],
+          [
+            "Raimunda Jaiane de Souza",
+            "2",
+            "R$ 941,70"
+          ],
+          [
+            "Larissa Almeida Batista",
+            "1",
+            "R$ 648,40"
+          ],
+          [
+            "Francisco Claudemy Eufrasio Silva",
+            "1",
+            "R$ 486,30"
+          ],
+          [
+            "Jhony Ravne Braz da Silva",
+            "1",
+            "R$ 324,20"
+          ]
+        ]
+      },
+      {
+        "titulo": "Gleirton: quatro pagamentos",
+        "linhas": [
+          [
+            "Data",
+            "Finalidade",
+            "Valor"
+          ],
+          [
+            "10/07/2026",
+            "Sana",
+            "R$ 810,50"
+          ],
+          [
+            "12/08/2026",
+            "Festival Agosto da Juventude",
+            "R$ 810,50"
+          ],
+          [
+            "14/09/2026",
+            "Formação nos territórios da cultura",
+            "R$ 810,50"
+          ],
+          [
+            "04/11/2026",
+            "Seminário estadual de política cultural",
+            "R$ 810,50"
+          ]
+        ]
+      }
+    ],
+    "analise": [
+      "Uma viagem para formação ou representação pode ser legítima. A lista pública deveria permitir relacionar a autorização, o pagamento e a prestação de contas, sem exigir que o cidadão reconstrua toda a contabilidade."
+    ],
+    "perguntas": [
+      "Publicar as portarias, convites, relatórios e comprovantes de participação das 44 notas.",
+      "Identificar o resultado institucional de cada viagem e corrigir a lista específica de diárias."
+    ],
+    "casos": [
+      "diarias-prefeitura-acopiara"
+    ],
+    "agentes": [],
+    "orgao_cobrado": "Prefeitura de Acopiara",
+    "documentos": [
+      {
+        "t": "Lista específica da Secretaria de Cultura; consulta indexada, zero registros",
+        "u": "https://www.acopiara.ce.gov.br/diariaslista.php?secr=23"
+      },
+      {
+        "t": "Base individualizada: 461 pagamentos do Executivo",
+        "u": "https://acopiaratransparente.com.br/data/diarias-pagas.json"
+      },
+      {
+        "t": "Pagamentos de diárias civis 2025",
+        "u": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2025&elemento=33901400"
+      },
+      {
+        "t": "Pagamentos de diárias civis 2026",
+        "u": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2026&elemento=33901400"
+      },
+      {
+        "t": "Lei Municipal 2.099/2022",
+        "u": "https://acopiaraprev.com.br/wp-content/uploads/2023/04/Lei-Municipal-2099-2022.pdf"
+      },
+      {
+        "t": "Planilha dos festivais",
+        "u": "https://acopiaratransparente.com.br/data/diarias-festivais-acopiara.csv"
+      },
+      {
+        "t": "Tabela de 44 pagamentos da Cultura",
+        "u": "https://acopiaratransparente.com.br/data/diarias-cultura-2025-2026.csv"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "img/recortes/diarias-prefeitura-lista-2025.webp",
+        "legenda": "A consulta de 29/11/2026 para o exercício 2025 mostra zero registros na lista específica de diárias.",
+        "doc": "Portal da Prefeitura · lista de diárias de 2025",
+        "url": "https://www.acopiara.ce.gov.br/diariaslista.php?Exer=2025"
+      },
+      {
+        "img": "img/recortes/diarias-prefeitura-lista-2026.webp",
+        "legenda": "A consulta para 2026 também mostra zero registros. O cabeçalho informa atualização em 9 de julho de 2024.",
+        "doc": "Portal da Prefeitura · lista de diárias de 2026",
+        "url": "https://www.acopiara.ce.gov.br/diariaslista.php?Exer=2026"
+      },
+      {
+        "img": "img/recortes/diarias-prefeitura-lei-excecoes.webp",
+        "legenda": "Recortes das páginas 1 e 2. A lei pede prova da viagem e justificativa expressa para ultrapassar três diárias em 30 dias.",
+        "doc": "Lei Municipal 2.099/2022 · arts. 4º e 5º",
+        "url": "https://acopiaraprev.com.br/wp-content/uploads/2023/04/Lei-Municipal-2099-2022.pdf"
+      },
+      {
+        "img": "img/recortes/diarias-prefeitura-sana-julho.webp",
+        "legenda": "Em julho, o empenho do secretário Gleirton cita a participação no festival. O texto não descreve uma tarefa no evento. O CPF foi ocultado neste recorte.",
+        "doc": "Portal da Prefeitura · histórico do empenho 08070005",
+        "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=08070005&org=11&uni=02"
+      }
+    ],
+    "materia": {
+      "intro": "A Secretaria de Cultura, Esporte, Juventude e Turismo registrou R$ 31.479,70 em 44 pagamentos de diárias civis, de janeiro de 2025 a novembro de 2026. A lista específica de diárias da pasta, em consulta indexada recuperada em 7 de dezembro, exibe zero registros e atualização de 9 de julho de 2024.",
+      "problema": "O cidadão precisa sair da lista destinada às diárias e consultar empenhos e pagamentos para conhecer viagens e valores. A ausência de registros nessa seção não significa ausência de informação em todo o portal.",
+      "fatos_editoriais": [
+        "Em 2025, 15 pagamentos somaram R$ 13.810,80. Em 2026, 29 pagamentos somaram R$ 17.668,90 até o corte, aumento nominal de 27,93% em relação ao ano completo anterior. O conjunto do Executivo registra R$ 327.300,50 em 461 pagamentos até 18/11/2026, incluindo previdência.",
+        "Antônio Leandro Florentino Brito recebeu R$ 16.299,50 pela Cultura; Jair Braz Gonçalves, R$ 3.828,60; e Gleirton Dias Figueredo, R$ 3.242,00. O recorte exclui outras secretarias, mesmo quando o credor trabalhou nelas.",
+        "Em 2026, os festivais Sana (duas edições) e Agosto da Juventude somaram R$ 5.835,60. Os motivos declarados incluem ainda Salão do Turismo, formação cultural, seminários, reuniões e cerimônia de posse. A tabela reúne os 44 pagamentos; os históricos abreviados permanecem assim identificados.",
+        "Os quatro pagamentos de Gleirton são R$ 810,50 cada: Sana (10/07), Festival Agosto da Juventude (12/08), formação nos territórios da cultura (14/09) e seminário estadual (04/11). As três primeiras notas explicam os R$ 2.431,50 do recorte até setembro, sem confundi-los com fomento."
+      ],
+      "direitos": [
+        {
+          "t": "Entenda a regra",
+          "d": "Lei Municipal 2.099/2022, arts. 4º e 5º: comprovação da viagem e justificativa expressa para exceções ao limite previsto na norma."
+        }
+      ],
+      "efeitos_coletivos": "O morador precisa saber qual atividade de trabalho foi realizada, quem foi beneficiado e quais resultados voltaram para a cidade.",
+      "efeitos_bem_publico": "O cidadão precisa sair da lista destinada às diárias e consultar empenhos e pagamentos para conhecer viagens e valores. A ausência de registros nessa seção não significa ausência de informação em todo o portal.",
+      "consequencias": "Os pagamentos são documentados; presença, tarefas e resultados de cada viagem não foram todos comprovados. A base foi consolidada em 29/11, com último pagamento do Executivo em 18/11. Não se afirma que toda viagem foi irregular.",
+      "tomadas": [
+        "Conferência das fontes e cruzamento dos registros indicados."
+      ],
+      "cabiveis": [
+        "Publicar as portarias, convites, relatórios e comprovantes de participação das 44 notas.",
+        "Identificar o resultado institucional de cada viagem e corrigir a lista específica de diárias."
+      ],
+      "conclusao": "Não houve solicitação direta de esclarecimentos nesta rodada. O portal acolhe manifestações, documentação comprobatória e correções das partes citadas.",
+      "destino_recursos": {
+        "previsto": "Diárias civis, elemento 3.3.90.14.00, para deslocamentos a serviço. Os R$ 31.479,70 são pagamentos, não número de dias nem gastos com passagens.",
+        "usos": "O morador precisa saber qual atividade de trabalho foi realizada, quem foi beneficiado e quais resultados voltaram para a cidade.",
+        "fontes": [
+          {
+            "titulo": "Lista específica da Secretaria de Cultura; consulta indexada, zero registros",
+            "url": "https://www.acopiara.ce.gov.br/diariaslista.php?secr=23",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Base individualizada: 461 pagamentos do Executivo",
+            "url": "https://acopiaratransparente.com.br/data/diarias-pagas.json",
+            "tipo": "base do projeto"
+          },
+          {
+            "titulo": "Pagamentos de diárias civis 2025",
+            "url": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2025&elemento=33901400",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Pagamentos de diárias civis 2026",
+            "url": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2026&elemento=33901400",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Lei Municipal 2.099/2022",
+            "url": "https://acopiaraprev.com.br/wp-content/uploads/2023/04/Lei-Municipal-2099-2022.pdf",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Planilha dos festivais",
+            "url": "https://acopiaratransparente.com.br/data/diarias-festivais-acopiara.csv",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Tabela de 44 pagamentos da Cultura",
+            "url": "https://acopiaratransparente.com.br/data/diarias-cultura-2025-2026.csv",
+            "tipo": "seleção da base"
+          }
+        ]
+      },
+      "leitura_editorial": {
+        "titulo": "Nossa leitura",
+        "paragrafos": [
+          "Uma viagem para formação ou representação pode ser legítima. A lista pública deveria permitir relacionar a autorização, o pagamento e a prestação de contas, sem exigir que o cidadão reconstrua toda a contabilidade.",
+          "Os pagamentos são documentados; presença, tarefas e resultados de cada viagem não foram todos comprovados. A base foi consolidada em 29/11, com último pagamento do Executivo em 18/11. Não se afirma que toda viagem foi irregular."
+        ]
+      }
+    }
+  },
+  {
+    "id": "aldir-blanc-planos-cultura-acopiara",
+    "data": "2026-12-07",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.gov.br/cultura/pt-br/acesso-a-informacao/legislacao-e-normativas/portaria-no-80-de-27-de-outubro-de-2023",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Cultura",
+      "Transparência",
+      "Fiscalização"
+    ],
+    "titulo": "Plano cultural de Acopiara prevê R$ 10,3 mil a menos que a destinação federal à Cultura Viva",
+    "subtitulo": "Tabela federal do primeiro ciclo indica R$ 90.371,79; plano de 2025 prevê R$ 80 mil. Em 2026, outro plano remanejou R$ 30 mil.",
+    "fato": "A Portaria MinC 80/2023 indica R$ 90.371,79 para a Cultura Viva de Acopiara, de um total de R$ 361.487,15. O plano municipal disponibilizado em março de 2025 prevê R$ 80 mil nessa categoria, diferença programática de R$ 10.371,79.",
+    "contexto": [
+      "O primeiro plano prevê R$ 163.487,15 de fomento, R$ 80 mil de Cultura Viva, R$ 20 mil de prêmios, R$ 80 mil de reforma, R$ 11.100 de assessoria e R$ 6.900 de pareceristas.",
+      "O segundo plano, nº 30882120250002-023109, totaliza R$ 354.732,34. Na edição 3947 de 16/04/2026, o plano alterado registra R$ 60 mil para Pontos de Cultura e R$ 141.425,55 para obras, reformas e equipamentos, em vez de R$ 90 mil e R$ 111.425,55. A ata 10/2026 do Conselho é indicada como fundamento da alteração.",
+      "No segundo ciclo, o valor está abaixo de R$ 360 mil; a vinculação mínima de 25% não pode ser automaticamente aplicada a esse ciclo. A mudança de destinação de R$ 30 mil não é, por si, irregular.",
+      "O plano alterado também prevê R$ 135.573,18 para fomento e R$ 17.733,61 para operacionalização. A previsão não comprova ingresso ou pagamento. Os originais municipais foram examinados em rodada anterior, mas não reabriram nesta consulta; a tabela federal foi reconferida."
+    ],
+    "numeros": [
+      {
+        "n": "R$ 10.371,79",
+        "t": "diferença programática"
+      },
+      {
+        "n": "R$ 30 mil",
+        "t": "remanejados no plano de 2026"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Primeiro ciclo",
+        "linhas": [
+          [
+            "Tabela federal",
+            "Plano municipal",
+            "Diferença"
+          ],
+          [
+            "R$ 90.371,79",
+            "R$ 80.000,00",
+            "R$ 10.371,79"
+          ]
+        ]
+      },
+      {
+        "titulo": "Segundo ciclo: alteração de destinação",
+        "linhas": [
+          [
+            "Ação",
+            "Antes",
+            "Depois"
+          ],
+          [
+            "Pontos de Cultura",
+            "R$ 90.000",
+            "R$ 60.000"
+          ],
+          [
+            "Obras, reformas e equipamentos",
+            "R$ 111.425,55",
+            "R$ 141.425,55"
+          ]
+        ]
+      }
+    ],
+    "analise": [
+      "A Prefeitura deve explicar a diferença do primeiro ciclo e mostrar quais investimentos receberam o remanejamento do segundo."
+    ],
+    "perguntas": [
+      "Divulgar os planos vigentes e todas as retificações.",
+      "Apresentar a ata 10/2026, extratos, empenhos, pagamentos e resultados por ação.",
+      "Esclarecer a aplicação da destinação de R$ 90.371,79 à Cultura Viva no primeiro ciclo."
+    ],
+    "casos": [
+      "aldir-blanc-acopiara-execucao"
+    ],
+    "agentes": [],
+    "orgao_cobrado": "Prefeitura de Acopiara",
+    "documentos": [
+      {
+        "t": "Portaria MinC 80/2023, tabela de Acopiara",
+        "u": "https://www.gov.br/cultura/pt-br/acesso-a-informacao/legislacao-e-normativas/portaria-no-80-de-27-de-outubro-de-2023"
+      },
+      {
+        "t": "Plano municipal, 10/03/2025",
+        "u": "https://www.acopiara.ce.gov.br/arquivos/548/EDITAL_022025_2025_0000001.pdf"
+      },
+      {
+        "t": "Plano alterado, Diário Oficial 3947, pp. 2–3, 16/04/2026",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/375FA5CB#page=2"
+      },
+      {
+        "t": "Resultado final do edital 04/2025",
+        "u": "https://www.acopiara.ce.gov.br/arquivos/562/EDITAL_04_2025_0000001.pdf"
+      },
+      {
+        "t": "Resultado final edital 03/2026, Diário Oficial 4075 p. 1",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/EF725453#page=1"
+      }
+    ],
+    "recortes": [],
+    "materia": {
+      "intro": "A Portaria MinC 80/2023 indica R$ 90.371,79 para a Cultura Viva de Acopiara, de um total de R$ 361.487,15. O plano municipal disponibilizado em março de 2025 prevê R$ 80 mil nessa categoria, diferença programática de R$ 10.371,79.",
+      "problema": "É necessário reconciliar o plano local com a destinação federal e verificar se outras ações elegíveis ou retificações completaram o montante.",
+      "fatos_editoriais": [
+        "O primeiro plano prevê R$ 163.487,15 de fomento, R$ 80 mil de Cultura Viva, R$ 20 mil de prêmios, R$ 80 mil de reforma, R$ 11.100 de assessoria e R$ 6.900 de pareceristas.",
+        "O segundo plano, nº 30882120250002-023109, totaliza R$ 354.732,34. Na edição 3947 de 16/04/2026, o plano alterado registra R$ 60 mil para Pontos de Cultura e R$ 141.425,55 para obras, reformas e equipamentos, em vez de R$ 90 mil e R$ 111.425,55. A ata 10/2026 do Conselho é indicada como fundamento da alteração.",
+        "No segundo ciclo, o valor está abaixo de R$ 360 mil; a vinculação mínima de 25% não pode ser automaticamente aplicada a esse ciclo. A mudança de destinação de R$ 30 mil não é, por si, irregular.",
+        "O plano alterado também prevê R$ 135.573,18 para fomento e R$ 17.733,61 para operacionalização. A previsão não comprova ingresso ou pagamento. Os originais municipais foram examinados em rodada anterior, mas não reabriram nesta consulta; a tabela federal foi reconferida."
+      ],
+      "direitos": [
+        {
+          "t": "Entenda a regra",
+          "d": "Portaria MinC 80/2023 e regras do ciclo correspondente da Política Nacional Aldir Blanc (Lei 14.399/2022)."
+        }
+      ],
+      "efeitos_coletivos": "O orçamento reservado aos pontos culturais afeta quantos projetos podem ser atendidos. A prestação de contas precisa indicar o valor destinado e a efetiva execução.",
+      "efeitos_bem_publico": "É necessário reconciliar o plano local com a destinação federal e verificar se outras ações elegíveis ou retificações completaram o montante.",
+      "consequencias": "A diferença entre a tabela federal e o plano não prova desvio ou descumprimento financeiro: faltam repasses, retificações, extratos, classificação e prestação de contas.",
+      "tomadas": [
+        "Conferência das fontes e cruzamento dos registros indicados."
+      ],
+      "cabiveis": [
+        "Divulgar os planos vigentes e todas as retificações.",
+        "Apresentar a ata 10/2026, extratos, empenhos, pagamentos e resultados por ação.",
+        "Esclarecer a aplicação da destinação de R$ 90.371,79 à Cultura Viva no primeiro ciclo."
+      ],
+      "conclusao": "Não houve solicitação direta de esclarecimentos nesta rodada. O portal acolhe manifestações, documentação comprobatória e correções das partes citadas.",
+      "destino_recursos": {
+        "previsto": "Recursos federais vinculados ao fomento cultural, conforme os planos de ação e regras de cada ciclo.",
+        "usos": "O orçamento reservado aos pontos culturais afeta quantos projetos podem ser atendidos. A prestação de contas precisa indicar o valor destinado e a efetiva execução.",
+        "fontes": [
+          {
+            "titulo": "Portaria MinC 80/2023, tabela de Acopiara",
+            "url": "https://www.gov.br/cultura/pt-br/acesso-a-informacao/legislacao-e-normativas/portaria-no-80-de-27-de-outubro-de-2023",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Plano municipal, 10/03/2025",
+            "url": "https://www.acopiara.ce.gov.br/arquivos/548/EDITAL_022025_2025_0000001.pdf",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Plano alterado, Diário Oficial 3947, pp. 2–3, 16/04/2026",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/375FA5CB#page=2",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Resultado final do edital 04/2025",
+            "url": "https://www.acopiara.ce.gov.br/arquivos/562/EDITAL_04_2025_0000001.pdf",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Resultado final edital 03/2026, Diário Oficial 4075 p. 1",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/EF725453#page=1",
+            "tipo": "documento oficial"
+          }
+        ]
+      },
+      "leitura_editorial": {
+        "titulo": "Nossa leitura",
+        "paragrafos": [
+          "A Prefeitura deve explicar a diferença do primeiro ciclo e mostrar quais investimentos receberam o remanejamento do segundo.",
+          "A diferença entre a tabela federal e o plano não prova desvio ou descumprimento financeiro: faltam repasses, retificações, extratos, classificação e prestação de contas."
+        ]
+      }
+    }
+  },
+  {
+    "id": "comissao-cultura-viva-edital-2025-2026",
+    "data": "2026-12-07",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://www.acopiara.ce.gov.br/arquivos/550/PORTARIA_02_2025_0000001.pdf",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Cultura",
+      "Transparência",
+      "Fiscalização"
+    ],
+    "titulo": "Acopiara designou nova comissão em 2026 para edital cultural com resultado final em 2025",
+    "subtitulo": "A portaria de julho mantém a referência ao edital 04/2025 e a numeração 02/2025. Prefeitura precisa explicar a nova designação.",
+    "fato": "Em 8 de julho de 2026, Gleirton Dias Figueredo assinou a Portaria 02/2025-SCEJUT, designando por 120 dias uma comissão de seleção para o Edital 04/2025 de Cultura Viva. O portal da própria Secretaria lista o resultado final desse edital em maio de 2025.",
+    "contexto": [
+      "A portaria de março de 2025, anteriormente examinada, indicava Raimunda Jaiane de Souza, Jair Braz Gonçalves, Francisco Gustavo Azevedo Cavalcante e Aluizio Lendl Bezerra. A versão de julho de 2026 identifica Raimunda Jaiane, Ludmilla Teixeira Peixoto, Messias Pinheiro de Oliveira e Gulcimar Pedro da Silva.",
+      "O histórico oficial da Secretaria registra o início da gestão de Gleirton em 07/07/2026, um dia antes da nova portaria. O Diário Oficial de 09/07, edição 4005, p. 5, confirma a referência ao edital, a composição e a assinatura.",
+      "A associação de Apoio ao Protagonismo Juvenil aparece em resultado público de inscrições na Teia Estadual de novembro de 2025 com Gleirton como representante. A base financeira do projeto registra R$ 25 mil empenhados e R$ 17.500 pagos à associação, sob objeto referente ao termo 005/2026. Isso é despesa da entidade, não pagamento pessoal ao representante; o vínculo contemporâneo ao termo depende dos atos da associação e do instrumento integral.",
+      "A base também agrega R$ 14 mil associados a despesas da Cultura em nome de Gleirton em 2025. Sem individualizar as notas, o edital, a elegibilidade e a identidade dos proponentes, não se atribui recebimento indevido nem conflito de interesse comprovado. O ato de 2025 foi examinado anteriormente; não foi possível reabrir seu PDF nesta rodada."
+    ],
+    "numeros": [
+      {
+        "n": "120 dias",
+        "t": "prazo da comissão de 2026"
+      },
+      {
+        "n": "04/2025",
+        "t": "edital citado"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Comissões identificadas",
+        "linhas": [
+          [
+            "Março de 2025",
+            "Julho de 2026"
+          ],
+          [
+            "Raimunda Jaiane de Souza",
+            "Raimunda Jaiane de Souza"
+          ],
+          [
+            "Jair Braz Gonçalves",
+            "Ludmilla Teixeira Peixoto"
+          ],
+          [
+            "Francisco Gustavo Azevedo Cavalcante",
+            "Messias Pinheiro de Oliveira"
+          ],
+          [
+            "Aluizio Lendl Bezerra",
+            "Gulcimar Pedro da Silva"
+          ]
+        ]
+      }
+    ],
+    "analise": [
+      "A transparência do processo seletivo deve permitir reconstruir cada etapa, inclusive a substituição dos julgadores."
+    ],
+    "perguntas": [
+      "Qual foi a finalidade da portaria de julho de 2026?",
+      "Houve retificação, reabertura, novo julgamento ou substituição de comissão?",
+      "Divulgar atas, fichas de avaliação, declarações de impedimento, termos e pagamentos por edital."
+    ],
+    "casos": [
+      "editais-comissoes-cultura-acopiara"
+    ],
+    "agentes": [],
+    "orgao_cobrado": "Prefeitura de Acopiara",
+    "documentos": [
+      {
+        "t": "Portaria 02/2025-SCEJUT, 20/03/2025",
+        "u": "https://www.acopiara.ce.gov.br/arquivos/550/PORTARIA_02_2025_0000001.pdf"
+      },
+      {
+        "t": "Portaria 02/2025-SCEJUT, 08/07/2026, publicação 09/07/2026",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/E1B02460"
+      },
+      {
+        "t": "Resultado final do edital 04/2025",
+        "u": "https://www.acopiara.ce.gov.br/arquivos/562/EDITAL_04_2025_0000001.pdf"
+      },
+      {
+        "t": "Histórico de gestores e editais da Secretaria",
+        "u": "https://www.acopiara.ce.gov.br/secretaria.php?sec=23"
+      },
+      {
+        "t": "Resultado final de inscrições da Teia Estadual, novembro de 2025",
+        "u": "https://mapacultural.pindoretama.ce.gov.br/files/opportunity/7231/resultado-final-teia.pdf#page=3"
+      },
+      {
+        "t": "Base consolidada de empenhos e pagamentos do projeto, corte setembro de 2026",
+        "u": "https://acopiaratransparente.com.br/data/dinheiro.json"
+      }
+    ],
+    "recortes": [],
+    "materia": {
+      "intro": "Em 8 de julho de 2026, Gleirton Dias Figueredo assinou a Portaria 02/2025-SCEJUT, designando por 120 dias uma comissão de seleção para o Edital 04/2025 de Cultura Viva. O portal da própria Secretaria lista o resultado final desse edital em maio de 2025.",
+      "problema": "A cronologia deixa em aberto a razão de uma nova seleção ou comissão depois do resultado final. O ato não explica se houve reabertura, correção material ou outra providência.",
+      "fatos_editoriais": [
+        "A portaria de março de 2025, anteriormente examinada, indicava Raimunda Jaiane de Souza, Jair Braz Gonçalves, Francisco Gustavo Azevedo Cavalcante e Aluizio Lendl Bezerra. A versão de julho de 2026 identifica Raimunda Jaiane, Ludmilla Teixeira Peixoto, Messias Pinheiro de Oliveira e Gulcimar Pedro da Silva.",
+        "O histórico oficial da Secretaria registra o início da gestão de Gleirton em 07/07/2026, um dia antes da nova portaria. O Diário Oficial de 09/07, edição 4005, p. 5, confirma a referência ao edital, a composição e a assinatura.",
+        "A associação de Apoio ao Protagonismo Juvenil aparece em resultado público de inscrições na Teia Estadual de novembro de 2025 com Gleirton como representante. A base financeira do projeto registra R$ 25 mil empenhados e R$ 17.500 pagos à associação, sob objeto referente ao termo 005/2026. Isso é despesa da entidade, não pagamento pessoal ao representante; o vínculo contemporâneo ao termo depende dos atos da associação e do instrumento integral.",
+        "A base também agrega R$ 14 mil associados a despesas da Cultura em nome de Gleirton em 2025. Sem individualizar as notas, o edital, a elegibilidade e a identidade dos proponentes, não se atribui recebimento indevido nem conflito de interesse comprovado. O ato de 2025 foi examinado anteriormente; não foi possível reabrir seu PDF nesta rodada."
+      ],
+      "direitos": [
+        {
+          "t": "Entenda a regra",
+          "d": "Impessoalidade e publicidade (CF, art. 37); regras de impedimento previstas nos próprios editais e regime de fomento aplicável."
+        }
+      ],
+      "efeitos_coletivos": "Os artistas precisam saber quem julgou as inscrições, quais critérios foram utilizados e se o resultado de 2025 foi mantido.",
+      "efeitos_bem_publico": "A cronologia deixa em aberto a razão de uma nova seleção ou comissão depois do resultado final. O ato não explica se houve reabertura, correção material ou outra providência.",
+      "consequencias": "Não há prova de que a nova comissão tenha alterado os resultados ou beneficiado alguém. A coincidência de numeração pode ser erro material; a conclusão depende do processo integral.",
+      "tomadas": [
+        "Conferência das fontes e cruzamento dos registros indicados."
+      ],
+      "cabiveis": [
+        "Qual foi a finalidade da portaria de julho de 2026?",
+        "Houve retificação, reabertura, novo julgamento ou substituição de comissão?",
+        "Divulgar atas, fichas de avaliação, declarações de impedimento, termos e pagamentos por edital."
+      ],
+      "conclusao": "Não houve solicitação direta de esclarecimentos nesta rodada. O portal acolhe manifestações, documentação comprobatória e correções das partes citadas.",
+      "destino_recursos": {
+        "previsto": "Seleção de pontos e projetos culturais, conforme edital e plano da PNAB; eventuais pagamentos devem ser vinculados a cada termo.",
+        "usos": "Os artistas precisam saber quem julgou as inscrições, quais critérios foram utilizados e se o resultado de 2025 foi mantido.",
+        "fontes": [
+          {
+            "titulo": "Portaria 02/2025-SCEJUT, 20/03/2025",
+            "url": "https://www.acopiara.ce.gov.br/arquivos/550/PORTARIA_02_2025_0000001.pdf",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Portaria 02/2025-SCEJUT, 08/07/2026, publicação 09/07/2026",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/E1B02460",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Resultado final do edital 04/2025",
+            "url": "https://www.acopiara.ce.gov.br/arquivos/562/EDITAL_04_2025_0000001.pdf",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Histórico de gestores e editais da Secretaria",
+            "url": "https://www.acopiara.ce.gov.br/secretaria.php?sec=23",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Resultado final de inscrições da Teia Estadual, novembro de 2025",
+            "url": "https://mapacultural.pindoretama.ce.gov.br/files/opportunity/7231/resultado-final-teia.pdf#page=3",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Base consolidada de empenhos e pagamentos do projeto, corte setembro de 2026",
+            "url": "https://acopiaratransparente.com.br/data/dinheiro.json",
+            "tipo": "base do projeto"
+          }
+        ]
+      },
+      "leitura_editorial": {
+        "titulo": "Nossa leitura",
+        "paragrafos": [
+          "A transparência do processo seletivo deve permitir reconstruir cada etapa, inclusive a substituição dos julgadores.",
+          "Não há prova de que a nova comissão tenha alterado os resultados ou beneficiado alguém. A coincidência de numeração pode ser erro material; a conclusão depende do processo integral."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pop-som-pagamentos-ata-acopiara",
+    "data": "2026-12-07",
+    "veiculo": "Apuração documental Acopiara Transparente",
+    "url": "https://acopiaratransparente.com.br/data/dinheiro.json",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Cultura",
+      "Transparência",
+      "Fiscalização"
+    ],
+    "titulo": "Pop Som recebeu R$ 2,32 milhões de Acopiara até setembro de 2026",
+    "subtitulo": "Base financeira registra 60 empenhos. Ata de eventos de 2025 também foi usada por Pedra Branca.",
+    "fato": "A Karine Almeida de Araújo Ltda. (Pop Som, CNPJ 44.444.145/0001-57) registra R$ 2.328.778,61 pagos por Acopiara até setembro de 2026, segundo a base consolidada de despesas do projeto.",
+    "contexto": [
+      "A base agrega 60 empenhos: R$ 2.984.982,64 brutos, R$ 13.174,90 anulados, R$ 2.971.807,74 líquidos e R$ 2.328.778,61 pagos. A diferença de R$ 643.029,13 não comprova dívida exigível sem conciliação de liquidações.",
+      "Os empenhos líquidos por exercício somam R$ 1.471.604,26 em 2025 e R$ 1.500.203,48 em 2026 até setembro. A rubrica agregada inclui serviços de eventos para várias secretarias.",
+      "A ata 2025.07.04.01, assinada em 04/07/2025, tem a Secretaria de Cultura de Acopiara como gerenciadora. A primeira página identifica Antônio Leandro Florentino Brito e Karine Almeida de Araújo como signatários e prevê 12 meses. A cópia de 32 páginas foi localizada em Iguatu; o extrato consultado anteriormente registra R$ 8.104.711,77.",
+      "O TCE identifica Pedra Branca, e não Acopiara, como município aderente do processo 096/2026, valor R$ 3.783.276,10. A publicação em julho de 2026 ocorreu depois do término inicial da ata, sem que isso demonstre a data da autorização ou a inexistência de prorrogação. O valor não integra a conta municipal de Acopiara."
+    ],
+    "numeros": [
+      {
+        "n": "R$ 2.328.778,61",
+        "t": "pagos até setembro"
+      },
+      {
+        "n": 60,
+        "t": "empenhos registrados"
+      },
+      {
+        "n": "R$ 3.783.276,10",
+        "t": "adesão de Pedra Branca, não despesa local"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Despesas consolidadas em Acopiara",
+        "linhas": [
+          [
+            "Fase",
+            "Valor"
+          ],
+          [
+            "Empenhos brutos",
+            "R$ 2.984.982,64"
+          ],
+          [
+            "Anulações",
+            "R$ 13.174,90"
+          ],
+          [
+            "Empenhos líquidos",
+            "R$ 2.971.807,74"
+          ],
+          [
+            "Pagamentos",
+            "R$ 2.328.778,61"
+          ]
+        ]
+      }
+    ],
+    "analise": [
+      "A conta da empresa em Acopiara e o controle das adesões regionais devem ser examinados separadamente, com quantitativos por item."
+    ],
+    "perguntas": [
+      "Divulgar as notas, ordens de serviço, atestes e preços unitários dos 60 empenhos.",
+      "Apresentar eventuais prorrogações da ata e autorizações de adesão por item.",
+      "Identificar os fiscais dos contratos e eventos efetivamente realizados."
+    ],
+    "casos": [
+      "festeja-2026-pop-som",
+      "pop-som-ata-regional-acopiara"
+    ],
+    "agentes": [],
+    "orgao_cobrado": "Prefeitura de Acopiara",
+    "documentos": [
+      {
+        "t": "Base consolidada de empenhos e pagamentos do projeto, corte setembro de 2026",
+        "u": "https://acopiaratransparente.com.br/data/dinheiro.json"
+      },
+      {
+        "t": "Ata 2025.07.04.01, 32 páginas, pregão PE-021/2025, cópia no portal de Iguatu",
+        "u": "https://s3.amazonaws.com/portalleg-producao/ce_pm_iguatu/atarp2025.07.04.01.pdf"
+      },
+      {
+        "t": "TCE-CE, adesão de Pedra Branca 003/2026-AD",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/registro_preco/detalhes/proc/272751/licit/14668"
+      },
+      {
+        "t": "Lei 14.133/2021, arts. 84 e 86",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "recortes": [],
+    "materia": {
+      "intro": "A Karine Almeida de Araújo Ltda. (Pop Som, CNPJ 44.444.145/0001-57) registra R$ 2.328.778,61 pagos por Acopiara até setembro de 2026, segundo a base consolidada de despesas do projeto.",
+      "problema": "É necessário vincular cada pagamento aos eventos, quantitativos e serviços entregues. O valor global de uma ata não é despesa realizada.",
+      "fatos_editoriais": [
+        "A base agrega 60 empenhos: R$ 2.984.982,64 brutos, R$ 13.174,90 anulados, R$ 2.971.807,74 líquidos e R$ 2.328.778,61 pagos. A diferença de R$ 643.029,13 não comprova dívida exigível sem conciliação de liquidações.",
+        "Os empenhos líquidos por exercício somam R$ 1.471.604,26 em 2025 e R$ 1.500.203,48 em 2026 até setembro. A rubrica agregada inclui serviços de eventos para várias secretarias.",
+        "A ata 2025.07.04.01, assinada em 04/07/2025, tem a Secretaria de Cultura de Acopiara como gerenciadora. A primeira página identifica Antônio Leandro Florentino Brito e Karine Almeida de Araújo como signatários e prevê 12 meses. A cópia de 32 páginas foi localizada em Iguatu; o extrato consultado anteriormente registra R$ 8.104.711,77.",
+        "O TCE identifica Pedra Branca, e não Acopiara, como município aderente do processo 096/2026, valor R$ 3.783.276,10. A publicação em julho de 2026 ocorreu depois do término inicial da ata, sem que isso demonstre a data da autorização ou a inexistência de prorrogação. O valor não integra a conta municipal de Acopiara."
+      ],
+      "direitos": [
+        {
+          "t": "Entenda a regra",
+          "d": "Lei 14.133/2021, arts. 84 e 86: vigência, eventual prorrogação vantajosa e limites quantitativos de adesões por item."
+        }
+      ],
+      "efeitos_coletivos": "O cidadão precisa saber quais eventos receberam estruturas, serviços e valores, e se foram atestados conforme o contratado.",
+      "efeitos_bem_publico": "É necessário vincular cada pagamento aos eventos, quantitativos e serviços entregues. O valor global de uma ata não é despesa realizada.",
+      "consequencias": "Não se somam valores de atas, adesões de terceiros e pagamentos. Não foram conferidas individualmente as 60 notas ou todos os itens de adesões, nem se comprovou sobrepreço.",
+      "tomadas": [
+        "Conferência das fontes e cruzamento dos registros indicados."
+      ],
+      "cabiveis": [
+        "Divulgar as notas, ordens de serviço, atestes e preços unitários dos 60 empenhos.",
+        "Apresentar eventuais prorrogações da ata e autorizações de adesão por item.",
+        "Identificar os fiscais dos contratos e eventos efetivamente realizados."
+      ],
+      "conclusao": "Não houve solicitação direta de esclarecimentos nesta rodada. O portal acolhe manifestações, documentação comprobatória e correções das partes citadas.",
+      "destino_recursos": {
+        "previsto": "Serviços de planejamento, promoção, logística e execução de eventos; a fonte específica de cada despesa depende da nota e do contrato.",
+        "usos": "O cidadão precisa saber quais eventos receberam estruturas, serviços e valores, e se foram atestados conforme o contratado.",
+        "fontes": [
+          {
+            "titulo": "Base consolidada de empenhos e pagamentos do projeto, corte setembro de 2026",
+            "url": "https://acopiaratransparente.com.br/data/dinheiro.json",
+            "tipo": "base do projeto"
+          },
+          {
+            "titulo": "Ata 2025.07.04.01, 32 páginas, pregão PE-021/2025, cópia no portal de Iguatu",
+            "url": "https://s3.amazonaws.com/portalleg-producao/ce_pm_iguatu/atarp2025.07.04.01.pdf",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "TCE-CE, adesão de Pedra Branca 003/2026-AD",
+            "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/registro_preco/detalhes/proc/272751/licit/14668",
+            "tipo": "documento oficial"
+          },
+          {
+            "titulo": "Lei 14.133/2021, arts. 84 e 86",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "tipo": "documento oficial"
+          }
+        ]
+      },
+      "leitura_editorial": {
+        "titulo": "Nossa leitura",
+        "paragrafos": [
+          "A conta da empresa em Acopiara e o controle das adesões regionais devem ser examinados separadamente, com quantitativos por item.",
+          "Não se somam valores de atas, adesões de terceiros e pagamentos. Não foram conferidas individualmente as 60 notas ou todos os itens de adesões, nem se comprovou sobrepreço."
+        ]
+      }
+    }
+  },
+  {
     "id": "plataforma-licitacoes-xgov-2026",
     "data": "2026-12-03",
     "fonte_data": "2026-10-19",
