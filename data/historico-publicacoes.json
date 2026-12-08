@@ -2030,11 +2030,15 @@
     },
     "noticia/natal-de-luz-acopiara-2026": {
       "registeredAt": "2026-12-08T09:46:00Z",
-      "updatedAt": "2026-12-08T09:46:00Z",
+      "updatedAt": "2026-12-08",
       "events": [
         {
           "at": "2026-12-08T09:46:00Z",
           "description": "Primeira edição: calendário natalino, dispensa, limite legal, fomento, crítica editorial e questões de fiscalização. Fornecedor e pagamentos pendentes."
+        },
+        {
+          "at": "2026-12-08",
+          "description": "Título ajustado por aprovação editorial, sem alteração da apuração."
         }
       ]
     }

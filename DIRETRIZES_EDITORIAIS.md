@@ -69,3 +69,7 @@ A estrutura de dez seções é um modelo de apoio, não um roteiro obrigatório.
 No site, o formato temático é opt-in por publicação, com `formato_editorial` e `estrutura_editorial` (grupos contíguos de fatos, IDs estáveis, quadros por grupo e incisos estruturados). O esquema legado permanece como fallback. A redação pode adotar outro arranjo fundamentado sem mudar a identidade visual. Não duplicar a narrativa entre os blocos, nem encaixar artificialmente dinheiro, patrimônio, crime ou dano onde não sejam parte da pauta. Em matérias jurídicas, evitar equiparar denúncia a culpa; em pautas financeiras, manter a regra de conciliação.
 
 Referências: José Marques de Melo e Francisco de Assis, [Gêneros e formatos jornalísticos: um modelo classificatório](https://www.scielo.br/j/interc/a/YYXs6KPXhp8d7pRvJvnRjDR/?lang=pt), Intercom, 2016; [Manual de Comunicação do Senado — Qualidade da informação](https://www12.senado.leg.br/manualdecomunicacao/diretrizes/qualidade-da-informacao) e [Cobertura jornalística](https://www12.senado.leg.br/manualdecomunicacao/diretrizes/cobertura-jornalistica). A matriz é adaptação editorial própria, não reprodução literal da classificação acadêmica.
+
+## Pontuação das manchetes
+
+Priorizar títulos em uma frase direta, com verbo e conexão lógica entre fato, contraste e contexto. Evitar dois-pontos nas manchetes e títulos de casos, notícias e artes derivadas; usar somente quando indispensável à clareza ou à fidelidade a uma citação. Aplicar prospectivamente e em revisões pontuais, sem alterar em massa títulos históricos nem URLs.
