@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "publications": [
+    {
+      "id": "sessao-camara-36a-dezembro-2026",
+      "kind": "noticia",
+      "title": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-36a-dezembro-2026.pdf",
+      "pages": 3,
+      "bytes": 452761,
+      "sha256": "0b940cfb8b528589d017eb23219b5f7f6ffe6d192a03ed9b5edfbbca3f8ae3c0",
+      "exported": "2026-12-08"
+    },
+    {
+      "id": "sessao-camara-35a-dezembro-2026",
+      "kind": "noticia",
+      "title": "Câmara aprova projeto do Código de Ética e pede conserto de quatro ladeiras. As notas das 40 casas continuam sem aparecer",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-35a-dezembro-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-35a-dezembro-2026.pdf",
+      "pages": 5,
+      "bytes": 922068,
+      "sha256": "eb78e7d227677e1b094115c1db1a32fdbf29764e88fa08970a74eabd58928eed",
+      "exported": "2026-12-08"
+    },
     {
       "id": "sessao-camara-mcmv-01-12-2026",
       "kind": "noticia",
@@ -10,17 +32,6 @@
       "pages": 5,
       "bytes": 33029,
       "sha256": "033a00d2b189d454d29c3c129bb2ab128499c8f1d2cfeabb683ff8c916bbff9a",
-      "exported": "2026-12-02"
-    },
-    {
-      "id": "sessao-camara-35a-dezembro-2026",
-      "kind": "noticia",
-      "title": "Câmara de Acopiara cobra reparo em quatro ladeiras rurais. Falta a Prefeitura dizer quando",
-      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-35a-dezembro-2026/",
-      "pdf": "publicacoes/noticia-sessao-camara-35a-dezembro-2026.pdf",
-      "pages": 4,
-      "bytes": 766417,
-      "sha256": "392a891a26facd1d5ddf1d186489fea9edecf19d17cbf568daf670f3411a75c8",
       "exported": "2026-12-02"
     },
     {

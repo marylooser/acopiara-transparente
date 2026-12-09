@@ -1,5 +1,156 @@
 [
   {
+    "id": "sessao-camara-36a-dezembro-2026",
+    "data": "2026-12-08",
+    "fonte_data": "2026-12-07",
+    "titulo": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
+    "subtitulo": "O pedido verbal aparece na gravação de 7 de dezembro. A identificação dos lotes e a resposta da Prefeitura seguem pendentes.",
+    "veiculo": "Câmara Municipal de Acopiara",
+    "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resumo/",
+    "cena": "Habitação",
+    "tags": [
+      "Câmara Municipal",
+      "Habitação",
+      "Iluminação pública",
+      "Telefonia"
+    ],
+    "fato": "Na 36ª sessão ordinária, realizada em 7 de dezembro, Dênis Bastos pediu a destinação de terrenos próximos às casas populares para famílias que ficaram fora da seleção. A Presidência colocou o pedido em votação e anunciou a aprovação. A gravação permite conferir a deliberação a partir de 48min53s.",
+    "casos": [
+      "mcmv-40-familias"
+    ],
+    "documentos": [
+      {
+        "t": "Câmara · resumo oficial da 36ª sessão ordinária",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resumo/"
+      },
+      {
+        "t": "Câmara · gravação integral da 36ª sessão",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0"
+      },
+      {
+        "t": "Câmara · pedido de Dênis Bastos sobre terrenos, a partir de 48:53",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=2933s"
+      },
+      {
+        "t": "Câmara · anúncio da aprovação do requerimento verbal, a partir de 50:22",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=3022s"
+      },
+      {
+        "t": "Câmara · cobrança de Ricardo Costa sobre os critérios, a partir de 14:54",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=894s"
+      },
+      {
+        "t": "Câmara · votações nominais publicadas da 36ª sessão",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/"
+      },
+      {
+        "t": "Câmara · Projeto de Lei 60/2026 e tramitação",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/materias-legislativas/materia-legislativa/1442/detalhe/"
+      },
+      {
+        "t": "Câmara · votação nominal do Projeto de Lei 60/2026, p. 1",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/pdf/?tipo=ordem&id=1442"
+      },
+      {
+        "t": "Câmara · leitura da resposta sobre a telefonia de Vila do Umari, a partir de 05:41",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=341s"
+      },
+      {
+        "t": "Câmara · pronunciamento de Mundoca sobre a iluminação, a partir de 11:40",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=700s"
+      },
+      {
+        "t": "Diário Oficial · errata da seleção habitacional",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
+      },
+      {
+        "t": "Diário Oficial · resultado final das 40 famílias",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/DE2B90F1"
+      },
+      {
+        "t": "Acopiara Transparente · a cobrança das famílias em 1º de dezembro",
+        "u": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-01-12-2026/"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "O que a sessão deixou documentado",
+        "linhas": [
+          [
+            "Assunto",
+            "Registro",
+            "O que falta conferir"
+          ],
+          [
+            "Terrenos para famílias",
+            "Aprovação anunciada no vídeo",
+            "Registro próprio e resposta da Prefeitura"
+          ],
+          [
+            "Calendário da vaquejada",
+            "10 votos a favor no painel nominal",
+            "Publicação da lei e eventual instrumento de apoio"
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/camara-2026-12-07-pedido-terrenos.webp",
+        "legenda": "Trecho da 36ª sessão em que Dênis Bastos apresenta o pedido de terrenos.",
+        "doc": "Transmissão oficial da Câmara · 49:12 de 7/12/2026",
+        "url": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=2952s",
+        "apos": 1
+      },
+      {
+        "img": "/img/recortes/camara-2026-12-07-voto-vaquejada.webp",
+        "legenda": "A votação nominal do Projeto de Lei 60/2026 registrou dez votos favoráveis.",
+        "doc": "Câmara de Acopiara · resultado nominal, p. 1",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/pdf/?tipo=ordem&id=1442",
+        "apos": 4
+      }
+    ],
+    "materia": {
+      "intro": "Na 36ª sessão ordinária, realizada em 7 de dezembro, Dênis Bastos pediu a destinação de terrenos próximos às casas populares para famílias que ficaram fora da seleção. A Presidência colocou o pedido em votação e anunciou a aprovação. A gravação permite conferir a deliberação a partir de 48min53s.",
+      "problema": "As famílias saíram da sessão com uma proposta aprovada em plenário. Para saber se ela pode resultar em atendimento, precisam de uma resposta da Prefeitura e de uma identificação pública dos terrenos.",
+      "fatos_editoriais": [
+        "a) Terrenos para quem ficou fora das 40 casas",
+        "Dênis Bastos apresentou o requerimento verbal. A Presidência anunciou sua aprovação por volta de 50min31s. O painel oficial da sessão traz a votação da ata anterior e a do projeto da vaquejada. Para o pedido dos terrenos, faltam o registro próprio, a identificação dos imóveis, a matrícula, os critérios de atendimento e a posição da Prefeitura sobre a proposta.",
+        "Ricardo Costa afirmou que ainda aguardava da Secretaria do Trabalho e Desenvolvimento Social os critérios usados na seleção, solicitados por escrito. A cobrança começa a partir de 14min54s. A lista final e a errata localizadas no Diário Oficial continuam sendo as referências públicas desta apuração. A planilha de pontuação e a resposta ao vereador seguem pendentes.",
+        "b) Projeto da vaquejada recebeu dez votos favoráveis",
+        "O plenário aprovou, em turno único, o Projeto de Lei Ordinária 60/2026, de Simone Félix, para incluir a Vaquejada Parque Haras Manuel Camilo no calendário oficial. O vídeo traz a votação entre 46min11s e 47min20s. Na consulta de 8 de dezembro, a Câmara registrava aprovação em plenário. A apuração acompanha a publicação da lei e eventual instrumento de apoio ou despesa que venha a ser divulgado.",
+        "c) A TIM informou reparo em Vila do Umari",
+        "Na abertura, a Câmara leu resposta da TIM sobre a interrupção de telefonia móvel em Vila do Umari, no distrito de Santa Felícia. A empresa informou que fez manutenção no equipamento de rádio e restabeleceu o serviço. A leitura começa a partir de 5min41s. A íntegra do ofício, o período da interrupção e a confirmação atual do serviço na comunidade seguem em apuração.",
+        "d) Mundoca reconheceu reparo na sede de São Paulinho e cobrou iluminação em outras comunidades",
+        "Mundoca afirmou que as luminárias da sede de São Paulinho já tinham sido atendidas no dia da cobrança anterior. Ele pediu atendimento ao Garimpo e a outras comunidades rurais. Outra intervenção em plenário informou serviços concluídos em parte das localidades citadas. Ordens de serviço e a identificação dos postes atendidos permitiriam conciliar as versões com a execução."
+      ],
+      "direitos": [
+        {
+          "t": "Acesso aos critérios e às decisões",
+          "d": "A decisão sobre os critérios da seleção habitacional e a eventual destinação de terrenos pode ser acompanhada pelos ofícios, atos oficiais e registros públicos do município."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "A divulgação dos critérios e de uma resposta formal permite que cada família saiba como foi classificada e se haverá outra possibilidade de atendimento.",
+        "patrimonio": "A matrícula dos terrenos e a documentação do uso pretendido permitem verificar se os imóveis pertencem ao município e qual destinação está em análise."
+      },
+      "consequencias": "A gravação registra a deliberação sobre o requerimento verbal. A implementação da proposta depende de identificação dos imóveis e de ato do órgão competente.",
+      "tomadas": [
+        "A vereança debateu a seleção e a Presidência anunciou a aprovação do pedido verbal. O painel publicou o resultado nominal do projeto da vaquejada."
+      ],
+      "cabiveis": [
+        "Publicar o registro do requerimento verbal e seu encaminhamento à Prefeitura.",
+        "Responder ao pedido de acesso à classificação das famílias, resguardando dados pessoais."
+      ],
+      "leitura_editorial": {
+        "titulo": "O que as famílias podem acompanhar",
+        "paragrafos": [
+          "A relação de selecionados informa quem foi chamado para as 40 casas. A planilha de pontuação e a resposta ao pedido de terrenos permitem acompanhar como a Prefeitura chegou ao resultado e se pretende abrir outra frente de atendimento."
+        ]
+      }
+    }
+  },
+  {
     "id": "natal-de-luz-acopiara-2026",
     "data": "2026-12-08",
     "fonte_data": "2026-12-08",
@@ -2444,6 +2595,18 @@
         "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/processos-legislativos/processo-legislativo/1435/tramitacao/"
       },
       {
+        "t": "Diário Oficial · Resolução 006/2026, íntegra do Código de Ética",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3A48B4E6"
+      },
+      {
+        "t": "Diário Oficial · Edição 4106, publicação da Resolução 006/2026, pp. 2–5",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/9CC8DE5E#page=2"
+      },
+      {
+        "t": "Acopiara Transparente · como funciona o Código de Ética e quem pode representar",
+        "u": "https://acopiaratransparente.com.br/noticia/codigo-etica-parlamentar-acopiara-2026/"
+      },
+      {
         "t": "Diário Oficial · art. 237 do Regimento Interno, p. 48",
         "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/8F5A963D#page=48"
       },
@@ -2493,6 +2656,13 @@
         "doc": "Transmissão oficial · 44:23 de 1º/12/2026",
         "url": "https://www.youtube.com/watch?v=AQw9uy5Vn1Y&t=2663s",
         "apos": 4
+      },
+      {
+        "img": "/img/recortes/camara-resolucao-006-2026-diario.webp",
+        "legenda": "A edição de 3 de dezembro publicou a Resolução 006/2026, que instituiu o Código de Ética da Câmara.",
+        "doc": "Diário Oficial dos Municípios · edição 4106, p. 2",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/9CC8DE5E#page=2",
+        "apos": 4
       }
     ],
     "quadros_dados": [
@@ -2527,8 +2697,8 @@
         "a) Quatro ladeiras rurais aguardam resposta da Prefeitura",
         "O vereador Robério Leite pediu reparos nas ladeiras de Timbaúba, Tatu, Juá e Tataíra. A leitura do Requerimento 224/2026 começa aos 5min52s. No texto lido, o vereador pediu o envio de ofício ao gabinete do prefeito e à Secretaria de Infraestrutura e relatou transtornos para os moradores. O painel registra nove votos favoráveis, nenhum contrário e duas abstenções, de Dênis Bastos e Zé Estênio.",
         "Na consulta de 2 de dezembro, o processo aguardava o encaminhamento final. A Prefeitura já tem um contrato de pavimentação que menciona o trecho entre a sede do município e Timbaúba. Para saber se ele cobre a ladeira citada em plenário, é preciso confrontar a localização do pedido com o projeto, a ordem de serviço e as medições. Para os quatro pontos, falta uma resposta pública com o serviço previsto e o prazo.",
-        "b) Câmara aprova o projeto do Código de Ética",
-        "O painel oficial registra 11 votos a favor e zero votos contrários ao Projeto de Resolução 3/2026, de autoria da presidente Simone Félix. A proclamação no vídeo está a partir de 44min12s. O art. 237 do Regimento Interno publicado em setembro prevê a aprovação de um Código de Ética por resolução complementar. A ficha pública confirmava a aprovação em turno único e o processo ainda aguardava o autógrafo, a versão final oficial. A íntegra da resolução promulgada e sua publicação não foram localizadas na consulta.",
+        "b) Código de Ética foi promulgado e está em vigor",
+        "A Câmara aprovou o Projeto de Resolução 3/2026 por 11 votos, sem votos contrários, em 1º de dezembro. A proclamação está na gravação a partir de 44min12s. A presidente Simone Félix promulgou a Resolução 006/2026 em 2 de dezembro. O Diário Oficial publicou a íntegra no dia 3. O art. 24 fixa a vigência na data da promulgação, e o art. 13 permite que qualquer eleitor do município, devidamente qualificado, apresente uma representação à Câmara.",
         "c) Iluminação em São Paulinho vira ponto de divergência",
         "Mundoca relatou falta de iluminação na sede de São Paulinho e cobrou reparos em vias e na rede de esgoto, também no Trussu. Nas explicações pessoais, Dênis Bastos afirmou que a iluminação da sede de São Paulinho havia sido recuperada naquele dia. Mundoca disse que ainda tentava confirmar e retomou a cobrança dos buracos. Simone Félix afirmou ter recebido fotos do serviço. As falas registram as versões apresentadas. A lista de ruas atendidas e as ordens de serviço permitem verificar a extensão do reparo.",
         "d) Moradores voltam à Câmara pela seleção das 40 casas",
@@ -2544,13 +2714,13 @@
         "populacao": "Quem usa as ladeiras para circular entre as localidades precisa de uma previsão de atendimento por trecho. Em São Paulinho, a lista de ruas atendidas permitiria aos moradores verificar se o reparo da iluminação alcançou o endereço que motivou a reclamação.",
         "patrimonio": "Identificar cada trecho no projeto e no boletim de medição ajuda a verificar o que foi executado pela Prefeitura, por equipe própria ou por contrato. Essa trilha também permite conferir quem atestou a entrega."
       },
-      "consequencias": "O requerimento segue para encaminhamento. A entrada em vigor do Código de Ética deve ser acompanhada pela publicação oficial e pelo texto definitivo.",
+      "consequencias": "O requerimento das ladeiras seguia pendente de encaminhamento na consulta de 8 de dezembro. O Código de Ética está em vigor desde a promulgação, em 2 de dezembro, conforme o art. 24 da Resolução 006/2026.",
       "tomadas": [
         "A Câmara publicou a votação nominal das duas matérias e o andamento de cada processo."
       ],
       "cabiveis": [
         "Publicar o ofício de encaminhamento, a resposta da Prefeitura e os trechos com prazo de atendimento.",
-        "Disponibilizar o texto definitivo do Código de Ética e a ata assinada da sessão."
+        "Disponibilizar a ata assinada da sessão e informar como o eleitor pode protocolar uma representação com base no Código de Ética."
       ],
       "leitura_editorial": {
         "titulo": "O que cobrar agora",

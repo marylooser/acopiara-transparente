@@ -1756,8 +1756,8 @@
     },
     "noticia/sessao-camara-35a-dezembro-2026": {
       "registeredAt": "2026-12-02T14:08:02-03:00",
-      "updatedAt": "2026-12-02T14:27:08-03:00",
-      "contentHash": "1bead9b94fb4c91838ddf600840e71b0d47f5fec79bce2abd779093018da2a59",
+      "updatedAt": "2026-12-08T21:04:56-03:00",
+      "contentHash": "d9190b01d7584e5740f3e9d4fed1e6ec125aa6904a98d00d93519d94a6fede03",
       "events": [
         {
           "at": "2026-12-02T14:08:02-03:00",
@@ -1766,6 +1766,10 @@
         {
           "at": "2026-12-02T14:27:08-03:00",
           "description": "Revisão da manchete, com destaque ao Código de Ética, às quatro ladeiras e à classificação das 40 casas. URL e primeira publicação preservadas."
+        },
+        {
+          "at": "2026-12-08T21:04:56-03:00",
+          "description": "Confirma a promulgação e a publicação do Código de Ética e vincula a íntegra da resolução."
         }
       ]
     },
@@ -2039,6 +2043,17 @@
         {
           "at": "2026-12-08",
           "description": "Título ajustado por aprovação editorial, sem alteração da apuração."
+        }
+      ]
+    },
+    "noticia/sessao-camara-36a-dezembro-2026": {
+      "registeredAt": "2026-12-08T21:07:38-03:00",
+      "updatedAt": "2026-12-08T21:07:38-03:00",
+      "contentHash": "4970cf029fe1ec0793e8d280cbf08a053af3b12cc64645a4a6d5fb05ea7b8b32",
+      "events": [
+        {
+          "at": "2026-12-08T21:07:38-03:00",
+          "description": "Publicação da cobertura da 36ª sessão ordinária, com fontes oficiais e trechos da gravação."
         }
       ]
     }
