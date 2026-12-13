@@ -242,13 +242,13 @@
     ]
   };
   function videoTrechoFigura(v) {
-    const id = 'AQw9uy5Vn1Y';
+    const id = /^[a-zA-Z0-9_-]{11}$/.test(v.video || '') ? v.video : 'AQw9uy5Vn1Y';
     const embed = 'https://www.youtube-nocookie.com/embed/' + id + '?start=' + v.inicio + (Number.isInteger(v.fim) ? '&end=' + v.fim : '') + '&hl=pt-BR&playsinline=1&rel=0&autoplay=1';
     const original = 'https://www.youtube.com/watch?v=' + id + '&t=' + v.inicio + 's';
-    return `<figure class="box video-trecho" style="margin:16px 0;padding:16px"><figcaption><span class="tag">Vídeo oficial · 01/12/2026</span><p style="margin:8px 0 4px"><b>${esc(v.titulo)}</b></p><p class="muted" style="font-size:14px;margin:0 0 12px">Câmara Municipal de Acopiara · ${esc(v.tempo)}</p></figcaption><div data-video-slot><button type="button" class="btn ghost block" data-video-embed="${esc(embed)}" data-video-title="${esc(v.titulo)}">▶ Reproduzir trecho nesta página</button><p class="muted" style="font-size:13px;margin:6px 0 0">Ao reproduzir, o player do YouTube será carregado (serviço externo).</p></div><p style="margin:12px 0 0;font-size:14px"><a href="${esc(original)}" target="_blank" rel="noopener noreferrer">Abrir este minuto no YouTube ↗</a> · <a href="https://www.youtube.com/watch?v=AQw9uy5Vn1Y" target="_blank" rel="noopener noreferrer">Sessão completa ↗</a></p></figure>`;
+    return `<figure class="box video-trecho" style="margin:16px 0;padding:16px"><figcaption><span class="tag">Vídeo oficial · ${esc(v.data || "01/12/2026")}</span><p style="margin:8px 0 4px"><b>${esc(v.titulo)}</b></p><p class="muted" style="font-size:14px;margin:0 0 12px">Câmara Municipal de Acopiara · ${esc(v.tempo)}</p></figcaption><div data-video-slot><button type="button" class="btn ghost block" data-video-embed="${esc(embed)}" data-video-title="${esc(v.titulo)}">▶ Reproduzir trecho nesta página</button><p class="muted" style="font-size:13px;margin:6px 0 0">Ao reproduzir, o player do YouTube será carregado (serviço externo).</p></div><p style="margin:12px 0 0;font-size:14px"><a href="${esc(original)}" target="_blank" rel="noopener noreferrer">Abrir este minuto no YouTube ↗</a> · <a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer">Sessão completa ↗</a></p></figure>`;
   }
   function videosTrechos(item, i) {
-    return (VIDEO_TRECHOS[item.id] || []).filter(v => v.apos === i).map(videoTrechoFigura).join('');
+    return [...(VIDEO_TRECHOS[item.id] || []), ...(item.videos || [])].filter(v => v.apos === i).map(videoTrechoFigura).join('');
   }
 
   function fatosComRecortes(item, trechos) {

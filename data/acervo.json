@@ -1,5 +1,5 @@
 {
-  "totalPrepared": 113,
+  "totalPrepared": 118,
   "files": [
     {
       "title": "Convenios Acopiara",
@@ -413,6 +413,51 @@
       "url": "publicacoes/acervo/Dossie_Estadual_Municipal_Acopiara_Relatorio_Inicial.pdf",
       "pages": 5,
       "sha256": "3ad09f5f97382c1ce75a074e669ac4f7eca0d5f1083149485a15e045e5ceb28e"
+    },
+    {
+      "title": "34ª sessão • votação nominal do pedido 218",
+      "group": "Câmara e desdobramentos • dezembro de 2026",
+      "format": "PDF",
+      "bytes": 40721,
+      "url": "https://acopiaratransparente.com.br/publicacoes/fontes/votos218.pdf",
+      "pages": 1,
+      "sha256": "2e022d2976dd827fdf55f52cb82a9b972229c06998c99f8da8cbc30ab0dcc780"
+    },
+    {
+      "title": "36ª sessão • ata anterior na p. 1 e projeto na p. 2",
+      "group": "Câmara e desdobramentos • dezembro de 2026",
+      "format": "PDF",
+      "bytes": 45703,
+      "url": "https://acopiaratransparente.com.br/publicacoes/fontes/votos36.pdf",
+      "pages": 2,
+      "sha256": "6a46f4d3ca8753241a696beeb89130af76615b3e720bedfbb3cf4679799e0da7"
+    },
+    {
+      "title": "Assembleia • projeto 665, arts. 1º e 2º e justificativa",
+      "group": "Câmara e desdobramentos • dezembro de 2026",
+      "format": "PDF",
+      "bytes": 21984,
+      "url": "https://acopiaratransparente.com.br/publicacoes/fontes/projeto665.pdf",
+      "pages": 2,
+      "sha256": "17e5dbb9117cb4d00295d35fd39d5a498cd86a7aedb4def41ff17d100b31a47c"
+    },
+    {
+      "title": "DE-028 • termo, pp. 10 e 13",
+      "group": "Câmara e desdobramentos • dezembro de 2026",
+      "format": "PDF",
+      "bytes": 615103,
+      "url": "https://acopiaratransparente.com.br/publicacoes/fontes/DE028.pdf",
+      "pages": 29,
+      "sha256": "ed8f3e583330a1f46abcdb85dab6a81753efe96ed0f130c6052b7333dee95c98"
+    },
+    {
+      "title": "DE-030 • Anexo I, pp. 19–22 e 26",
+      "group": "Câmara e desdobramentos • dezembro de 2026",
+      "format": "PDF",
+      "bytes": 327623,
+      "url": "https://acopiaratransparente.com.br/publicacoes/fontes/DE030.pdf",
+      "pages": 39,
+      "sha256": "28cad71f148b3e0454c18e625ac99524072fead82725a7398ceca3ae46c2e6c9"
     }
   ]
 }

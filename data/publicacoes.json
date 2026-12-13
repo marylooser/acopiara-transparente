@@ -1,16 +1,82 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "publications": [
+    {
+      "id": "natal-de-luz-acopiara-2026",
+      "kind": "noticia",
+      "title": "Duas contratações de Natal em Acopiara somam R$ 93.448,54 em valores homologados",
+      "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
+      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-20261213.pdf",
+      "pages": 5,
+      "bytes": 577620,
+      "sha256": "3025eea641f22d240afc8508dcea5e6c0629e0ed1e91b6635b84f6e5d7320527",
+      "exported": "2026-12-13"
+    },
     {
       "id": "sessao-camara-36a-dezembro-2026",
       "kind": "noticia",
       "title": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
       "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/",
-      "pdf": "publicacoes/noticia-sessao-camara-36a-dezembro-2026.pdf",
+      "pdf": "publicacoes/noticia-sessao-camara-36a-dezembro-2026-20261213.pdf",
+      "pages": 7,
+      "bytes": 452017,
+      "sha256": "8a806c529f648992094e04d8d4fe9808c205716a56bee5806d096ba06a201700",
+      "exported": "2026-12-13"
+    },
+    {
+      "id": "mcmv-40-familias",
+      "kind": "caso",
+      "title": "Edital das 40 casas de Acopiara pode ter barrado famílias por renda que o programa federal aceitava",
+      "url": "https://acopiaratransparente.com.br/caso/mcmv-40-familias/",
+      "pdf": "publicacoes/caso-mcmv-40-familias-20261213.pdf",
+      "pages": 9,
+      "bytes": 290596,
+      "sha256": "3ceed2b6083ca3158d406052f1b563c36366f74ff004e8862b38f983ec738fe9",
+      "exported": "2026-12-13"
+    },
+    {
+      "id": "sessao-camara-mcmv-01-12-2026",
+      "kind": "noticia",
+      "title": "Famílias das 40 casas voltam à Câmara e ouvem de um vereador: \"vocês estão num lugar de pouca iniciativa\"",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-01-12-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-mcmv-01-12-2026-20261213.pdf",
+      "pages": 6,
+      "bytes": 175310,
+      "sha256": "a856299481c090d1df568e0d1c90129c8674a4bdcc439809bf94e872959ef85a",
+      "exported": "2026-12-13"
+    },
+    {
+      "id": "mcmv-acopiara-entrevistas-renda-dezembro-2026",
+      "kind": "noticia",
+      "title": "Acopiara publicou a convocação das 40 famílias no dia em que as entrevistas começaram",
+      "url": "https://acopiaratransparente.com.br/noticia/mcmv-acopiara-entrevistas-renda-dezembro-2026/",
+      "pdf": "publicacoes/noticia-mcmv-acopiara-entrevistas-renda-dezembro-2026-20261213.pdf",
       "pages": 3,
-      "bytes": 452761,
-      "sha256": "0b940cfb8b528589d017eb23219b5f7f6ffe6d192a03ed9b5edfbbca3f8ae3c0",
-      "exported": "2026-12-08"
+      "bytes": 239363,
+      "sha256": "5701fa9104b5da833566fe7a1dd9ff5c6539e0b1acc87553789b233017d50df0",
+      "exported": "2026-12-13"
+    },
+    {
+      "id": "vaquejada-acopiara-aracoiaba-projeto-665-2026",
+      "kind": "noticia",
+      "title": "Projeto da vaquejada cita Acopiara, mas a Assembleia divulgou Aracoiaba",
+      "url": "https://acopiaratransparente.com.br/noticia/vaquejada-acopiara-aracoiaba-projeto-665-2026/",
+      "pdf": "publicacoes/noticia-vaquejada-acopiara-aracoiaba-projeto-665-2026-20261213.pdf",
+      "pages": 4,
+      "bytes": 457856,
+      "sha256": "73296ec3d8613b3949f637fe86fa609f3f299607096710b9ba99525e7648b912",
+      "exported": "2026-12-13"
+    },
+    {
+      "id": "iluminacao-publica-acopiara-aditivo-2026",
+      "kind": "caso",
+      "title": "Aditivo de R$ 1,07 milhão elevou contrato de iluminação de Acopiara a R$ 4,53 milhões",
+      "url": "https://acopiaratransparente.com.br/caso/iluminacao-publica-acopiara-aditivo-2026/",
+      "pdf": "publicacoes/caso-iluminacao-publica-acopiara-aditivo-2026-20261213.pdf",
+      "pages": 6,
+      "bytes": 490535,
+      "sha256": "8fae80816a4b05bd692a35c06eb7fc038ffc37b4fccb55026f078bf814d9cdca",
+      "exported": "2026-12-13"
     },
     {
       "id": "sessao-camara-35a-dezembro-2026",
@@ -22,17 +88,6 @@
       "bytes": 922068,
       "sha256": "eb78e7d227677e1b094115c1db1a32fdbf29764e88fa08970a74eabd58928eed",
       "exported": "2026-12-08"
-    },
-    {
-      "id": "sessao-camara-mcmv-01-12-2026",
-      "kind": "noticia",
-      "title": "Famílias das 40 casas voltam à Câmara e ouvem de um vereador: \"vocês estão num lugar de pouca iniciativa\"",
-      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-01-12-2026/",
-      "pdf": "publicacoes/noticia-sessao-camara-mcmv-01-12-2026.pdf",
-      "pages": 5,
-      "bytes": 33029,
-      "sha256": "033a00d2b189d454d29c3c129bb2ab128499c8f1d2cfeabb683ff8c916bbff9a",
-      "exported": "2026-12-02"
     },
     {
       "id": "camara-acopiara-repasses-folha-contratos",
@@ -77,35 +132,6 @@
       "bytes": 880860,
       "sha256": "3c1305747c7cb7a1ad21b154d31124f185ac8c88d083a835fd801b591847ee94",
       "exported": "2026-12-01"
-    },
-    {
-      "id": "mcmv-40-familias",
-      "kind": "caso",
-      "title": "Edital das 40 casas de Acopiara pode ter barrado famílias por renda que o programa federal aceitava",
-      "url": "https://acopiaratransparente.com.br/caso/mcmv-40-familias/",
-      "pdf": "publicacoes/caso-mcmv-40-familias.pdf",
-      "pages": 26,
-      "bytes": 3701023,
-      "sha256": "8229ae668805d5f5829258b38661bbf80cbb0b847f1832f7e21a62335c6b542d",
-      "exported": "2026-11-30",
-      "withSources": {
-        "pdf": "publicacoes/caso-mcmv-40-familias-com-fontes.pdf",
-        "pages": 226,
-        "bytes": 6889178,
-        "sha256": "dee2f2f2c1658646ae366cc4d8cf3d9f6291ee5396ff8f644185cfb5077f1a55",
-        "documents": [
-          {
-            "title": "Ministério das Cidades · Portaria MCID 892/2025, versão compilada",
-            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/Portaria_MCID_892_2025_MCMV_FNHIS_Sub50.pdf?download=1",
-            "pages": 95
-          },
-          {
-            "title": "Diário Oficial de 04/09/2026 · Portaria 0372 e composição do Conselho de Habitação",
-            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/4B12981D",
-            "pages": 106
-          }
-        ]
-      }
     },
     {
       "id": "festeja-2025",

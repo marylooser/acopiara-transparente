@@ -7,6 +7,8 @@
     "Em cada caso, os recortes de documentos trazem em <mark>amarelo</mark> o trecho que sustenta a informação, com o nome do documento e o caminho para conferir."
   ],
   "destaques": [
+    "iluminacao-publica-acopiara-aditivo-2026",
+    "mcmv-40-familias",
     "previdencia-parcelamentos-acopiara",
     "previdencia-despesas-administrativas",
     "oxigenio-medicinal-contrato-acopiara",
@@ -25,8 +27,7 @@
     "festeja-2025",
     "transporte-escolar-aditivos",
     "familia-no-poder",
-    "quanto-veio-para-onde-foi",
-    "mcmv-40-familias"
+    "quanto-veio-para-onde-foi"
   ],
   "marcos": [
     {
@@ -207,7 +208,7 @@
         "equivale": "Aplicado, mas em contratos anteriores ao convênio (seção 6.2)"
       }
     ],
-    "nota": "Fontes: transferências federais e notas do SIM/TCE-CE de jan./2025 a set./2026. Pagamentos estornados foram excluídos; relançamentos válidos permanecem na fonte informada. A diferença não é saldo bancário nem prova de desvio. Somam-se as diferenças positivas por programa, sem compensá-las com pagamentos superiores ao recebido em outra linha. R$ 606 mil no Festeja incluem contrapartida, diante de R$ 600 mil federais. O Fundeb não integra este quadro.",
+    "nota": "Fontes: transferências federais e notas do SIM/TCE-CE de jan./2025 a set./2026. Pagamentos estornados foram excluídos; relançamentos válidos permanecem na fonte informada. A diferença não é saldo bancário nem prova de desvio. Somam-se as diferenças positivas por programa, sem compensá-las com pagamentos superiores ao recebido em outra linha. R$ 606 mil no Festeja incluem contrapartida, diante de R$ 600 mil federais. O Fundeb não integra este quadro. A HJ Locações e Serviços Ltda. aparece no quadro por fornecedor. Para isolar o quarto aditivo de iluminação é necessário identificar as notas e medições correspondentes. Os dois resultados de Natal de dezembro estão fora do corte financeiro de setembro.",
     "textos": [
       {
         "titulo": "Saúde: financiamento, consórcio e prestadores selecionados",
@@ -722,6 +723,10 @@
           "previdencia-despesas-administrativas",
           "oxigenio-medicinal-contrato-acopiara"
         ]
+      },
+      {
+        "t": "Iluminação pública • acompanhamento separado",
+        "d": "O quarto aditivo de R$ 1.071.001,11 já integra o valor global do contrato. O recorte da HJ em O dinheiro é por fornecedor e não foi somado ao balanço dos casos sem vínculo individual das notas. Os resultados homologados para o Natal também não entram como pagamentos."
       }
     ],
     "frase": "O dinheiro é de Acopiara. As perguntas também.",

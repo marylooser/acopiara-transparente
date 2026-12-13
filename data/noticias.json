@@ -1,5 +1,330 @@
 [
   {
+    "id": "mcmv-acopiara-entrevistas-renda-dezembro-2026",
+    "data": "2026-12-13",
+    "fonte_data": "2026-12-08",
+    "veiculo": "Diário Oficial dos Municípios do Ceará",
+    "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/6F69DCCD#page=2",
+    "cena": "Habitação",
+    "tags": [
+      "Habitação",
+      "Minha Casa, Minha Vida",
+      "Transparência"
+    ],
+    "titulo": "Acopiara publicou a convocação das 40 famílias no dia em que as entrevistas começaram",
+    "subtitulo": "A declaração entregue às famílias voltou a fixar renda de até R$ 2.850. O limite federal da Faixa 1 urbana é R$ 3.200.",
+    "fato": "No dia 8 de dezembro, quando o Diário Oficial publicou a convocação das 40 famílias de Acopiara, o primeiro dos três dias de atendimento já havia chegado. A Secretaria do Trabalho e Desenvolvimento Social marcou as entrevistas de 8 a 10 de dezembro, das 7h30 às 13h30. A data da publicação não revela se as famílias receberam aviso antes.",
+    "casos": [
+      "mcmv-40-familias"
+    ],
+    "documentos": [
+      {
+        "t": "Diário 4109 • convocação e anexos, pp. 2 e 3",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/6F69DCCD#page=2"
+      },
+      {
+        "t": "Convocação • 8/12, itens 2 a 5 e anexos",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/6F69DCCD"
+      },
+      {
+        "t": "Diário 4047 • edital municipal, pp. 88 e 89",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/B4B56026#page=88"
+      },
+      {
+        "t": "Portaria 333 do Ministério das Cidades • arts. 1º a 3º",
+        "u": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/base-juridica/portarias/2026/PORTARIAMCIDN333DE30DEMARODE2026PORTARIAMCIDN333DE30DEMARODE2026DOUImprensaNacional.pdf/%40%40download/file#page=1"
+      },
+      {
+        "t": "Ministério das Cidades • FNHIS Sub 50",
+        "u": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-fnhis-sub-50-1/sobre-o-minha-casa-minha-vida-fnhis-sub-50"
+      },
+      {
+        "t": "Lista das 40 famílias • 19/11",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/DE2B90F1"
+      },
+      {
+        "t": "Errata de 25/11 • 728 + 18",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
+      },
+      {
+        "t": "34ª sessão • votação nominal do pedido 218",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/307/resultados/pdf/?tipo=ordem&id=1438"
+      },
+      {
+        "t": "Cópia do PDF oficial • 34ª sessão • votação nominal do pedido 218",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/votos218.pdf"
+      },
+      {
+        "t": "Edital das 40 casas de Acopiara pode ter barrado famílias por renda que o programa federal aceitava",
+        "u": "https://acopiaratransparente.com.br/caso/mcmv-40-familias/"
+      },
+      {
+        "t": "Famílias das 40 casas voltam à Câmara e ouvem de um vereador: \"vocês estão num lugar de pouca iniciativa\"",
+        "u": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-01-12-2026/"
+      },
+      {
+        "t": "Ricardo • famílias e resposta • 14:37–16:43",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=877s"
+      },
+      {
+        "t": "Dossiê de novembro com fontes sobre o edital e a obra",
+        "u": "https://acopiaratransparente.com.br/publicacoes/caso-mcmv-40-familias-com-fontes.pdf"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/36a-agenda.webp",
+        "legenda": "O aviso marcou três dias de atendimento e previu análise de pedidos de reagendamento.",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/6F69DCCD",
+        "doc": "Convocação • 8/12, itens 2 a 5 e anexos",
+        "apos": 1
+      },
+      {
+        "img": "/img/recortes/36a-renda.webp",
+        "legenda": "O formulário da etapa de habilitação voltou a usar o limite de R$ 2.850.",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/6F69DCCD#page=2",
+        "doc": "Diário 4109 • convocação e anexos, pp. 2 e 3",
+        "apos": 2
+      },
+      {
+        "img": "img/recortes/mcmv-portaria-renda-20260401.webp",
+        "legenda": "A Portaria MCID 333/2026 atualizou a Faixa Urbano 1 para R$ 3.200.",
+        "doc": "Diário Oficial da União · Portaria MCID 333/2026, art. 1º",
+        "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/base-juridica/portarias/2026/PORTARIAMCIDN333DE30DEMARODE2026PORTARIAMCIDN333DE30DEMARODE2026DOUImprensaNacional.pdf/%40%40download/file#page=1",
+        "apos": 3
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "O que os dois documentos dizem",
+        "linhas": [
+          [
+            "Documento",
+            "Valor mensal",
+            "Onde conferir"
+          ],
+          [
+            "Convocação de Acopiara",
+            "R$ 2.850,00",
+            "Anexo I, inciso III"
+          ],
+          [
+            "Portaria MCID 333/2026",
+            "R$ 3.200,00",
+            "Art. 1º, Faixa 1 urbana"
+          ]
+        ]
+      }
+    ],
+    "estrutura_editorial": {
+      "rotulo": "Reportagem explicativa",
+      "grupos": [
+        {
+          "id": "prazo",
+          "titulo": "Quando as famílias ficaram sabendo?",
+          "de": 0,
+          "ate": 1,
+          "quadros": []
+        },
+        {
+          "id": "renda",
+          "titulo": "Dois limites de renda para conferir",
+          "de": 2,
+          "ate": 4,
+          "quadros": [
+            0
+          ]
+        },
+        {
+          "id": "fila",
+          "titulo": "O que falta saber depois das entrevistas",
+          "de": 5,
+          "ate": 6,
+          "quadros": []
+        }
+      ]
+    },
+    "materia": {
+      "intro": "No dia 8 de dezembro, quando o Diário Oficial publicou a convocação das 40 famílias de Acopiara, o primeiro dos três dias de atendimento já havia chegado. A Secretaria do Trabalho e Desenvolvimento Social marcou as entrevistas de 8 a 10 de dezembro, das 7h30 às 13h30. A data da publicação não revela se as famílias receberam aviso antes.",
+      "problema": "A declaração entregue às famílias voltou a fixar renda de até R$ 2.850. O limite federal da Faixa 1 urbana é R$ 3.200.",
+      "fatos_editoriais": [
+        "O secretário Antonio Leandro Florentino Brito assinou o ato em 7 de dezembro. O edital de seleção admite comunicação direta. Para saber se todas as famílias tiveram tempo de se organizar, faltam as datas e os meios de contato usados pela Prefeitura.",
+        "Quem tivesse impedimento justificado podia pedir outra data à Secretaria. O item 2.2 deixava o reagendamento sujeito a análise. A comissão municipal faria as entrevistas, com acompanhamento do Conselho Municipal de Habitação de Interesse Social.",
+        "O inciso III do anexo I pede ao responsável que confirme renda familiar bruta mensal de até R$ 2.850. É o mesmo teto do item 3.1.2 do edital de setembro. A declaração prevê espaço para esclarecimentos e retificações.",
+        "A Portaria 333 do Ministério das Cidades, publicada em 1º de abril, fixou em R$ 3.200 o limite da Faixa 1 urbana. O artigo 2º trata da aplicação aos contratos com famílias a partir da vigência. O Município precisa explicar qual norma usou na seleção local e como tratou a diferença de R$ 350.",
+        "Uma família com renda de R$ 3 mil, por exemplo, está dentro da faixa federal, mas acima do valor impresso no formulário municipal. Para medir o efeito da diferença, é preciso conhecer o motivo das exclusões. O formulário sozinho não demonstra que alguma família tenha sido excluída.",
+        "Em 7 de dezembro, Ricardo Costa voltou a cobrar a resposta escrita ao Requerimento 218/2026. A convocação esclarece a etapa seguinte, mas não apresenta a pontuação dos 746 aptos. O item 5.2 condiciona a concessão definitiva à habilitação e às demais verificações.",
+        "A Secretaria pode divulgar, sem nomes, quantas famílias foram avisadas antes do dia 8, quantas compareceram, quantas pediram ou obtiveram nova data e se houve substituições. À comissão e ao Conselho cabe esclarecer como acompanharam a conferência dos documentos."
+      ],
+      "direitos": [],
+      "tomadas": [],
+      "cabiveis": [],
+      "leitura_editorial": {
+        "titulo": "Nossa leitura",
+        "paragrafos": [
+          "A Prefeitura pode esclarecer a questão sem expor renda individual. Basta publicar o fundamento do teto municipal, o número de exclusões por motivo e a classificação anonimizada."
+        ]
+      },
+      "conclusao": "Conferência de 13 de dezembro. O resultado das entrevistas e os protocolos individuais não integram os documentos consultados."
+    },
+    "videos": [
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 5,
+        "inicio": 877,
+        "fim": 1003,
+        "titulo": "Ricardo",
+        "tempo": "14:37–16:43"
+      }
+    ]
+  },
+  {
+    "id": "vaquejada-acopiara-aracoiaba-projeto-665-2026",
+    "data": "2026-12-13",
+    "fonte_data": "2026-12-09",
+    "veiculo": "Assembleia Legislativa do Ceará",
+    "url": "https://www.al.ce.gov.br/legislativo/tramit/tramit2026/up_j3PhwkXcKv5AQmUpSYLXSxoM4LevajIVMxNvX6u7.pdf?v=2",
+    "cena": "Cultura e eventos",
+    "tags": [
+      "Câmara",
+      "Cultura",
+      "Transparência"
+    ],
+    "titulo": "Projeto da vaquejada cita Acopiara, mas a Assembleia divulgou Aracoiaba",
+    "subtitulo": "O texto assinado pelo deputado Marcos Sobreira e a divulgação da Assembleia indicam cidades diferentes para a mesma vaquejada.",
+    "fato": "A Vaquejada do Parque Haras Manuel Camilo aparece em duas cidades nos registros da Assembleia Legislativa do Ceará. O artigo 1º do projeto estadual 665/2026, assinado em 9 de dezembro, situa o evento em Acopiara. A descrição no expediente e a notícia institucional indicam Aracoiaba.",
+    "casos": [],
+    "documentos": [
+      {
+        "t": "Assembleia • projeto 665, arts. 1º e 2º e justificativa",
+        "u": "https://www.al.ce.gov.br/legislativo/tramit/tramit2026/up_j3PhwkXcKv5AQmUpSYLXSxoM4LevajIVMxNvX6u7.pdf?v=2"
+      },
+      {
+        "t": "Cópia do PDF oficial • Assembleia • projeto 665, arts. 1º e 2º e justificativa",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/projeto665.pdf"
+      },
+      {
+        "t": "Assembleia • expediente de 9/12",
+        "u": "https://www.al.ce.gov.br/legislativo/expediente-texto/411"
+      },
+      {
+        "t": "Assembleia • notícia sobre os projetos",
+        "u": "https://www.al.ce.gov.br/index.php/noticias/54610-alece-inicia-tramitacao-de-seis-projetos-de-lei-apresentados-por-deputados"
+      },
+      {
+        "t": "Câmara • projeto 60/2026",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/materias-legislativas/materia-legislativa/1442/detalhe/"
+      },
+      {
+        "t": "36ª sessão • ata anterior na p. 1 e projeto na p. 2",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/pdf/"
+      },
+      {
+        "t": "Cópia do PDF oficial • 36ª sessão • ata anterior na p. 1 e projeto na p. 2",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/votos36.pdf"
+      },
+      {
+        "t": "Projeto da vaquejada • 46:07–47:20",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=2767s"
+      },
+      {
+        "t": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
+        "u": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/36a-cidade.webp",
+        "legenda": "O expediente usa Aracoiaba ao descrever o projeto 665/2026.",
+        "url": "https://www.al.ce.gov.br/legislativo/expediente-texto/411",
+        "doc": "Assembleia • expediente de 9/12",
+        "apos": 0
+      },
+      {
+        "img": "/img/recortes/36a-projeto.webp",
+        "legenda": "O texto assinado identifica Acopiara no artigo 1º.",
+        "url": "https://www.al.ce.gov.br/legislativo/tramit/tramit2026/up_j3PhwkXcKv5AQmUpSYLXSxoM4LevajIVMxNvX6u7.pdf?v=2",
+        "doc": "Assembleia • projeto 665, arts. 1º e 2º e justificativa",
+        "apos": 0
+      },
+      {
+        "img": "/img/recortes/camara-2026-12-07-voto-vaquejada.webp",
+        "legenda": "A votação nominal do Projeto de Lei 60/2026 registrou dez votos favoráveis.",
+        "doc": "Câmara de Acopiara · resultado nominal, p. 1",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/pdf/?tipo=ordem&id=1442",
+        "apos": 2
+      },
+      {
+        "img": "/img/recortes/36a-justifica.webp",
+        "legenda": "A justificativa descreve a organização do evento.",
+        "url": "https://www.al.ce.gov.br/legislativo/tramit/tramit2026/up_j3PhwkXcKv5AQmUpSYLXSxoM4LevajIVMxNvX6u7.pdf?v=2",
+        "doc": "Assembleia • projeto 665, arts. 1º e 2º e justificativa",
+        "apos": 4
+      }
+    ],
+    "quadros_dados": [],
+    "estrutura_editorial": {
+      "rotulo": "Reportagem explicativa",
+      "grupos": [
+        {
+          "id": "municipio",
+          "titulo": "Como conferir os dois nomes",
+          "de": 0,
+          "ate": 0,
+          "quadros": []
+        },
+        {
+          "id": "votos",
+          "titulo": "O que os vereadores de Acopiara aprovaram",
+          "de": 1,
+          "ate": 2,
+          "quadros": []
+        },
+        {
+          "id": "alcance",
+          "titulo": "O alcance dos dois projetos",
+          "de": 3,
+          "ate": 5,
+          "quadros": []
+        }
+      ]
+    },
+    "materia": {
+      "intro": "A Vaquejada do Parque Haras Manuel Camilo aparece em duas cidades nos registros da Assembleia Legislativa do Ceará. O artigo 1º do projeto estadual 665/2026, assinado em 9 de dezembro, situa o evento em Acopiara. A descrição no expediente e a notícia institucional indicam Aracoiaba.",
+      "problema": "O texto assinado pelo deputado Marcos Sobreira e a divulgação da Assembleia indicam cidades diferentes para a mesma vaquejada.",
+      "fatos_editoriais": [
+        "A diferença pode ser conferida sem sair dos registros da própria Assembleia. No expediente de 9 de dezembro, localize o número 665 e abra o documento vinculado. O nome do município muda entre a descrição e o texto assinado. A divergência dificulta a pesquisa de quem acompanha o projeto pela cidade.",
+        "Dois dias antes, a Câmara de Acopiara havia aprovado o Projeto de Lei Ordinária 60/2026, de Simone Félix, para incluir a vaquejada no calendário municipal. A relação de votantes registra dez votos favoráveis, nenhum contrário e nenhuma abstenção nessa deliberação.",
+        "Votaram a favor Charles Moreira, Dênis Bastos, Jeffim, Maninho dos Frangos, Marilak Teixeira, Mundoca, Ricardo Costa, Robério Leite, Sheila e Tiago do Umari. Dannila e Zé Estenio constam como ausentes nessa votação. Simone Félix presidiu e não votou.",
+        "A proposta estadual trata do calendário do Ceará. A inclusão em um calendário não substitui a tramitação do outro. No material conferido há comprovação da votação municipal e da apresentação do texto estadual. Para confirmar a transformação em lei, é preciso localizar os atos publicados.",
+        "A justificativa assinada pelo deputado Marcos Sobreira descreve a vaquejada como iniciativa privada e cita Manuel Ferreira dos Ramos entre seus idealizadores e organizadores. A referência ajuda a identificar quem pode esclarecer o formato do evento. Ela não comprova propriedade do parque nem recebimento de recurso público.",
+        "Os dois artigos do projeto estadual tratam da inclusão no calendário e da entrada em vigor. O texto não fixa pagamento, patrocínio ou transferência ao parque. Eventual apoio em estrutura, bens ou serviços exigiria verificação separada."
+      ],
+      "direitos": [],
+      "tomadas": [],
+      "cabiveis": [],
+      "leitura_editorial": {
+        "titulo": "Nossa leitura",
+        "paragrafos": [
+          "A Assembleia e o autor podem esclarecer qual município deve constar na tramitação e alinhar os registros. Quem consulta pelo nome de Acopiara precisa encontrar o mesmo projeto que quem procura pelo número."
+        ]
+      },
+      "conclusao": "A identificação de um organizador na justificativa não comprova propriedade, vínculo contratual ou recebimento de dinheiro público."
+    },
+    "videos": [
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 1,
+        "inicio": 2767,
+        "fim": 2840,
+        "titulo": "Projeto da vaquejada",
+        "tempo": "46:07–47:20"
+      }
+    ]
+  },
+  {
     "id": "sessao-camara-36a-dezembro-2026",
     "data": "2026-12-08",
     "fonte_data": "2026-12-07",
@@ -16,7 +341,8 @@
     ],
     "fato": "Na 36ª sessão ordinária, realizada em 7 de dezembro, Dênis Bastos pediu a destinação de terrenos próximos às casas populares para famílias que ficaram fora da seleção. A Presidência colocou o pedido em votação e anunciou a aprovação. A gravação permite conferir a deliberação a partir de 48min53s.",
     "casos": [
-      "mcmv-40-familias"
+      "mcmv-40-familias",
+      "iluminacao-publica-acopiara-aditivo-2026"
     ],
     "documentos": [
       {
@@ -70,6 +396,78 @@
       {
         "t": "Acopiara Transparente · a cobrança das famílias em 1º de dezembro",
         "u": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-01-12-2026/"
+      },
+      {
+        "t": "36ª sessão • ata anterior na p. 1 e projeto na p. 2",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/pdf/"
+      },
+      {
+        "t": "Cópia do PDF oficial • 36ª sessão • ata anterior na p. 1 e projeto na p. 2",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/votos36.pdf"
+      },
+      {
+        "t": "36ª • Situação da ata da sessão",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/ata/"
+      },
+      {
+        "t": "36ª • Proposições",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/proposicoes/"
+      },
+      {
+        "t": "34ª sessão • votação nominal do pedido 218",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/307/resultados/pdf/?tipo=ordem&id=1438"
+      },
+      {
+        "t": "Diário 4109 • convocação e anexos, pp. 2 e 3",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/6F69DCCD#page=2"
+      },
+      {
+        "t": "Entrevistas e declaração de renda",
+        "u": "https://acopiaratransparente.com.br/noticia/mcmv-acopiara-entrevistas-renda-dezembro-2026/"
+      },
+      {
+        "t": "Projeto estadual e divergência sobre o município",
+        "u": "https://acopiaratransparente.com.br/noticia/vaquejada-acopiara-aracoiaba-projeto-665-2026/"
+      },
+      {
+        "t": "Aditivo e manutenção da iluminação",
+        "u": "https://acopiaratransparente.com.br/caso/iluminacao-publica-acopiara-aditivo-2026/"
+      },
+      {
+        "t": "Assembleia • projeto 665, arts. 1º e 2º e justificativa",
+        "u": "https://www.al.ce.gov.br/legislativo/tramit/tramit2026/up_j3PhwkXcKv5AQmUpSYLXSxoM4LevajIVMxNvX6u7.pdf?v=2"
+      },
+      {
+        "t": "Assembleia • expediente de 9/12",
+        "u": "https://www.al.ce.gov.br/legislativo/expediente-texto/411"
+      },
+      {
+        "t": "Assembleia • notícia sobre os projetos",
+        "u": "https://www.al.ce.gov.br/index.php/noticias/54610-alece-inicia-tramitacao-de-seis-projetos-de-lei-apresentados-por-deputados"
+      },
+      {
+        "t": "Mundoca • manutenção • 11:49–14:13",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=709s"
+      },
+      {
+        "t": "Sheila • reparos • 24:07–25:16",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=1447s"
+      },
+      {
+        "t": "Praça Santo Antônio • 33:22–33:43",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=2002s"
+      },
+      {
+        "t": "Votação da ata anterior • 45:30–46:07",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=2730s"
+      },
+      {
+        "t": "Projeto da vaquejada • 46:07–47:20",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=2767s"
+      },
+      {
+        "t": "Versão anterior da reportagem em PDF • 08/12/2026",
+        "u": "https://acopiaratransparente.com.br/publicacoes/noticia-sessao-camara-36a-dezembro-2026.pdf"
       }
     ],
     "quadros_dados": [
@@ -90,6 +488,11 @@
             "Calendário da vaquejada",
             "10 votos a favor no painel nominal",
             "Publicação da lei e eventual instrumento de apoio"
+          ],
+          [
+            "Ata da 35ª sessão",
+            "10 votos favoráveis e 1 abstenção",
+            "Por que o total na tela diferiu do PDF?"
           ]
         ]
       }
@@ -108,6 +511,27 @@
         "doc": "Câmara de Acopiara · resultado nominal, p. 1",
         "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/pdf/?tipo=ordem&id=1442",
         "apos": 4
+      },
+      {
+        "img": "/img/recortes/36a-ata.webp",
+        "legenda": "Situação da ata da 36ª sessão na consulta de 13 de dezembro.",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/ata/",
+        "doc": "36ª • Situação da ata da sessão",
+        "apos": 10
+      },
+      {
+        "img": "/img/recortes/36a-painel.webp",
+        "legenda": "No painel da Câmara, o total mostrado à direita é zero.",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/",
+        "doc": "36ª • Resultados na tela",
+        "apos": 18
+      },
+      {
+        "img": "/img/recortes/36a-voto.webp",
+        "legenda": "No PDF da mesma votação, o total é 11.",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/pdf/",
+        "doc": "36ª sessão • ata anterior na p. 1 e projeto na p. 2",
+        "apos": 19
       }
     ],
     "materia": {
@@ -116,13 +540,24 @@
       "fatos_editoriais": [
         "a) Terrenos para quem ficou fora das 40 casas",
         "Dênis Bastos apresentou o requerimento verbal. A Presidência anunciou sua aprovação por volta de 50min31s. O painel oficial da sessão traz a votação da ata anterior e a do projeto da vaquejada. Para o pedido dos terrenos, faltam o registro próprio, a identificação dos imóveis, a matrícula, os critérios de atendimento e a posição da Prefeitura sobre a proposta.",
-        "Ricardo Costa afirmou que ainda aguardava da Secretaria do Trabalho e Desenvolvimento Social os critérios usados na seleção, solicitados por escrito. A cobrança começa a partir de 14min54s. A lista final e a errata localizadas no Diário Oficial continuam sendo as referências públicas desta apuração. A planilha de pontuação e a resposta ao vereador seguem pendentes.",
+        "Ricardo Costa voltou a cobrar a resposta ao Requerimento 218/2026. A convocação publicada em 8 de dezembro marcou entrevistas das famílias de 8 a 10 daquele mês. Os critérios aplicados e a pontuação individual anonimizada continuam necessários para conferir a classificação.",
         "b) Projeto da vaquejada recebeu dez votos favoráveis",
         "O plenário aprovou, em turno único, o Projeto de Lei Ordinária 60/2026, de Simone Félix, para incluir a Vaquejada Parque Haras Manuel Camilo no calendário oficial. O vídeo traz a votação entre 46min11s e 47min20s. Na consulta de 8 de dezembro, a Câmara registrava aprovação em plenário. A apuração acompanha a publicação da lei e eventual instrumento de apoio ou despesa que venha a ser divulgado.",
         "c) A TIM informou reparo em Vila do Umari",
         "Na abertura, a Câmara leu resposta da TIM sobre a interrupção de telefonia móvel em Vila do Umari, no distrito de Santa Felícia. A empresa informou que fez manutenção no equipamento de rádio e restabeleceu o serviço. A leitura começa a partir de 5min41s. A íntegra do ofício, o período da interrupção e a confirmação atual do serviço na comunidade seguem em apuração.",
         "d) Mundoca reconheceu reparo na sede de São Paulinho e cobrou iluminação em outras comunidades",
-        "Mundoca afirmou que as luminárias da sede de São Paulinho já tinham sido atendidas no dia da cobrança anterior. Ele pediu atendimento ao Garimpo e a outras comunidades rurais. Outra intervenção em plenário informou serviços concluídos em parte das localidades citadas. Ordens de serviço e a identificação dos postes atendidos permitiriam conciliar as versões com a execução."
+        "Mundoca reconheceu o atendimento na sede de São Paulinho e cobrou o Garimpo e outras comunidades. Sheila relatou reparos em parte das localidades. Tiago do Umari também tratou da iluminação da Praça Santo Antônio. A identificação dos postes, as datas de atendimento e o aceite do fiscal permitem conferir os relatos, que podem se referir a trechos distintos.",
+        "e) O que foi encaminhado à Prefeitura?",
+        "O relatório oficial da 36ª sessão reúne a ata anterior e o projeto da vaquejada. Não há nele uma relação nominal própria para o pedido verbal dos terrenos. Os dez votos do projeto não podem ser atribuídos à proposta de Dênis. Na consulta de 13 de dezembro, a Câmara ainda indicava que a ata da 36ª não estava publicada.",
+        "Um pedido verbal pode ter forma de registro diferente. Faltam a redação acolhida, o ofício e o protocolo de recebimento pela Prefeitura. O anúncio em plenário não transfere imóvel nem garante lote a uma família.",
+        "f) De quem são os terrenos?",
+        "A referência à proximidade das casas populares não individualiza os lotes. A Prefeitura pode informar a planta, a matrícula, as restrições de uso e, se houver patrimônio municipal, o registro no cadastro de imóveis. Também faltam informações sobre água, acesso, energia, custo e critérios de atendimento.",
+        "g) O que o calendário da vaquejada autoriza?",
+        "Em 9 de dezembro, Marcos Sobreira assinou uma proposta estadual para incluir o evento no calendário do Ceará. O artigo 1º menciona Acopiara. O expediente e a notícia da Assembleia indicam Aracoiaba. A justificativa aponta organização privada e cita Manuel Ferreira dos Ramos entre os idealizadores e organizadores.",
+        "A inclusão no calendário não garante repasse. A justificativa tampouco comprova quem é dono do parque. Se houver apoio do poder público, pode estar em convênio, contrato, cessão de estrutura ou ordem de serviço. Cada um exige documento próprio.",
+        "h) Dez votos e uma abstenção, mas o painel somou zero",
+        "Em 7 de dezembro, os vereadores aprovaram a ata da 35ª sessão. Na consulta de 13 de dezembro, a tela registrava dez votos a favor, nenhum contra e uma abstenção. No campo do total, aparecia zero.",
+        "O PDF da Câmara traz o total correto de 11. Dannila se absteve, Zé Estenio estava ausente e Simone Félix não votou. Os dois formatos indicam aprovação. O erro demonstrado está na exibição do total. Essa votação é da ata anterior, distinta da ata que deve narrar a própria sessão de 7 de dezembro."
       ],
       "direitos": [
         {
@@ -140,7 +575,9 @@
       ],
       "cabiveis": [
         "Publicar o registro do requerimento verbal e seu encaminhamento à Prefeitura.",
-        "Responder ao pedido de acesso à classificação das famílias, resguardando dados pessoais."
+        "Responder ao pedido de acesso à classificação das famílias, resguardando dados pessoais.",
+        "Corrigir o campo do total e informar se outras votações foram afetadas.",
+        "Publicar as ordens de serviço de iluminação por poste e localidade."
       ],
       "leitura_editorial": {
         "titulo": "O que as famílias podem acompanhar",
@@ -148,14 +585,97 @@
           "A relação de selecionados informa quem foi chamado para as 40 casas. A planilha de pontuação e a resposta ao pedido de terrenos permitem acompanhar como a Prefeitura chegou ao resultado e se pretende abrir outra frente de atendimento."
         ]
       }
-    }
+    },
+    "videos": [
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 1,
+        "inicio": 2933,
+        "fim": 2995,
+        "titulo": "Dênis",
+        "tempo": "48:53–49:55"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 1,
+        "inicio": 3022,
+        "fim": 3041,
+        "titulo": "Anúncio do resultado",
+        "tempo": "50:22–50:41"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 2,
+        "inicio": 877,
+        "fim": 1003,
+        "titulo": "Ricardo",
+        "tempo": "14:37–16:43"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 4,
+        "inicio": 2767,
+        "fim": 2840,
+        "titulo": "Projeto da vaquejada",
+        "tempo": "46:07–47:20"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 6,
+        "inicio": 341,
+        "fim": 395,
+        "titulo": "Leitura do ofício da TIM",
+        "tempo": "05:41–06:35"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 8,
+        "inicio": 709,
+        "fim": 853,
+        "titulo": "Mundoca",
+        "tempo": "11:49–14:13"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 8,
+        "inicio": 1447,
+        "fim": 1516,
+        "titulo": "Sheila",
+        "tempo": "24:07–25:16"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 8,
+        "inicio": 2002,
+        "fim": 2023,
+        "titulo": "Praça Santo Antônio",
+        "tempo": "33:22–33:43"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 18,
+        "inicio": 2730,
+        "fim": 2767,
+        "titulo": "Votação da ata anterior",
+        "tempo": "45:30–46:07"
+      }
+    ]
   },
   {
     "id": "natal-de-luz-acopiara-2026",
     "data": "2026-12-08",
     "fonte_data": "2026-12-08",
-    "veiculo": "Acopiara Transparente",
-    "url": "https://www.acopiara.ce.gov.br/dispensaeinexigibilidade.php",
+    "veiculo": "Portal Nacional de Contratações Públicas",
+    "url": "https://pncp.gov.br/app/editais/07847379000119/2026/113",
     "cena": "Panorama",
     "tags": [
       "Cultura",
@@ -163,87 +683,60 @@
       "Planejamento",
       "Natal"
     ],
-    "titulo": "Acopiara prevê R$ 52 mil para decoração natalina, mas cidade segue sem enfeites a 17 dias do Natal",
-    "subtitulo": "Lei de abril prevê início preferencial em 1º de dezembro. Dispensa para o Natal Social foi publicada no dia 3, com abertura no dia 8; fornecedor ainda não identificado.",
-    "fato": "A 17 dias do Natal, a decoração natalina dos espaços públicos de Acopiara ainda não havia sido instalada, segundo relato local recebido pelo portal nesta manhã de 8 de dezembro. A Prefeitura publicou em 3 de dezembro a dispensa para serviços e materiais de decoração do Natal Social 2026, com abertura indicada para hoje e estimativa de R$ 52.162,50. O calendário municipal, aprovado em abril, já previa o início preferencial do Natal de Luz em 1º de dezembro. O problema não é a existência de uma festa: é a distância entre o planejamento formal e a preparação de um evento cuja data não surpreende ninguém.",
+    "titulo": "Duas contratações de Natal em Acopiara somam R$ 93.448,54 em valores homologados",
+    "subtitulo": "O Natal Social teve resultado de R$ 30 mil. A Cultura homologou R$ 63.448,54 para enfeites de LED. Quais espaços receberam o material?",
+    "fato": "A Prefeitura de Acopiara homologou R$ 30 mil para o Natal Social e R$ 63.448,54 para a compra de enfeites de LED da Cultura. A soma de R$ 93.448,54 reúne os dois resultados disponíveis no Portal Nacional de Contratações Públicas. Para confirmar entregas e pagamentos, faltam as ordens de compra, os recibos e os registros financeiros.",
     "contexto": [
-      "Sancionada em 20 de abril e publicada em 22 de abril, a Lei Municipal 2.296/2026 instituiu o Acopiara Natal de Luz como evento anual. O art. 2º indica o período preferencial de 1º de dezembro a 6 de janeiro, ajustável por ato do Executivo; o art. 4º inclui iluminação e ornamentação dos espaços públicos entre as atividades possíveis. A administração teve mais de sete meses entre a sanção e o início preferencial para organizar o calendário, as responsabilidades, as compras e a execução.",
-      "A consulta não localizou ato específico alterando o calendário. O registro da dispensa não permite identificar os espaços que serão decorados nem a data de montagem. O Natal Social é um projeto da assistência social; não é possível presumir que seu objeto abranja toda a decoração urbana do Natal de Luz. O relato de campo não foi confirmado por fotografias datadas ou inspeção independente.",
-      "O portal oficial de dispensas e inexigibilidades da Prefeitura registra o procedimento DE-030/2026-STDS como aberto, divulgado em 3 de dezembro, critério de menor preço e abertura em 8 de dezembro. O objeto compreende serviços e materiais de decoração e ambientação do Natal Social 2026, promovido pela Secretaria Municipal do Trabalho e Desenvolvimento Social. O cadastro Licitário, que reproduz dados municipais, informa estimativa de R$ 52.162,50.",
-      "Na consulta desta manhã, não foram localizados o resultado, o contrato assinado, o CNPJ do fornecedor ou os comprovantes de pagamento. Por isso, ainda não há como identificar a empresa, seus sócios ou outras contratações com segurança. Também não se conhece o prazo contratual de montagem. O valor é estimado, não um desembolso comprovado.",
-      "Dispensa de licitação é uma forma de contratação direta autorizada em situações previstas na lei, sem o procedimento licitatório ordinário. Não é autorização para contratar sem justificativa, sem pesquisa de preços ou sem publicidade. A Lei 14.133/2021, art. 75, II, permite a dispensa para compras e serviços em geral abaixo de R$ 65.492,11 em 2026, conforme o Decreto 12.807/2025. O valor estimado do Natal Social está R$ 13.329,61 abaixo desse limite. A hipótese por valor é compatível em tese, mas o enquadramento efetivamente escolhido só pode ser confirmado pelo processo integral; não há prova de que se trate de emergência.",
-      "O art. 72 da Lei 14.133 exige instrução do processo com documentação da demanda, estimativa da despesa, adequação orçamentária, comprovação de habilitação, justificativa do preço, razão da escolha e autorização, além dos demais documentos cabíveis. O art. 75, § 1º, manda considerar o somatório anual da unidade gestora e objetos da mesma natureza, conforme os critérios legais, para evitar fracionamento indevido. O § 3º prevê preferencialmente aviso de contratação por pelo menos três dias úteis para obtenção de propostas adicionais nas dispensas por valor. O fato de constar menor preço não dispensa a demonstração de que o serviço e os materiais atendem às necessidades públicas. Não há elementos para afirmar fracionamento, favorecimento ou ilegalidade.",
-      "O Chamamento Público 05/2026, Acopiara Cidade Luz, trata de apoio a um projeto natalino de Ponto ou Pontão de Cultura. O cadastro de fomento consultado informa R$ 10 mil para um projeto; outra listagem registra prorrogação das inscrições até 24 de novembro. O resultado, o plano de trabalho e o pagamento não foram localizados. Trata-se de objeto distinto da dispensa do Natal Social. Não se deve somar os dois valores como se fossem pagamentos ou o custo total do Natal.",
-      "A Lei 2.296, arts. 5º a 7º, prevê coordenação das secretarias competentes, possibilidade de parcerias e chamamentos e despesas por dotações próprias. É necessário publicar um planejamento integrado, com indicação da fonte de recursos, atividades, espaços, prazos e responsáveis, para que a população saiba o que esperar.",
-      "A legislação relaciona o evento à economia criativa, ao comércio, ao turismo, aos artistas e à convivência comunitária. Uma programação divulgada e executada com antecedência pode ajudar comerciantes, artesãos e famílias a se organizar. Cada dia de preparação tardia reduz o tempo disponível antes da data comemorativa, mas não há levantamento que permita calcular perda de vendas ou prejuízo financeiro efetivo.",
-      "O portal já documentou questões de planejamento, contratação e prestação de contas no Festeja de 2025 e 2026 e nas despesas de cultura. São processos distintos, que não provam irregularidade neste procedimento; ilustram a necessidade de cronogramas verificáveis, documentação disponível e avaliação de resultados, inclusive nas festas públicas.",
-      "A Prefeitura precisa informar quando decidiu realizar a programação, se alterou formalmente o calendário e quando a decoração será instalada. É necessário publicar o processo integral da dispensa, o termo de referência, o cronograma, a pesquisa de preços, as propostas, a justificativa legal, o resultado e a identificação do fornecedor. Se houver contratação, devem ser divulgados o instrumento, os documentos de execução, empenho, liquidação e pagamento.",
-      "O cidadão pode solicitar esses documentos pelo serviço de informação ao cidadão da Prefeitura. Também pode registrar fotos datadas de espaços públicos para documentar a situação, evitando expor pessoas desnecessariamente. Esta apuração não recebeu manifestação diretamente solicitada à Prefeitura; o portal permanece aberto a esclarecimentos e correções."
+      "A decoração foi tema da Câmara em 7 de dezembro. A primeira versão desta matéria, de 8 de dezembro, registrou um relato local sobre a falta de enfeites naquela manhã e a estimativa então disponível. O relato não permite afirmar como a cidade está hoje."
     ],
     "numeros": [
       {
-        "n": "17 dias",
-        "t": "até o Natal em 08/12"
+        "n": "R$ 30 mil",
+        "t": "Natal Social"
       },
       {
-        "n": "R$ 52.162,50",
-        "t": "estimativa da decoração do Natal Social"
+        "n": "R$ 63.448,54",
+        "t": "enfeites da Cultura"
       },
       {
-        "n": "7 dias",
-        "t": "após início preferencial do calendário"
+        "n": "R$ 93.448,54",
+        "t": "total homologado"
       }
     ],
     "quadros_dados": [
       {
-        "titulo": "O que consta do procedimento",
+        "titulo": "Valores por processo",
         "linhas": [
           [
-            "Campo",
-            "Informação"
+            "Unidade e dispensa",
+            "Estimativa",
+            "Homologado"
           ],
           [
-            "Número",
-            "DE-030/2026-STDS"
+            "Assistência Social • DE-030",
+            "R$ 52.162,50",
+            "R$ 30.000,00"
           ],
           [
-            "Publicação",
-            "03/12/2026"
+            "Cultura • DE-028",
+            "R$ 64.745,98",
+            "R$ 63.448,54"
           ],
           [
-            "Abertura indicada",
-            "08/12/2026"
-          ],
-          [
-            "Critério",
-            "Menor preço"
-          ],
-          [
-            "Situação no portal",
-            "Aberta"
-          ],
-          [
-            "Estimativa em cadastro secundário",
-            "R$ 52.162,50"
-          ],
-          [
-            "Fornecedor e valor final",
-            "Não localizados"
+            "Total",
+            "R$ 116.908,48",
+            "R$ 93.448,54"
           ]
         ]
       }
     ],
     "analise": [
-      "O Natal ocorre todos os anos em 25 de dezembro. Não se trata de um evento imprevisível. Instituir uma festa por lei em abril e publicar uma dispensa para decoração depois da data preferencial de início expõe um descompasso que merece explicação. A administração deve demonstrar por que o cronograma de contratação chegou a dezembro e como pretende aproveitar o período festivo.",
-      "A cobrança não é por gastar mais nem por realizar festividades a qualquer custo. É por planejar, definir prioridades e transformar os recursos autorizados em entregas úteis, no tempo em que elas fazem sentido. A eficiência administrativa não pode ser medida apenas pelo número de contratos celebrados. Calendário, orçamento, execução e prestação de contas precisam caminhar juntos.",
-      "A dispensa pode ser lícita e o calendário pode ser ajustado. Nenhuma dessas possibilidades elimina a responsabilidade pública de explicar decisões. O que a população merece é previsibilidade, e não improvisação."
+      "O resultado da contratação responde quanto foi homologado. Para a população, falta o mapa das entregas, com as datas de instalação. Publicá-lo permite conferir se o cronograma serviu ao comércio, às famílias e às atividades culturais."
     ],
     "perguntas": [
-      "Qual empresa venceu, qual seu CNPJ, quem são seus sócios e qual o valor final?",
-      "Qual foi a justificativa da dispensa, a pesquisa de preços e o cronograma de montagem?",
-      "Quais espaços serão decorados e qual a data de entrega?",
-      "Qual o resultado do chamamento 05/2026 e quais valores foram efetivamente pagos?",
-      "Houve ato alterando o calendário preferencial da Lei 2.296/2026?"
+      "Quando cada fornecedor recebeu a ordem?",
+      "O que foi entregue e em quais locais?",
+      "Quais valores foram pagos e em quais datas?"
     ],
     "casos": [],
     "agentes": [
@@ -251,6 +744,34 @@
     ],
     "orgao_cobrado": "a Prefeitura de Acopiara",
     "documentos": [
+      {
+        "t": "Portal Nacional de Contratações Públicas • 113, serviços e materiais",
+        "u": "https://pncp.gov.br/app/editais/07847379000119/2026/113"
+      },
+      {
+        "t": "DE-030 • Anexo I, pp. 19–22 e 26",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/113/arquivos/1"
+      },
+      {
+        "t": "Cópia do PDF oficial • DE-030 • Anexo I, pp. 19–22 e 26",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/DE030.pdf"
+      },
+      {
+        "t": "Portal Nacional de Contratações Públicas • 114, enfeites de LED",
+        "u": "https://pncp.gov.br/app/editais/07847379000119/2026/114"
+      },
+      {
+        "t": "DE-028 • termo, pp. 10 e 13",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/114/arquivos/1"
+      },
+      {
+        "t": "Cópia do PDF oficial • DE-028 • termo, pp. 10 e 13",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/DE028.pdf"
+      },
+      {
+        "t": "Decoração de Natal • 30:56–32:30",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=1856s"
+      },
       {
         "t": "Diário Oficial de 22/04/2026, edição 3950, p. 4 — Lei 2.296/2026 (arts. 1º a 9º)",
         "u": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116811_2026-04-20_f4f815ab5f1404f0ff8c1f2c05589672.pdf&m=sigpub.publicacao#page=4"
@@ -302,11 +823,32 @@
     ],
     "recortes": [
       {
-        "img": "/img/recortes/natal-2026-registro-editorial.svg",
-        "legenda": "Seleção editorial de campos do portal municipal e do cadastro Licitário, consultados em 08/12/2026. Não é fotografia nem captura do original; confira os dois links indicados nas fontes.",
-        "doc": "Portal municipal — DE-030/2026-STDS; Licitário — estimativa",
-        "url": "https://www.acopiara.ce.gov.br/dispensaeinexigibilidade.php",
+        "img": "/img/recortes/36a-social.webp",
+        "legenda": "O PNCP registra R$ 30 mil como valor homologado no Natal Social.",
+        "url": "https://pncp.gov.br/app/editais/07847379000119/2026/113",
+        "doc": "Portal Nacional de Contratações Públicas • 113, serviços e materiais",
         "apos": 2
+      },
+      {
+        "img": "/img/recortes/36a-conjuntos.webp",
+        "legenda": "Parte dos itens previstos no projeto básico do Natal Social.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/113/arquivos/1",
+        "doc": "DE-030 • Anexo I, pp. 19–22 e 26",
+        "apos": 3
+      },
+      {
+        "img": "/img/recortes/36a-cultura.webp",
+        "legenda": "O resultado da Cultura foi de R$ 63.448,54.",
+        "url": "https://pncp.gov.br/app/editais/07847379000119/2026/114",
+        "doc": "Portal Nacional de Contratações Públicas • 114, enfeites de LED",
+        "apos": 4
+      },
+      {
+        "img": "/img/recortes/36a-compras.webp",
+        "legenda": "Os preços do termo de referência são estimativas, anteriores ao resultado.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/114/arquivos/1",
+        "doc": "DE-028 • termo, pp. 10 e 13",
+        "apos": 5
       }
     ],
     "formato_editorial": "explicativo",
@@ -315,13 +857,14 @@
       "grupos": [
         {
           "id": "calendario",
-          "titulo": "Sete dias depois do início preferencial",
+          "titulo": "O que se sabia em 8 de dezembro",
           "de": 0,
-          "ate": 1
+          "ate": 1,
+          "quadros": []
         },
         {
           "id": "dispensa",
-          "titulo": "R$ 52.162,50: o que foi previsto e como será escolhido o fornecedor",
+          "titulo": "O que cada secretaria comprou",
           "de": 2,
           "ate": 5,
           "quadros": [
@@ -330,39 +873,43 @@
         },
         {
           "id": "cultura",
-          "titulo": "Outro edital natalino prevê apoio de R$ 10 mil",
+          "titulo": "Por que o edital de R$ 10 mil ficou fora da conta",
           "de": 6,
-          "ate": 7
+          "ate": 7,
+          "quadros": []
         },
         {
           "id": "impacto",
-          "titulo": "O calendário também importa para o comércio e a cultura",
+          "titulo": "O calendário do comércio e da cultura",
           "de": 8,
-          "ate": 9
+          "ate": 9,
+          "quadros": []
         },
         {
           "id": "cobrar",
-          "titulo": "O que a administração precisa esclarecer",
+          "titulo": "Como conferir as entregas",
           "de": 10,
-          "ate": 11
+          "ate": 12,
+          "quadros": []
         }
       ]
     },
     "materia": {
-      "intro": "A 17 dias do Natal, a decoração natalina dos espaços públicos de Acopiara ainda não havia sido instalada, segundo relato local recebido pelo portal nesta manhã de 8 de dezembro. A Prefeitura publicou em 3 de dezembro a dispensa para serviços e materiais de decoração do Natal Social 2026, com abertura indicada para hoje e estimativa de R$ 52.162,50. O calendário municipal, aprovado em abril, já previa o início preferencial do Natal de Luz em 1º de dezembro. O problema não é a existência de uma festa: é a distância entre o planejamento formal e a preparação de um evento cuja data não surpreende ninguém.",
-      "problema": "Calendário preferencial e contratação da decoração do Natal Social em datas distintas; cronograma e fornecedor ainda não confirmados.",
+      "intro": "A Prefeitura de Acopiara homologou R$ 30 mil para o Natal Social e R$ 63.448,54 para a compra de enfeites de LED da Cultura. A soma de R$ 93.448,54 reúne os dois resultados disponíveis no Portal Nacional de Contratações Públicas. Para confirmar entregas e pagamentos, faltam as ordens de compra, os recibos e os registros financeiros.",
+      "problema": "O Natal Social teve resultado de R$ 30 mil. A Cultura homologou R$ 63.448,54 para enfeites de LED. Quais espaços receberam o material?",
       "fatos_editoriais": [
-        "Sancionada em 20 de abril e publicada em 22 de abril, a Lei Municipal 2.296/2026 instituiu o Acopiara Natal de Luz como evento anual. O art. 2º indica o período preferencial de 1º de dezembro a 6 de janeiro, ajustável por ato do Executivo; o art. 4º inclui iluminação e ornamentação dos espaços públicos entre as atividades possíveis. A administração teve mais de sete meses entre a sanção e o início preferencial para organizar o calendário, as responsabilidades, as compras e a execução.",
-        "A consulta não localizou ato específico alterando o calendário. O registro da dispensa não permite identificar os espaços que serão decorados nem a data de montagem. O Natal Social é um projeto da assistência social; não é possível presumir que seu objeto abranja toda a decoração urbana do Natal de Luz. O relato de campo não foi confirmado por fotografias datadas ou inspeção independente.",
-        "O portal oficial de dispensas e inexigibilidades da Prefeitura registra o procedimento DE-030/2026-STDS como aberto, divulgado em 3 de dezembro, critério de menor preço e abertura em 8 de dezembro. O objeto compreende serviços e materiais de decoração e ambientação do Natal Social 2026, promovido pela Secretaria Municipal do Trabalho e Desenvolvimento Social. O cadastro Licitário, que reproduz dados municipais, informa estimativa de R$ 52.162,50.",
-        "Na consulta desta manhã, não foram localizados o resultado, o contrato assinado, o CNPJ do fornecedor ou os comprovantes de pagamento. Por isso, ainda não há como identificar a empresa, seus sócios ou outras contratações com segurança. Também não se conhece o prazo contratual de montagem. O valor é estimado, não um desembolso comprovado.",
-        "Dispensa de licitação é uma forma de contratação direta autorizada em situações previstas na lei, sem o procedimento licitatório ordinário. Não é autorização para contratar sem justificativa, sem pesquisa de preços ou sem publicidade. A Lei 14.133/2021, art. 75, II, permite a dispensa para compras e serviços em geral abaixo de R$ 65.492,11 em 2026, conforme o Decreto 12.807/2025. O valor estimado do Natal Social está R$ 13.329,61 abaixo desse limite. A hipótese por valor é compatível em tese, mas o enquadramento efetivamente escolhido só pode ser confirmado pelo processo integral; não há prova de que se trate de emergência.",
-        "O art. 72 da Lei 14.133 exige instrução do processo com documentação da demanda, estimativa da despesa, adequação orçamentária, comprovação de habilitação, justificativa do preço, razão da escolha e autorização, além dos demais documentos cabíveis. O art. 75, § 1º, manda considerar o somatório anual da unidade gestora e objetos da mesma natureza, conforme os critérios legais, para evitar fracionamento indevido. O § 3º prevê preferencialmente aviso de contratação por pelo menos três dias úteis para obtenção de propostas adicionais nas dispensas por valor. O fato de constar menor preço não dispensa a demonstração de que o serviço e os materiais atendem às necessidades públicas. Não há elementos para afirmar fracionamento, favorecimento ou ilegalidade.",
-        "O Chamamento Público 05/2026, Acopiara Cidade Luz, trata de apoio a um projeto natalino de Ponto ou Pontão de Cultura. O cadastro de fomento consultado informa R$ 10 mil para um projeto; outra listagem registra prorrogação das inscrições até 24 de novembro. O resultado, o plano de trabalho e o pagamento não foram localizados. Trata-se de objeto distinto da dispensa do Natal Social. Não se deve somar os dois valores como se fossem pagamentos ou o custo total do Natal.",
+        "Sancionada em 20 de abril e publicada em 22 de abril, a Lei Municipal 2.296/2026 instituiu o Acopiara Natal de Luz como evento anual. O art. 2º indica o período preferencial de 1º de dezembro a 6 de janeiro, ajustável por ato do Executivo. O art. 4º inclui iluminação e ornamentação dos espaços públicos entre as atividades possíveis. A administração teve mais de sete meses entre a sanção e o início preferencial para organizar o calendário, as responsabilidades, as compras e a execução.",
+        "A decoração foi tema da Câmara em 7 de dezembro. A primeira versão desta matéria, de 8 de dezembro, registrou um relato local sobre a falta de enfeites naquela manhã e a estimativa então disponível. O relato não permite afirmar como a cidade está hoje.",
+        "O procedimento DE-030/2026 da Secretaria do Trabalho e Desenvolvimento Social foi divulgado em 3 de dezembro, com abertura indicada para o dia 8. A estimativa de R$ 52.162,50 deu lugar a um resultado de R$ 30 mil. O detalhamento do item no portal nacional identifica T A Franca Serviços e Empreendimentos Ltda.",
+        "O projeto básico do Natal Social prevê, entre outros materiais, duas árvores, 30 conjuntos de cordões de LED, figurinos e 50 kits para oficinas. A cláusula 5.1.1 prevê início imediato a partir do recebimento da nota de empenho, contrato ou instrumento equivalente. É preciso conhecer essa data para avaliar o prazo.",
+        "A Secretaria de Cultura, Esporte, Juventude e Turismo previu 14 rolos de mangueira luminosa de 100 metros e 1.500 cordões de cerca de dez metros. A compra DE-028, divulgada no portal nacional em 9 de dezembro, tinha estimativa de R$ 64.745,98 e resultado de R$ 63.448,54.",
+        "O termo de referência da Cultura conta dois dias para entrega a partir do recebimento da ordem de compra. Esse prazo é para entregar o material. A data de montagem depende de informação adicional. Golden Energia Ltda. aparece no resultado do primeiro item. A identificação desse item não permite atribuir à empresa o valor inteiro dos dois.",
+        "O Chamamento Público 05/2026, Acopiara Cidade Luz, trata de apoio a um projeto natalino de Ponto ou Pontão de Cultura. O cadastro de fomento consultado informa R$ 10 mil para um projeto. Outra listagem registra prorrogação das inscrições até 24 de novembro. Na apuração de 8 de dezembro, o resultado, o plano de trabalho e o pagamento não foram localizados. Trata-se de objeto distinto da dispensa do Natal Social. Não se deve somar os dois valores como se fossem pagamentos ou o custo total do Natal.",
         "A Lei 2.296, arts. 5º a 7º, prevê coordenação das secretarias competentes, possibilidade de parcerias e chamamentos e despesas por dotações próprias. É necessário publicar um planejamento integrado, com indicação da fonte de recursos, atividades, espaços, prazos e responsáveis, para que a população saiba o que esperar.",
         "A legislação relaciona o evento à economia criativa, ao comércio, ao turismo, aos artistas e à convivência comunitária. Uma programação divulgada e executada com antecedência pode ajudar comerciantes, artesãos e famílias a se organizar. Cada dia de preparação tardia reduz o tempo disponível antes da data comemorativa, mas não há levantamento que permita calcular perda de vendas ou prejuízo financeiro efetivo.",
         "O portal já documentou questões de planejamento, contratação e prestação de contas no Festeja de 2025 e 2026 e nas despesas de cultura. São processos distintos, que não provam irregularidade neste procedimento; ilustram a necessidade de cronogramas verificáveis, documentação disponível e avaliação de resultados, inclusive nas festas públicas.",
-        "A Prefeitura precisa informar quando decidiu realizar a programação, se alterou formalmente o calendário e quando a decoração será instalada. É necessário publicar o processo integral da dispensa, o termo de referência, o cronograma, a pesquisa de preços, as propostas, a justificativa legal, o resultado e a identificação do fornecedor. Se houver contratação, devem ser divulgados o instrumento, os documentos de execução, empenho, liquidação e pagamento.",
+        "As duas compras têm luzes de LED, mas uma combina serviços, figurinos e oficinas, e a outra adquire material. Para verificar os destinos, a Prefeitura pode publicar a distribuição por local, a ordem de compra, as notas fiscais, os atestes e o registro do material que permanecer em estoque. O chamamento de fomento ficou fora da soma.",
+        "O art. 72 da Lei 14.133 exige instrução do processo com documentação da demanda, estimativa da despesa, adequação orçamentária, comprovação de habilitação, justificativa do preço, razão da escolha e autorização, além dos demais documentos cabíveis. O art. 75, § 1º, manda considerar o somatório anual da unidade gestora e objetos da mesma natureza, conforme os critérios legais, para evitar fracionamento indevido. O § 3º prevê preferencialmente aviso de contratação por pelo menos três dias úteis para obtenção de propostas adicionais nas dispensas por valor. O fato de constar menor preço não dispensa a demonstração de que o serviço e os materiais atendem às necessidades públicas. Não há elementos para afirmar fracionamento, favorecimento ou ilegalidade.",
         "O cidadão pode solicitar esses documentos pelo serviço de informação ao cidadão da Prefeitura. Também pode registrar fotos datadas de espaços públicos para documentar a situação, evitando expor pessoas desnecessariamente. Esta apuração não recebeu manifestação diretamente solicitada à Prefeitura; o portal permanece aberto a esclarecimentos e correções."
       ],
       "direitos": [
@@ -372,36 +919,41 @@
         }
       ],
       "efeitos_coletivos": "A legislação relaciona o evento à economia criativa, ao comércio, ao turismo, aos artistas e à convivência comunitária. Uma programação divulgada e executada com antecedência pode ajudar comerciantes, artesãos e famílias a se organizar. Cada dia de preparação tardia reduz o tempo disponível antes da data comemorativa, mas não há levantamento que permita calcular perda de vendas ou prejuízo financeiro efetivo.",
-      "efeitos_bem_publico": "A estimativa não comprova pagamento ou prejuízo. O controle depende dos documentos da execução.",
+      "efeitos_bem_publico": "Os resultados homologados precisam ser confrontados com ordens, atestes e pagamentos.",
       "consequencias": "Eventual irregularidade depende do processo administrativo, dos prazos e das provas de execução. O calendário é preferencial e ajustável.",
       "tomadas": [
-        "Conferência do Diário Oficial, página 4, e do registro oficial da dispensa; consultas a cadastros de contratação e fomento."
+        "Conferência dos dois resultados e dos avisos no Portal Nacional de Contratações Públicas."
       ],
       "cabiveis": [
-        "Qual empresa venceu, qual seu CNPJ, quem são seus sócios e qual o valor final?",
-        "Qual foi a justificativa da dispensa, a pesquisa de preços e o cronograma de montagem?",
-        "Quais espaços serão decorados e qual a data de entrega?",
-        "Qual o resultado do chamamento 05/2026 e quais valores foram efetivamente pagos?",
-        "Houve ato alterando o calendário preferencial da Lei 2.296/2026?"
+        "Quando cada fornecedor recebeu a ordem?",
+        "O que foi entregue e em quais locais?",
+        "Quais valores foram pagos e em quais datas?"
       ],
-      "conclusao": "Consulta de 08/12/2026: sem confirmação independente da ausência de decoração, sem termo de referência integral, resultado, fornecedor ou pagamento localizado. O registro oficial estava aberto. A crítica é editorial e recai sobre o calendário e o planejamento, não sobre culpa de pessoa ou empresa.",
+      "conclusao": "Conferência de 13 de dezembro. Os valores homologados não demonstram pagamento ou duplicidade de entrega.",
       "leitura_editorial": {
-        "titulo": "Planejar é entregar no tempo certo",
+        "titulo": "O destino das luzes",
         "paragrafos": [
-          "O Natal ocorre todos os anos em 25 de dezembro. Não se trata de um evento imprevisível. Instituir uma festa por lei em abril e publicar uma dispensa para decoração depois da data preferencial de início expõe um descompasso que merece explicação. A administração deve demonstrar por que o cronograma de contratação chegou a dezembro e como pretende aproveitar o período festivo.",
-          "A cobrança não é por gastar mais nem por realizar festividades a qualquer custo. É por planejar, definir prioridades e transformar os recursos autorizados em entregas úteis, no tempo em que elas fazem sentido. A eficiência administrativa não pode ser medida apenas pelo número de contratos celebrados. Calendário, orçamento, execução e prestação de contas precisam caminhar juntos.",
-          "A dispensa pode ser lícita e o calendário pode ser ajustado. Nenhuma dessas possibilidades elimina a responsabilidade pública de explicar decisões. O que a população merece é previsibilidade, e não improvisação."
+          "O resultado da contratação responde quanto foi homologado. Para a população, falta o mapa das entregas, com as datas de instalação. Publicá-lo permite conferir se o cronograma serviu ao comércio, às famílias e às atividades culturais."
         ]
       }
     },
     "leitura_editorial": {
-      "titulo": "Planejar é entregar no tempo certo",
+      "titulo": "O destino das luzes",
       "paragrafos": [
-        "O Natal ocorre todos os anos em 25 de dezembro. Não se trata de um evento imprevisível. Instituir uma festa por lei em abril e publicar uma dispensa para decoração depois da data preferencial de início expõe um descompasso que merece explicação. A administração deve demonstrar por que o cronograma de contratação chegou a dezembro e como pretende aproveitar o período festivo.",
-        "A cobrança não é por gastar mais nem por realizar festividades a qualquer custo. É por planejar, definir prioridades e transformar os recursos autorizados em entregas úteis, no tempo em que elas fazem sentido. A eficiência administrativa não pode ser medida apenas pelo número de contratos celebrados. Calendário, orçamento, execução e prestação de contas precisam caminhar juntos.",
-        "A dispensa pode ser lícita e o calendário pode ser ajustado. Nenhuma dessas possibilidades elimina a responsabilidade pública de explicar decisões. O que a população merece é previsibilidade, e não improvisação."
+        "O resultado da contratação responde quanto foi homologado. Para a população, falta o mapa das entregas, com as datas de instalação. Publicá-lo permite conferir se o cronograma serviu ao comércio, às famílias e às atividades culturais."
       ]
-    }
+    },
+    "videos": [
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 1,
+        "inicio": 1856,
+        "fim": 1950,
+        "titulo": "Decoração de Natal",
+        "tempo": "30:56–32:30"
+      }
+    ]
   },
   {
     "id": "execucao-orcamentaria-acopiara-2025-2026",
@@ -2467,6 +3019,42 @@
       {
         "t": "Vídeo da sessão de 24/11 com o secretário",
         "u": "https://www.youtube.com/watch?v=9BaP5VVZYb8"
+      },
+      {
+        "t": "Requerimento 218/2026 • tramitação",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/materias-legislativas/materia-legislativa/1438/detalhe/"
+      },
+      {
+        "t": "34ª sessão • votação nominal do pedido 218",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/307/resultados/pdf/?tipo=ordem&id=1438"
+      },
+      {
+        "t": "Cópia do PDF oficial • 34ª sessão • votação nominal do pedido 218",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/votos218.pdf"
+      },
+      {
+        "t": "Secretaria na 34ª • contexto • 28:08–29:08",
+        "u": "https://www.youtube.com/watch?v=9BaP5VVZYb8&t=1688s"
+      },
+      {
+        "t": "Ricardo • famílias e resposta • 14:37–16:43",
+        "u": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=877s"
+      },
+      {
+        "t": "Diário 4109 • convocação e anexos, pp. 2 e 3",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/6F69DCCD#page=2"
+      },
+      {
+        "t": "Entrevistas e declaração de renda",
+        "u": "https://acopiaratransparente.com.br/noticia/mcmv-acopiara-entrevistas-renda-dezembro-2026/"
+      },
+      {
+        "t": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
+        "u": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/"
+      },
+      {
+        "t": "Versão anterior da reportagem em PDF • 02/12/2026",
+        "u": "https://acopiaratransparente.com.br/publicacoes/noticia-sessao-camara-mcmv-01-12-2026.pdf"
       }
     ],
     "sessao": true,
@@ -2496,7 +3084,8 @@
       "consequencias": "O vereador Tiago do Umari anunciou que vai pedir ao Ministério Público a planilha pública de pontos. Não houve votação de requerimento sobre a seleção nesta sessão.",
       "tomadas": [
         "Segunda sessão seguida com as famílias no plenário (24/11 e 01/12).",
-        "Anúncio de pedido ao Ministério Público pela planilha de pontuação."
+        "Anúncio de pedido ao Ministério Público pela planilha de pontuação.",
+        "Requerimento 218 aprovado em 24 de novembro e cobrado novamente em 7 de dezembro."
       ],
       "cabiveis": [
         "Requerimento da Câmara pedindo a classificação anonimizada dos 746 aptos e o número de indeferidos por renda.",
@@ -2509,12 +3098,16 @@
         "32:04 — o vereador Tiago do Umari comparou o teto do edital (R$ 2.850) com o da Caixa (R$ 3.200) e cobrou a pontuação dos 746 aptos.",
         "20:46 — o vereador Jeffinho disse que a Câmara é \"um lugar de pouca iniciativa\" e que nenhum vereador vai contratar advogado para investigar a seleção.",
         "28:27 — a líder do governo, vereadora Sheila, orientou as famílias a procurar a STDS.",
-        "43:16 — a Câmara aprovou o Projeto de Resolução 3/2026, Código de Ética e Disciplina Parlamentar."
+        "43:16 — a Câmara aprovou o Projeto de Resolução 3/2026, Código de Ética e Disciplina Parlamentar.",
+        "f) O pedido aprovado por 11 vereadores e a nova cobrança",
+        "A relação de votantes da 34ª sessão mostra que o Requerimento 218/2026, de Ricardo Costa, foi aprovado em bloco em 24 de novembro. Foram 11 votos favoráveis, nenhum contrário e uma abstenção, de Zé Estenio. Simone Félix presidiu e não votou. O parlamentar pediu os critérios usados pela Secretaria na escolha das famílias.",
+        "Na mesma sessão, o secretário explicou etapas da validação pela Caixa. Em 7 de dezembro, 13 dias depois da votação, Ricardo disse que ainda aguardava a resposta escrita. O prazo de eventual resposta não pode ser calculado só pelo dia da votação. Falta o protocolo de recebimento do ofício pela Secretaria.",
+        "A convocação publicada em 8 de dezembro trata das entrevistas. Não contém a planilha de pontuação solicitada. Para completar o histórico, a Câmara pode publicar o expediente enviado e a resposta que eventualmente tenha recebido."
       ],
       "leitura_editorial": {
-        "titulo": "Duas sessões, nenhuma nota.",
+        "titulo": "Acompanhe o pedido até a resposta",
         "paragrafos": [
-          "A explicação já foi dada duas vezes; a prova ainda não. O próximo passo verificável é a planilha de classificação, e quem tem o poder de pedi-la formalmente é a própria Câmara."
+          "A Câmara aprovou o pedido escrito. Agora é possível acompanhar quando ele saiu, quando chegou à Secretaria e se a resposta permite refazer a classificação. A publicação da planilha anonimizada interessa a todas as famílias."
         ]
       },
       "impactos_editoriais": {
@@ -2531,7 +3124,36 @@
           }
         ]
       }
-    }
+    },
+    "recortes": [
+      {
+        "img": "/img/recortes/36a-req.webp",
+        "legenda": "O requerimento teve 11 votos favoráveis e uma abstenção.",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/307/resultados/pdf/?tipo=ordem&id=1438",
+        "doc": "34ª sessão • votação nominal do pedido 218",
+        "apos": 6
+      }
+    ],
+    "videos": [
+      {
+        "video": "9BaP5VVZYb8",
+        "data": "24/11/2026",
+        "apos": 7,
+        "inicio": 1688,
+        "fim": 1748,
+        "titulo": "Secretaria na 34ª",
+        "tempo": "28:08–29:08"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 7,
+        "inicio": 877,
+        "fim": 1003,
+        "titulo": "Ricardo",
+        "tempo": "14:37–16:43"
+      }
+    ]
   },
   {
     "id": "sessao-camara-35a-dezembro-2026",

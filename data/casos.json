@@ -1,5 +1,281 @@
 [
   {
+    "id": "iluminacao-publica-acopiara-aditivo-2026",
+    "secao": "Iluminação pública",
+    "area": "Obras e infraestrutura",
+    "secretaria": "Secretaria de Infraestrutura",
+    "titulo": "Aditivo de R$ 1,07 milhão elevou contrato de iluminação de Acopiara a R$ 4,53 milhões",
+    "subtitulo": "O aumento de 50% alcança três itens. Moradores precisam das ordens por poste para conferir o atendimento.",
+    "periodo": {
+      "inicio": "2025-01",
+      "fim": "2026-12"
+    },
+    "valor": 1071001.11,
+    "valor_rotulo": "Acréscimo do quarto aditivo, já incluído no valor global",
+    "status": "indício a apurar",
+    "pessoas": [],
+    "cena": "Obras e infraestrutura",
+    "resumo": "O Município acrescentou R$ 1.071.001,11 ao contrato de iluminação. Em dezembro, vereadores relataram reparos e pontos ainda no escuro. Quais serviços o aditivo financiou e onde foram executados?",
+    "o_que_aconteceu": [
+      "a) O que mudou na planilha",
+      "O quarto aditivo ao contrato 2024.02.28.01, assinado em 5 de janeiro e publicado em 4 de fevereiro de 2026, acrescentou R$ 1.071.001,11. O novo valor global passou a R$ 4.527.715,89. A diferença de R$ 3.456.714,78 é o valor anterior deduzido desses dois números. O extrato não informa se essa era a base inicial atualizada para aplicação do limite legal.",
+      "O percentual de 50% foi aplicado aos itens 1, 2 e 3.2 da planilha. Para entender o aumento, o leitor precisa da descrição, da quantidade e do preço de cada item antes e depois da alteração. Outro extrato, assinado em 27 de fevereiro e publicado em 2 de março, menciona o mesmo contrato, sem indicar novo valor global ou prazo final.",
+      "b) Quanto a empresa recebeu no período",
+      "A base de fornecedores do Acopiara Transparente, compilada a partir do Sistema de Informações Municipais do Tribunal de Contas do Estado do Ceará, registra 28 empenhos da HJ Locações e Serviços Ltda. entre janeiro de 2025 e setembro de 2026. A empresa aparece com R$ 6.519.445,40 em empenhos líquidos e R$ 5.926.019,71 em pagamentos vinculados a essas notas, excluídos os estornos.",
+      "Esse recorte começa um ano antes da assinatura do quarto aditivo. O total por fornecedor pode abranger mais de um período de execução e outros instrumentos. Compará-lo diretamente com o valor global do contrato em janeiro não permite concluir que houve pagamento a mais. A conciliação por contrato exige o número de cada empenho, a medição, a liquidação e a ordem bancária.",
+      "c) Em qual poste o serviço foi feito?",
+      "Em 7 de dezembro, Mundoca reconheceu o reparo na sede de São Paulinho e cobrou atendimento no Garimpo e em outras localidades. Sheila mencionou serviços já realizados. Tiago do Umari tratou da Praça Santo Antônio. Os relatos se referem a locais e momentos que podem ser diferentes.",
+      "A Secretaria de Infraestrutura pode esclarecer quais chamados foram atendidos se publicar o número do poste, a data do pedido, a visita, o material empregado e o aceite do fiscal. Também precisa identificar quem respondia pelo serviço em cada local em dezembro. O relato em plenário, por si só, não demonstra descumprimento de contrato pela HJ.",
+      "O orçamento de 2027 pertence a outro período. A receita prevista da contribuição para o custeio da iluminação pública é de R$ 2,9 milhões. A ação 2.087 prevê R$ 3,732 milhões em despesas, incluindo R$ 841 mil dessa contribuição. Para onde vai o restante da arrecadação prevista? A resposta exige examinar todas as dotações da fonte. Uma ação isolada não representa o orçamento inteiro nem a execução de 2026."
+    ],
+    "tabelas": [
+      [
+        [
+          "Contrato 2024.02.28.01",
+          "Valor",
+          "Como ler"
+        ],
+        [
+          "Acréscimo",
+          "R$ 1.071.001,11",
+          "Quarto aditivo de 5/1/2026"
+        ],
+        [
+          "Global atualizado no ato",
+          "R$ 4.527.715,89",
+          "Já inclui o acréscimo"
+        ]
+      ],
+      [
+        [
+          "HJ • jan/2025 a set/2026",
+          "Valor",
+          "Estágio"
+        ],
+        [
+          "Empenhos brutos",
+          "R$ 7.739.406,68",
+          "28 registros no recorte"
+        ],
+        [
+          "Anulações parciais",
+          "R$ 1.219.961,28",
+          "Deduzidas do bruto"
+        ],
+        [
+          "Líquido",
+          "R$ 6.519.445,40",
+          "R$ 3.360.938,42 de 2025 e R$ 3.158.506,98 de 2026"
+        ],
+        [
+          "Pagamentos",
+          "R$ 5.926.019,71",
+          "Pagamentos válidos vinculados às notas do fornecedor"
+        ]
+      ]
+    ],
+    "por_que_importa": "Com o protocolo e o número do poste, o morador pode comparar a data de baixa de um chamado com o dia em que a luz voltou. A publicação desse controle não exige divulgar o nome de quem reclamou.",
+    "o_que_diz_a_lei": "Lei 14.133/2021, arts. 105, 117, 124 e 125.",
+    "avaliacao": "O extrato comprova a alteração de valor. A execução por ponto de luz continua em apuração.",
+    "o_que_falta_explicar": [
+      "Qual o conteúdo dos três itens?",
+      "Quem recebeu, executou e atestou as ordens por localidade?"
+    ],
+    "datas": [
+      {
+        "data": "2026-01-05",
+        "evento": "Assinatura do quarto aditivo."
+      },
+      {
+        "data": "2026-02-04",
+        "evento": "Publicação do extrato no Diário Oficial, edição 3898."
+      },
+      {
+        "data": "2026-02-27",
+        "evento": "Assinatura de outro aditivo ao mesmo contrato."
+      },
+      {
+        "data": "2026-03-02",
+        "evento": "Publicação do extrato posterior, código BEB269BC."
+      },
+      {
+        "data": "2026-09-30",
+        "evento": "Última competência do recorte financeiro usado aqui."
+      },
+      {
+        "data": "2026-12-07",
+        "evento": "Câmara discute reparos e pedidos de iluminação."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Diário 3898 • quarto aditivo, pp. 5 e 6, código 4D6B11DF",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/8C5BF5BA#page=6",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Quarto aditivo • extrato de 4/2",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/4D6B11DF",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Extrato posterior • 2/3, pp. 4–5",
+        "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116775_2026-02-27_770277f239c588e25d96ef066a54f45d.pdf&m=sigpub.publicacao#page=5",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Tribunal de Contas do Ceará • concorrência 2024.01.24.02",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/228632/licit/166956",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Lei 14.133/2021 • arts. 75, 105, 124 e 125",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "SIM/TCE-CE • demonstrativo por fornecedor, jan/2025 a set/2026",
+        "url": "https://acopiaratransparente.com.br/#/dinheiro?trecho=d-forn",
+        "tipo": "Acopiara Transparente"
+      },
+      {
+        "titulo": "Base do portal • HJ, campo fornecedores, posição de setembro",
+        "url": "https://acopiaratransparente.com.br/data/dinheiro.json",
+        "tipo": "Acopiara Transparente"
+      },
+      {
+        "titulo": "Mundoca • manutenção • 11:49–14:13",
+        "url": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=709s",
+        "tipo": "Gravação"
+      },
+      {
+        "titulo": "Sheila • reparos • 24:07–25:16",
+        "url": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=1447s",
+        "tipo": "Gravação"
+      },
+      {
+        "titulo": "Praça Santo Antônio • 33:22–33:43",
+        "url": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=2002s",
+        "tipo": "Gravação"
+      },
+      {
+        "titulo": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
+        "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/",
+        "tipo": "Acopiara Transparente"
+      },
+      {
+        "titulo": "Lei de Acesso à Informação • arts. 7º, 10 e 11",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Tribunal de Contas do Estado do Ceará • execução municipal",
+        "url": "https://municipios-transparencia.tce.ce.gov.br/",
+        "tipo": "Consulta de despesas"
+      },
+      {
+        "titulo": "Orçamento 2027 • receita e ação 2.087",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/6859B7F5",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Anexo do orçamento de Acopiara para 2027 prevê R$ 333 milhões, com R$ 10 milhões em operações de crédito",
+        "url": "https://acopiaratransparente.com.br/noticia/orcamento-acopiara-2027/",
+        "tipo": "Acopiara Transparente"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/36a-luz.webp",
+        "legenda": "O quarto aditivo identifica os três itens e o novo valor global. Dado pessoal ocultado.",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/8C5BF5BA#page=6",
+        "doc": "Diário 3898 • quarto aditivo, pp. 5 e 6, código 4D6B11DF",
+        "apos": 1
+      },
+      {
+        "img": "/img/recortes/36a-tce.webp",
+        "legenda": "Cadastro da concorrência 2024.01.24.02 no Tribunal de Contas.",
+        "url": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/228632/licit/166956",
+        "doc": "Tribunal de Contas do Ceará • concorrência 2024.01.24.02",
+        "apos": 2
+      }
+    ],
+    "videos": [
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 7,
+        "inicio": 709,
+        "fim": 853,
+        "titulo": "Mundoca",
+        "tempo": "11:49–14:13"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 7,
+        "inicio": 1447,
+        "fim": 1516,
+        "titulo": "Sheila",
+        "tempo": "24:07–25:16"
+      },
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 7,
+        "inicio": 2002,
+        "fim": 2023,
+        "titulo": "Praça Santo Antônio",
+        "tempo": "33:22–33:43"
+      }
+    ],
+    "relacionados": [],
+    "empenhos": [],
+    "n_empenhos": 0,
+    "socios": [],
+    "conferencia": [
+      "A planilha por fornecedor já integra a seção O dinheiro. Nenhum dos 28 empenhos foi somado novamente ao balanço dos casos. O objeto específico deste aditivo ainda precisa ser conciliado por nota."
+    ],
+    "materia": {
+      "intro": "A Secretaria de Infraestrutura elevou para R$ 4.527.715,89 o valor do contrato de iluminação pública com a HJ Locações e Serviços Ltda. A publicação informa o aumento de três itens, mas não individualiza as ruas, os distritos ou os postes que deveriam receber os serviços extras.",
+      "problema": "A diferença entre uma luminária que voltou a funcionar e outra que continua apagada não aparece no extrato. Sem cruzar ordens de serviço e medições, a população não consegue saber qual parcela do aumento chegou à sua rua.",
+      "destino_recursos": {
+        "previsto": "Operar, manter, modernizar e melhorar a eficiência da iluminação pública de Acopiara.",
+        "usos": "O extrato indica impostos de livre aplicação e participação nas receitas de petróleo e gás. Esse registro não basta para atribuir o pagamento à contribuição de iluminação da conta de energia.",
+        "fontes": [
+          {
+            "titulo": "Diário 3898 • quarto aditivo, pp. 5 e 6, código 4D6B11DF",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/8C5BF5BA#page=6"
+          }
+        ]
+      },
+      "direitos": [
+        {
+          "t": "Acesso ao contrato e à fiscalização",
+          "d": "O art. 7º da Lei de Acesso à Informação permite solicitar os documentos sobre a aplicação de recursos. A fiscalização do ajuste é tratada no art. 117 da Lei 14.133."
+        }
+      ],
+      "efeitos_coletivos": "A baixa do chamado só pode ser conferida se for possível identificar o local e o serviço prestado. A sede de um distrito e as comunidades do entorno precisam aparecer separadamente.",
+      "efeitos_bem_publico": "Uma medição por ponto permite verificar se a Prefeitura recebeu o serviço que autorizou, inclusive em locais que exigiram nova visita. A comparação de preços deve usar a mesma potência, material, instalação, deslocamento e garantia.",
+      "consequencias": "O extrato cita o art. 105 da Lei 14.133, sobre duração contratual. Nas alterações unilaterais, o art. 125 estabelece, em regra, limite de 25% sobre o valor inicial atualizado do contrato e admite acréscimos de até 50% em reforma de edifício ou equipamento. O cadastro da concorrência usa a categoria reforma. O percentual de três itens tem base diferente do limite sobre o contrato. A análise exige o termo integral, a justificativa técnica, o enquadramento e a memória acumulada dos aditivos. Os dados reunidos não demonstram, por si, extrapolação do limite.",
+      "tomadas": [
+        "A Prefeitura publicou os extratos de fevereiro e março.",
+        "A Câmara discutiu o atendimento nas localidades em 7 de dezembro."
+      ],
+      "cabiveis": [
+        "À Secretaria, publicar o contrato, aditivos, planilhas e identificação do prestador vigente em dezembro.",
+        "À fiscalização, divulgar ordens, medições, atestes e pagamentos por localidade e por contrato.",
+        "À empresa, esclarecer quais chamados recebeu, quais concluiu e quais ficaram pendentes no período em que esteve responsável."
+      ],
+      "leitura_editorial": {
+        "titulo": "A prova do serviço está no poste",
+        "paragrafos": [
+          "Para saber o que o acréscimo comprou, a Prefeitura precisa ligar cada item da planilha a uma entrega mensurável. O número do contrato é o começo da conferência. O aceite do fiscal e a luz funcionando na rua são o que importa ao morador."
+        ]
+      }
+    }
+  },
+  {
     "id": "previdencia-parcelamentos-acopiara",
     "secao": "Previdência",
     "area": "Previdência",
@@ -3293,7 +3569,7 @@
     "secretaria": "Secretaria do Trabalho e Desenvolvimento Social",
     "periodo": {
       "inicio": "2026-06",
-      "fim": "2026-11"
+      "fim": "2026-12"
     },
     "valor": null,
     "valor_rotulo": "",
@@ -3319,9 +3595,45 @@
       "c) O resultado, a errata e a Câmara",
       "O resultado preliminar publicado em 30/10 trouxe 728 aptos. O aditivo de 09/11 reservou aquela data para envio da lista à Caixa e marcou a divulgação das 40 famílias para 13/11. A relação foi assinada em 18/11 e publicada em 19/11, seis dias após a data remarcada. Traz os nomes em ordem alfabética e um subtítulo que diz “resultado preliminar”, embora o corpo apresente a relação das famílias beneficiadas.",
       "O ato de 09/11 intitulado “resultado final” trazia os 18 recursos deferidos. A errata, datada de 23/11 e publicada em 25/11, corrigiu o título desse ato, confirmou 746 aptos e identificou a relação de 19/11 como resultado final. Segundo a Secretaria, nomes e decisões na lista de 09/11 foram mantidos. A errata não alterou o teto de renda.",
-      "Em 24/11, o secretário atribuiu o intervalo à validação cadastral da Caixa. Os protocolos de envio e retorno ainda precisam ser apresentados. Em 27/11, foi publicado o regimento do Conselho de Habitação, que prevê acompanhamento das seleções e solicitação de informações. Não foi localizado ato posterior no Diário Oficial que reabrisse a seleção ou substituísse a lista até 28/11."
+      "Em 24/11, o secretário atribuiu o intervalo à validação cadastral da Caixa. Os protocolos de envio e retorno ainda precisam ser apresentados. Em 27/11, foi publicado o regimento do Conselho de Habitação, que prevê acompanhamento das seleções e solicitação de informações. Não foi localizado ato posterior no Diário Oficial que reabrisse a seleção ou substituísse a lista até 28/11.",
+      "d) Como se chegou às 40 famílias",
+      "Os 728 aptos iniciais e os 18 que tiveram recurso aceito somam 746. A relação de 40 famílias corresponde a 5,36% desse grupo. Outras 706 ficaram de fora da primeira chamada. A divisão mede a oferta de vagas. A chance de uma família depende da pontuação, dos desempates e das reservas.",
+      "A publicação de 19 de novembro usa “resultado preliminar” no cabeçalho e “classificação final” na tabela. A errata de 25 de novembro identifica a relação de 40 como final. A convocação posterior ainda exige comprovação. A ordem alfabética dos nomes não permite saber quem é o próximo de cada fila.",
+      "e) Como conferir a reserva de oito vagas",
+      "Na sessão de 7 de dezembro, Ricardo Costa relatou a preocupação de mães de crianças com autismo. O edital reserva oito unidades a famílias com pessoa com deficiência no mesmo domicílio, nas relações familiares previstas no item 9.1.2. A regra abrange diferentes deficiências.",
+      "A Secretaria pode divulgar quantas vagas foram preenchidas, remanejadas ou continuam em análise em cada grupo. Se uma família reunir mais de uma condição, a tabela deve indicar em qual modalidade ela ocupou a vaga, evitando dupla contagem.",
+      "O item 9.2 prevê redistribuição se faltarem habilitados, houver desistência ou inabilitação. O item 4.3 da convocação manda observar as reservas. Uma planilha com códigos anônimos, notas, critérios e desempates permitiria conferir as substituições sem expor diagnósticos.",
+      "f) O que mudou nas entrevistas de dezembro",
+      "O ato publicado em 8 de dezembro convocou as 40 famílias de 8 a 10 daquele mês. O anexo I manteve R$ 2.850 na declaração. O anexo II traz um modelo para registrar ocorrências, sem indicar que tenha havido irregularidade. A comissão e o Conselho podem informar os totais de entrevistas, remarcações e substituições."
     ],
-    "tabelas": [],
+    "tabelas": [
+      [
+        [
+          "Modalidade do edital",
+          "Vagas previstas"
+        ],
+        [
+          "Famílias chefiadas por mulheres",
+          "8"
+        ],
+        [
+          "Famílias com pessoa com deficiência",
+          "8"
+        ],
+        [
+          "Famílias com pessoas idosas",
+          "8"
+        ],
+        [
+          "Concorrência geral",
+          "16"
+        ],
+        [
+          "Total",
+          "40"
+        ]
+      ]
+    ],
     "por_que_importa": [],
     "o_que_diz_a_lei": "A diferença entre as regras de renda exige manifestação formal da Secretaria e da Caixa sobre a base efetivamente aplicada. A revisão deve preservar o contraditório das famílias e proteger dados sensíveis. O regimento do Conselho dá base para solicitar os documentos, mas não alterou o resultado por si só.",
     "avaliacao": "A errata explica o destino dos recursos deferidos. A Prefeitura ainda deve mostrar a aplicação do teto de renda, o cálculo das notas e a formação de cada grupo.",
@@ -3362,6 +3674,14 @@
       {
         "data": "2026-11-27",
         "evento": "Publicação do regimento do Conselho de Habitação"
+      },
+      {
+        "data": "2026-12-07",
+        "evento": "Nova cobrança do pedido escrito na 36ª sessão."
+      },
+      {
+        "data": "2026-12-08",
+        "evento": "Publicação da convocação e abertura do período de entrevistas, previsto até 10/12."
       }
     ],
     "fontes": [
@@ -3442,6 +3762,56 @@
         "tipo": "Capítulo do dossiê",
         "titulo": "O secretário levou os números das 40 casas à Câmara. A classificação ficou de fora",
         "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-2026/"
+      },
+      {
+        "titulo": "Entrevistas e declaração de renda",
+        "url": "https://acopiaratransparente.com.br/noticia/mcmv-acopiara-entrevistas-renda-dezembro-2026/",
+        "tipo": "Acopiara Transparente"
+      },
+      {
+        "titulo": "Diário 4109 • convocação e anexos, pp. 2 e 3",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/6F69DCCD#page=2",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Convocação • 8/12, itens 2 a 5 e anexos",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/6F69DCCD",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Portaria 333 do Ministério das Cidades • arts. 1º a 3º",
+        "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/base-juridica/portarias/2026/PORTARIAMCIDN333DE30DEMARODE2026PORTARIAMCIDN333DE30DEMARODE2026DOUImprensaNacional.pdf/%40%40download/file#page=1",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Ricardo • famílias e resposta • 14:37–16:43",
+        "url": "https://www.youtube.com/watch?v=M-TmZWfIjK0&t=877s",
+        "tipo": "Gravação"
+      },
+      {
+        "titulo": "34ª sessão • votação nominal do pedido 218",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/307/resultados/pdf/?tipo=ordem&id=1438",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Cópia do PDF oficial • 34ª sessão • votação nominal do pedido 218",
+        "url": "https://acopiaratransparente.com.br/publicacoes/fontes/votos218.pdf",
+        "tipo": "Documento público"
+      },
+      {
+        "titulo": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
+        "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/",
+        "tipo": "Acopiara Transparente"
+      },
+      {
+        "titulo": "Versão anterior da reportagem em PDF • 30/11/2026",
+        "url": "https://acopiaratransparente.com.br/publicacoes/caso-mcmv-40-familias.pdf",
+        "tipo": "Histórico editorial"
+      },
+      {
+        "titulo": "Edição anterior com documentos originais • 30/11/2026",
+        "url": "https://acopiaratransparente.com.br/publicacoes/caso-mcmv-40-familias-com-fontes.pdf",
+        "tipo": "Arquivo de novembro"
       }
     ],
     "recortes": [
@@ -3468,6 +3838,13 @@
         "legenda": "A Secretaria corrige o título da lista de 09/11 e esclarece que 18 recursos levaram o total de aptos a 746.",
         "doc": "Diário Oficial dos Municípios · edição 4100 · código 3D0C7896",
         "url": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
+      },
+      {
+        "img": "/img/recortes/36a-renda.webp",
+        "legenda": "O limite de setembro foi repetido na declaração de dezembro.",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/6F69DCCD#page=2",
+        "doc": "Diário 4109 • convocação e anexos, pp. 2 e 3",
+        "apos": 18
       }
     ],
     "na_pratica": [],
@@ -3605,7 +3982,7 @@
       "Os gráficos e a divisão por fornecedor e gestor abaixo usam os empenhos líquidos deste recorte. A lista de notas mantém também o valor bruto, o cancelamento parcial e o pagamento de cada registro. Mudanças de fonte e notas substitutas precisam ser lidas em conjunto; uma anulação, isoladamente, não comprova dano nem ausência de serviço."
     ],
     "materia": {
-      "intro": "Dois documentos mudam a leitura da seleção. A portaria federal altera o parâmetro de renda usado no edital. A errata esclarece que a primeira relação de novembro era a lista dos recursos aceitos. Nenhum desses atos traz as notas que definiram as 40 vagas.",
+      "intro": "A Secretaria do Trabalho e Desenvolvimento Social voltou a pedir declaração de renda de até R$ 2.850 na habilitação de dezembro. O parâmetro federal da Faixa 1 urbana chega a R$ 3.200. Além de explicar a diferença, a Prefeitura precisa mostrar como distribuiu as 40 vagas entre as 746 famílias aptas.",
       "problema": "A escolha tem duas etapas que precisam ser reconstruídas. O teto de renda decide quem pode entrar na disputa. A pontuação decide a posição de quem foi considerado apto. Publicar a relação das 40 famílias deixa as duas verificações incompletas.",
       "direitos": [
         {
@@ -3624,7 +4001,8 @@
       "cabiveis": [
         "Pedir a planilha anonimizada com pontos, grupos, posições e desempates",
         "Pedir à Secretaria e à Caixa a regra de renda aplicada e os protocolos de remessa e retorno",
-        "Obter a ata da comissão, as deliberações do Conselho e a resposta ao REQ 218/2026"
+        "Obter a ata da comissão, as deliberações do Conselho e a resposta ao REQ 218/2026",
+        "Divulgar o resultado da habilitação por grupo, sem nomes ou diagnósticos."
       ],
       "conclusao": "A errata explica o destino dos recursos deferidos. A Prefeitura ainda deve mostrar a aplicação do teto de renda, o cálculo das notas e a formação de cada grupo.",
       "leitura_editorial": {
@@ -3645,7 +4023,7 @@
         ]
       },
       "responsabilidade": "A Secretaria do Trabalho e Desenvolvimento Social conduziu a seleção por meio da comissão municipal. A Caixa verifica requisitos das famílias encaminhadas. O Conselho Municipal de Habitação pode acompanhar o processo e solicitar informações, conforme o regimento publicado.",
-      "leitura_dos_registros": "Leia em sequência o item 3.1.2 e a folha de pontuação do edital, a Portaria MCID 333/2026, o resultado documental, o aditivo, a lista de 19/11 e a errata. Os 18 recursos deferidos explicam a passagem de 728 para 746 aptos. As notas e os grupos ainda não constam da lista pública.",
+      "leitura_dos_registros": "Leia em sequência o item 3.1.2 e a folha de pontuação do edital, a Portaria MCID 333/2026, o resultado documental, o aditivo, a lista de 19/11 e a errata. Os 18 recursos deferidos explicam a passagem de 728 para 746 aptos. As notas e os grupos ainda não constam da lista pública. A convocação de 8 de dezembro acrescentou uma etapa de entrevistas e comprovação.",
       "destino_recursos": {
         "previsto": "O TCE registra R$ 5.740.951,61 em nome da Exata Serviços Construções e Locações, vencedora da concorrência CE-002/2026 para construir as 40 unidades urbanas do Minha Casa, Minha Vida. A licitação indica recursos do Fundo Nacional de Habitação de Interesse Social. A seleção municipal define quais famílias poderão receber as casas.",
         "usos": "O objeto da licitação é a obra, com serviços de engenharia e etapas previstas no projeto e no cronograma. As famílias são as beneficiárias das casas. O registro da concorrência, a lista de selecionados e os pagamentos da construção são documentos distintos. As medições mostram quanto foi executado em cada etapa.",
@@ -3763,6 +4141,17 @@
       "Há acompanhamento na Câmara e relato de encaminhamento ao Ministério Público. Não foi identificado comprovante de distribuição de ação judicial sobre esta seleção nos documentos conferidos; por isso o caso não recebe o selo em juízo.",
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas.",
       "O item 3.1.2 e a portaria federal demonstram a diferença de renda. Faltam a base aplicada pela comissão, o retorno da Caixa e dados agregados para medir o efeito."
+    ],
+    "videos": [
+      {
+        "video": "M-TmZWfIjK0",
+        "data": "07/12/2026",
+        "apos": 14,
+        "inicio": 877,
+        "fim": 1003,
+        "titulo": "Ricardo",
+        "tempo": "14:37–16:43"
+      }
     ]
   },
   {

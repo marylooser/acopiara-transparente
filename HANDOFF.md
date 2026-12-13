@@ -263,3 +263,11 @@ Estado: aberto. Conferir os seguintes registros e a atualização do caso das cr
 - Abertura com três matérias distintas, página de notas em /#/atualizacoes e filtros por notícias, casos e correções. O link de cada nota usa o endereço da matéria com a indicação do trecho. O menu e o rodapé também dão acesso à seção.
 - Foram descritos 13 eventos já registrados, em quatro notícias e nove casos. Preservados eventos, datas, textos das matérias, contagens, documentos, dados de execução e receitas. A nova interface não publica as pautas ainda em apuração.
 - Para as próximas revisões, conferir a regra da seção Atualizações em DIRETRIZES_EDITORIAIS.md. A descrição interna do histórico não vira chamada automaticamente.
+
+## Edição da 36ª sessão • 13/12/2026
+
+A edição reúne um caso sobre o contrato de iluminação, duas notícias sobre a seleção das famílias e a vaquejada, além de quatro revisões nas URLs existentes. As datas de registro das páginas anteriores foram preservadas. Vídeos originais com minutagem, recortes indicados por origem e cópias de cinco PDFs oficiais no acervo. A convocação e os extratos têm links para o Diário em PDF. Os avisos do PNCP foram mantidos como fornecidos, com avisos de descompressão em alguns leitores, sem prejuízo da leitura dos itens citados. Preservadas as versões anteriores em PDF. Novas edições identificadas no manifesto. Não houve contato externo com os citados. A publicação permanece aberta a esclarecimentos.
+
+O portal passa a 48 casos e 34 notícias. A base de execução continua com 897 chaves e 18 casos identificados entre janeiro de 2025 e setembro de 2026. Totais em centavos de 5772369676 brutos, 296392769 anulados, 5475976907 líquidos e 4426894883 pagos. A base por fornecedor da HJ foi conferida separadamente. As 28 notas não foram acrescentadas ao total de casos sem conciliação individual. Aditivo, homologações e previsão orçamentária de 2027 não foram computados como pagamentos.
+
+Na próxima conferência, procurar ordens, medições, atestes e identificação dos contratos por empenho, o resultado da habilitação das famílias, a resposta ao requerimento 218, eventual retificação da Assembleia, a ata da sessão de 7/12 e os dois processos de Natal por item. Conferir novamente a exibição do total no painel, preservando a captura datada.

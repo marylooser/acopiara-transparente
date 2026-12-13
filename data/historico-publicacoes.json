@@ -4,8 +4,8 @@
   "entries": {
     "caso/mcmv-40-familias": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T23:09:04-03:00",
-      "contentHash": "700989a35f7246b0618eaa181e0f8c65eadf9093152e2fbe057f1e125f810e8b",
+      "updatedAt": "2026-12-13T17:05:30-03:00",
+      "contentHash": "4c64f50b006dc5293c4ed55e74672b2407676e161d0fc9a3df58b1cf7a680840",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -42,6 +42,14 @@
         {
           "at": "2026-11-30T23:09:04-03:00",
           "description": "Reúne em um fio a cobertura das 40 casas, com links para os três capítulos publicados."
+        },
+        {
+          "at": "2026-12-13T17:05:30-03:00",
+          "description": "A convocação de dezembro repetiu o teto de R$ 2.850. Mostramos como conferir a fila e a distribuição das 40 vagas, inclusive as oito reservadas a famílias com pessoa com deficiência.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "A convocação de dezembro repetiu o teto de R$ 2.850. Mostramos como conferir a fila e a distribuição das 40 vagas, inclusive as oito reservadas a famílias com pessoa com deficiência."
+          }
         }
       ]
     },
@@ -1819,7 +1827,7 @@
     },
     "noticia/sessao-camara-mcmv-01-12-2026": {
       "registeredAt": "2026-12-02T14:27:08-03:00",
-      "updatedAt": "2026-12-02T15:06:26-03:00",
+      "updatedAt": "2026-12-13T17:05:30-03:00",
       "events": [
         {
           "at": "2026-12-02T14:27:08-03:00",
@@ -1832,9 +1840,17 @@
             "tipo": "correcao",
             "texto": "Corrigimos a proporção entre as 40 vagas e as 746 famílias aptas. Há uma vaga para aproximadamente 19 famílias. A conta mede a oferta de moradias e não indica a chance individual de seleção."
           }
+        },
+        {
+          "at": "2026-12-13T17:05:30-03:00",
+          "description": "Identificamos a votação do Requerimento 218 e a cobrança de Ricardo Costa em 7 de dezembro. Onze vereadores votaram a favor do pedido de explicações sobre as casas.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Identificamos a votação do Requerimento 218 e a cobrança de Ricardo Costa em 7 de dezembro. Onze vereadores votaram a favor do pedido de explicações sobre as casas."
+          }
         }
       ],
-      "contentHash": "87194344f58b143a3b6cad5b93dffe798cc12cf81b477c9c94ea5e7356534c83"
+      "contentHash": "cbea180fa68f12b54b3cbd88abf3b513137ea9a86b0cf1fa645ab48028a03945"
     },
     "noticia/eficiencia-energetica-ata-r2a-2026": {
       "registeredAt": "2026-12-03",
@@ -2086,7 +2102,7 @@
     },
     "noticia/natal-de-luz-acopiara-2026": {
       "registeredAt": "2026-12-08T09:46:00Z",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-13T17:05:30-03:00",
       "events": [
         {
           "at": "2026-12-08T09:46:00Z",
@@ -2095,19 +2111,69 @@
         {
           "at": "2026-12-08",
           "description": "Título ajustado por aprovação editorial, sem alteração da apuração."
+        },
+        {
+          "at": "2026-12-13T17:05:30-03:00",
+          "description": "O Natal Social e a compra de enfeites da Cultura somam R$ 93.448,54 em valores homologados. Incluímos os resultados, os itens e os prazos de entrega de cada processo.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "O Natal Social e a compra de enfeites da Cultura somam R$ 93.448,54 em valores homologados. Incluímos os resultados, os itens e os prazos de entrega de cada processo."
+          }
         }
-      ]
+      ],
+      "contentHash": "17167dc708c331af2996c2b37fbd67188d79db9964d8bd88c9ec503947ffb9e9"
     },
     "noticia/sessao-camara-36a-dezembro-2026": {
       "registeredAt": "2026-12-08T21:07:38-03:00",
-      "updatedAt": "2026-12-08T21:07:38-03:00",
-      "contentHash": "4970cf029fe1ec0793e8d280cbf08a053af3b12cc64645a4a6d5fb05ea7b8b32",
+      "updatedAt": "2026-12-13T17:05:30-03:00",
+      "contentHash": "3d690353a9ef310e8a2efe474607ec027ae47fa45a1a841b32ace6f4b23e7032",
       "events": [
         {
           "at": "2026-12-08T21:07:38-03:00",
           "description": "Publicação da cobertura da 36ª sessão ordinária, com fontes oficiais e trechos da gravação."
+        },
+        {
+          "at": "2026-12-13T17:05:30-03:00",
+          "description": "Conferimos o registro do pedido de terrenos, os reparos de iluminação e o projeto da vaquejada. Na votação da ata anterior, o painel mostrou total zero e o PDF registrou 11 votos.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Conferimos o registro do pedido de terrenos, os reparos de iluminação e o projeto da vaquejada. Na votação da ata anterior, o painel mostrou total zero e o PDF registrou 11 votos."
+          }
         }
       ]
+    },
+    "caso/iluminacao-publica-acopiara-aditivo-2026": {
+      "registeredAt": "2026-12-13T17:05:30-03:00",
+      "events": [
+        {
+          "at": "2026-12-13T17:05:30-03:00",
+          "description": "Quarto aditivo da iluminação, valores por fornecedor e cobranças por localidade."
+        }
+      ],
+      "updatedAt": "2026-12-13T17:05:30-03:00",
+      "contentHash": "30ebd27af987ab0ae5a84fe65a0522092f2044bffeeda156dc8c7c3d7bd1f70e"
+    },
+    "noticia/vaquejada-acopiara-aracoiaba-projeto-665-2026": {
+      "registeredAt": "2026-12-13T17:05:30-03:00",
+      "events": [
+        {
+          "at": "2026-12-13T17:05:30-03:00",
+          "description": "Projeto 665/2026 e votação municipal do projeto 60/2026."
+        }
+      ],
+      "updatedAt": "2026-12-13T17:05:30-03:00",
+      "contentHash": "9c3e499e7e412990323d3c6b15a64bf0ea2cf37b5d9f36116248b02cf97353bc"
+    },
+    "noticia/mcmv-acopiara-entrevistas-renda-dezembro-2026": {
+      "registeredAt": "2026-12-13T17:05:30-03:00",
+      "events": [
+        {
+          "at": "2026-12-13T17:05:30-03:00",
+          "description": "Convocação e renda na habilitação das famílias."
+        }
+      ],
+      "updatedAt": "2026-12-13T17:05:30-03:00",
+      "contentHash": "d10b578578a8787c213f41143b9505594dff9106da2430406d25d96646d5a246"
     }
   }
 }
