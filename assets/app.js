@@ -580,6 +580,55 @@
     run();
   }
 
+  /* ---------- CONTROLE SOCIAL / MPCE ---------- */
+  function mpceBloco(kind, item) {
+    const url = 'https://' + SITE + '/' + kind + '/' + item.id + '/';
+    const draft = item.noticia_de_fato;
+    const reviewed = draft?.revisada === true && typeof draft.fatos === 'string' && draft.fatos.trim();
+    const subject = 'Pedido de apuração em Acopiara — ' + item.titulo;
+    const body = [
+      'À Secretaria Executiva das Promotorias de Justiça de Acopiara,',
+      'Solicito a distribuição à Promotoria competente para verificar os fatos e documentos relacionados à publicação abaixo e, se cabível, adotar as providências pertinentes.',
+      'Publicação: ' + item.titulo,
+      'Endereço: ' + url,
+      reviewed ? 'Fatos documentados:\n' + draft.fatos : 'Fatos que solicito verificar: [descreva os fatos e indique os documentos que os sustentam].',
+      reviewed && draft.limites ? 'Limites da prova:\n' + draft.limites : '',
+      reviewed && draft.fundamentos ? 'Referências jurídicas:\n' + draft.fundamentos : '',
+      'Peço confirmação de recebimento e, se possível, o número de protocolo.',
+      'Atenciosamente'
+    ].filter(Boolean).join('\n\n');
+    const sources = (kind === 'caso' ? (item.fontes || []).map(f => ({title:f.titulo, url:f.url})) : [{title:item.veiculo,url:item.url}, ...(item.documentos || []).map(d => ({title:d.t,url:d.u}))]).filter(f => typeof f.url === 'string' && /^https?:\/\//i.test(f.url));
+    const seen = new Set();
+    const links = sources.filter(f => !seen.has(f.url) && seen.add(f.url)).map(f => '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">' + esc(f.title || 'Consultar fonte') + ' ↗</a></li>').join('');
+    return '<section class="document-export" aria-labelledby="como-cobrar-mpce" data-mpce><h2 id="como-cobrar-mpce" tabindex="-1">Como cobrar</h2>' +
+      '<p>Você pode solicitar ao Ministério Público do Ceará que examine os fatos e documentos desta publicação. Pedir apuração não significa afirmar que houve irregularidade.</p>' +
+      '<details><summary>Preparar manifestação ao Ministério Público</summary>' +
+      '<p class="muted">Destinatário: secexecutiva.acopiara@mpce.mp.br. Revise o texto e acrescente os documentos pertinentes. Nenhuma mensagem será enviada pelo portal.</p>' +
+      '<label class="lb" for="mpce-assunto">Assunto</label><input class="field" id="mpce-assunto" type="text" value="' + esc(subject) + '">' +
+      '<label class="lb" for="mpce-texto">Texto editável</label><textarea class="field" id="mpce-texto" rows="11" style="width:100%;box-sizing:border-box">' + esc(body) + '</textarea>' +
+      '<p class="muted">Baixe os PDFs disponíveis e anexe-os manualmente no aplicativo de e-mail. O e-mail identifica o remetente; use o formulário oficial se preferir anonimato.</p>' +
+      '<div class="btns"><button type="button" class="btn solid" data-mpce-mail>Denunciar ao Ministério Público por e-mail</button><button type="button" class="btn ghost" data-mpce-copy>Copiar texto</button></div><p class="muted" role="status" data-mpce-status></p></details>' +
+      '<div class="btns"><a class="btn ghost" href="https://consultaprocedimento.mpce.mp.br/mpweb/abrirCadastroManifestacao.do" target="_blank" rel="noopener noreferrer">Denunciar anonimamente ↗</a><a class="btn ghost" href="https://mpce.mp.br/institucional/ouvidoria-geral/contato/" target="_blank" rel="noopener noreferrer">Outros canais da Ouvidoria ↗</a></div>' +
+      (links ? '<details><summary>Consultar documentos e fontes</summary><ul class="src">' + links + '</ul></details>' : '') +
+      '<p class="note">Os PDFs disponíveis aparecem na seção de documentação abaixo. A lista de fontes não significa que todos os documentos foram baixados ou anexados. O portal não coleta o texto nem a identidade do denunciante neste fluxo.</p></section>';
+  }
+  function bindMpce(root) {
+    const box = $('[data-mpce]', root); if (!box) return;
+    const subject = $('#mpce-assunto', box), body = $('#mpce-texto', box), status = $('[data-mpce-status]', box);
+    $('[data-mpce-mail]', box).onclick = () => {
+      const url = 'mailto:secexecutiva.acopiara@mpce.mp.br?subject=' + encodeURIComponent(subject.value.replace(/[\r\n]+/g, ' ')) + '&body=' + encodeURIComponent(body.value.replace(/\r?\n/g, '\r\n'));
+      if (url.length > 1800) {
+        status.textContent = 'O texto é longo para alguns aplicativos. Copie-o e envie para secexecutiva.acopiara@mpce.mp.br.';
+        return;
+      }
+      location.href = url;
+    };
+    $('[data-mpce-copy]', box).onclick = async () => {
+      try { await navigator.clipboard.writeText(body.value); status.textContent = 'Texto copiado.'; }
+      catch (_) { body.focus(); body.select(); status.textContent = 'Selecione e copie o texto manualmente.'; }
+    };
+  }
+
   /* ---------- CASO ---------- */
   function caso(id) {
     const c = CASOS.find(x => x.id === id); if (!c) return `<section class="block"><div class="wrap"><h1>Caso não encontrado</h1><a href="#/casos">Voltar aos casos</a></div></section>`;
@@ -617,6 +666,7 @@
         ${relNot('caso', c.id)}
         ${conferirBloco(c)}
         ${relacionadosBloco(c)}
+        ${mpceBloco('caso', c)}
         <div id="article-docs" class="article-docs"></div>
         <h2>Fontes</h2><ul class="src">${(c.fontes || []).map(f => `<li><span class="tag">${esc(f.tipo || '')}</span>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)} ↗</a>` : esc(f.titulo)}</li>`).join('')}</ul>
         <p class="note">Indício não é condenação. As pessoas citadas podem apresentar explicações ou documentos; veja <a href="#/sobre">como pedir correção</a> ou <a href="#/denuncie">envie uma informação</a>.</p>
@@ -692,6 +742,7 @@
 </div>`;
     const tematica = n.estrutura_editorial ? noticiaTematica(n) : '';
     const art = (tematica || artPadrao).replace(/<\/div>$/, '') + `      ${rel.length ? `<h2>Casos do dossiê ligados</h2>${list(rel, cardCaso, 'g2')}` : ''}
+      ${mpceBloco('noticia', n)}
       <div id="article-docs" class="article-docs"></div>
       ${n.documentos?.length ? `<h2 id="guia-fontes">Documentos e onde conferir</h2><ul class="src">${n.documentos.map(d => `<li><a href="${esc(d.u)}" target="_blank" rel="noopener">${esc(d.t)} ↗</a></li>`).join('')}</ul>` : ''}
       <p class="note">Esta página separa o fato, atribuído à fonte, da nossa opinião. Se você é citado e quer se manifestar, veja <a href="#/sobre">como pedir correção</a>.</p></div>`;
@@ -1241,6 +1292,7 @@
   function after(p, a, qs) {
     window.PUBLICATIONS?.dates(main,p+'/'+a);
     window.PUBLICATIONS?.mount($('#article-docs', main), p+'/'+a, { inline: true });
+    bindMpce(main);
     if (p === 'acervo') window.PUBLICATIONS?.mountCatalog($('#archive-catalog', main));
     $$('[data-share-page]', main).forEach(b => b.onclick = () => openShare(pageShareItem(b.dataset.sharePage, b.dataset.shareSection)));
     if (p === 'direitos' || p === 'fiscalize') {
