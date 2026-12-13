@@ -106,7 +106,11 @@
         },
         {
           "at": "2026-12-07T22:19:01.795Z",
-          "description": "Complemento de apuração da Cultura, preservados dados anteriores."
+          "description": "Complemento de apuração da Cultura, preservados dados anteriores.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "A apuração agora permite comparar os contratos dos shows do Festeja com a ata de preços da Pop Som. A adesão de Pedra Branca à ata é de outro município e fica fora da conta de Acopiara."
+          }
         }
       ]
     },
@@ -187,7 +191,11 @@
         },
         {
           "at": "2026-12-07T22:37:02.173Z",
-          "description": "Complementa cronologia com anúncio de inauguração e aditivos individualizados de 03/11/2026."
+          "description": "Complementa cronologia com anúncio de inauguração e aditivos individualizados de 03/11/2026.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "A cronologia agora reúne o anúncio da inauguração da creche da Nova Acopiara e os aditivos de 3 de novembro. Os termos prorrogam por 12 meses os contratos da Nova Acopiara e de Vila Esperança."
+          }
         }
       ]
     },
@@ -925,7 +933,11 @@
         },
         {
           "at": "2026-12-02T01:21:03.507Z",
-          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial."
+          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "O levantamento passou a reunir seis prestadores privados e identifica um segundo contrato de serviços laboratoriais. O texto separa o que consta nos contratos e o que ainda depende de comprovação."
+          }
         }
       ]
     },
@@ -999,7 +1011,11 @@
         },
         {
           "at": "2026-12-02T01:21:03.507Z",
-          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial."
+          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Acrescentamos à análise dos exames pelo consórcio os pagamentos a seis prestadores privados e a locação de raio-X. As transferências recebidas aparecem separadas das despesas."
+          }
         }
       ]
     },
@@ -1366,7 +1382,11 @@
         },
         {
           "at": "2026-12-01T03:41:37-03:00",
-          "description": "Identifica o consórcio contratado e os signatários do extrato estadual."
+          "description": "Identifica o consórcio contratado e os signatários do extrato estadual.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "O texto identifica as duas empresas do Consórcio Acopiara e quem assinou o contrato estadual para o trecho da CE-166 até o Ebron."
+          }
         }
       ]
     },
@@ -1472,7 +1492,11 @@
         },
         {
           "at": "2026-12-07T22:19:01.795Z",
-          "description": "Complemento de apuração da Cultura, preservados dados anteriores."
+          "description": "Complemento de apuração da Cultura, preservados dados anteriores.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Incluímos uma planilha com os 44 pagamentos de diárias da Secretaria de Cultura. Eles já fazem parte do levantamento da Prefeitura."
+          }
         }
       ]
     },
@@ -1609,7 +1633,11 @@
         },
         {
           "at": "2026-12-01T11:47:34-03:00",
-          "description": "Compara o preço inicial das obras com Várzea Alegre e documenta o aditivo e os pagamentos localizados."
+          "description": "Compara o preço inicial das obras com Várzea Alegre e documenta o aditivo e os pagamentos localizados.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Incluímos o aditivo e os pagamentos localizados na obra da sede. A comparação com Várzea Alegre usa os preços iniciais das duas obras."
+          }
         }
       ]
     },
@@ -1644,7 +1672,11 @@
         },
         {
           "at": "2026-12-01T11:47:34-03:00",
-          "description": "Compara o preço mensal de assessoria jurídica geral em Acopiara, Massapê e Forquilha."
+          "description": "Compara o preço mensal de assessoria jurídica geral em Acopiara, Massapê e Forquilha.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "A reportagem compara o preço mensal da assessoria jurídica geral de Acopiara com os valores contratados em Massapê e Forquilha."
+          }
         }
       ]
     },
@@ -1667,7 +1699,11 @@
         },
         {
           "at": "2026-12-01T11:47:34-03:00",
-          "description": "Compara os valores pactuados para serviços jurídicos de proteção de dados em Acopiara e Várzea Alegre."
+          "description": "Compara os valores pactuados para serviços jurídicos de proteção de dados em Acopiara e Várzea Alegre.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Incluímos a comparação entre os valores contratados por Acopiara e Várzea Alegre para assessoria jurídica em proteção de dados."
+          }
         }
       ]
     },
@@ -1709,7 +1745,11 @@
         },
         {
           "at": "2026-12-02T01:21:03.507Z",
-          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial."
+          "description": "Cruza receitas federais e estaduais, despesas do consórcio, seis prestadores privados, preços de referência e necessidade de serviços complementares; corrige Digest e registra segundo contrato laboratorial.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Ampliamos a comparação entre os recursos que chegaram à Saúde, os serviços do consórcio e a contratação de prestadores privados. A matéria indica quais dados de atendimento ainda faltam."
+          }
         }
       ]
     },
@@ -1769,7 +1809,11 @@
         },
         {
           "at": "2026-12-08T21:04:56-03:00",
-          "description": "Confirma a promulgação e a publicação do Código de Ética e vincula a íntegra da resolução."
+          "description": "Confirma a promulgação e a publicação do Código de Ética e vincula a íntegra da resolução.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "O Código de Ética foi promulgado em 2 de dezembro e publicado no Diário Oficial no dia 3. Incluímos a íntegra da Resolução 006/2026 e a regra que permite ao eleitor apresentar uma denúncia."
+          }
         }
       ]
     },
@@ -1783,7 +1827,11 @@
         },
         {
           "at": "2026-12-02T15:06:26-03:00",
-          "description": "Corrige a proporção entre vagas e famílias aptas: uma casa para aproximadamente 19 famílias, não probabilidade individual. Atualiza também o quadro de números e o PDF editorial."
+          "description": "Corrige a proporção entre vagas e famílias aptas: uma casa para aproximadamente 19 famílias, não probabilidade individual. Atualiza também o quadro de números e o PDF editorial.",
+          "nota": {
+            "tipo": "correcao",
+            "texto": "Corrigimos a proporção entre as 40 vagas e as 746 famílias aptas. Há uma vaga para aproximadamente 19 famílias. A conta mede a oferta de moradias e não indica a chance individual de seleção."
+          }
         }
       ],
       "contentHash": "87194344f58b143a3b6cad5b93dffe798cc12cf81b477c9c94ea5e7356534c83"
@@ -1984,7 +2032,11 @@
         },
         {
           "at": "2026-12-07T20:07:00-03:00",
-          "description": "Ampliação integral: 24 artigos explicados, origem e aprovação, dispensa identificada, procedimento ordinário e cassação, participação e fontes. Mantida a primeira publicação."
+          "description": "Ampliação integral: 24 artigos explicados, origem e aprovação, dispensa identificada, procedimento ordinário e cassação, participação e fontes. Mantida a primeira publicação.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "O guia agora explica os 24 artigos do Código de Ética, quem pode apresentar uma denúncia e como a Câmara deve examinar cada tipo de pedido."
+          }
         },
         {
           "at": "2026-12-07",

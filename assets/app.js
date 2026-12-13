@@ -10,6 +10,7 @@
   const SITE = 'acopiaratransparente.com.br';
   const articleRoute = /^(?:caso|noticia)\/[a-z0-9-]+$/;
   const mq = matchMedia('(max-width: 760px)'); let M = mq.matches;
+  let updates;
   let CASOS = [], X = {}, NOT = [], PERF = [], DIN = {}, PROC = [], HISTORICO = {};
   let INDICADORES = [], EXECUCAO = null, DIARIAS_PAGAS = null, ENVOLVIDOS = {};
   const stCls = s => s === 'comprovado' ? 'st-comprovado' : s === 'em juízo' ? 'st-juizo' : 'st-indicio';
@@ -34,6 +35,7 @@
     window.PROFILES?.set(profiles || []);
     DIN = d || {}; PROC = pr || [];
     CASOS = c || []; X = x || {}; NOT = (n || []).sort((a, b) => b.data.localeCompare(a.data)); PERF = p || [];
+    updates = window.UPDATES?.create(HISTORICO, CASOS, NOT, !!history?.entries);
     EXECUCAO = resumirExecucao(execution, c);
     DIARIAS_PAGAS = diarias;
     INDICADORES = indicadoresInicio(c, n, pr, X.dinheiro);
@@ -107,7 +109,7 @@
     });
     $$('.tabbar [data-r]').forEach(n => n.classList.toggle('on', n.dataset.r === p || (p === 'caso' && n.dataset.r === 'casos') || (p === 'noticia' && n.dataset.r === 'noticias')));
     closeLayer($('#sheet'), false); closeLayer($('#modal'), false); document.body.classList.remove('has-mbar');
-    const v = { '': home, casos, caso: () => caso(a), noticias, noticia: () => noticia(a), 'linha-do-tempo': tempo, dinheiro, pessoas, diarias: () => DIARIAS.render(DIARIAS_PAGAS), pessoa: () => pessoa(a), fiscalize, direitos, denuncie, sobre, processos, editorial, acervo, busca: () => { setTimeout(() => openSearch(new URLSearchParams(qs || '').get('q') || ''), 0); return home(); } }[p] || home;
+    const v = { '': home, casos, caso: () => caso(a, qs), noticias, noticia: () => noticia(a, qs), atualizacoes: () => updates?.page(qs) || '<div class="wrap block"><h1>Atualizações</h1><p>Recarregue a página para consultar as notas.</p></div>', 'linha-do-tempo': tempo, dinheiro, pessoas, diarias: () => DIARIAS.render(DIARIAS_PAGAS), pessoa: () => pessoa(a), fiscalize, direitos, denuncie, sobre, processos, editorial, acervo, busca: () => { setTimeout(() => openSearch(new URLSearchParams(qs || '').get('q') || ''), 0); return home(); } }[p] || home;
     main.dataset.page = p || 'inicio';
     // Nunca conservar a matéria anterior quando o renderizador falha.
     try {
@@ -379,13 +381,13 @@
   }
   /* ---------- peças comuns ---------- */
   function cardCaso(c) {
-    if (M) return `<a class="lrow" href="/caso/${c.id}/"><div class="th">${SCENES.item(c)}</div><div><div class="meta">${esc(c.area)} · ${esc(per(c.periodo))}</div><h3>${esc(c.titulo)}</h3><div class="sub">${c.valor ? `<span class="val">${brl(c.valor)}</span>` : ''}${stChip(c.status)}</div></div></a>`;
-    return `<a class="card" href="/caso/${c.id}/"><div class="media">${SCENES.item(c)}</div><div class="body"><div class="meta">${esc(c.area)} · ${esc(per(c.periodo))}</div><h3>${esc(c.titulo)}</h3><p>${esc(c.resumo)}</p>
+    if (M) return `<a class="lrow" href="/caso/${c.id}/"><div class="th">${SCENES.item(c)}</div><div><div class="meta">${esc(c.area)} · ${esc(per(c.periodo))}</div>${updates?.badge('caso/' + c.id) || ''}<h3>${esc(c.titulo)}</h3><div class="sub">${c.valor ? `<span class="val">${brl(c.valor)}</span>` : ''}${stChip(c.status)}</div></div></a>`;
+    return `<a class="card" href="/caso/${c.id}/"><div class="media">${SCENES.item(c)}</div><div class="body"><div class="meta">${esc(c.area)} · ${esc(per(c.periodo))}</div>${updates?.badge('caso/' + c.id) || ''}<h3>${esc(c.titulo)}</h3><p>${esc(c.resumo)}</p>
       <div class="cfoot">${c.valor ? `<span class="val">${brl(c.valor)}</span>` : '<span></span>'}${stChip(c.status)}</div></div></a>`;
   }
   function cardNot(n) {
-    if (M) return `<a class="lrow" href="/noticia/${n.id}/"><div class="th">${SCENES.item(n)}</div><div><div class="meta">${esc(fmtData(n.data))} · ${esc(n.veiculo)}</div><h3>${esc(n.titulo)}</h3><div class="sub">${(n.tags || []).map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></div></a>`;
-    return `<a class="card ncard" href="/noticia/${n.id}/"><div class="media">${SCENES.item(n)}</div><div class="body"><div class="meta">${esc(fmtData(n.data))} · ${esc(n.veiculo)}</div><h3>${esc(n.titulo)}</h3><p>${esc(n.fato.length > 220 ? n.fato.slice(0, n.fato.lastIndexOf(' ', 210)) + '…' : n.fato)}</p>
+    if (M) return `<a class="lrow" href="/noticia/${n.id}/"><div class="th">${SCENES.item(n)}</div><div><div class="meta">${esc(fmtData(n.data))} · ${esc(n.veiculo)}</div>${updates?.badge('noticia/' + n.id) || ''}<h3>${esc(n.titulo)}</h3><div class="sub">${(n.tags || []).map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></div></a>`;
+    return `<a class="card ncard" href="/noticia/${n.id}/"><div class="media">${SCENES.item(n)}</div><div class="body"><div class="meta">${esc(fmtData(n.data))} · ${esc(n.veiculo)}</div>${updates?.badge('noticia/' + n.id) || ''}<h3>${esc(n.titulo)}</h3><p>${esc(n.fato.length > 220 ? n.fato.slice(0, n.fato.lastIndexOf(' ', 210)) + '…' : n.fato)}</p>
       <div class="cfoot"><span class="chips">${(n.tags || []).map(t => `<span class="chip">${esc(t)}</span>`).join('')}</span><span class="muted" style="font-size:13px">Nossa análise →</span></div></div></a>`;
   }
   const list = (arr, fn, cls) => M ? `<div>${arr.map(fn).join('')}</div>` : `<div class="grid ${cls || 'g3'}">${arr.map(fn).join('')}</div>`;
@@ -495,6 +497,7 @@
       <nav class="stats" aria-label="O dossiê em números">${INDICADORES.map(n => `<a class="stat" href="${esc(n.link)}"><b class="summary-value">${nb(summaryValue(n.valor))}</b><span>${esc(n.rotulo)}</span>${n.periodo ? `<small>${esc(n.periodo)}</small>` : ''}</a>`).join('')}</nav>
     </div></section>
     ${publicacoesRecentes()}
+    ${updates?.home() || ''}
     <section class="block"><div class="wrap"><div class="sec-head"><div><div class="kicker">Comece por aqui</div><h2>Os casos que mais pesam no bolso de Acopiara</h2></div>${M ? '' : `<a class="btn ghost" href="#/casos">Todos os ${CASOS.length} casos</a>`}</div>
       ${list(destaques.slice(0, M ? 6 : 9), cardCaso)}${M ? `<p style="margin-top:16px"><a class="btn block" href="#/casos">Todos os ${CASOS.length} casos</a></p>` : ''}</div></section>
     ${balanco()}
@@ -549,6 +552,7 @@
     const anos = [...new Set(CASOS.flatMap(c => [c.periodo?.inicio?.slice(0, 4), c.periodo?.fim?.slice(0, 4)]))].filter(Boolean).sort();
     return `<section class="block"><div class="wrap"><div class="kicker">Casos</div><h1>Tudo o que os documentos mostram</h1>
       <p class="lead">Cada caso tem resumo, documentos com o trecho marcado, o que diz a lei, as perguntas que a Prefeitura precisa responder e o que você pode fazer.</p>
+      <p><a href="#/atualizacoes?tipo=caso">Ver o que mudou nos casos →</a></p>
       <div class="filters" role="search">
         <input id="fq" type="search" placeholder="Filtrar por palavra, empresa, servidor, valor…" aria-label="Filtrar">
         <select id="fa" aria-label="Área"><option value="">Todas as áreas</option>${opts(CASOS.map(c => c.area))}</select>
@@ -630,7 +634,7 @@
   }
 
   /* ---------- CASO ---------- */
-  function caso(id) {
+  function caso(id, qs) {
     const c = CASOS.find(x => x.id === id); if (!c) return `<section class="block"><div class="wrap"><h1>Caso não encontrado</h1><a href="#/casos">Voltar aos casos</a></div></section>`;
     const i = CASOS.indexOf(c), prev = CASOS[i - 1], next = CASOS[i + 1], E = engage('caso/' + id);
     const ps = (c.pessoas || []).map(p => {
@@ -673,7 +677,7 @@
         <div class="pager">${prev ? `<a href="/caso/${prev.id}/"><small>Caso anterior</small>${esc(prev.titulo)}</a>` : '<span></span>'}${next ? `<a href="/caso/${next.id}/"><small>Próximo caso</small>${esc(next.titulo)}</a>` : ''}</div></div>`;
     return `<header class="casehead"><div class="wrap">${M ? `<div class="heroimg">${SCENES.item(c, true)}</div>` : ''}<div class="row"><div class="c8">
       <div class="chips"><a class="chip" href="#/casos">← Casos</a><span class="chip">${esc(c.area)}</span>${M ? '' : `<span class="chip">${esc(c.secretaria || '')}</span>`}<span class="chip">${esc(per(c.periodo))}</span>${stChip(c.status)}</div>
-      <h1>${esc(c.titulo)}</h1><p class="lead">${esc(c.resumo)}</p>${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(c, true)}</div>`}</div></div></header>
+      <h1>${esc(c.titulo)}</h1><p class="lead">${esc(c.resumo)}</p>${updates?.notes('caso/' + c.id, qs) || ''}${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(c, true)}</div>`}</div></div></header>
       <div class="wrap casebody"><div class="row"><article class="c8">${art}</article>
       ${M ? '' : `<aside class="c4 aside">${nums}${E.box}<div class="box toc"><h4>Nesta página</h4><div id="toc"></div></div>${ps ? `<div class="box"><h4>Pessoas citadas</h4><div class="people">${ps}</div></div>` : ''}<div class="box"><h4>Fiscalize</h4><p style="font-size:15px">Confira os documentos e as fontes você mesmo.</p><a class="btn ghost block" href="#/fiscalize">Como fiscalizar</a></div></aside>`}
       </div></div>${M ? E.bar : ''}`;
@@ -686,6 +690,7 @@
     const tags = [...new Set(NOT.flatMap(n => n.tags || []))].sort();
     return `<section class="block"><div class="wrap"><div class="kicker">Notícias e análises</div><h1>O que foi noticiado, e o que os documentos mostram</h1>
       <p class="lead">Reunimos o que a imprensa, os órgãos públicos e a própria Prefeitura publicaram sobre Acopiara e cruzamos cada notícia com o dossiê. Primeiro, o fato, com a fonte; depois, a nossa leitura, como oposição que fiscaliza.</p>
+      <p><a href="#/atualizacoes?tipo=noticia">Ver notícias atualizadas →</a></p>
       <div class="chips" id="ntag" style="margin:var(--s3) 0"><button class="chip on" data-t="">Todas</button>${tags.map(t => `<button class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>
       <div id="nl">${list(NOT, cardNot)}</div></div></section>`;
   }
@@ -714,7 +719,7 @@
     return '<div class="prose materia materia-tematica"><div class="kicker">' + esc(e.rotulo || 'Reportagem') + '</div>' + '<div class="guia-lide">' + p(m.intro || n.fato) + '</div><p class="guia-fonte"><a href="' + esc(n.url) + '" target="_blank" rel="noopener">Consultar o documento original ↗</a></p>' + kpis + nav + reviewNotes(n) + groups + recortesBloco(n) + capturasBloco(n) + (m.direitos?.length ? '<section class="guia-capitulo"><h2 id="guia-garantias">Direitos e garantias</h2>' + direitosBloco(m.direitos) + '</section>' : '') + analise + (m.conclusao ? '<p class="guia-limites">' + esc(m.conclusao) + '</p>' : '') + '</div>';
   }
 
-  function noticia(id) {
+  function noticia(id, qs) {
     const n = NOT.find(x => x.id === id); if (!n) return `<section class="block"><div class="wrap"><h1>Notícia não encontrada</h1><a href="#/noticias">Voltar</a></div></section>`;
     const E = engage('noticia/' + id), rel = (n.casos || []).map(i => CASOS.find(c => c.id === i)).filter(Boolean);
     const m = n.materia || {}, H3 = h => h.replace(/<h2([ >])/g, '<h3$1').replace(/<\/h2>/g, '</h3>');
@@ -748,7 +753,7 @@
       <p class="note">Esta página separa o fato, atribuído à fonte, da nossa opinião. Se você é citado e quer se manifestar, veja <a href="#/sobre">como pedir correção</a>.</p></div>`;
     return `<header class="casehead"><div class="wrap">${M ? `<div class="heroimg">${SCENES.item(n, true)}</div>` : ''}<div class="row"><div class="c8">
       <div class="chips"><a class="chip" href="#/noticias">← Notícias</a><span class="chip">${esc(fmtData(n.data))}</span><span class="chip">${esc(n.veiculo)}</span></div>
-      <h1>${esc(n.titulo)}</h1>${n.subtitulo ? `<p class="lead">${esc(n.subtitulo)}</p>` : ''}${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(n, true)}</div>`}</div></div></header>
+      <h1>${esc(n.titulo)}</h1>${n.subtitulo ? `<p class="lead">${esc(n.subtitulo)}</p>` : ''}${updates?.notes('noticia/' + n.id, qs) || ''}${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(n, true)}</div>`}</div></div></header>
       <div class="wrap casebody"><div class="row"><article class="c8">${art}</article>${M ? '' : `<aside class="c4 aside">${E.box}<div class="box toc"><h4>Nesta página</h4><div id="toc"></div></div><div class="box"><h4>Fonte original</h4><a class="btn ghost block" href="${esc(n.url)}" target="_blank" rel="noopener">Abrir ${esc(n.veiculo)} ↗</a></div></aside>`}</div></div>${M ? E.bar : ''}`;
   }
 
@@ -1103,8 +1108,8 @@
     if (!p && !section) return pageShareItem('inicio', '');
     const original = p === 'caso' ? CASOS.find(x => x.id === a) : p === 'noticia' ? NOT.find(x => x.id === a) : null;
     if (original && !section) return original;
-    const labels = { casos:'Os casos do dossiê', noticias:'Notícias e análises', dinheiro:'O dinheiro de Acopiara', pessoas:'Pessoas nos documentos', pessoa:'Perfil nos documentos', processos:'Processos acompanhados', 'linha-do-tempo':'Linha do tempo', editorial:'Linha editorial', sobre:'Sobre o projeto', denuncie:'Como participar' };
-    const scenes = { dinheiro:'Dinheiro', processos:'Administração', pessoas:'Família e nomeações', pessoa:'Família e nomeações', 'linha-do-tempo':'Panorama', casos:'Administração', noticias:'Panorama', editorial:'Direitos do cidadão', sobre:'Panorama', denuncie:'Direitos do cidadão' };
+    const labels = { atualizacoes:'Atualizações', casos:'Os casos do dossiê', noticias:'Notícias e análises', dinheiro:'O dinheiro de Acopiara', pessoas:'Pessoas nos documentos', pessoa:'Perfil nos documentos', processos:'Processos acompanhados', 'linha-do-tempo':'Linha do tempo', editorial:'Linha editorial', sobre:'Sobre o projeto', denuncie:'Como participar' };
+    const scenes = { atualizacoes:'Panorama', dinheiro:'Dinheiro', processos:'Administração', pessoas:'Família e nomeações', pessoa:'Família e nomeações', 'linha-do-tempo':'Panorama', casos:'Administração', noticias:'Panorama', editorial:'Direitos do cidadão', sobre:'Panorama', denuncie:'Direitos do cidadão' };
     const pageTitle = $('h1', main)?.textContent.trim() || labels[p] || 'Acopiara Transparente';
     const params = new URLSearchParams(qs || ''); params.delete('trecho');
     const route = p + (a ? '/' + encodeURIComponent(a) : '');
@@ -1293,6 +1298,13 @@
     window.PUBLICATIONS?.dates(main,p+'/'+a);
     window.PUBLICATIONS?.mount($('#article-docs', main), p+'/'+a, { inline: true });
     bindMpce(main);
+    const copyNote = $('[data-copy-update]', main);
+    if (copyNote) copyNote.onclick = async () => {
+      const url = new URL(copyNote.dataset.copyUpdate, location.origin).href;
+      const status = $('.up-feedback', main);
+      try { await navigator.clipboard.writeText(url); status.textContent = 'Link da nota copiado.'; }
+      catch (_) { prompt('Copie o link da nota', url); }
+    };
     if (p === 'acervo') window.PUBLICATIONS?.mountCatalog($('#archive-catalog', main));
     $$('[data-share-page]', main).forEach(b => b.onclick = () => openShare(pageShareItem(b.dataset.sharePage, b.dataset.shareSection)));
     if (p === 'direitos' || p === 'fiscalize') {

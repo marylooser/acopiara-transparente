@@ -411,3 +411,44 @@ body.m .recent-edition + .recent-edition { margin-top: var(--s2); }
   .diaria-anos{text-align:left;gap:1.25rem}
   .diaria-pagamento dl{grid-template-columns:minmax(0,6rem) minmax(0,1fr)}
 }
+
+/* Notas públicas e página de atualizações */
+.nav:has(a[href="#/atualizacoes"]) { gap: clamp(1px, .5vw, 10px); }
+.nav:has(a[href="#/atualizacoes"]) a { padding-inline: 6px; }
+.up-home { background: var(--surface-2); }
+.up-home .sec-head { align-items: center; flex-wrap: wrap; gap: 16px; }
+.up-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; }
+.up-entry { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; text-decoration: none; color: var(--ink); overflow-wrap: anywhere; }
+.up-grid .up-entry { padding: 22px; border: 1px solid var(--line); border-top: 3px solid var(--verde); background: var(--surface); border-radius: var(--r); }
+.up-entry :is(h2,h3,p), .up-note p { margin: 0; }
+.up-entry h3 { font-size: 21px; line-height: 1.22; }
+.up-entry h2 { font-size: clamp(21px, 3vw, 29px); line-height: 1.2; }
+.up-entry p, .up-note p { color: var(--ink-2); font: 400 16px/1.55 var(--sans); }
+.up-entry:is(:hover,:focus-visible) :is(h2,h3) { color: var(--verde); text-decoration: underline; text-underline-offset: 3px; }
+.up-read { color: var(--verde); margin-top: auto; font: 700 14px/1.5 var(--sans); }
+.up-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 12px; color: var(--muted); font: 600 13px/1.45 var(--sans); }
+.up-meta strong { color: var(--verde); }
+.up-meta .up-correcao, .up-correcao .up-meta strong { color: var(--alerta); }
+.up-meta .up-documento, .up-documento .up-meta strong { color: var(--azul); }
+.up-note { border-left: 4px solid var(--verde); border-radius: 0 var(--r) var(--r) 0; background: var(--verde-2); padding: 16px 20px; margin: 18px 0 0; scroll-margin-top: calc(var(--top, 120px) + 20px); }
+.up-note.up-correcao { border-color: var(--alerta); background: var(--surface-2); }
+.up-note.up-documento { border-color: var(--azul); background: var(--azul-2); }
+.up-note p { margin: 8px 0; }
+.up-note small { color: var(--ink-2); font-size: 13px; }
+.up-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 0 22px; margin-top: 5px; }
+.up-tools :is(a,button), .up-note details a, .up-note summary { display: block; cursor: pointer; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; padding: 10px 0; font: 600 14px/1.5 var(--sans); border: 0; background: none; }
+.up-note summary { display: list-item; }
+.up-feedback { font-size: 14px; }
+.up-badge { display: block; margin: 5px 0; font: 700 12px/1.45 var(--sans); color: var(--verde); }
+.up-page { max-width: calc(870px + 2 * var(--pad)); }
+.up-filters { margin: 24px 0 12px; flex-wrap: wrap; }
+.up-filters a.chip { min-height: 40px; padding: 8px 15px; }
+.up-list .up-entry { border-top: 1px solid var(--line); padding: 25px 0; }
+.up-list { border-bottom: 1px solid var(--line); margin-bottom: 22px; }
+@media (max-width: 900px) {
+  .up-grid { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .up-grid .up-entry { padding: 16px; gap: 9px; }
+  .up-note { padding: 14px; }
+  .up-tools { gap: 0 14px; }
+  .up-home .sec-head .btn { display: inline-flex; }
+}

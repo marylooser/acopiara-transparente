@@ -162,10 +162,10 @@ window.PUBLICATIONS = (() => {
     const data=await loadHistory(),item=data?.entries?.[route];
     if(!item||!target?.isConnected)return;
     target.querySelector('.publication-history')?.remove();
-    const date=s=>new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Fortaleza',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(s)).replace(',',' às');
+    const date=s=>window.UPDATES?.date(s, true) || new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Fortaleza',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}).format(new Date(s)).replace(',',' às');
     const box=document.createElement('div');box.className='publication-history';
     const add=(label,value)=>{const line=document.createElement('span');line.append(label+' ');const time=document.createElement('time');time.dateTime=value;time.textContent=date(value);line.append(time);box.append(line);};
-    add('Registrado em',item.registeredAt);if(item.updatedAt!==item.registeredAt)add('Atualizado em',item.updatedAt);
+    add('Registrado em',item.registeredAt);if(item.updatedAt && item.updatedAt!==item.registeredAt)add('Última revisão em',item.updatedAt);
     const details=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ol');summary.textContent='Ver histórico';
     for(const event of item.events){const li=document.createElement('li'),t=document.createElement('time');t.dateTime=event.at;t.textContent=date(event.at);li.append(t,' — '+event.description);list.append(li);}
     const note=document.createElement('p');note.textContent=data.basis+' Horários de Fortaleza (UTC−3).';details.append(summary,list,note);box.append(details);const pager=target.querySelector(':scope>.pager');if(pager)pager.before(box);else target.append(box);
