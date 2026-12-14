@@ -589,32 +589,41 @@
     const url = 'https://' + SITE + '/' + kind + '/' + item.id + '/';
     const draft = item.noticia_de_fato;
     const reviewed = draft?.revisada === true && typeof draft.fatos === 'string' && draft.fatos.trim();
+    const asText = v => (Array.isArray(v) ? v : [v]).filter(x => typeof x === 'string' && x.trim()).map(x => x.trim());
+    const unique = xs => [...new Set(xs)];
     const subject = 'Pedido de apuração em Acopiara — ' + item.titulo;
+    const sources = (kind === 'caso' ? (item.fontes || []).map(f => ({title:f.titulo, url:f.url})) : [{title:item.veiculo,url:item.url}, ...(item.documentos || []).map(d => ({title:d.t,url:d.u}))]).filter(f => typeof f.url === 'string' && /^https?:\/\//i.test(f.url));
+    const references = [...new Map(sources.map(f => [f.url,f])).values()];
+    const facts = reviewed ? asText(draft.fatos) : unique(kind === 'caso' ? [...asText(item.resumo), ...asText(item.o_que_aconteceu)] : [...asText(item.fato), ...asText(item.materia?.fatos_editoriais || item.contexto)]);
+    const questions = unique([...asText(item.o_que_falta_explicar), ...asText(item.perguntas)]);
     const body = [
       'À Secretaria Executiva das Promotorias de Justiça de Acopiara,',
-      'Solicito a distribuição à Promotoria competente para verificar os fatos e documentos relacionados à publicação abaixo e, se cabível, adotar as providências pertinentes.',
-      'Publicação: ' + item.titulo,
-      'Endereço: ' + url,
-      reviewed ? 'Fatos documentados:\n' + draft.fatos : 'Fatos que solicito verificar: [descreva os fatos e indique os documentos que os sustentam].',
-      reviewed && draft.limites ? 'Limites da prova:\n' + draft.limites : '',
-      reviewed && draft.fundamentos ? 'Referências jurídicas:\n' + draft.fundamentos : '',
-      'Peço confirmação de recebimento e, se possível, o número de protocolo.',
+      'Solicito a distribuição à Promotoria competente para verificar os registros públicos descritos a seguir, sem antecipar conclusão sobre eventual irregularidade.',
+      'Assunto: ' + item.titulo,
+      'Município: Acopiara/CE.' + (item.secretaria ? '\nUnidade indicada na publicação: ' + item.secretaria : ''),
+      'Publicação de referência: ' + url,
+      'Relato publicado, sujeito a conferência independente:\n' + (facts.join('\n\n') || item.titulo),
+      reviewed && draft.limites ? 'Limites da prova:\n' + draft.limites : 'Limites: o relato e as referências não substituem a conferência dos documentos integrais, das explicações dos envolvidos e dos registros atualizados.',
+      'Fundamentação: Constituição Federal, arts. 5º, XXXIV, a, 37, caput, e 129, II e III; Lei nº 7.347/1985, art. 6º.' + (reviewed && draft.fundamentos ? '\n' + draft.fundamentos : ''),
+      questions.length ? 'Pontos específicos a esclarecer:\n' + questions.map((q,i)=>(i+1)+'. '+q).join('\n') : 'Ponto específico a esclarecer: verificar a exatidão, o contexto e a regularidade dos atos descritos nesta publicação.',
+      'Pedidos: registrar e distribuir esta manifestação; conferir as fontes e requisitar, se necessário, os documentos integrais e esclarecimentos do órgão responsável; avaliar a necessidade de procedimento próprio e das providências legalmente cabíveis; informar o protocolo e a destinação da manifestação.',
+      'Documentos e fontes para consulta direta:\n' + (references.map((f,i)=>(i+1)+'. '+(f.title || 'Fonte')+'\n'+f.url).join('\n\n') || url),
+      'Os documentos são indicados por links, sem alegação de anexação. Solicito que sejam considerados também os esclarecimentos e eventuais elementos contrários ao relato.',
       'Atenciosamente'
     ].filter(Boolean).join('\n\n');
-    const sources = (kind === 'caso' ? (item.fontes || []).map(f => ({title:f.titulo, url:f.url})) : [{title:item.veiculo,url:item.url}, ...(item.documentos || []).map(d => ({title:d.t,url:d.u}))]).filter(f => typeof f.url === 'string' && /^https?:\/\//i.test(f.url));
     const seen = new Set();
     const links = sources.filter(f => !seen.has(f.url) && seen.add(f.url)).map(f => '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">' + esc(f.title || 'Consultar fonte') + ' ↗</a></li>').join('');
     return '<section class="document-export" aria-labelledby="como-cobrar-mpce" data-mpce><h2 id="como-cobrar-mpce" tabindex="-1">Como cobrar</h2>' +
       '<p>Você pode solicitar ao Ministério Público do Ceará que examine os fatos e documentos desta publicação. Pedir apuração não significa afirmar que houve irregularidade.</p>' +
       '<details><summary>Preparar manifestação ao Ministério Público</summary>' +
-      '<p class="muted">Destinatário: secexecutiva.acopiara@mpce.mp.br. Revise o texto e acrescente os documentos pertinentes. Nenhuma mensagem será enviada pelo portal.</p>' +
-      '<label class="lb" for="mpce-assunto">Assunto</label><input class="field" id="mpce-assunto" type="text" value="' + esc(subject) + '">' +
-      '<label class="lb" for="mpce-texto">Texto editável</label><textarea class="field" id="mpce-texto" rows="11" style="width:100%;box-sizing:border-box">' + esc(body) + '</textarea>' +
-      '<p class="muted">Baixe os PDFs disponíveis e anexe-os manualmente no aplicativo de e-mail. O e-mail identifica o remetente; use o formulário oficial se preferir anonimato.</p>' +
+      '<p class="muted">Destinatário: secexecutiva.acopiara@mpce.mp.br. Manifestação preenchida com os fatos publicados e links das fontes. Confira antes de enviar. Nenhuma mensagem será enviada pelo portal.</p>' +
+      '<label class="lb" for="mpce-assunto">Assunto</label><input class="field" id="mpce-assunto" type="text" readonly value="' + esc(subject) + '">' +
+      '<label class="lb" for="mpce-texto">Texto pronto para envio</label><textarea class="field" id="mpce-texto" readonly rows="11" style="width:100%;box-sizing:border-box">' + esc(body) + '</textarea>' +
+      '<p class="muted">Os links dos documentos já estão no texto. Não é necessário anexar arquivos por este portal. O e-mail identifica o remetente; se preferir anonimato, copie o texto e use o formulário oficial.</p>' +
       '<div class="btns"><button type="button" class="btn solid" data-mpce-mail>Denunciar ao Ministério Público por e-mail</button><button type="button" class="btn ghost" data-mpce-copy>Copiar texto</button></div><p class="muted" role="status" data-mpce-status></p></details>' +
       '<div class="btns"><a class="btn ghost" href="https://consultaprocedimento.mpce.mp.br/mpweb/abrirCadastroManifestacao.do" target="_blank" rel="noopener noreferrer">Denunciar anonimamente ↗</a><a class="btn ghost" href="https://mpce.mp.br/institucional/ouvidoria-geral/contato/" target="_blank" rel="noopener noreferrer">Outros canais da Ouvidoria ↗</a></div>' +
       (links ? '<details><summary>Consultar documentos e fontes</summary><ul class="src">' + links + '</ul></details>' : '') +
-      '<p class="note">Os PDFs disponíveis aparecem na seção de documentação abaixo. A lista de fontes não significa que todos os documentos foram baixados ou anexados. O portal não coleta o texto nem a identidade do denunciante neste fluxo.</p></section>';
+      '<p class="note">Os links remetem às fontes cadastradas; sua disponibilidade pode variar. O portal não coleta a identidade do denunciante. Preencha apenas os dados pessoais exigidos pelo canal escolhido.</p></section>';
   }
   function bindMpce(root) {
     const box = $('[data-mpce]', root); if (!box) return;
@@ -622,7 +631,8 @@
     $('[data-mpce-mail]', box).onclick = () => {
       const url = 'mailto:secexecutiva.acopiara@mpce.mp.br?subject=' + encodeURIComponent(subject.value.replace(/[\r\n]+/g, ' ')) + '&body=' + encodeURIComponent(body.value.replace(/\r?\n/g, '\r\n'));
       if (url.length > 1800) {
-        status.textContent = 'O texto é longo para alguns aplicativos. Copie-o e envie para secexecutiva.acopiara@mpce.mp.br.';
+        status.textContent = 'O texto é longo para alguns aplicativos. Use Copiar texto e cole no e-mail que será aberto com destinatário e assunto preenchidos.';
+        location.href = 'mailto:secexecutiva.acopiara@mpce.mp.br?subject=' + encodeURIComponent(subject.value.replace(/[\r\n]+/g, ' '));
         return;
       }
       location.href = url;
