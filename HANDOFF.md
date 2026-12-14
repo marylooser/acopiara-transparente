@@ -271,3 +271,9 @@ A edição reúne um caso sobre o contrato de iluminação, duas notícias sobre
 O portal passa a 48 casos e 34 notícias. A base de execução continua com 897 chaves e 18 casos identificados entre janeiro de 2025 e setembro de 2026. Totais em centavos de 5772369676 brutos, 296392769 anulados, 5475976907 líquidos e 4426894883 pagos. A base por fornecedor da HJ foi conferida separadamente. As 28 notas não foram acrescentadas ao total de casos sem conciliação individual. Aditivo, homologações e previsão orçamentária de 2027 não foram computados como pagamentos.
 
 Na próxima conferência, procurar ordens, medições, atestes e identificação dos contratos por empenho, o resultado da habilitação das famílias, a resposta ao requerimento 218, eventual retificação da Assembleia, a ata da sessão de 7/12 e os dois processos de Natal por item. Conferir novamente a exibição do total no painel, preservando a captura datada.
+
+
+## Controle social · manifestações preenchidas · 14/12/2026
+
+- Por determinação do editor, o modelo comum de Como cobrar passa a preencher assunto, relato atribuído à publicação, referências jurídicas gerais, perguntas disponíveis, pedidos e links diretos para fontes. Minuta revisada tem precedência. Não exigir anexos pelo portal; somente qualificação exigida pelo órgão externo cabe ao interessado. Sem envio automático ou coleta de identidade. Textos longos podem exigir copiar e colar por limite do mailto. Preservados catálogos, PDFs e indicadores.
+- Perguntas ao Claude / Revisão pós-publicação: conferir a alteração em assets/app.js, cache e diretrizes, individualização, limites probatórios, links, redação e funcionamento móvel/desktop; corrigir e complementar quando necessário. Conferir implantação em https://acopiaratransparente.com.br/ e registrar eventuais lacunas. Revisão e implantação pública ainda não confirmadas.
