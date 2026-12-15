@@ -2202,9 +2202,16 @@
         {
           "at": "2026-12-15",
           "description": "PDF editorial revisado; edição probatória anterior preservada. Hash SHA-256 do objeto JSON serializado da publicação."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Acrescentada explicação didática da regra constitucional do concurso, vacância, afastamentos autorizados e hipóteses legais de retorno. No caso Messias, incluído o art. 116 do Estatuto municipal.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Explicamos por que a reativação de um cargo efetivo validamente perdido, sem fundamento legal, pode violar a regra do concurso público. A investigação distingue esse cenário de licenças, cessões e retornos autorizados."
+          }
         }
-      ],
-      "contentHash": "4334f7c5c66b6fc0b905a823a5088649b6f97f0b4b40627273aed6bc95de44bc"
+      ]
     },
     "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
@@ -2237,9 +2244,16 @@
         {
           "at": "2026-12-15",
           "description": "PDF editorial revisado; edição probatória anterior preservada. Hash SHA-256 do objeto JSON serializado da publicação."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Acrescentada explicação didática da regra constitucional do concurso, vacância, afastamentos autorizados e hipóteses legais de retorno. No caso Messias, incluído o art. 116 do Estatuto municipal.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Explicamos por que a reativação de um cargo efetivo validamente perdido, sem fundamento legal, pode violar a regra do concurso público. A investigação distingue esse cenário de licenças, cessões e retornos autorizados."
+          }
         }
-      ],
-      "contentHash": "977833f113fbb41b87aee6bed12115c8a70b3dd5011199998620cf75f8f0f65d"
+      ]
     }
   }
 }
