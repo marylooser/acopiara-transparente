@@ -1222,7 +1222,7 @@
     const n = shareLink('noticia/servidores-efetivos-folha-acopiara-2025-2026');
     const c = shareLink('caso/messias-pinheiro-retorno-folha');
     const data = [
-      ['Investigação documental','Servidores efetivos voltam à folha após lacunas de até 9 anos e 5 meses sem registros','Quatro históricos exigem esclarecimento sobre os vínculos e os lançamentos de 2025 e 2026.',n],
+      ['Investigação documental','Servidores efetivos voltam à folha após lacunas de até 9 anos e 5 meses sem registro','Quatro históricos exigem esclarecimento sobre os vínculos e os lançamentos de 2025 e 2026.',n],
       ['Os registros','Até 113 competências sem registro','Ana Paula: 113; Elaine: 102; Loyana: 100; Messias: 15. Lacunas de matrícula não provam ausência do serviço.',n],
       ['O Estatuto municipal','Licença particular: até seis anos','Três anos sem remuneração, com uma única prorrogação por mais três. Outras hipóteses legais exigem documentação própria. Arts. 105–107.',n],
       ['Abandono de cargo','Mais de 30 dias consecutivos','Ausência intencional caracteriza abandono. A administração deve apurar, com defesa e observância da prescrição. Arts. 163, 165, 168 e 169.',n],
