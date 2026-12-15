@@ -43,7 +43,10 @@
       "a) Documento 2 · O fundamento dos lançamentos de 2025 e 2026",
       "A nomeação em comissão para a Cultura não é, por si só, fundamento de provimento efetivo. A Prefeitura deve demonstrar qual era a situação jurídica da matrícula em janeiro de 2025, apresentar os atos que justificaram sua manutenção ou retorno e informar a opção remuneratória e a lotação.",
       "A posse por concurso em Iguatu em maio de 2014 e a exoneração a pedido naquele município em dezembro de 2015 permitem examinar eventual recondução, afastamento ou outro ato legalmente autorizado. São hipóteses a verificar, e não confirmação de que tenham ocorrido.",
-      "A apuração anterior não localizou ato específico de restabelecimento do vínculo. O pedido agora se concentra nos assentamentos, atos de pessoal, rubricas e controle de frequência que sustentam os lançamentos da gestão de 2025 até a exoneração formalizada em janeiro de 2026."
+      "A apuração anterior não localizou ato específico de restabelecimento do vínculo. O pedido agora se concentra nos assentamentos, atos de pessoal, rubricas e controle de frequência que sustentam os lançamentos da gestão de 2025 até a exoneração formalizada em janeiro de 2026.",
+      "a) Da gerência à representação da sociedade civil",
+      "A Portaria 0127/2025, de 24 de janeiro, designou Messias titular no Conselho Municipal de Cultura, representando o poder público pela Secretaria da Cultura. A Portaria 0488/2025, assinada em 26 de novembro e publicada em 6 de janeiro de 2026, exonera-o da gerência com efeitos desde 1º de novembro de 2025. A exoneração a pedido do cargo de auxiliar de farmácia foi publicada em 15 de janeiro de 2026. São dois desligamentos distintos, e não prova de novo concurso em janeiro de 2026.",
+      "Em 8 de julho de 2026, Gleirton Dias Figueredo designou Messias como representante da sociedade civil na comissão do edital Cultura Viva 04/2025, cujo resultado final já constava do portal em maio de 2025. A portaria não identifica entidade específica representada por Messias. É necessário verificar os atos de substituição no Conselho, a legitimidade da representação, eventuais impedimentos e o objeto efetivo da comissão. Ser ex-servidor não impede, por si só, a participação na sociedade civil."
     ],
     "tabelas": [
       [
@@ -71,8 +74,20 @@
         "evento": "Efeitos da nomeação para gerência em comissão. A folha de janeiro também registra a matrícula efetiva."
       },
       {
+        "data": "2025-01-24",
+        "evento": "Designação como titular do Conselho de Cultura pelo poder público (Portaria 0127/2025)."
+      },
+      {
+        "data": "2025-11-01",
+        "evento": "Efeitos da exoneração da gerência, Portaria 0488/2025, publicada em 06/01/2026."
+      },
+      {
         "data": "2026-01-13",
         "evento": "Data da portaria de exoneração a pedido do cargo efetivo de Acopiara."
+      },
+      {
+        "data": "2026-07-08",
+        "evento": "Designação como representante da sociedade civil na comissão do edital Cultura Viva 04/2025."
       }
     ],
     "recortes": [
@@ -280,18 +295,46 @@
         "tipo": "Estatuto municipal",
         "titulo": "Arts. 39 a 45 — retorno e vacância, p. 4",
         "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_7755_2011-03-15_4b61b6e97d694bcf1c6fe2b9a092a00f.pdf&m=sigpub.publicacao#page=4"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Exoneração da gerência, Portaria 0488/2025, publicação de 06/01/2026",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/697CF1AE"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Conselho Municipal de Cultura, Portaria 0127/2025, p. 6",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/0198D6DE#page=6"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Comissão Cultura Viva, Portaria 02/2025-SCEJUT, 08/07/2026, p. 5",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/1CC7AEBD#page=5"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Edital 04/2025, Cultura Viva, itens 2 e 11",
+        "url": "https://mapacultural.secult.ce.gov.br/files/opportunity/6315/edital-cultura-viva-acopiara-docx-2.pdf"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Lei municipal 2.221/2024, Sistema Municipal de Cultura",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/8B428B6A"
       }
     ],
     "relacionados": [
       "fantasmas-mp-sem-resposta",
-      "jornadas-impossiveis"
+      "jornadas-impossiveis",
+      "editais-comissoes-cultura-acopiara"
     ],
     "o_que_falta_explicar": [
       "Identificar quem autorizou o lançamento de janeiro de 2025 e apresentar o documento de origem, as rubricas e a opção remuneratória adotada durante a gerência.",
       "Apresentar o ato de movimentação da matrícula de auxiliar de farmácia da Saúde para a Cultura e indicar a unidade, a chefia que atestou a frequência e os registros de exercício em 2025.",
       "Apresentar a Portaria 138/2014 na íntegra, a prova de publicação ou afixação e o pedido ou processo de origem. Explicar a data de publicação que o Município informou ao TCE.",
       "Apresentar o histórico funcional e os atos que demonstram a validade do vínculo efetivo em janeiro de 2025, inclusive eventual restabelecimento anterior, e os registros de remuneração e frequência até a exoneração de janeiro de 2026.",
-      "Informar se foi requerido e concedido afastamento para o cargo de Iguatu nos termos do art. 116, com os registros de estabilidade e as comunicações periódicas, ou se ocorreu vacância definitiva."
+      "Informar se foi requerido e concedido afastamento para o cargo de Iguatu nos termos do art. 116, com os registros de estabilidade e as comunicações periódicas, ou se ocorreu vacância definitiva.",
+      "Apresentar as folhas analíticas, rubricas e frequência de novembro de 2025 a janeiro de 2026, inclusive eventual pagamento após a exoneração retroativa e situação do cargo efetivo.",
+      "Apresentar os atos de designação e substituição do representante do poder público no Conselho de Cultura, identificação da representação civil na comissão de julho de 2026, atas, avaliações e declarações de impedimento."
     ],
     "numeros": [
       {
@@ -341,7 +384,9 @@
         "Apresentar o ato de movimentação da matrícula de auxiliar de farmácia da Saúde para a Cultura e indicar a unidade, a chefia que atestou a frequência e os registros de exercício em 2025.",
         "Apresentar a Portaria 138/2014 na íntegra, a prova de publicação ou afixação e o pedido ou processo de origem. Explicar a data de publicação que o Município informou ao TCE.",
         "Apresentar o histórico funcional e os atos que demonstram a validade do vínculo efetivo em janeiro de 2025, inclusive eventual restabelecimento anterior, e os registros de remuneração e frequência até a exoneração de janeiro de 2026.",
-        "Informar se foi requerido e concedido afastamento para o cargo de Iguatu nos termos do art. 116, com os registros de estabilidade e as comunicações periódicas, ou se ocorreu vacância definitiva."
+        "Informar se foi requerido e concedido afastamento para o cargo de Iguatu nos termos do art. 116, com os registros de estabilidade e as comunicações periódicas, ou se ocorreu vacância definitiva.",
+        "Apresentar as folhas analíticas, rubricas e frequência de novembro de 2025 a janeiro de 2026, inclusive eventual pagamento após a exoneração retroativa e situação do cargo efetivo.",
+        "Apresentar os atos de designação e substituição do representante do poder público no Conselho de Cultura, identificação da representação civil na comissão de julho de 2026, atas, avaliações e declarações de impedimento."
       ],
       "leitura_editorial": {
         "titulo": "A Prefeitura precisa explicar o que lançou",
@@ -1322,7 +1367,11 @@
       "A portaria de março de 2025, anteriormente examinada, indicava Raimunda Jaiane de Souza, Jair Braz Gonçalves, Francisco Gustavo Azevedo Cavalcante e Aluizio Lendl Bezerra. A versão de julho de 2026 identifica Raimunda Jaiane, Ludmilla Teixeira Peixoto, Messias Pinheiro de Oliveira e Gulcimar Pedro da Silva.",
       "O histórico oficial da Secretaria registra o início da gestão de Gleirton em 07/07/2026, um dia antes da nova portaria. O Diário Oficial de 09/07, edição 4005, p. 5, confirma a referência ao edital, a composição e a assinatura.",
       "A associação de Apoio ao Protagonismo Juvenil aparece em resultado público de inscrições na Teia Estadual de novembro de 2025 com Gleirton como representante. A base financeira do projeto registra R$ 25 mil empenhados e R$ 17.500 pagos à associação, sob objeto referente ao termo 005/2026. Isso é despesa da entidade, não pagamento pessoal ao representante; o vínculo contemporâneo ao termo depende dos atos da associação e do instrumento integral.",
-      "A base também agrega R$ 14 mil associados a despesas da Cultura em nome de Gleirton em 2025. Sem individualizar as notas, o edital, a elegibilidade e a identidade dos proponentes, não se atribui recebimento indevido nem conflito de interesse comprovado. O ato de 2025 foi examinado anteriormente; não foi possível reabrir seu PDF nesta rodada."
+      "A base também agrega R$ 14 mil associados a despesas da Cultura em nome de Gleirton em 2025. Sem individualizar as notas, o edital, a elegibilidade e a identidade dos proponentes, não se atribui recebimento indevido nem conflito de interesse comprovado. O resultado final de 2025 e a portaria original foram reabertos e conferidos visualmente em 15/12/2026.",
+      "a) Quem julgou os projetos e quem recebeu os recursos?",
+      "O edital previa R$ 80 mil federais da PNAB, oito projetos de R$ 10 mil. O resultado datado de 9 de maio de 2025, disponível no portal em 13 de maio, lista seis classificados. O primeiro, identificado como Gleirton Dias, obteve 78,75 pontos. É necessário conferir a identidade completa do proponente e a entidade beneficiária antes de atribuir o resultado ao secretário que assinou a portaria de 2026. Classificação não equivale a recebimento.",
+      "O item 11.2 exige composição paritária entre Executivo e sociedade civil; os itens 11.3 a 11.5 tratam de impedimentos e critérios de julgamento. Em janeiro de 2025, Messias representava o poder público no Conselho de Cultura. Em julho de 2026, após a exoneração de seus dois cargos, a nova portaria o identifica como representante da sociedade civil. A mudança não é automaticamente proibida, mas a administração deve documentar a condição de representante e eventual impedimento, bem como a finalidade da nova comissão.",
+      "O resultado estadual da Teia de novembro de 2025 identifica Gleirton Dias Figueredo como representante da Associação de Apoio ao Protagonismo Juvenil. A entidade e a eventual relação com o edital 04/2025 devem ser conferidas por cadastro, estatuto, atas, inscrição e termo; não há prova de que Messias represente essa associação nem de que o secretário tenha julgado candidatura própria."
     ],
     "tabelas": [
       [
@@ -1354,7 +1403,10 @@
     "o_que_falta_explicar": [
       "Qual foi a finalidade da portaria de julho de 2026?",
       "Houve retificação, reabertura, novo julgamento ou substituição de comissão?",
-      "Divulgar atas, fichas de avaliação, declarações de impedimento, termos e pagamentos por edital."
+      "Divulgar atas, fichas de avaliação, declarações de impedimento, termos e pagamentos por edital.",
+      "Identificar cada proponente, entidade e CNPJ do resultado de 2025, os termos e pagamentos efetivos, as duas vagas não preenchidas na lista de seis classificados e eventual seleção posterior.",
+      "Confirmar se Gleirton Dias (primeiro colocado) é o secretário signatário de 2026 e se a Associação de Apoio ao Protagonismo Juvenil foi beneficiária; verificar vínculo contemporâneo ao termo 005/2026, possíveis impedimentos e recusas.",
+      "Demonstrar a origem da representação civil de Messias e Gulcimar e os atos de substituição no Conselho de Cultura, além das atas e pareceres de seleção."
     ],
     "datas": [
       {
@@ -1392,11 +1444,37 @@
         "titulo": "Base consolidada de empenhos e pagamentos do projeto, corte setembro de 2026",
         "url": "https://acopiaratransparente.com.br/data/dinheiro.json",
         "tipo": "base do projeto"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Exoneração da gerência, Portaria 0488/2025, publicação de 06/01/2026",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/697CF1AE"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Conselho Municipal de Cultura, Portaria 0127/2025, p. 6",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/0198D6DE#page=6"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Comissão Cultura Viva, Portaria 02/2025-SCEJUT, 08/07/2026, p. 5",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/1CC7AEBD#page=5"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Edital 04/2025, Cultura Viva, itens 2 e 11",
+        "url": "https://mapacultural.secult.ce.gov.br/files/opportunity/6315/edital-cultura-viva-acopiara-docx-2.pdf"
+      },
+      {
+        "tipo": "documento oficial",
+        "titulo": "Lei municipal 2.221/2024, Sistema Municipal de Cultura",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/8B428B6A"
       }
     ],
     "recortes": [],
     "relacionados": [
-      "turismo"
+      "turismo",
+      "messias-pinheiro-retorno-folha"
     ],
     "conferencia": [
       "Não há prova de que a nova comissão tenha alterado os resultados ou beneficiado alguém. A coincidência de numeração pode ser erro material; a conclusão depende do processo integral.",
@@ -1406,10 +1484,14 @@
       "intro": "Em 8 de julho de 2026, Gleirton Dias Figueredo assinou a Portaria 02/2025-SCEJUT, designando por 120 dias uma comissão de seleção para o Edital 04/2025 de Cultura Viva. O portal da própria Secretaria lista o resultado final desse edital em maio de 2025.",
       "problema": "A cronologia deixa em aberto a razão de uma nova seleção ou comissão depois do resultado final. O ato não explica se houve reabertura, correção material ou outra providência.",
       "fatos_editoriais": [
+        "Em 8 de julho de 2026, Gleirton Dias Figueredo assinou a Portaria 02/2025-SCEJUT, designando por 120 dias uma comissão de seleção para o Edital 04/2025 de Cultura Viva. O portal da própria Secretaria lista o resultado final desse edital em maio de 2025.",
         "A portaria de março de 2025, anteriormente examinada, indicava Raimunda Jaiane de Souza, Jair Braz Gonçalves, Francisco Gustavo Azevedo Cavalcante e Aluizio Lendl Bezerra. A versão de julho de 2026 identifica Raimunda Jaiane, Ludmilla Teixeira Peixoto, Messias Pinheiro de Oliveira e Gulcimar Pedro da Silva.",
         "O histórico oficial da Secretaria registra o início da gestão de Gleirton em 07/07/2026, um dia antes da nova portaria. O Diário Oficial de 09/07, edição 4005, p. 5, confirma a referência ao edital, a composição e a assinatura.",
         "A associação de Apoio ao Protagonismo Juvenil aparece em resultado público de inscrições na Teia Estadual de novembro de 2025 com Gleirton como representante. A base financeira do projeto registra R$ 25 mil empenhados e R$ 17.500 pagos à associação, sob objeto referente ao termo 005/2026. Isso é despesa da entidade, não pagamento pessoal ao representante; o vínculo contemporâneo ao termo depende dos atos da associação e do instrumento integral.",
-        "A base também agrega R$ 14 mil associados a despesas da Cultura em nome de Gleirton em 2025. Sem individualizar as notas, o edital, a elegibilidade e a identidade dos proponentes, não se atribui recebimento indevido nem conflito de interesse comprovado. O ato de 2025 foi examinado anteriormente; não foi possível reabrir seu PDF nesta rodada."
+        "A base também agrega R$ 14 mil associados a despesas da Cultura em nome de Gleirton em 2025. Sem individualizar as notas, o edital, a elegibilidade e a identidade dos proponentes, não se atribui recebimento indevido nem conflito de interesse comprovado. O resultado final de 2025 e a portaria original foram reabertos e conferidos visualmente em 15/12/2026.",
+        "O edital previa R$ 80 mil federais da PNAB, oito projetos de R$ 10 mil. O resultado datado de 9 de maio de 2025, disponível no portal em 13 de maio, lista seis classificados. O primeiro, identificado como Gleirton Dias, obteve 78,75 pontos. É necessário conferir a identidade completa do proponente e a entidade beneficiária antes de atribuir o resultado ao secretário que assinou a portaria de 2026. Classificação não equivale a recebimento.",
+        "O item 11.2 exige composição paritária entre Executivo e sociedade civil; os itens 11.3 a 11.5 tratam de impedimentos e critérios de julgamento. Em janeiro de 2025, Messias representava o poder público no Conselho de Cultura. Em julho de 2026, após a exoneração de seus dois cargos, a nova portaria o identifica como representante da sociedade civil. A mudança não é automaticamente proibida, mas a administração deve documentar a condição de representante e eventual impedimento, bem como a finalidade da nova comissão.",
+        "O resultado estadual da Teia de novembro de 2025 identifica Gleirton Dias Figueredo como representante da Associação de Apoio ao Protagonismo Juvenil. A entidade e a eventual relação com o edital 04/2025 devem ser conferidas por cadastro, estatuto, atas, inscrição e termo; não há prova de que Messias represente essa associação nem de que o secretário tenha julgado candidatura própria."
       ],
       "direitos": [
         {
@@ -1426,11 +1508,14 @@
       "cabiveis": [
         "Qual foi a finalidade da portaria de julho de 2026?",
         "Houve retificação, reabertura, novo julgamento ou substituição de comissão?",
-        "Divulgar atas, fichas de avaliação, declarações de impedimento, termos e pagamentos por edital."
+        "Divulgar atas, fichas de avaliação, declarações de impedimento, termos e pagamentos por edital.",
+        "Identificar cada proponente, entidade e CNPJ do resultado de 2025, os termos e pagamentos efetivos, as duas vagas não preenchidas na lista de seis classificados e eventual seleção posterior.",
+        "Confirmar se Gleirton Dias (primeiro colocado) é o secretário signatário de 2026 e se a Associação de Apoio ao Protagonismo Juvenil foi beneficiária; verificar vínculo contemporâneo ao termo 005/2026, possíveis impedimentos e recusas.",
+        "Demonstrar a origem da representação civil de Messias e Gulcimar e os atos de substituição no Conselho de Cultura, além das atas e pareceres de seleção."
       ],
       "conclusao": "Não houve solicitação direta de esclarecimentos nesta rodada. O portal acolhe manifestações, documentação comprobatória e correções das partes citadas.",
       "destino_recursos": {
-        "previsto": "Seleção de pontos e projetos culturais, conforme edital e plano da PNAB; eventuais pagamentos devem ser vinculados a cada termo.",
+        "previsto": "R$ 80 mil previstos no edital federal PNAB, até oito projetos de R$ 10 mil, mediante seleção e Termo de Compromisso Cultural. Resultado de maio lista seis classificados; os pagamentos efetivos exigem comprovação.",
         "usos": "Os artistas precisam saber quem julgou as inscrições, quais critérios foram utilizados e se o resultado de 2025 foi mantido.",
         "fontes": [
           {
