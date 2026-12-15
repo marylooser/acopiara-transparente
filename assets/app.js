@@ -1286,7 +1286,7 @@
       <div><div class="seg" role="tablist" id="sh-modo"><button class="on" data-m="uma">Uma imagem</button><button data-m="seq">Sequência</button></div><div class="seg" role="tablist" id="sh-fmt" style="margin-top:8px"><button class="on" data-f="story">Stories · 9:16</button><button data-f="feed">Feed · 4:5</button></div>
         <p class="muted" style="font-size:15px" id="sh-dim">Imagem vertical de 2160 × 3840 px, pronta para Instagram, WhatsApp e Facebook. O texto fica centralizado e a ilustração vai no topo.</p>
         <div class="share-copy"><label id="sh-copy-label" for="sh-copy-text">Link para a figurinha do story</label><textarea id="sh-copy-text" readonly rows="3" spellcheck="false"></textarea><button class="btn ghost" id="sh-copy-text-btn">Copiar link para o story</button><p class="muted" id="sh-copy-help">Ao baixar ou compartilhar a imagem, tentaremos copiar este link para você colar na figurinha de link.</p></div>
-        <div class="thumbs" id="sh-th" hidden></div><div class="acts"><button class="btn solid" id="sh-img">${ic('share')}Compartilhar imagem</button><button class="btn" id="sh-dl">${ic('baixar')}Baixar imagem</button>
+        <div class="thumbs" id="sh-th" hidden></div><div class="acts"><button class="btn solid" id="sh-img">${ic('share')}Compartilhar imagem</button><button class="btn" id="sh-one" hidden>${ic('share')}Compartilhar imagem selecionada</button><button class="btn" id="sh-dl">${ic('baixar')}Baixar imagem</button>
         <a class="btn" id="sh-wa" href="https://wa.me/?text=${encodeURIComponent(caption)}" target="_blank" rel="noopener">Enviar legenda e link pelo WhatsApp</a><button class="btn ghost" id="sh-cp">${ic('link')}Copiar link</button><button class="btn ghost" id="sh-native">${ic('share')}Mais opções para o link</button></div><div id="sh-doc"></div></div></div></div></div>`;
     if (x.id === 'portal') $('#sh-modo').remove();
     if (!navigator.share) $('#sh-native').remove();
@@ -1296,7 +1296,8 @@
     };
     openLayer(m); closeable(m);
     window.PUBLICATIONS?.mount($('#sh-doc'), sharePage);
-    let modo = special ? 'seq' : 'uma', seqCv = [], seqThumbs = [], activeSlide = 0;
+    let modo = special ? 'seq' : 'uma', seqCv = [], seqThumbs = [], activeSlide = 0, readyFiles = [];
+    const prepareFiles = async (images) => Promise.all(images.map(async (image, i) => { const b = typeof image === 'string' ? await fetch(image).then(r => r.blob()) : await new Promise(resolve => image.toBlob(resolve, 'image/jpeg', .95)); if (!b || !b.size) throw new Error('Imagem vazia'); return new File([b], it.nome + '-' + fmt + (modo === 'seq' ? '-' + String(i+1).padStart(2,'0') : '') + '.jpg', {type:'image/jpeg'}); }));
     if (special) m.querySelectorAll('#sh-modo button').forEach(b => b.classList.toggle('on', b.dataset.m === modo));
     const syncCopy = () => {
       const story = fmt === 'story';
@@ -1304,7 +1305,7 @@
       $('#sh-copy-text').value = story ? (special && modo === 'seq' ? 'https://' + special[activeSlide].link : url) : caption;
       $('#sh-copy-text').rows = story ? 3 : 7;
       $('#sh-copy-text-btn').textContent = story ? 'Copiar link para o story' : 'Copiar legenda';
-      $('#sh-copy-help').textContent = story ? 'Ao baixar ou compartilhar a imagem, tentaremos copiar este link para você colar na figurinha de link.' : 'Ao baixar ou compartilhar a imagem, tentaremos copiar esta legenda para você colar na publicação.';
+      $('#sh-copy-help').textContent = story ? 'Copie o link antes de compartilhar para colar na figurinha do Instagram. Na sequência, escolha a miniatura para mudar o link.' : 'Copie a legenda antes de compartilhar para colar no Instagram.';
     };
     const copyText = async () => {
       try { await navigator.clipboard.writeText($('#sh-copy-text').value); toast(fmt === 'story' ? 'Link copiado para usar no story' : 'Legenda copiada para o feed'); return true; }
@@ -1313,29 +1314,50 @@
     $('#sh-copy-text-btn').onclick = async () => { if (!await copyText()) { $('#sh-copy-text').focus(); $('#sh-copy-text').select(); } };
     syncCopy();
     const cv = $('#cv'), draw = async () => {
-      const controls = $$('#sh-modo button, #sh-fmt button, #sh-img, #sh-dl', m);
+      const controls = $$('#sh-modo button, #sh-fmt button, #sh-img, #sh-one, #sh-dl', m);
       controls.forEach(b => b.disabled = true); cv.setAttribute('aria-busy', 'true');
       try {
       activeSlide = 0;
+      readyFiles = [];
+      $('#sh-one').hidden = modo !== 'seq';
       syncCopy();
       $('#sh-th').hidden = modo !== 'seq';
       $('#sh-img').innerHTML = ic('share') + (modo === 'seq' ? 'Compartilhar a sequência' : 'Compartilhar imagem'); $('#sh-dl').innerHTML = ic('baixar') + (modo === 'seq' ? 'Baixar todas' : 'Baixar imagem');
       const pvx = $('#pvimg'); if (pvx) pvx.remove(); cv.style.display = '';
       if (special && modo === 'seq') { const news = NOT.find(n => n.id === 'servidores-efetivos-folha-acopiara-2025-2026') || x; await CARDS.render(cv, { ...it, theme:'light', kicker:'Investigação documental · 1/13', titulo:special[0].titulo, resumo:special[0].texto, imagem:SCENES.source(news), link:special[0].link, fonte:'Folhas, TCE e portarias oficiais', status:null, valor:null }, fmt); }
       else await CARDS.render(cv, it, fmt);
-      if (modo === 'uma') { $('#sh-dim').textContent = fmt === 'story' ? 'Imagem vertical de 2160 × 3840 px (9:16), pronta para os stories do Instagram, WhatsApp e Facebook.' : 'Imagem vertical de 2160 × 2700 px (4:5), o formato que ocupa mais espaço no feed do Instagram e do Facebook.'; return; }
+      if (modo === 'uma') { readyFiles = await prepareFiles([cv]); $('#sh-dim').textContent = fmt === 'story' ? 'Imagem vertical de 2160 × 3840 px (9:16), pronta para os stories do Instagram, WhatsApp e Facebook.' : 'Imagem vertical de 2160 × 2700 px (4:5), o formato que ocupa mais espaço no feed do Instagram e do Facebook.'; return; }
       const S = special ? special.slice(1) : slidesDe(x, it.link); seqCv = []; seqThumbs = [];
       const stash = c => { if (!special) { seqCv.push(c); return; } seqCv.push(c.toDataURL('image/jpeg', .95)); const t = document.createElement('canvas'); t.width = 180; t.height = Math.round(180 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height); seqThumbs.push(t.toDataURL('image/jpeg', .75)); };
       stash(cv);
       for (const s of S) { const c = document.createElement('canvas'); await CARDS.slide(c, s, fmt); stash(c); if (special) { c.width = 1; c.height = 1; } }
       const pv0 = $('#pvimg'); if (pv0) pv0.remove(); cv.style.display = '';
       $('#sh-th').innerHTML = ''; seqCv.forEach((c, i) => { const t = document.createElement('img'); t.src = special ? seqThumbs[i] : c.toDataURL('image/jpeg', .5); t.alt = 'Imagem ' + (i + 1); t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Ver imagem ' + (i + 1) + ' de ' + seqCv.length); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } }; t.onclick = () => { activeSlide = i; syncCopy(); let pv = $('#pvimg'); if (!pv) { pv = document.createElement('img'); pv.id = 'pvimg'; pv.style.cssText = 'width:100%;height:auto;display:block'; cv.after(pv); } pv.src = special ? c : c.toDataURL('image/jpeg', .85); cv.style.display = 'none'; $$('#sh-th img').forEach(z => z.classList.toggle('on', z === t)); }; $('#sh-th').appendChild(t); });
-      $('#sh-dim').textContent = `${seqCv.length} imagens em sequência (${fmt === 'story' ? 'stories 9:16' : 'carrossel do feed 4:5'}). Baixe todas as imagens numeradas e selecione-as em ordem no Instagram. Toque em cada prévia para copiar seu link nos stories. O compartilhamento múltiplo depende do aplicativo e do dispositivo.`;
-      } catch (e) { console.error('Falha ao gerar compartilhamento', e); $('#sh-dim').textContent = 'Não foi possível gerar as imagens. Feche e reabra o compartilhamento para tentar novamente.'; $('#sh-th').innerHTML = ''; seqCv = []; } finally { controls.forEach(b => b.disabled = false); cv.removeAttribute('aria-busy'); if (modo === 'seq' && !seqCv.length) { $('#sh-img').disabled = true; $('#sh-dl').disabled = true; } }
+      readyFiles = await prepareFiles(seqCv);
+      $('#sh-dim').textContent = `${seqCv.length} imagens em sequência (${fmt === 'story' ? 'stories 9:16' : 'carrossel do feed 4:5'}). Toque em Compartilhar a sequência para abrir o menu de aplicativos do celular. Se o aparelho não aceitar todas de uma vez, compartilhe a imagem selecionada ou baixe todas.`;
+      } catch (e) { console.error('Falha ao gerar compartilhamento', e); $('#sh-dim').textContent = 'Não foi possível gerar as imagens. Feche e reabra o compartilhamento para tentar novamente.'; $('#sh-th').innerHTML = ''; seqCv = []; } finally { controls.forEach(b => b.disabled = false); cv.removeAttribute('aria-busy'); if (!readyFiles.length) { $('#sh-img').disabled = true; $('#sh-one').disabled = true; $('#sh-dl').disabled = true; } }
     };
     $$('#sh-modo button', m).forEach(b => b.onclick = async () => { modo = b.dataset.m; $$('#sh-modo button', m).forEach(x => x.classList.toggle('on', x === b)); await draw(); });
     $$('#sh-fmt button', m).forEach(b => b.onclick = async () => { fmt = b.dataset.f; $$('#sh-fmt button', m).forEach(x => x.classList.toggle('on', x === b)); await draw(); });
-    $('#sh-img').onclick = async () => { const copied = copyText(); const r = modo === 'seq' ? await CARDS.shareMany(seqCv, it.nome + '-' + fmt, x.titulo) : await CARDS.share($('#cv'), it.nome + '-' + fmt, x.titulo); await copied; if (r !== 'cancel') recordShare(fmt).then(r => r && !r.off && $$(`[data-eng] [data-c="shares"]`).forEach(e => e.textContent = Number(r.shares).toLocaleString('pt-BR'))); };
+    const openNativeImages = (files, mode) => {
+      if (!files.length) { toast('Nenhuma imagem pronta para compartilhar.'); return; }
+      try {
+        if (!navigator.share || (navigator.canShare && !navigator.canShare({files}))) {
+          $('#sh-copy-help').textContent = files.length > 1 ? 'Este navegador não aceita compartilhar a sequência completa. Selecione uma miniatura e toque em Compartilhar imagem selecionada, ou baixe todas.' : 'Este navegador não oferece compartilhamento de imagens. Use Baixar imagem.';
+          toast('Compartilhamento indisponível para esta seleção.');
+          return;
+        }
+        navigator.share({ files }).then(() => {
+          recordShare(mode).then(r => r && !r.off && $$('[data-eng] [data-c="shares"]').forEach(e => e.textContent = Number(r.shares).toLocaleString('pt-BR'))).catch(()=>{});
+        }).catch(e => {
+          if (e.name === 'AbortError') return;
+          $('#sh-copy-help').textContent = 'O menu de aplicativos não aceitou a seleção. Tente compartilhar uma imagem por vez ou baixar todas.';
+          toast('Não foi possível abrir o compartilhamento.');
+        });
+      } catch(e) { toast('Não foi possível abrir o compartilhamento.'); }
+    };
+    $('#sh-img').onclick = () => openNativeImages(readyFiles, fmt);
+    $('#sh-one').onclick = () => openNativeImages(readyFiles.slice(activeSlide, activeSlide+1), fmt+'-single');
     $('#sh-dl').onclick = async () => { await copyText(); if (modo === 'seq') await CARDS.saveMany(seqCv, it.nome + '-' + fmt); else await CARDS.save($('#cv'), it.nome + '-' + fmt); recordShare(fmt + '-download'); };
     $('#sh-wa').onclick = () => { recordShare('whatsapp'); };
     $('#sh-cp').onclick = async () => { try { await navigator.clipboard.writeText(url); toast('Link copiado'); } catch (e) { prompt('Copie o link:', url); } recordShare('link'); };
