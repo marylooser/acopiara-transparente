@@ -126,12 +126,12 @@ window.CARDS = (function () {
     ctx.font = '800 32px Fraunces, Georgia, serif'; ctx.fillStyle = colors.text; ctx.fillText('Acopiara Transparente', L + ls + 24, fy + 30 + ls / 2 - 4);
     footerLink(ctx, s.link, L + ls + 24, fy + 30 + ls / 2 + 34, MW - ls - 24, colors.muted, 26);
     if (s.n < s.total) { ctx.font = '700 28px Inter, Arial'; ctx.fillStyle = colors.green; ctx.textAlign = 'right'; ctx.fillText('arraste →', R, fy - 28); ctx.textAlign = 'left'; }
-    // Âncora superior fixa para todos os cards, inclusive encerramento
+    // Centralizar verticalmente o bloco título + conteúdo na área útil; cabeçalho e rodapé fixos.
     const zt = hy + 65, zb = fy - 65, avail = zb - zt;
     let ts = story ? 88 : 70, bs = story ? 56 : 45, plan;
     for (let i=0;i<50;i++){plan=lay(ts,bs);if(plan.h<=avail)break;if(ts>52&&i%2===0)ts-=4;else if(bs>32)bs-=2;else if(ts>42)ts-=2;else if(bs>26)bs-=2;else break;}
     if(plan.h>avail){const scale=avail/plan.h;ctx.save();ctx.translate(L,zt);ctx.scale(scale,scale);ctx.translate(-L,-zt);plan.ops.forEach(o=>o(zt));ctx.restore();return canvas;}
-    const y = zt; plan.ops.forEach(o => o(y));
+    const y = zt + Math.max(0, (avail - plan.h) / 2); plan.ops.forEach(o => o(y));
     return canvas;
     function lay(ts, bs) {
       const ops = []; let h = 0; const add = (dh, fn) => { const y0 = h; ops.push(b => fn(b + y0)); h += dh; };
