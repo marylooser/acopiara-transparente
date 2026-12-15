@@ -1218,26 +1218,66 @@
 
   // Edição integrada: reportagem dos efetivos e dossiê individual, com links próprios.
   function efetivosSequence(x) {
-    if (!['servidores-efetivos-folha-acopiara-2025-2026','messias-pinheiro-retorno-folha'].includes(x.id) || x.shareType === 'page') return null;
-    const n = shareLink('noticia/servidores-efetivos-folha-acopiara-2025-2026');
-    const c = shareLink('caso/messias-pinheiro-retorno-folha');
-    const data = [
-      ['Investigação documental','Servidores efetivos voltam à folha após lacunas de até 9 anos e 5 meses sem registro','Quatro históricos exigem esclarecimento sobre os vínculos e os lançamentos de 2025 e 2026.',n],
-      ['Os registros','Até 113 competências sem registro','Ana Paula: 113; Elaine: 102; Loyana: 100; Messias: 15. Lacunas de matrícula não provam ausência do serviço.',n],
-      ['O Estatuto municipal','Licença particular: até seis anos','Três anos sem remuneração, com uma única prorrogação por mais três. Outras hipóteses legais exigem documentação própria. Arts. 105–107.',n],
-      ['Abandono de cargo','Mais de 30 dias consecutivos','Ausência intencional caracteriza abandono. A administração deve apurar, com defesa e observância da prescrição. Arts. 163, 165, 168 e 169.',n],
-      ['Ana Paula Henrique Pinho','113 competências sem registro','Nomeação informada em 1998. Matrícula reaparece em fevereiro de 2026. A unificação de 2016 pode explicar a lacuna cadastral; há cessão para Cascavel em 2026.',n],
-      ['Elaine Teixeira Feitosa Tavares','102 competências sem registro','Expediente de 1998. Folha normal em agosto de 2026. R$ 30.692,80 brutos registrados até novembro. Sentença tributária não ordenou reintegração.',n],
-      ['Loyana Democrática Lima Diniz','100 competências sem registro','Nomeação informada em 2009. Matrícula efetiva reaparece em julho de 2025. Em 2024 consta vínculo temporário; atos de afastamento e retorno a esclarecer.',n],
-      ['Messias Pinheiro de Oliveira','15 competências sem registro','Ingresso por concurso em 2010, informado ao TCE. Exoneração informada em 2014. Matrícula efetiva volta à folha em janeiro de 2025.',c],
-      ['Cronologia de Messias','De 2010 a 2025','Posse em Acopiara em 2010; exoneração informada em 2014; ingresso em Iguatu em 2014 e saída em 2015; registros em 2017 e 2023; novo lançamento em 2025.',c],
-      ['Gestão de 2025','Auxiliar de farmácia e gerente na Cultura','R$ 2.812,00 brutos registrados no cargo efetivo em janeiro de 2025. No mesmo mês, Portaria 030/2025 nomeou-o gerente de projetos.',c],
-      ['Desligamentos em 2025–2026','Nova exoneração do cargo efetivo','Saída da gerência com efeitos em novembro de 2025. Portaria 0031/2026 formalizou exoneração a pedido do efetivo em janeiro de 2026.',c],
-      ['Fiscalização','O Ministério Público requisitou documentos','Em investigação que inclui Ana Paula, foram solicitadas fichas e frequência. Certidão de 24/11/2026 registra falta de resposta aos ofícios da Educação e Infraestrutura.',n],
-      ['Controle social','Quais documentos faltam?','Concursos, posses, licenças, frequência, processos disciplinares e atos de retorno. Leia a reportagem e o caso Messias. Não há conclusão de abandono.',n]
-    ];
-    return data.map(([secao,titulo,texto,link],i)=>({secao,titulo,texto,link,n:i+1,total:data.length,theme:'light',fonte:i>=7&&i<=10?'Folhas, TCE e portarias oficiais':'Reportagem e documentos públicos'}));
+  if (!['servidores-efetivos-folha-acopiara-2025-2026','messias-pinheiro-retorno-folha'].includes(x.id) || x.shareType === 'page') return null;
+  const n = shareLink('noticia/servidores-efetivos-folha-acopiara-2025-2026'), c = shareLink('caso/messias-pinheiro-retorno-folha');
+  const data = [
+    ['Investigação documental','Servidores efetivos voltam à folha após lacunas de até 9 anos e 5 meses sem registro','Quatro vínculos efetivos reaparecem nos registros da gestão Vilmar em 2025 e 2026. O que explica os retornos?',n],
+    ['O que foi encontrado','Quatro históricos sob análise','Ana Paula: 113 competências sem registro (jul/2016 → fev/2026). Elaine: 102 (dez/2017 → ago/2026). Loyana: 100 (jan/2017 → jul/2025). Messias: 15 (ago/2023 → jan/2025). São lacunas das matrículas, não prova de ausência ao trabalho.',n],
+    ['Concurso público','A aprovação antiga não autoriza qualquer retorno','O art. 37, II, da Constituição exige concurso para o cargo efetivo. Se o vínculo foi validamente extinto, a Prefeitura precisa demonstrar novo ingresso regular ou hipótese legal de retorno, como reintegração ou recondução. Uma nomeação em comissão não recria o cargo efetivo.',n],
+    ['Estatuto municipal','Uma licença particular não explica tudo','A Lei 1.205/2003, arts. 105–107, permite licença particular sem remuneração de três anos, prorrogável uma vez por mais três. Nova licença exige intervalo de dois anos após a prorrogação. Cessão e outros afastamentos legais têm requisitos próprios.',n],
+    ['Abandono de cargo','O que deve ser apurado','Ausência intencional ao serviço por mais de 30 dias consecutivos caracteriza abandono. A demissão exige processo e defesa; não é automática. A autoridade deve apurar irregularidades conhecidas, observados os prazos legais. Arts. 157, 163, 165, 168 e 169.',n],
+    ['Ana Paula Henrique Pinho','Professora: origem em 1998','Nomeação 053/1998 informada no cadastro. A matrícula 0648451 reaparece em fevereiro de 2026 após 113 competências sem registro. Mas a Portaria 0423/2016 unificou cargas e determinou a prevalência de outra matrícula, a 0600652. Isso pode explicar a lacuna cadastral.',n],
+    ['Ana Paula · cessão','Quem paga e onde trabalha?','Portaria 0072/2026: cessão para Cascavel até 31/12/2028, com pagamento por Acopiara e previsão de ressarcimento. A Prefeitura deve apresentar o termo, a frequência, os valores ressarcidos e o ato que explica a reutilização da matrícula em 2026.',n],
+    ['Elaine Teixeira Feitosa Tavares','Professora: expediente de 1998','Em dezembro de 2017, folha complementar do FUNDEF registra a matrícula. Após 102 competências observáveis sem registro municipal localizado, reaparece em agosto de 2026, na EEF Elodia Tavares, com 200 horas. Até novembro: R$ 30.692,80 brutos registrados.',n],
+    ['Elaine · processo judicial','A sentença não mandou reintegrar','Processo 0017556-22.2019.8.06.0029: sentença de 2020 determinou restituição de R$ 20.324,78 de IR sobre abono FUNDEF, não reintegração. Requisitórios de 2024 indicam que não era servidora pública; peças de 2026 a classificam como ativa. A divergência exige esclarecimento.',n],
+    ['Loyana Democrática Lima Diniz','Vínculo efetivo de 2009','Nomeação 251/2009 informada ao TCE. A matrícula 0640641 aparece em janeiro de 2017 e volta em julho de 2025, após 100 competências sem registro. O nome consta em vínculo temporário em março de 2024, encerrado em abril. É preciso explicar a situação do efetivo naquele período.',n],
+    ['Messias Pinheiro de Oliveira','O concurso e a exoneração de 2014','O TCE registra ingresso por concurso em 2010 como auxiliar de farmácia. A Prefeitura informou exoneração sob a Portaria 138/2014. A íntegra do ato não foi localizada; a data de publicação declarada é anterior ao ato. O edital 001/2009 é uma pista, sem confirmação nominal.',c],
+    ['Messias · antecedentes','Não houve ausência contínua comprovada','Em maio de 2014, assumiu cargo efetivo em Iguatu e foi exonerado a pedido em dezembro de 2015. Há registros em Acopiara em maio, junho e julho de 2017 e agosto de 2023. Deve-se conferir eventual afastamento autorizado pelo art. 116 e a situação do vínculo.',c],
+    ['Messias · gestão Vilmar','O retorno em janeiro de 2025','Após 15 competências observáveis sem registro, a matrícula 0644075 volta à folha como auxiliar de farmácia na Saúde: R$ 2.812,00 brutos em janeiro. A Portaria 030/2025, assinada por Vilmar em 8 de janeiro, nomeou-o gerente de projetos na Cultura. Em fevereiro, a folha efetiva indica Cultura.',c],
+    ['Messias · exonerações','Dois desligamentos distintos','A Portaria 0488/2025 exonerou-o da gerência com efeitos desde 1º/11/2025. A Portaria 0031/2026 formalizou a exoneração a pedido do efetivo em janeiro de 2026. Falta esclarecer o fundamento do vínculo anterior, a opção remuneratória e eventual processo disciplinar.',c],
+    ['Messias · Cultura','Do poder público à sociedade civil','Em janeiro de 2025, a Portaria 0127 o designou representante do poder público no Conselho de Cultura. Em julho de 2026, foi designado representante da sociedade civil em comissão do edital Cultura Viva 04/2025. A apuração busca esclarecer representação, atribuições e eventuais impedimentos.',c],
+    ['Ministério Público','Documentos requisitados, respostas pendentes','Na Notícia de Fato 01.2026.00037380-6, que inclui Ana Paula e outros servidores, o MP requisitou fichas, lotações, horários e frequência. Certidão de 24/11/2026 registra falta de resposta da Educação e Infraestrutura aos respectivos ofícios. A apuração tem objeto próprio.',n],
+    ['Outro processo judicial','Por que verificar a frequência?','Em 03/09/2025, a Justiça condenou Vilmar e Ozemar da Silva em primeiro grau por pagamentos de 2013–2016 sem contraprestação, com dano de R$ 46.200. A apelação estava pendente em 14/12/2026. Trata-se de outro processo; não prova irregularidade nos quatro vínculos atuais.',n],
+    ['Como conferimos','Lacuna não significa abandono','Foram comparados registros municipais, remessas ao TCE, portarias e documentos judiciais. Agosto de 2024 foi excluído dos intervalos que atravessam o mês por cobertura insuficiente. Os valores são proventos brutos registrados, não comprovação independente de pagamento ou falta de serviço.',n],
+    ['O que falta esclarecer','A Prefeitura precisa apresentar os atos','Editais e posses, históricos de matrículas, licenças e prorrogações, lotações, frequência, processos disciplinares, atos de retorno e rubricas. Quem autorizou cada lançamento? Quem atestou o exercício? Os documentos devem permitir verificar a regularidade e o destino do dinheiro público.',n],
+    ['Leia e confira','Reportagem e caso individual','Acesse a reportagem dos quatro vínculos e o dossiê de Messias. Os links dos cards levam às respectivas publicações, com fontes e documentos. Não há conclusão de abandono nem de pagamento indevido nos quatro casos.',c]
+  ];
+  return data.map(([secao,titulo,texto,link],i)=>({secao,titulo,texto,link,n:i+1,total:data.length,theme:'light',fonte:'Reportagem e documentos públicos'}));
+}
+
+  function articleSequence(x,link,allCases,allNews) {
+  const m=x.materia||{}, S=[], seen=new Set(), isNews=!!x.fato, kind=isNews?'noticia':'caso';
+  const clean=v=>typeof v==='string'?v.replace(/\s+/g,' ').trim():'';
+  const flat=v=>Array.isArray(v)?v.flatMap(flat):typeof v==='string'?[clean(v)]:v&&typeof v==='object'?flat(v.paragrafos||v.texto||v.t||[]):[];
+  const chunks=(v,max=390)=>{const out=[];for(const p of flat(v)){let rest=p;while(rest.length>max){let end=rest.lastIndexOf('. ',max);if(end<max*.5)end=rest.lastIndexOf(' ',max);if(end<1)end=max;else if(rest[end]==='.')end++;out.push(rest.slice(0,end).trim());rest=rest.slice(end).trim();}if(rest)out.push(rest);}return out;};
+  const add=(secao,titulo,txt,url=link)=>{const p=clean(txt);const k=p.toLowerCase();if(!p||seen.has(k))return;seen.add(k);S.push({secao,titulo,texto:p,link:url,theme:'light'});};
+  const addText=(secao,titulo,v,url=link,limit=2)=>chunks(v).slice(0,limit).forEach((p,i)=>add(secao,titulo+(i?' · continuação':''),p,url));
+  addText('O que aconteceu','O achado principal',x.fato||x.resumo||m.intro,link,2);
+  addText('Contexto','Por que a questão merece atenção',m.problema,link,1);
+  const fatos=flat(m.fatos_editoriais||x.o_que_aconteceu);
+  const groups=x.estrutura_editorial?.grupos;
+  if(Array.isArray(groups)&&groups.length){
+    for(const g of groups){const p=fatos.slice(g.de,g.ate+1).filter(t=>! /^[a-z]\) /.test(t));if(p.length)addText('Documentos e fatos',g.titulo,p,link,Math.min(2,Math.max(1,Math.floor(10/groups.length))));}
+  }else{
+    let heading='O que os documentos mostram', blocks=[];
+    for(const p of fatos){if(/^[a-z]\) /.test(p)){heading=p.replace(/^[a-z]\) /,'');continue;}blocks.push({heading,p});}
+    // Distribuição pelo começo, meio e fim, sem inventar sínteses ou alterar qualificadores.
+    const limit=blocks.length<=8?blocks.length:8;
+    for(let i=0;i<limit;i++){const b=blocks[Math.floor(i*blocks.length/limit)];addText('Documentos e fatos',b.heading,b.p,link,1);}
   }
+  const law=x.entenda_regra?.paragrafos||m.consequencias||x.o_que_diz_a_lei;
+  addText('O que diz a regra',x.entenda_regra?.titulo||'Fundamento e consequências',law,link,2);
+  if(!law&&m.direitos?.length)addText('Direitos','Direitos e normas',m.direitos,link,1);
+  addText('Impacto público','Por que isso importa',m.impactos_editoriais?.populacao||m.efeitos_coletivos||x.por_que_importa,link,1);
+  addText('Recursos públicos','Destinação e execução',m.destino_recursos||m.efeitos_bem_publico,link,1);
+  addText('Providências','Medidas já tomadas',m.tomadas,link,1);
+  const related=isNews?(x.casos||[]).map(id=>allCases.find(c=>c.id===id)).filter(Boolean):allNews.filter(n=>(n.casos||[]).includes(x.id));
+  for(const rel of related.slice(0,3)){const relLink=shareLink((isNews?'caso/':'noticia/')+rel.id);addText(isNews?'Caso relacionado':'Notícia relacionada',rel.titulo,rel.resumo||rel.fato||rel.subtitulo,relLink,1);}
+  addText('O que falta saber','Questões ainda abertas',x.perguntas||x.o_que_falta_explicar||m.cabiveis,link,2);
+  addText('Análise e ressalvas',m.leitura_editorial?.titulo||'Conclusão da apuração',m.leitura_editorial?.paragrafos||m.conclusao||x.analise,link,2);
+  add('Confira as fontes','Leia a publicação completa','Acesse o texto integral, os documentos disponíveis, as ressalvas e os casos relacionados no portal. A situação de cada achado deve ser lida no contexto da publicação.',link);
+  return S;
+}
 
   function slidesDe(x, link) {
     if (x.shareType === 'page') {
@@ -1255,30 +1295,16 @@
       });
       return slides.map((s, i) => Object.assign(s, { n: i + 2, total: slides.length + 1, link, theme: x.theme || document.documentElement.dataset.theme }));
     }
-    const m = x.materia || {}, cut = (t, n) => { t = String(t || ''); return t.length > n ? t.slice(0, t.lastIndexOf(' ', n - 1)) + '…' : t; }, S = [];
-    const fatos = x.fato || (x.o_que_aconteceu || []).filter(p => !/^[a-z]\) /.test(p))[0];
-    S.push({ secao: 'O problema', titulo: 'O que está errado', texto: cut(m.problema || x.resumo, 420) });
-    if (fatos) S.push({ secao: 'Os fatos', titulo: 'O que os documentos mostram', texto: cut(fatos, 520) });
-    const pes = (x.pessoas || []).slice(0, 4).map(p => p.nome + (p.papel ? ' — ' + cut(p.papel, 70) : ''));
-    if (pes.length) S.push({ secao: 'Quem está envolvido', titulo: 'Os responsáveis', lista: pes });
-    if ((m.direitos || []).length) S.push({ secao: 'Direitos atingidos', titulo: 'O que a Constituição garante', lista: m.direitos.slice(0, 4).map(d => d.t) });
-    if (m.impactos_editoriais?.populacao || m.efeitos_coletivos) S.push({ secao: 'O que isso causa a você', titulo: 'O efeito na vida da população', texto: cut(paragraphs(m.impactos_editoriais?.populacao || m.efeitos_coletivos).join(' '), 420) });
-    const cab = (m.cabiveis || []).slice(0, 3).map(t => cut(t, 120));
-    if (cab.length) S.push({ secao: 'O que pode ser feito', titulo: 'Medidas cabíveis', lista: cab });
-    if (m.leitura_editorial?.paragrafos?.length) {
-      m.leitura_editorial.paragrafos.forEach((texto, i) => {
-        S.push({ secao: 'Nossa leitura · ' + (i + 1) + '/' + m.leitura_editorial.paragrafos.length, titulo: i ? '' : m.leitura_editorial.titulo, texto, tema: 'escuro' });
-      });
-    } else if (m.conclusao) S.push({ secao: 'Conclusão crítica', titulo: '', texto: cut(m.conclusao, 560), tema: 'escuro' });
-    S.push({ secao: 'Fiscalize', titulo: 'Leia completo, com os documentos', texto: 'No link: ' + link + '. Cada informação tem a fonte oficial. Compartilhe. Cobrar é direito.', tema: 'escuro' });
-    const total = S.length + 1; S.forEach((s, i) => { s.n = i + 2; s.total = total; s.link = link; s.theme = x.theme || document.documentElement.dataset.theme; });
-    return S;
+    const S = articleSequence(x, link, CASOS, NOT);
+    return S.map((v,i)=>({...v,n:i+2,total:S.length+1}));
   }
   async function openShare(x, p) {
     const it = shareItem(x), m = $('#modal'); let fmt = 'story';
     const url = 'https://' + it.link;
     const special = efetivosSequence(x);
-    const caption = special ? feedCaption(x, url) + '\n\nReportagem: https://' + special[0].link + '\nCaso Messias: https://' + special[7].link : feedCaption(x, url);
+    const relatedLinks = special ? [...new Set(special.map(s=>s.link))] : x.shareType === 'page' ? [] : [...new Set(slidesDe(x,it.link).map(s=>s.link))];
+    const extraLinks = relatedLinks.filter(l=>l!==it.link).slice(0,3).map(l=>'https://'+l).join('\n');
+    const caption = feedCaption(x, url).slice(0, 2150 - (extraLinks ? extraLinks.length+32 : 0)).trimEnd() + (extraLinks ? '\n\nPublicações relacionadas:\n'+extraLinks : '');
     const sharePage = p || (x.shareType === 'page' ? (x.route || 'inicio').split('?')[0] : '');
     const recordShare = mode => sharePage ? API.share(sharePage, mode) : Promise.resolve({ off: true });
     m.innerHTML = `<div class="in" role="dialog" aria-label="Compartilhar"><div class="mh"><h3>Compartilhar</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><div class="share">
@@ -1296,13 +1322,13 @@
     };
     openLayer(m); closeable(m);
     window.PUBLICATIONS?.mount($('#sh-doc'), sharePage);
-    let modo = special ? 'seq' : 'uma', seqCv = [], seqThumbs = [], activeSlide = 0, readyFiles = [];
+    let modo = x.shareType === 'page' ? 'uma' : 'seq', seqCv = [], seqThumbs = [], activeSlide = 0, readyFiles = [], slideLinks = [it.link];
     const prepareFiles = async (images) => Promise.all(images.map(async (image, i) => { const b = typeof image === 'string' ? await fetch(image).then(r => r.blob()) : await new Promise(resolve => image.toBlob(resolve, 'image/jpeg', .95)); if (!b || !b.size) throw new Error('Imagem vazia'); return new File([b], it.nome + '-' + fmt + (modo === 'seq' ? '-' + String(i+1).padStart(2,'0') : '') + '.jpg', {type:'image/jpeg'}); }));
-    if (special) m.querySelectorAll('#sh-modo button').forEach(b => b.classList.toggle('on', b.dataset.m === modo));
+    if (modo === 'seq') m.querySelectorAll('#sh-modo button').forEach(b => b.classList.toggle('on', b.dataset.m === modo));
     const syncCopy = () => {
       const story = fmt === 'story';
       $('#sh-copy-label').textContent = story ? 'Link para a figurinha do story' : 'Legenda para a publicação no feed';
-      $('#sh-copy-text').value = story ? (special && modo === 'seq' ? 'https://' + special[activeSlide].link : url) : caption;
+      $('#sh-copy-text').value = story ? (modo === 'seq' ? 'https://' + (slideLinks[activeSlide] || it.link) : url) : caption;
       $('#sh-copy-text').rows = story ? 3 : 7;
       $('#sh-copy-text-btn').textContent = story ? 'Copiar link para o story' : 'Copiar legenda';
       $('#sh-copy-help').textContent = story ? 'Copie o link antes de compartilhar para colar na figurinha do Instagram. Na sequência, escolha a miniatura para mudar o link.' : 'Copie a legenda antes de compartilhar para colar no Instagram.';
@@ -1324,15 +1350,15 @@
       $('#sh-th').hidden = modo !== 'seq';
       $('#sh-img').innerHTML = ic('share') + (modo === 'seq' ? 'Compartilhar a sequência' : 'Compartilhar imagem'); $('#sh-dl').innerHTML = ic('baixar') + (modo === 'seq' ? 'Baixar todas' : 'Baixar imagem');
       const pvx = $('#pvimg'); if (pvx) pvx.remove(); cv.style.display = '';
-      if (special && modo === 'seq') { const news = NOT.find(n => n.id === 'servidores-efetivos-folha-acopiara-2025-2026') || x; await CARDS.render(cv, { ...it, theme:'light', kicker:'Investigação documental · 1/13', titulo:special[0].titulo, resumo:special[0].texto, imagem:SCENES.source(news), link:special[0].link, fonte:'Folhas, TCE e portarias oficiais', status:null, valor:null }, fmt); }
+      if (special && modo === 'seq') { const news = NOT.find(n => n.id === 'servidores-efetivos-folha-acopiara-2025-2026') || x; await CARDS.render(cv, { ...it, theme:'light', kicker:'Investigação documental · 1/'+special.length, titulo:special[0].titulo, resumo:special[0].texto, imagem:SCENES.source(news), link:special[0].link, fonte:'Folhas, TCE e portarias oficiais', status:null, valor:null }, fmt); }
       else await CARDS.render(cv, it, fmt);
       if (modo === 'uma') { readyFiles = await prepareFiles([cv]); $('#sh-dim').textContent = fmt === 'story' ? 'Imagem vertical de 2160 × 3840 px (9:16), pronta para os stories do Instagram, WhatsApp e Facebook.' : 'Imagem vertical de 2160 × 2700 px (4:5), o formato que ocupa mais espaço no feed do Instagram e do Facebook.'; return; }
-      const S = special ? special.slice(1) : slidesDe(x, it.link); seqCv = []; seqThumbs = [];
-      const stash = c => { if (!special) { seqCv.push(c); return; } seqCv.push(c.toDataURL('image/jpeg', .95)); const t = document.createElement('canvas'); t.width = 180; t.height = Math.round(180 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height); seqThumbs.push(t.toDataURL('image/jpeg', .75)); };
+      const S = special ? special.slice(1) : slidesDe(x, it.link); seqCv = []; seqThumbs = []; slideLinks = [special ? special[0].link : it.link, ...S.map(s=>s.link||it.link)]; syncCopy();
+      const stash = c => { seqCv.push(c.toDataURL('image/jpeg', .95)); const t = document.createElement('canvas'); t.width = 180; t.height = Math.round(180 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height); seqThumbs.push(t.toDataURL('image/jpeg', .75)); };
       stash(cv);
-      for (const s of S) { const c = document.createElement('canvas'); await CARDS.slide(c, s, fmt); stash(c); if (special) { c.width = 1; c.height = 1; } }
+      for (const s of S) { const c = document.createElement('canvas'); await CARDS.slide(c, s, fmt); stash(c); c.width = 1; c.height = 1; }
       const pv0 = $('#pvimg'); if (pv0) pv0.remove(); cv.style.display = '';
-      $('#sh-th').innerHTML = ''; seqCv.forEach((c, i) => { const t = document.createElement('img'); t.src = special ? seqThumbs[i] : c.toDataURL('image/jpeg', .5); t.alt = 'Imagem ' + (i + 1); t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Ver imagem ' + (i + 1) + ' de ' + seqCv.length); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } }; t.onclick = () => { activeSlide = i; syncCopy(); let pv = $('#pvimg'); if (!pv) { pv = document.createElement('img'); pv.id = 'pvimg'; pv.style.cssText = 'width:100%;height:auto;display:block'; cv.after(pv); } pv.src = special ? c : c.toDataURL('image/jpeg', .85); cv.style.display = 'none'; $$('#sh-th img').forEach(z => z.classList.toggle('on', z === t)); }; $('#sh-th').appendChild(t); });
+      $('#sh-th').innerHTML = ''; seqCv.forEach((c, i) => { const t = document.createElement('img'); t.src = seqThumbs[i]; t.alt = 'Imagem ' + (i + 1); t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Ver imagem ' + (i + 1) + ' de ' + seqCv.length); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } }; t.onclick = () => { activeSlide = i; syncCopy(); let pv = $('#pvimg'); if (!pv) { pv = document.createElement('img'); pv.id = 'pvimg'; pv.style.cssText = 'width:100%;height:auto;display:block'; cv.after(pv); } pv.src = c; cv.style.display = 'none'; $$('#sh-th img').forEach(z => z.classList.toggle('on', z === t)); }; $('#sh-th').appendChild(t); });
       readyFiles = await prepareFiles(seqCv);
       $('#sh-dim').textContent = `${seqCv.length} imagens em sequência (${fmt === 'story' ? 'stories 9:16' : 'carrossel do feed 4:5'}). Toque em Compartilhar a sequência para abrir o menu de aplicativos do celular. Se o aparelho não aceitar todas de uma vez, compartilhe a imagem selecionada ou baixe todas.`;
       } catch (e) { console.error('Falha ao gerar compartilhamento', e); $('#sh-dim').textContent = 'Não foi possível gerar as imagens. Feche e reabra o compartilhamento para tentar novamente.'; $('#sh-th').innerHTML = ''; seqCv = []; } finally { controls.forEach(b => b.disabled = false); cv.removeAttribute('aria-busy'); if (!readyFiles.length) { $('#sh-img').disabled = true; $('#sh-one').disabled = true; $('#sh-dl').disabled = true; } }
