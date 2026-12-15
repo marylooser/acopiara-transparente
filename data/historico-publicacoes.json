@@ -2210,9 +2210,12 @@
             "tipo": "novidade",
             "texto": "Explicamos por que a reativação de um cargo efetivo validamente perdido, sem fundamento legal, pode violar a regra do concurso público. A investigação distingue esse cenário de licenças, cessões e retornos autorizados."
           }
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Recorte temporal de Messias concentrado em 2025 e 2026; registros anteriores mantidos como antecedentes necessários, sem inferir afastamento contínuo ou aparição pontual."
         }
-      ],
-      "contentHash": "b848a469c2673d983edc2498edca67fa12c6fc2ff0a565546ca522d83485d713"
+      ]
     },
     "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
@@ -2253,9 +2256,12 @@
             "tipo": "novidade",
             "texto": "Explicamos por que a reativação de um cargo efetivo validamente perdido, sem fundamento legal, pode violar a regra do concurso público. A investigação distingue esse cenário de licenças, cessões e retornos autorizados."
           }
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Recorte temporal de Messias concentrado em 2025 e 2026; registros anteriores mantidos como antecedentes necessários, sem inferir afastamento contínuo ou aparição pontual."
         }
-      ],
-      "contentHash": "9f6a572c7f3e9c00753d83ec4c3ccf260034bff991b0a7b039eb9e5b8594c0c0"
+      ]
     }
   }
 }
