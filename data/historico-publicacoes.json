@@ -1952,11 +1952,15 @@
     },
     "caso/editais-comissoes-cultura-acopiara": {
       "registeredAt": "2026-12-07T22:19:01.795Z",
-      "updatedAt": "2026-12-07T22:19:01.795Z",
+      "updatedAt": "2026-12-15",
       "events": [
         {
           "at": "2026-12-07T22:19:01.795Z",
           "description": "Primeira edição documental; validação pública e PDF pendentes."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Ampliação documental: exoneração da gerência, representação no Conselho de Cultura e comissão posterior ao resultado do edital 04/2025; diligências sobre identidade de proponentes, impedimentos e repasses."
         }
       ]
     },
@@ -2218,9 +2222,12 @@
         {
           "at": "2026-12-15",
           "description": "PDF editorial sincronizado com a apuração de 2025–2026; manchete do caso enfatiza retorno à folha e nomeação para gerência."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Ampliação documental: exoneração da gerência, representação no Conselho de Cultura e comissão posterior ao resultado do edital 04/2025; diligências sobre identidade de proponentes, impedimentos e repasses."
         }
-      ],
-      "contentHash": "9cc9b1dd943bb58ade71f9fb8821b5042f2185d335e8a22d3e7d2a9955978277"
+      ]
     },
     "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
