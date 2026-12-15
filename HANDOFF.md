@@ -309,3 +309,5 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 ## Regra transversal de didaticidade · 15/12/2026
 
 - Incluída seção explicativa individualizada em 82 publicações existentes, preservando as duas páginas de efetivos que já têm capítulo próprio. Modelo comum de casos, notícias tradicionais e reportagens temáticas renderiza o campo entenda_regra. Diretrizes exigem a seção em todas as futuras publicações e PDFs, distinguindo violação demonstrada, hipótese e notícia informativa. Nenhum dado financeiro ou PDF histórico alterado. As versões editoriais em PDF das demais publicações antigas, os hashes históricos dessas edições e a conferência visual em produção ainda precisam de atualização; não declarar que todos os PDFs foram regenerados.
+
+- Recorte de Messias revisto: 2025–2026 no título, lide, cronologia principal, números e cobranças do caso e da notícia. Registros de 2017 e 2023 preservados como antecedente, pois impedem afirmar ausência contínua desde 2014; não demonstrado que 2017 foi pontual. PDFs editoriais, hashes e validação pública pendentes desta revisão.
