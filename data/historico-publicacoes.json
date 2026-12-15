@@ -2192,8 +2192,7 @@
     },
     "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
-      "updatedAt": "2026-12-14T22:57:43-03:00",
-      "contentHash": "141597eac60ee20bf89fecd90f93072758f3839eae7576424aece5cb097c86ad",
+      "updatedAt": "2026-12-15",
       "events": [
         {
           "at": "2026-12-14T22:30:55-03:00",
@@ -2202,6 +2201,14 @@
         {
           "at": "2026-12-14T22:57:43-03:00",
           "description": "Revisão de manchete e abertura para explicitar a maior lacuna observada e a cobrança de explicação à Prefeitura."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Correção do recorte: oito matrículas com mais de dois anos sem registro localizado; Messias permanece pelo histórico de exoneração e retorno. Excluídos da seleção intervalos curtos e novos concursos.",
+          "nota": {
+            "tipo": "correcao",
+            "texto": "Restringimos a reportagem às oito matrículas com lacunas superiores a dois anos e ao caso específico de Messias. Intervalos curtos e novos ingressos não constituem indício de abandono. As lacunas são de registros de folha, não prova de ausência no serviço."
+          }
         }
       ]
     }
