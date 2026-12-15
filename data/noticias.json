@@ -43,34 +43,40 @@
           "ate": 3
         },
         {
+          "id": "regra-concurso",
+          "titulo": "Por que voltar a um cargo perdido sem amparo legal é errado",
+          "de": 4,
+          "ate": 8
+        },
+        {
           "id": "ana-paula",
           "titulo": "Ana Paula e a matrícula substituída em 2016",
-          "de": 4,
-          "ate": 9
+          "de": 9,
+          "ate": 14
         },
         {
           "id": "elaine",
           "titulo": "Elaine e os registros funcionais contraditórios",
-          "de": 10,
-          "ate": 15
+          "de": 15,
+          "ate": 20
         },
         {
           "id": "messias",
           "titulo": "Messias e o retorno após exoneração registrada",
-          "de": 16,
-          "ate": 20
+          "de": 21,
+          "ate": 25
         },
         {
           "id": "outros-casos",
           "titulo": "Loyana e o vínculo temporário durante a lacuna",
-          "de": 21,
-          "ate": 22
+          "de": 26,
+          "ate": 27
         },
         {
           "id": "relacao",
           "titulo": "Os quatro casos prioritários",
-          "de": 23,
-          "ate": 23,
+          "de": 28,
+          "ate": 28,
           "quadros": [
             1
           ]
@@ -78,26 +84,26 @@
         {
           "id": "frequencia",
           "titulo": "Por que conferir o efetivo exercício",
-          "de": 24,
-          "ate": 29
+          "de": 29,
+          "ate": 34
         },
         {
           "id": "responsabilidades",
           "titulo": "Quem está envolvido",
-          "de": 30,
-          "ate": 32
+          "de": 35,
+          "ate": 37
         },
         {
           "id": "destinacao",
           "titulo": "Para onde deveria ir o dinheiro?",
-          "de": 33,
-          "ate": 33
+          "de": 38,
+          "ate": 38
         },
         {
           "id": "documentos-cobrados",
           "titulo": "O que Acopiara precisa apresentar",
-          "de": 34,
-          "ate": 34,
+          "de": 39,
+          "ate": 39,
           "quadros": [
             0
           ]
@@ -105,8 +111,8 @@
         {
           "id": "metodo",
           "titulo": "Como os dados foram conferidos",
-          "de": 35,
-          "ate": 37
+          "de": 40,
+          "ate": 42
         }
       ]
     },
@@ -182,70 +188,70 @@
         "img": "/img/recortes/folha-acopiara/sim-exoneracao-2014.webp",
         "legenda": "A data de publicação foi preenchida cinco anos antes da data do ato. Imagem com campos selecionados da remessa municipal ao TCE-CE.",
         "doc": "Extrato com os campos da Portaria 138/2014 conforme a remessa ao TCE",
-        "apos": 18,
+        "apos": 23,
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/desligamentos_agentes_publicos?codigo_municipio=005&exercicio_orcamento=201400&data_referencia_doc=201404"
       },
       {
         "img": "/img/recortes/folha-acopiara/elaine-fundef-2017.webp",
         "legenda": "O comprovante é de dezembro de 2017, em folha complementar, e identifica a matrícula e a escola. Trecho da p. 18 da cópia de trabalho dos autos, com dados pessoais dispensáveis suprimidos.",
         "doc": "Recorte do comprovante complementar do FUNDEF, com matrícula, escola, nome e competência",
-        "apos": 11,
+        "apos": 16,
         "url": "https://comunica.pje.jus.br/consulta?numeroProcesso=0017556-22.2019.8.06.0029"
       },
       {
         "img": "/img/recortes/folha-acopiara/elaine-folha-2026.webp",
         "legenda": "Os R$ 30.692,80 são a soma de quatro registros brutos da folha.",
         "doc": "Proventos da matrícula de Elaine na folha de agosto a novembro de 2026",
-        "apos": 12,
+        "apos": 17,
         "url": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0529230&MES=11FN&ANO=2026"
       },
       {
         "img": "/img/recortes/folha-acopiara/elaine-sentenca-tributaria.webp",
         "legenda": "Sentença de 30/06/2020, trecho da p. 67. A ordem diz respeito ao imposto sobre o abono e à retificação fiscal.",
         "doc": "Trecho da sentença que determina a devolução do imposto sobre o FUNDEF",
-        "apos": 14,
+        "apos": 19,
         "url": "https://comunica.pje.jus.br/consulta?numeroProcesso=0017556-22.2019.8.06.0029"
       },
       {
         "img": "/img/recortes/folha-acopiara/elaine-requisitorios.webp",
         "legenda": "Campos da beneficiária nas pp. 217 e 293 da cópia dos autos. O histórico oficial do RH é a fonte para confirmar a situação do vínculo.",
         "doc": "Comparação dos campos da situação funcional da beneficiária nas requisições de 2024 e 2026",
-        "apos": 14,
+        "apos": 19,
         "url": "https://comunica.pje.jus.br/consulta?numeroProcesso=0017556-22.2019.8.06.0029"
       },
       {
         "img": "/img/recortes/folha-acopiara/mpce-despacho.jpg",
         "legenda": "Despacho de 09/10/2026. O promotor pediu ao Município os documentos de lotação, funções, horário e frequência.",
         "doc": "Trecho do despacho que determina a requisição das fichas funcionais",
-        "apos": 9,
+        "apos": 14,
         "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/"
       },
       {
         "img": "/img/recortes/folha-acopiara/mpce-certidao.jpg",
         "legenda": "A certidão de 24/11/2026 menciona os ofícios à Educação e à Infraestrutura.",
         "doc": "Certidão de 24 de novembro sobre dois ofícios sem resposta no prazo",
-        "apos": 9,
+        "apos": 14,
         "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/"
       },
       {
         "img": "/img/recortes/folha-acopiara/ana-matriculas.webp",
         "legenda": "Seleção dos campos da portaria de unificação e dos registros de 2026.",
         "doc": "Comparação da matrícula preservada em 2016 com a que aparece em fevereiro de 2026",
-        "apos": 6,
+        "apos": 11,
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/agentes_publicos_municipais?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202602"
       },
       {
         "img": "/img/recortes/folha-acopiara/ana-portaria-cessao.webp",
         "legenda": "A cessão para Cascavel prevê que Acopiara faça o pagamento e receba o ressarcimento. Recorte com o CPF suprimido.",
         "doc": "Recorte da portaria de cessão de Ana Paula para Cascavel",
-        "apos": 6,
+        "apos": 11,
         "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/874CB616#page=4"
       },
       {
         "img": "/img/recortes/folha-acopiara/tjce-improbidade-dispositivo.webp",
         "legenda": "Trecho do dispositivo relativo a Francisco Vilmar Félix Martins. A sentença é de primeiro grau e foi apelada.",
         "doc": "Trecho do dispositivo da sentença sobre o prefeito e as sanções fixadas em primeiro grau",
-        "apos": 28,
+        "apos": 33,
         "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=25090309054742800000167058794"
       }
     ],
@@ -441,6 +447,14 @@
       {
         "t": "Pesquisa de atos da APRECE",
         "u": "https://www.diariomunicipal.com.br/aprece/pesquisar"
+      },
+      {
+        "t": "Constituição Federal, arts. 37, II, e 41",
+        "u": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      },
+      {
+        "t": "Estatuto de Acopiara, arts. 25, 39 a 45, 116, 157, 163 e 165",
+        "u": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_7755_2011-03-15_4b61b6e97d694bcf1c6fe2b9a092a00f.pdf&m=sigpub.publicacao"
       }
     ],
     "perguntas": [
@@ -458,6 +472,11 @@
         "A ausência de uma matrícula na folha não equivale à ausência física no trabalho. Licenças sem remuneração, cessões, unificação de vínculos, alterações de cadastro e falhas de cobertura podem explicar parte dos intervalos. A pergunta é se o cargo efetivo permaneceu regularmente ocupado e, se houve vacância, qual ato permitiu o retorno.",
         "a) Houve abandono de cargo?",
         "O Estatuto de Acopiara exige ausência intencional ao serviço por mais de 30 dias consecutivos e prevê apuração disciplinar com defesa. A folha indica quando uma matrícula foi lançada. Para apurar abandono, o Município precisa mostrar a lotação, a frequência, os afastamentos autorizados e, se houve procedimento disciplinar, suas datas e conclusão. Se houve desligamento, precisa identificar o ato e a base para ocupar novamente o cargo. No caso de Messias, a remessa ao Tribunal de Contas registra exoneração em 2014 e a folha volta a exibir a matrícula em 2017. O motivo do ato depende da íntegra da portaria.",
+        "Imagine duas pessoas: uma estuda, presta concurso e espera a convocação para trabalhar na Prefeitura; a outra já foi concursada, mas perdeu validamente o cargo. A aprovação antiga não é um passe livre para voltar quando quiser. A Constituição, no art. 37, II, exige concurso para a investidura efetiva. Se o vínculo realmente acabou, a Prefeitura não pode simplesmente recolocar o ex-servidor na folha como efetivo, sem novo ingresso regular ou uma hipótese legal de retorno. Isso contornaria a regra do concurso e poderia ocupar uma vaga que deveria ser preenchida segundo as regras legais.",
+        "Há diferença entre afastamento e perda do cargo. Quem está em licença, cessão ou afastamento autorizado pode conservar o vínculo e retornar regularmente. Quem falta intencionalmente por mais de 30 dias consecutivos pode responder por abandono e sofrer demissão, conforme os arts. 157, II, 163 e 165 do Estatuto de Acopiara (Lei 1.205/2003). A perda por abandono não é automática: exige apuração, defesa e decisão, observados os prazos legais.",
+        "O Estatuto prevê caminhos específicos para o retorno, como reintegração após invalidação da demissão (art. 39), recondução do servidor estável nas hipóteses do art. 40 e aproveitamento de servidor em disponibilidade (art. 41). O art. 44 trata das causas de vacância. Além disso, o art. 25 exige o registro da interrupção e do reinício do exercício nos assentamentos funcionais. É esse histórico, e não apenas o número da matrícula, que permite saber se o retorno é regular.",
+        "Por que isso importa para quem mora em Acopiara? Se a Prefeitura reativa um cargo que já estava legalmente vago sem fundamento válido, pode comprometer a igualdade de acesso ao serviço público e destinar dinheiro da população a uma remuneração sem vínculo regular. Se também não houver exercício ou afastamento remunerado autorizado, existe risco de pagamento sem contraprestação. Esses são riscos a investigar, não conclusões sobre as pessoas citadas.",
+        "Nos quatro casos, a pergunta tem uma origem concreta: em Messias, o desligamento informado ao TCE; em Ana Paula, a matrícula cuja prevalência foi alterada por portaria; em Elaine, os registros funcionais divergentes; em Loyana, o vínculo temporário durante a lacuna do efetivo. Só o primeiro apresenta registro de exoneração anterior identificado nesta apuração. Nos demais, ainda não se demonstrou perda do cargo. A Prefeitura precisa informar se os vínculos permaneceram válidos e qual documento explica os lançamentos atuais.",
         "a) Ana Paula · a cessão e o número da matrícula",
         "Em 2016, a Portaria 0423 unificou as cargas de Ana Paula e determinou que prevalecesse a matrícula 0600652. A folha de janeiro de 2017 exibe essa matrícula com R$ 2.987,96, valor indicado no anexo como remuneração unificada. Em fevereiro de 2026, a folha usa a outra matrícula, 0648451. A remessa ao TCE associa a ela a nomeação 053/1998, associada à matrícula preservada na remessa de 2017. O histórico de alteração dos dois identificadores e um eventual ato posterior à unificação são necessários para explicar a divergência.",
         "No mesmo mês, a Portaria 0072/2026 cedeu a professora a Cascavel até 31 de dezembro de 2028. O ato prevê pagamento por Acopiara e ressarcimento por Cascavel. A cessão identifica o Município onde a servidora foi designada para prestar serviços. O termo de cooperação, a apresentação no órgão cessionário, a frequência e a comprovação do ressarcimento permitem conferir como a cessão foi executada. A portaria não informa o número da matrícula cedida. A lotação que aparece na ficha da folha exige leitura conjunta com a cessão.",
@@ -498,7 +517,7 @@
       "revisada": true,
       "fatos": "A apuração documental concentra-se em quatro casos: Messias, com exoneração informada ao TCE em 2014 e reaparecimento da matrícula em 2017 e 2025; Ana Paula, com divergência entre as matrículas de 2016 e 2026; Elaine, com classificações funcionais divergentes em requisições judiciais e novo lançamento em 2026; e Loyana, com lacuna de 100 competências na matrícula efetiva e registro temporário em 2024. Solicita-se apuração individualizada dos atos de pessoal, situação funcional e efetivo exercício.",
       "limites": "As lacunas são de registros de folha, não prova de abandono ou vacância. É necessário confirmar os atos de provimento, licenças, cessões, eventuais desligamentos, retorno e frequência. Outros casos ainda estão em investigação.",
-      "fundamentos": "Lei Municipal 1.205/2003, arts. 39, 44 e 163 a 166, conforme o objeto de cada diligência."
+      "fundamentos": "Constituição Federal, arts. 37, II, e 41; Lei Municipal 1.205/2003, arts. 25, 39 a 45, 116, 157, 163, 165 e 169, conforme aplicáveis."
     }
   },
   {
