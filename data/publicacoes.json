@@ -4,12 +4,12 @@
     {
       "id": "messias-pinheiro-retorno-folha",
       "kind": "caso",
-      "title": "Servidor concursado voltou à folha de Acopiara três anos após Prefeitura informar sua exoneração",
+      "title": "Servidor com exoneração registrada voltou à folha de Acopiara e virou gerente na gestão Vilmar",
       "url": "https://acopiaratransparente.com.br/caso/messias-pinheiro-retorno-folha/",
       "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha-revisao-20261215.pdf",
-      "pages": 8,
-      "bytes": 62545,
-      "sha256": "50efbbd7e6f2436043096da8b89809df7cab69feac238ed09ca3f7ae1b6f5f52",
+      "pages": 6,
+      "bytes": 53374,
+      "sha256": "ed97373c19399589efbe06048c435c35ceea3e951a68348a0f8742fee8d4c335",
       "exported": "2026-12-15",
       "withSources": {
         "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha-com-fontes.pdf",
@@ -43,9 +43,9 @@
       "title": "Quatro casos de vínculos efetivos que voltaram à folha de Acopiara exigem explicações",
       "url": "https://acopiaratransparente.com.br/noticia/servidores-efetivos-folha-acopiara-2025-2026/",
       "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-revisao-20261215.pdf",
-      "pages": 13,
-      "bytes": 109212,
-      "sha256": "65c23841fcf4b3cc31d68ada36b0155ddb698706b8b82d5726d1da852eb6383b",
+      "pages": 12,
+      "bytes": 100168,
+      "sha256": "3e535dddb598531291063d4074bcc7a2a597e5c7048a7bf6c0edf74d68eac1a1",
       "exported": "2026-12-15",
       "withSources": {
         "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-com-fontes.pdf",
@@ -101,8 +101,6 @@
         ],
         "editionNote": "Edição histórica e documentos probatórios (14/12/2026)."
       },
-      "archived": "2026-12-15",
-      "reason": "Edição superada pela correção de escopo; preservar arquivos originais, sem download automático na versão atual.",
       "editionNote": "PDF editorial revisado em 15/12/2026. O pacote de fontes mantém a edição histórica de 14/12/2026."
     },
     {
