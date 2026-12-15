@@ -2198,8 +2198,13 @@
         {
           "at": "2026-12-15",
           "description": "Manchete e subtítulo passam a destacar a exoneração informada em 2014 e o reaparecimento na folha em 2017, com contexto da nomeação de 2025. Sem fatos novos."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "PDF editorial revisado; edição probatória anterior preservada. Hash SHA-256 do objeto JSON serializado da publicação."
         }
-      ]
+      ],
+      "contentHash": "4334f7c5c66b6fc0b905a823a5088649b6f97f0b4b40627273aed6bc95de44bc"
     },
     "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
@@ -2228,8 +2233,13 @@
             "tipo": "correcao",
             "texto": "A cobertura passa a destacar Messias, Ana Paula, Elaine e Loyana. Os demais casos permanecem em investigação, até confirmação documental dos vínculos. Lacunas de folha não comprovam abandono de cargo."
           }
+        },
+        {
+          "at": "2026-12-15",
+          "description": "PDF editorial revisado; edição probatória anterior preservada. Hash SHA-256 do objeto JSON serializado da publicação."
         }
-      ]
+      ],
+      "contentHash": "977833f113fbb41b87aee6bed12115c8a70b3dd5011199998620cf75f8f0f65d"
     }
   }
 }
