@@ -293,3 +293,5 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 ## Ajuste de prioridades · 15/12/2026
 
 - Por determinação editorial, notícia e referência no caso Messias limitadas a Messias, Ana Paula, Elaine e Loyana. Outros casos em investigação sem identificação na edição atual. Retirados da reportagem a tabela ampla, nomes, links individuais não prioritários e link direto à planilha de triagem. PDF histórico da notícia preservado e retirado do manifesto ativo, sem apagar o arquivo com fontes; PDF atualizado pendente. A planilha e os PDFs históricos permanecem acessíveis por endereço direto. Caso Messias mantém documentos próprios e cronologia; distinção entre registros de folha e abandono. Nenhuma nova confirmação externa nem mudança nos indicadores financeiros. Implantação pública e hash histórico pendentes.
+
+- 15/12/2026: manchete, subtítulo, resumo e metadados do caso Messias ajustados para destacar a exoneração informada ao TCE e o retorno três anos depois. Sem mudança de fatos, URL, valores ou documentos originais. Manifesto identifica PDF da edição anterior; regeneração do PDF editorial, hash histórico e validação pública pendentes.
