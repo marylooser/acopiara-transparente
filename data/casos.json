@@ -169,11 +169,6 @@
       },
       {
         "tipo": "Fonte pública",
-        "titulo": "Planilha com 48 ocorrências, competências e links por matrícula",
-        "url": "https://acopiaratransparente.com.br/data/folha-efetivos-acopiara-2025-2026.csv"
-      },
-      {
-        "tipo": "Fonte pública",
         "titulo": "Folha de março de 2014",
         "url": "https://folha.governotransparente.com.br/230030901/foff/listar-por/export-funcionarios-csv?competencia=201403&orgaos=0&vinculos=0&cargos=0&setores=0&lotacoes=0&nome=MESSIAS+PINHEIRO+DE+OLIVEIRA"
       },
@@ -309,7 +304,7 @@
       },
       {
         "tipo": "Fonte pública",
-        "titulo": "Gestão Vilmar voltou a registrar 39 servidores efetivos na folha de Acopiara",
+        "titulo": "Quatro casos de vínculos efetivos que voltaram à folha de Acopiara exigem explicações",
         "url": "https://acopiaratransparente.com.br/noticia/servidores-efetivos-folha-acopiara-2025-2026/"
       }
     ],
@@ -338,7 +333,7 @@
       }
     ],
     "materia": {
-      "intro": "A Prefeitura publicou, no mesmo mês, a nomeação de Messias Pinheiro de Oliveira para uma gerência em comissão na Cultura e a reaparição do seu cargo efetivo de auxiliar de farmácia na folha da Saúde. O caso acompanha as decisões da gestão e os documentos que a administração precisa tornar públicos.",
+      "intro": "A Prefeitura publicou, no mesmo mês, a nomeação de Messias Pinheiro de Oliveira para uma gerência em comissão na Cultura e a reaparição do seu cargo efetivo de auxiliar de farmácia na folha da Saúde. O caso acompanha as decisões da gestão e os documentos que a administração precisa tornar públicos. O foco é a continuidade jurídica do cargo efetivo após a exoneração informada em 2014, e não a simples nomeação comissionada ou uma interrupção recente da folha.",
       "problema": "A Portaria 030/2025 mostra a assinatura do prefeito e a função em comissão. As fichas de janeiro e fevereiro mostram a matrícula efetiva em duas secretarias. Nas fontes públicas consultadas, a apuração ainda não localizou o registro que autorizou o lançamento de janeiro, a base remuneratória durante a gerência ou o ato que levou a matrícula à Cultura.",
       "responsabilidade": "Francisco Vilmar Félix Martins assinou a nomeação de gerente na Cultura. A Prefeitura lançou os proventos do cargo efetivo. Cabe ao RH identificar quem autorizou o lançamento e a mudança de lotação. As secretarias de Saúde e Cultura devem indicar quem acompanhou e atestou o exercício.",
       "destino_recursos": {
@@ -379,7 +374,8 @@
       "leitura_editorial": {
         "titulo": "A Prefeitura precisa explicar o que lançou",
         "paragrafos": [
-          "O prefeito assinou a nomeação em comissão e a Prefeitura lançou os proventos do cargo efetivo. A gestão tem de apontar quem autorizou esse lançamento, com qual fundamento e em qual unidade foi exigida a frequência. Para 2014 e 2017, respostas verificáveis exigem a portaria original de exoneração e o ato que sustentou o primeiro reaparecimento localizado."
+          "O prefeito assinou a nomeação em comissão e a Prefeitura lançou os proventos do cargo efetivo. A gestão tem de apontar quem autorizou esse lançamento, com qual fundamento e em qual unidade foi exigida a frequência. Para 2014 e 2017, respostas verificáveis exigem a portaria original de exoneração e o ato que sustentou o primeiro reaparecimento localizado.",
+          "A reportagem relacionada reúne somente quatro casos prioritários, com registros de vínculos antigos e lançamentos posteriores que exigem conferência. Outros casos permanecem em investigação. A exoneração informada em 2014 distingue Messias das hipóteses que se apoiam apenas em lacunas de folha; o ato original e o eventual fundamento do retorno ainda são necessários."
         ]
       }
     },
