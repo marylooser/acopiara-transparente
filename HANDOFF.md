@@ -358,3 +358,7 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 - Testar correspondência de manchete, legenda, URL e conteúdo da sequência em toda a base a cada alteração. A revisão automática não substitui a conferência editorial de fatos, títulos e renderização real.
 
 Auditoria automatizada: 84 publicações, 54 apresentavam cards de outras URLs (incluindo referências deliberadas); 1 com capa personalizada divergente. Separadas as duas curadorias e removida a inserção automática de cards relacionados. Teste posterior de identidade, links, numeração, texto e tamanho de legenda passou na base. Faixa de ilustração uniformizada; falta inspeção visual real no dispositivo e revisão editorial manual dos demais recortes.
+
+## Compartilhamento institucional — 15/12/2026
+
+Corrigido o gerador comum: páginas completas recebem curadoria temática, trechos limitados à seção selecionada, passos e dicas dos tutoriais incluídos, deduplicação, legenda com link e encerramento; sem captura de formulários. 51 cenários de dados institucionais e 84 notícias/casos conferidos. Falta teste visual e de navegação em navegador/dispositivo real e confirmação pública do deploy.

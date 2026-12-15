@@ -40,3 +40,7 @@ Use ao preparar, revisar ou adaptar uma postagem, carrossel, story, capa, legend
 
 ## Critério final
 Quem vê apenas a capa deve compreender por que a informação importa. Quem percorre o carrossel deve compreender o problema e os limites da apuração. Quem acessa a matéria deve encontrar as provas e o contexto prometidos.
+
+## Compartilhamento institucional, guias e trechos
+
+- Todo botão de compartilhamento deve respeitar a página ou o trecho acionado. Páginas institucionais e de consulta usam uma sequência temática própria, com capa, conteúdo substantivo não repetitivo e encerramento. A Linha Editorial completa cobre propósito, princípios, didaticidade, critérios de transparência, compromisso público, formatos, rigor e metas. O botão de trecho usa somente o conteúdo daquele trecho; não inclui seções vizinhas, formulários, dados digitados ou resultados sensíveis. Guias completos apresentam temas e tutoriais individuais incluem passos, dicas e fonte oficial. Não selecionar amostras espaçadas que descartem informações sem aviso. Se exceder o limite, explicitar o recorte e remeter à página ou ao trecho integral. Legenda até 2.200 caracteres, link correto, modo claro, texto corrido, até dez imagens, ilustração fixa e encerramento obrigatório. A sequência é a opção inicial, com imagem única disponível. Não inventar problema em página de serviço ou institucional.

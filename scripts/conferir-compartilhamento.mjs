@@ -29,3 +29,22 @@ assert.ok(app.includes('navigator.share({ files }).then'),'Chamada nativa');
 console.log(counts.length+' publicações conferidas; '+Math.min(...counts)+'–'+Math.max(...counts)+' cards. Teste de dados e regras; não valida renderização ou dispositivo.');
 
 assert.ok(cards.includes('img: 480')&&cards.includes('img: 338')&&!cards.includes('img:formato'), 'Faixa de ilustração fixa por formato');
+
+const X=JSON.parse(read('data/site.json'));
+const pageStart=app.indexOf('function pageOverview'),pageEnd=app.indexOf('function contextShare',pageStart);
+const P=new Function('X','CASOS','NOT','shareLink',app.slice(pageStart,pageEnd)+app.slice(start,end)+'\nreturn {pageOverview,pageIntro,pageShareItem,pageSectionBlocks,pageSequence,pageCaption};')(X,cases,news,shareLink);
+let pageCount=0;
+function verifyPage(x) {
+ const link=shareLink(x.route||'inicio'),slides=P.pageSequence(x,link),caption=P.pageCaption(x,'https://'+link,slides);
+ assert.ok(slides.length>=2&&slides.length<=9,x.titulo);
+ assert.equal(slides.at(-1).titulo,'Compartilhe esta postagem');
+ assert.ok(slides.every((v,i)=>v.texto&&v.link===link&&v.n===i+2&&v.total===slides.length+1&&!/\n/.test(v.texto)));
+ assert.equal(new Set(slides.map(v=>v.texto)).size,slides.length,x.titulo+': duplicação');
+ assert.ok(caption.startsWith(x.titulo)&&caption.length<=2200&&caption.includes('Link na bio'));
+ pageCount++;
+}
+for(const p of ['editorial','sobre','casos','noticias','atualizacoes','dinheiro','pessoas','processos','linha-do-tempo','acervo','denuncie','diarias','inicio'])verifyPage({route:p,titulo:p,resumo:P.pageIntro(p,'Consulta aos dados públicos.'),area:p,slides:P.pageOverview(p,X,p,'')});
+for(const p of ['editorial','sobre'])for(const s of X[p].secoes)verifyPage({route:p+'?trecho=x',titulo:s.titulo,resumo:s.paragrafos?.[0]||s.titulo,area:p,slides:P.pageSectionBlocks(s.titulo,p,[...(s.paragrafos||[]),...(s.lista||[])])});
+for(const p of ['direitos','fiscalize']){verifyPage(P.pageShareItem(p,''));for(let i=0;i<(p==='direitos'?X.direitos.secoes.length:X.tutoriais.length);i++)verifyPage(P.pageShareItem(p,i));}
+assert.equal(P.pageOverview('editorial',X,'Linha editorial','').length,8);
+console.log(pageCount+' páginas e trechos institucionais conferidos (dados, sem renderização física).');

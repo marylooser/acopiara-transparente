@@ -1099,27 +1099,71 @@
     return `<div class="page-share"><button class="btn ghost" data-share-page="${page}" data-share-section="${section}" aria-label="${esc(label)}">${ic('share')}${esc(label)}</button></div>`;
   }
   // Os trechos vêm do próprio conteúdo da página; páginas informativas não usam contadores de casos.
+  // Curadoria institucional: não depende de raspar a página inteira nem de repetir o primeiro parágrafo.
+  function pageOverview(p, X, title, lead) {
+    const B=(titulo,texto)=>({secao:title,titulo,texto});
+    const sets={
+      editorial: [
+        B('O poder público pertence ao povo','O Acopiara Transparente existe para que cada morador compreenda o que acontece com o dinheiro, os cargos, as casas e os serviços públicos. Fazemos oposição responsável, baseada em documentos, distinguindo fatos de hipóteses e garantindo direito de resposta.'),
+        B('A regra deve valer para todos','Defendemos legalidade, impessoalidade, moralidade, publicidade e eficiência. Cargos, contratos, vagas e recursos não devem virar privilégios. Cobramos critérios públicos, fiscalização e serviços que atendam às necessidades da população.'),
+        B('Transparência não é apenas publicar. É fazer compreender.','Defendemos a didaticidade da transparência pública: explicar quanto entrou, de onde veio, para onde vai, o que foi contratado, pago e entregue. Essa formulação parte de deveres legais existentes, como a Lei de Acesso à Informação, a Lei de Responsabilidade Fiscal e a Política Nacional de Linguagem Simples.'),
+        B('Oito critérios para uma transparência efetiva','Didaticidade, acessibilidade e usabilidade, integralidade, tempestividade, contextualização e comparabilidade, rastreabilidade e verificabilidade, responsividade, materialidade e participação cidadã. Informação clara, atualizada, completa e verificável, respeitando privacidade e sigilo legal.'),
+        B('Documentos precisam estar ao alcance do cidadão','Cobramos dos órgãos públicos resumos claros, dados abertos, tabelas comparáveis, links às fontes e indicadores de entrega. Nós mesmos assumimos o compromisso de explicar limitações, preservar originais e corrigir erros demonstrados.'),
+        B('Notícia e investigação têm funções diferentes','Notícias apresentam fatos ou desdobramentos. Casos são dossiês permanentes com cronologia, provas e perguntas. A redação adapta a estrutura à finalidade: informar, explicar, orientar, investigar ou analisar. Evitamos duplicação e separamos análise e opinião dos fatos.'),
+        B('A manchete provoca; os documentos sustentam','Antecipamos o problema com linguagem forte e proporcional à prova. Identificamos responsáveis quando documentados, explicamos termos técnicos e mostramos o que falta esclarecer. Não imputamos crimes nem confundimos suspeita com certeza. Preservamos privacidade, fontes reservadas e direito de resposta.'),
+        B('O que queremos mudar em Acopiara','Notas públicas nas seleções, contratos disponíveis antes dos pagamentos, fila da saúde transparente, frequência dos servidores controlada e publicada, liberdade para cobrar serviços e cidadãos capazes de pedir documentos, representar ao Ministério Público e propor ação popular.')
+      ],
+      sobre: [
+        B('Por que o portal existe','O dossiê reúne documentos públicos sobre os recursos de Acopiara em 2025 e 2026, para que qualquer morador compreenda receitas, contratações, pagamentos e serviços.'),
+        B('De onde vêm as informações','Diários oficiais, portais de transparência, Tribunal de Contas, Portal Nacional de Contratações Públicas, cadastros de saúde, processos públicos e publicações oficiais. Cada caso indica documentos e meios de conferência.'),
+        B('Automação não elimina erros','O portal utiliza tarefas programadas, processamento de documentos e ciclos de revisão com inteligência artificial. Podem ocorrer falhas de extração, interpretação, cálculo, atualização ou apresentação. Confira os originais e comunique divergências.'),
+        B('Indício não é condenação','O portal distingue fatos documentados, indícios a apurar e questões em juízo. A presença de uma pessoa em documento não significa culpa.'),
+        B('Privacidade, anonimato e direito de resposta','Dados pessoais de cidadãos, famílias beneficiárias e fontes reservadas são protegidos. O anonimato do projeto concentra a atenção nos documentos. Correções fundamentadas podem ser enviadas pelo formulário e serão registradas quando procedentes.'),
+        B('Como medimos a audiência','O Stats4U registra acessos e presença estimada, em componente isolado. As contagens não identificam leitores e podem variar. Relatórios detalhados são privados; as preferências Do Not Track e Global Privacy Control impedem o carregamento nesta integração.')
+      ],
+      casos:[B('Um dossiê para cada investigação','Cada caso reúne resumo, documentos, regras aplicáveis, perguntas à Prefeitura e caminhos para conferir os fatos.'),B('Como interpretar os casos','Comprovado é o fato sustentado diretamente por documento. Indício a apurar exige explicação ou investigação. Em juízo significa que existe discussão em processo; não é sinônimo de condenação.'),B('Como conferir as provas','Abra o caso, consulte os documentos destacados e confira as fontes. Utilize os filtros da página para localizar o tema de interesse.')],
+      noticias:[B('O fato vem acompanhado da fonte','A página reúne notícias e atos publicados sobre Acopiara e os confronta com documentos do dossiê.'),B('Da notícia ao caso','A reportagem explica o fato ou desdobramento. Quando houver investigação relacionada, os links da matéria levam às evidências e à cronologia do caso.')],
+      atualizacoes:[B('Uma investigação pode mudar com novos documentos','A página reúne notas de atualização das notícias e casos, incluindo novidades, documentos e correções.'),B('Confira o que mudou','Abra a nota para ler a publicação original e a alteração registrada. Use os filtros para localizar atualizações por tipo.')],
+      dinheiro:[B('De onde vêm os recursos públicos?','A página confronta repasses da União e do Estado com pagamentos identificados em saúde, educação, assistência e obras. Consulte o recorte e a origem antes de comparar valores.'),B('Reserva de dinheiro não significa pagamento','A consulta por fornecedor diferencia reserva bruta, anulações, empenho líquido e pagamentos. Não some valores de fases diferentes como se fossem novas despesas.'),B('O dinheiro precisa virar serviço','Confira comparações de preços, despesas com descrição insuficiente e os documentos que permitem verificar a entrega. Diferenças entre bases exigem conciliação, não demonstram automaticamente prejuízo.')],
+      pessoas:[B('Quem aparece nos atos oficiais','Agentes públicos, empresas e outras pessoas são listados conforme os documentos e os casos em que aparecem.'),B('Aparecer em um documento não significa culpa','Consulte o papel documentado e o contexto de cada vínculo. Não confunda relação registrada com prova de irregularidade.')],
+      processos:[B('Como acompanhar a fiscalização institucional','A página reúne procedimentos na Justiça, no Ministério Público e no Tribunal de Contas, com situação e marcos conhecidos.'),B('Processo em andamento não é condenação','Procedimentos sensíveis recebem proteção especial e a presunção de inocência é preservada. Consulte o órgão responsável e a fase do processo.')],
+      'linha-do-tempo':[B('A cronologia ajuda a conferir os fatos','Os fatos datados do dossiê são apresentados em ordem. Use os filtros por tema ou pessoa e abra as publicações correspondentes.'),B('Compare datas e documentos','Acompanhe a sequência de atos, decisões e desdobramentos. A data de um registro não substitui a leitura da fonte nem prova, por si só, a situação atual.')],
+      acervo:[B('Confira os documentos originais','O acervo permite localizar e baixar documentos do dossiê. Use as referências das publicações para identificar o arquivo e o contexto.'),B('Da informação à prova','Consulte os trechos e as fontes antes de compartilhar uma conclusão. Preserve o documento original e a data da consulta.')],
+      denuncie:[B('Envie fatos e documentos','Descreva o que aconteceu, quando e onde, e inclua links ou documentos quando disponíveis. O formulário aceita denúncias, reclamações, notícias e pedidos de correção.'),B('Você pode preservar sua identidade','O formulário permite envio anônimo. Evite dados desnecessários de terceiros. As informações são conferidas antes de qualquer publicação e os citados podem se manifestar.'),B('Urgência exige os canais oficiais','O portal não substitui a polícia, o Ministério Público ou os Tribunais de Contas. Em situações urgentes procure diretamente o órgão competente.')],
+      diarias:[B('Como conferir as diárias','A consulta organiza registros de diárias por beneficiário, valores, ano, destino e motivo, conforme os dados disponíveis.'),B('O contexto de cada viagem importa','Consulte a finalidade e os registros de origem. Um pagamento registrado não comprova sozinho a realização da viagem ou a entrega de resultados.')],
+      inicio:[B('Casos, notícias e documentos','Explore os dossiês e reportagens, compare os registros oficiais e consulte o acervo de fontes.'),B('Fiscalização ao alcance do cidadão','Conheça os direitos, os guias de consulta e os canais de correção e participação.')]
+    };
+    return sets[p]||[];
+  }
+  function pageIntro(p, fallback) {
+    return ({
+      editorial:'Conheça os princípios do Acopiara Transparente: fiscalização do poder público, linguagem acessível, provas documentais, direito de resposta e compromisso com a correção de erros.',
+      sobre:'Saiba como o Acopiara Transparente reúne e verifica informações públicas, como usa automação e quais são seus limites e compromissos.',
+      inicio:'Conheça os casos, as notícias, os documentos e os guias de fiscalização do Acopiara Transparente.'
+    })[p]||fallback;
+  }
+  function pageSectionBlocks(titulo, area, textos) {
+    return [{secao:area,titulo,textos:[...new Set(textos.map(t=>String(t||'').replace(/\s+/g,' ').trim()).filter(Boolean))]}];
+  }
   function pageShareItem(page, section) {
     if (page === 'inicio') return { shareType: 'page', id: 'portal', route: '',
       titulo: 'O dinheiro é público. A informação também.',
       resumo: 'Conheça o Acopiara Transparente: casos documentados, notícias e análises sobre o dinheiro público da cidade. Confira as fontes, acompanhe os casos e saiba como exercer seus direitos.',
-      area: 'Conheça o portal', fonte: 'Documentos públicos · fontes em cada publicação', slides: [] };
+      area: 'Conheça o portal', fonte: 'Documentos públicos; fontes em cada publicação', slides: pageOverview('inicio', X, 'Conheça o portal', '') };
 
     const index = section === '' || section == null ? null : Number(section);
     const rights = page === 'direitos', d = X.direitos || {};
     const all = rights ? (d.secoes || []) : (X.tutoriais || []);
     const selected = index == null ? null : all[index];
-    let blocks = (selected ? [selected] : all).map(b => rights
-      ? { secao: 'Seus direitos', titulo: b.titulo, texto: (b.paragrafos || []).join(' '), lista: b.lista || [] }
-      : { secao: 'Fiscalize você também', titulo: b.titulo, texto: b.para_que, lista: b.passos || [] });
+    const area = rights ? 'Seus direitos' : 'Fiscalize você também';
+    let blocks = (selected ? [selected] : all).map(b => ({secao:area,titulo:b.titulo,textos:rights?[...(b.paragrafos||[]),...(b.lista||[])]:[b.para_que,...(b.passos||[]).map((v,i)=>(i+1)+'. '+v),b.dica?'Dica: '+b.dica:'',b.link?'Endereço oficial: '+b.link:''].filter(Boolean)}));
     if (!rights && !selected) {
-      // O guia completo compartilha um índice; cada tutorial oferece a própria sequência detalhada.
-      blocks = [];
-      for (let i = 0; i < all.length; i += 3) blocks.push({ secao: 'Fiscalize você também', titulo: 'Onde consultar', lista: all.slice(i, i + 3).map(b => b.titulo) });
+      const groups=[['Prefeitura e Tribunal de Contas',[0,1]],['Recursos federais e estaduais',[2,3,4]],['Contratos e atos oficiais',[5,6]],['Saúde e educação',[7,8]],['Câmara e acesso à informação',[9,10]],['Denúncia e ação popular',[11,12]]];
+      blocks=groups.map(([titulo,ids])=>({secao:area,titulo,textos:ids.map(i=>all[i]).filter(Boolean).map(b=>b.titulo+': '+b.para_que)}));
     }
     return { shareType: 'page', id: page, route: page + (selected ? '?sec=' + index : ''),
       titulo: selected ? selected.titulo : rights ? d.titulo || 'Questionar não é crime' : 'Como conferir tudo isso sozinho',
-      resumo: selected ? rights ? (selected.paragrafos || []).join(' ') : selected.para_que : rights ? d.intro : X.fiscalize_intro,
+      resumo: selected ? rights ? (selected.paragrafos || [])[0] || selected.titulo : selected.para_que : rights ? d.intro : X.fiscalize_intro,
       area: rights ? 'Seus direitos' : 'Fiscalize você também', cena: rights ? 'Direitos do cidadão' : 'Administração',
       fonte: rights ? 'Seus direitos · referências no texto' : 'Guia de consulta aos portais públicos', slides: blocks };
   }
@@ -1127,25 +1171,35 @@
     if (!p && !section) return pageShareItem('inicio', '');
     const original = p === 'caso' ? CASOS.find(x => x.id === a) : p === 'noticia' ? NOT.find(x => x.id === a) : null;
     if (original && !section) return original;
-    const labels = { atualizacoes:'Atualizações', casos:'Os casos do dossiê', noticias:'Notícias e análises', dinheiro:'O dinheiro de Acopiara', pessoas:'Pessoas nos documentos', pessoa:'Perfil nos documentos', processos:'Processos acompanhados', 'linha-do-tempo':'Linha do tempo', editorial:'Linha editorial', sobre:'Sobre o projeto', denuncie:'Como participar' };
-    const scenes = { atualizacoes:'Panorama', dinheiro:'Dinheiro', processos:'Administração', pessoas:'Família e nomeações', pessoa:'Família e nomeações', 'linha-do-tempo':'Panorama', casos:'Administração', noticias:'Panorama', editorial:'Direitos do cidadão', sobre:'Panorama', denuncie:'Direitos do cidadão' };
+    const labels = { atualizacoes:'Atualizações', casos:'Os casos do dossiê', noticias:'Notícias e análises', dinheiro:'O dinheiro de Acopiara', pessoas:'Pessoas nos documentos', pessoa:'Perfil nos documentos', processos:'Processos acompanhados', diarias:'Diárias pagas', acervo:'Acervo documental', 'linha-do-tempo':'Linha do tempo', editorial:'Linha editorial', sobre:'Sobre o projeto', denuncie:'Como participar' };
+    const scenes = { atualizacoes:'Panorama', dinheiro:'Dinheiro', processos:'Administração', diarias:'Administração', acervo:'Administração', pessoas:'Família e nomeações', pessoa:'Família e nomeações', 'linha-do-tempo':'Panorama', casos:'Administração', noticias:'Panorama', editorial:'Direitos do cidadão', sobre:'Panorama', denuncie:'Direitos do cidadão' };
     const pageTitle = $('h1', main)?.textContent.trim() || labels[p] || 'Acopiara Transparente';
     const params = new URLSearchParams(qs || ''); params.delete('trecho');
     const route = p + (a ? '/' + encodeURIComponent(a) : '');
     let title = pageTitle, text = $('.lead', main)?.textContent.trim() || $('p', main)?.textContent.trim() || '';
-    let blocks = [];
+    let blocks = pageOverview(p,X,pageTitle,text);
+    if (!section) text=pageIntro(p,text);
     if (section) {
       const copy = section.cloneNode(true); copy.querySelectorAll('button,.sn').forEach(el => el.remove());
       title = copy.textContent.trim(); params.set('trecho', section.id);
-      if (original) title = pageTitle + ' · ' + title;
-      const parent = section.closest('.sec,.reading-section,.money-scope');
-      let nodes = parent ? [...parent.children].filter(n => n !== section) : [];
-      if (!parent) { for (let next=section.nextElementSibling; next && !/^H[12]$/.test(next.tagName); next=next.nextElementSibling) nodes.push(next); }
-      const paragraphs = nodes.flatMap(n => n.matches('p,li') ? [n] : [...n.querySelectorAll('p,li')]).filter(n => !n.closest('button,.page-share,form,.concl .tag'));
-      const texts = [...new Set(paragraphs.map(n => n.textContent.trim()).filter(Boolean))];
-      text = texts.join(' ') || 'Confira este quadro e os documentos na página completa.';
-      blocks = texts.map(t => ({ secao: labels[p] || 'Trecho do dossiê', titulo: title, texto: t }));
+      if (original) title = title + ': ' + pageTitle;
+      // Limitar ao trecho selecionado: nunca capturar o próximo h2 ou outra seção.
+      const nodes=[];
+      for(let next=section.nextElementSibling;next&&!/^H[12]$/.test(next.tagName);next=next.nextElementSibling) {
+        if(next.matches('.sec,.reading-section,.money-scope,.page-share')) break;
+        nodes.push(next);
+      }
+      const paragraphs=nodes.flatMap(n=>n.matches('p,li,dd')?[n]:[...n.querySelectorAll('p,li,dd')]).filter(n=>!n.closest('button,.page-share,form,.concl .tag,[hidden],.table-scroll,.tscroll,table'));
+      const texts=[...new Set(paragraphs.map(n=>n.textContent.trim()).filter(Boolean))];
+      // A fonte institucional é o catálogo, não o DOM com os botões e elementos de interface.
+      const source=(p==='editorial'||p==='sobre')?(X[p]?.secoes||[]).find(s=>s.titulo===copy.textContent.trim()):null;
+      const content=source?[...(source.paragrafos||[]),...(source.lista||[])]:texts;
+      text=content[0]||'Confira este quadro e os documentos na página completa.';
+      blocks=pageSectionBlocks(copy.textContent.trim(),labels[p]||'Trecho do dossiê',content.length?content:[text]);
+
     }
+    if(!section&&p==='pessoa') blocks=[{secao:'Perfil nos documentos',titulo:'Vínculos documentados',texto:text},{secao:'Perfil nos documentos',titulo:'Confira o contexto',texto:'A página reúne referências e registros públicos pertinentes ao perfil. Consulte os documentos e as publicações relacionadas; aparecer em um registro não demonstra irregularidade.'}];
+    if(!section&&!blocks.length&&text) blocks=[{secao:labels[p]||'Acopiara Transparente',titulo:'Como consultar a página',texto:'Abra a página completa para consultar os dados, filtros e fontes disponíveis.'}];
     const query = params.toString();
     return { shareType:'page', id:'pagina-' + norm(route + (section ? '-' + section.id : '')).replace(/[^a-z0-9]+/g,'-'), route:route + (query ? '?' + query : ''),
       titulo:title, resumo:text, status:original?.status, area:labels[p] || (original ? original.area : 'Acopiara Transparente'),
@@ -1208,9 +1262,9 @@
     return trim(parts.filter(Boolean).join('\n\n'), 2150 - ending.length) + '\n\n' + ending;
   }
   function shareItem(x) {
-    const theme = x.theme || document.documentElement.dataset.theme || 'light';
+    const theme = x.theme || 'light';
     if (x.shareType === 'page') return { kicker: x.area, titulo: x.titulo, resumo: x.resumo, status: x.status, imagem: x.imagem || SCENES.source(x), theme,
-      link: x.id === 'portal' ? SITE + '/' : shareLink(x.route), fonte: x.fonte, cta: x.id === 'portal' ? 'Explore o portal:' : x.cta || 'Leia o guia completo:', nome: 'acopiara-' + x.id + (x.route.includes('?') ? '-trecho-' + x.route.split('=')[1] : '') };
+      link: x.id === 'portal' ? SITE + '/' : shareLink(x.route), fonte: x.fonte, cta: x.id === 'portal' ? 'Explore o portal:' : x.cta || 'Leia o guia completo:', nome: 'acopiara-' + x.id + (x.route.includes('?') ? '-trecho-' + encodeURIComponent(x.route.split('?')[1]).replace(/%/g,'-').slice(0,80) : '') };
     if (x.fato) return { theme, kicker: 'Notícia · ' + x.veiculo + ' · ' + fmtData(x.data), titulo: x.titulo, resumo: x.subtitulo || x.fato || x.materia?.intro, cena: cenaKey(x.cena), imagem: SCENES.source(x), link: shareLink('noticia/' + x.id), fonte: x.veiculo + ' e documentos públicos', cta: 'Leia a análise completa:', nome: 'acopiara-noticia-' + x.id };
     return { theme, kicker: x.area + (x.periodo ? ' · ' + per(x.periodo) : ''), titulo: x.titulo, valor: x.valor, valor_rotulo: x.valor_rotulo, resumo: x.resumo, status: x.status, cena: cenaKey(x.cena || x.area), imagem: SCENES.source(x), link: shareLink('caso/' + x.id), fonte: (x.fontes && x.fontes[0] && x.fontes[0].tipo) || 'documentos públicos', nome: 'acopiara-caso-' + x.id };
   }
@@ -1313,24 +1367,40 @@
     return {secao:'Acopiara Transparente',titulo:'Compartilhe esta postagem',texto:'Ajude mais pessoas a conhecer os fatos e acompanhar a aplicação do dinheiro público. Leia a publicação completa e confira os documentos e as fontes no site Acopiara Transparente. Acesse pelo link na bio do Instagram.',link,theme:'light'};
   }
 
-  function slidesDe(x, link) {
-    if (x.shareType === 'page') {
-      const slides = [];
-      (x.slides || []).forEach(b => {
-        // Dividir parágrafos longos mantém o texto inteiro e a leitura confortável.
-        const chunks = []; let chunk = '';
-        String(b.texto || '').split(/(?<=[.!?])\s+/).forEach(sentence => {
-          if (chunk && (chunk + ' ' + sentence).length > 480) { chunks.push(chunk); chunk = ''; }
-          chunk += (chunk ? ' ' : '') + sentence;
-        });
-        if (chunk) chunks.push(chunk);
-        chunks.forEach((texto, i) => slides.push({ secao: b.secao, titulo: b.titulo + (i ? ' (continuação)' : ''), texto }));
-        for (let i = 0; i < (b.lista || []).length; i += 3) slides.push({ secao: b.secao, titulo: b.titulo, lista: b.lista.slice(i, i + 3) });
-      });
-      const chosen=slides.length>8?Array.from({length:8},(_,i)=>slides[Math.round(i*(slides.length-1)/7)]):slides;
-      const final=[...chosen,shareClosing(link)];
-      return final.map((s,i)=>({...s,n:i+2,total:final.length+1,link,theme:s.theme||x.theme||document.documentElement.dataset.theme}));
+  function pageSequence(x,link) {
+    const clean=t=>String(t||'').replace(/\s+/g,' ').trim();
+    const LIMIT=540, slides=[], seen=new Set();
+    const blocks=x.slides||[];
+    for(const b of blocks) {
+      const parts=[...(b.textos||[]),b.texto,...(b.lista||[])].map(clean).filter(Boolean).filter(t=>{const k=t.toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
+      const chunks=[];let chunk='';
+      for(const part of parts) {
+        if(chunk&&(chunk+' '+part).length>LIMIT){chunks.push(chunk);chunk='';}
+        chunk+=(chunk?' ':'')+part;
+      }
+      if(chunk)chunks.push(chunk);
+      for(let i=0;i<chunks.length;i++) {
+        const titulo=chunks.length===1?b.titulo:b.titulo+' ('+(i+1)+'/'+chunks.length+')';
+        slides.push({secao:b.secao,titulo,texto:chunks[i]});
+      }
     }
+    // Página inteira deve ser uma curadoria temática; trecho longo informa explicitamente o recorte.
+    let chosen=slides;
+    if(slides.length>8)chosen=[...slides.slice(0,7),{secao:x.area,titulo:'Continue a leitura no site',texto:'Esta sequência apresenta os primeiros pontos do conteúdo selecionado. Consulte o trecho integral no endereço indicado, com as demais informações e referências.'}];
+    if(!chosen.length)chosen=[{secao:x.area,titulo:'Confira a página completa',texto:clean(x.resumo)||'Consulte o conteúdo e as referências no site Acopiara Transparente.'}];
+    const final=[...chosen,shareClosing(link)];
+    return final.map((s,i)=>({...s,n:i+2,total:final.length+1,link,theme:'light'}));
+  }
+  function pageCaption(x,url,slides) {
+    const ending='Compartilhe esta postagem. Leia o conteúdo integral no site Acopiara Transparente. Link na bio do Instagram.\n'+url;
+    const paragraphs=[x.titulo,x.resumo,...slides.filter(s=>s.titulo!=='Compartilhe esta postagem').map(s=>s.titulo+': '+s.texto)];
+    let body='',seen=new Set();
+    for(const v of paragraphs){const t=String(v||'').replace(/\s+/g,' ').trim();if(!t||seen.has(t))continue;if((body?body+'\n\n'+t:t).length+2+ending.length>2200)continue;seen.add(t);body+=(body?'\n\n':'')+t;}
+    return body+'\n\n'+ending;
+  }
+
+  function slidesDe(x, link) {
+    if (x.shareType === 'page') return pageSequence(x,link);
     const S = articleSequence(x, link, CASOS, NOT);
     return S.map((v,i)=>({...v,n:i+2,total:S.length+1}));
   }
@@ -1341,7 +1411,7 @@
     const editorialSlides = special ? special.slice(1) : slidesDe(x,it.link);
     const relatedLinks = x.shareType === 'page' ? [] : [...new Set([...(x.casos||[]),...(x.relacionados||[])].filter(id=>CASOS.some(c=>c.id===id)).map(id=>shareLink('caso/'+id)).concat(NOT.filter(n=>(n.casos||[]).includes(x.id)).map(n=>shareLink('noticia/'+n.id))))];
     const extraLinks = relatedLinks.filter(l=>l!==it.link).slice(0,3).map(l=>'https://'+l).join('\n');
-    const caption = x.shareType==='page' ? feedCaption(x,url) : editorialCaption(x,url,special||editorialSlides,extraLinks,special);
+    const caption = x.shareType==='page' ? pageCaption(x,url,editorialSlides) : editorialCaption(x,url,special||editorialSlides,extraLinks,special);
     const sharePage = p || (x.shareType === 'page' ? (x.route || 'inicio').split('?')[0] : '');
     const recordShare = mode => sharePage ? API.share(sharePage, mode) : Promise.resolve({ off: true });
     m.innerHTML = `<div class="in" role="dialog" aria-label="Compartilhar"><div class="mh"><h3>Compartilhar</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><div class="share">
@@ -1351,7 +1421,7 @@
         <div class="share-copy"><label id="sh-copy-label" for="sh-copy-text">Link para a figurinha do story</label><textarea id="sh-copy-text" readonly rows="3" spellcheck="false"></textarea><button class="btn ghost" id="sh-copy-text-btn">Copiar link para o story</button><p class="muted" id="sh-copy-help">Ao baixar ou compartilhar a imagem, tentaremos copiar este link para você colar na figurinha de link.</p></div>
         <div class="thumbs" id="sh-th" hidden></div><div id="sh-parts" hidden><label for="sh-part">Lote para compartilhar pelo celular</label><select id="sh-part" aria-label="Lote para compartilhar"></select><p class="muted" id="sh-batch-note"></p></div><div class="acts"><button class="btn solid" id="sh-img">${ic('share')}Compartilhar imagem</button><button class="btn" id="sh-one" hidden>${ic('share')}Compartilhar imagem selecionada</button><button class="btn" id="sh-dl">${ic('baixar')}Baixar imagem</button>
         <a class="btn" id="sh-wa" href="https://wa.me/?text=${encodeURIComponent(caption)}" target="_blank" rel="noopener">Enviar legenda e link pelo WhatsApp</a><button class="btn ghost" id="sh-cp">${ic('link')}Copiar link</button><button class="btn ghost" id="sh-native">${ic('share')}Mais opções para o link</button></div><div id="sh-doc"></div></div></div></div></div>`;
-    if (x.id === 'portal') $('#sh-modo').remove();
+    // Todas as páginas podem ser compartilhadas em sequência ou imagem única.
     if (!navigator.share) $('#sh-native').remove();
     else $('#sh-native').onclick = async () => {
       try { await navigator.share({ title: x.titulo + ' | Acopiara Transparente', text: caption }); await recordShare('native'); }
@@ -1359,7 +1429,7 @@
     };
     openLayer(m); closeable(m);
     window.PUBLICATIONS?.mount($('#sh-doc'), sharePage);
-    let modo = x.shareType === 'page' ? 'uma' : 'seq', seqCv = [], seqThumbs = [], activeSlide = 0, readyFiles = [], slideLinks = [it.link], feedParts = [], nativeLimit = 10;
+    let modo = 'seq', seqCv = [], seqThumbs = [], activeSlide = 0, readyFiles = [], slideLinks = [it.link], feedParts = [], nativeLimit = 10;
     function nativeBatches(files,max=10,bytes=45*1024*1024) {
   const parts=[];let part=[],size=0;for(const file of files){if(part.length&&(part.length>=max||size+file.size>bytes)){parts.push(part);part=[];size=0;}part.push(file);size+=file.size;}if(part.length)parts.push(part);return parts;
 }
