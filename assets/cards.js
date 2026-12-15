@@ -94,7 +94,7 @@ window.CARDS = (function () {
       return { ops, h };
     }
   }
-  function blob(canvas) { return new Promise(r => canvas.toBlob(r, 'image/jpeg', .95)); }
+  function blob(canvas) { if (typeof canvas === 'string') return fetch(canvas).then(r => r.blob()); return new Promise(r => canvas.toBlob(r, 'image/jpeg', .95)); }
   async function share(canvas, nome, titulo) {
     const b = await blob(canvas), file = new File([b], nome + '.jpg', { type: 'image/jpeg' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: titulo }); return 'shared'; } catch (e) { if (e.name === 'AbortError') return 'cancel'; } }
