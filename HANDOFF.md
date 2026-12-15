@@ -327,3 +327,7 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 ## Compartilhamento dos efetivos · 15/12/2026
 
 - Sequência integrada de 13 cards na notícia e no caso Messias, nos formatos Stories e Feed. Corrigido erro de seletor único com forEach, confirmado em assets/app.js; reduzida retenção de canvases de alta resolução com exportação JPEG e miniaturas menores; cache v81, app v58 e cards v35. Commits 61fca485fb68d252a77a910c1ee4a4345d285132 e 06052da2d4c1c0f3750e9a0c5e89999524bde9f7. Revisar, corrigir e complementar; testar no Android os dois formatos, links, download de 13 imagens, fontes e regenerar todas as prévias com o script do projeto. Consulta pública indisponível nesta rodada; implantação e teste visual não confirmados. Nenhuma postagem social efetuada.
+
+
+## Compartilhamento editorial v66 · 15/12/2026
+- Curadoria de máximo dez cards incluindo capa e encerramento obrigatório “Compartilhe esta postagem”, com site e link na bio. Sequência dos efetivos preserva os quatro históricos e ressalvas; parte do fundamento jurídico está na legenda. Sincronizadas as 84 páginas estáticas com app v66/cards v36/cache v89. Revisar seleção factual e legibilidade, rodar verificação das prévias, confirmar implantação pública e testar menu nativo no Android. Não houve postagem automática.
