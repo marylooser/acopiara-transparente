@@ -1312,7 +1312,7 @@
       <div><div class="seg" role="tablist" id="sh-modo"><button class="on" data-m="uma">Uma imagem</button><button data-m="seq">Sequência</button></div><div class="seg" role="tablist" id="sh-fmt" style="margin-top:8px"><button class="on" data-f="story">Stories · 9:16</button><button data-f="feed">Feed · 4:5</button></div>
         <p class="muted" style="font-size:15px" id="sh-dim">Imagem vertical de 2160 × 3840 px, pronta para Instagram, WhatsApp e Facebook. O texto fica centralizado e a ilustração vai no topo.</p>
         <div class="share-copy"><label id="sh-copy-label" for="sh-copy-text">Link para a figurinha do story</label><textarea id="sh-copy-text" readonly rows="3" spellcheck="false"></textarea><button class="btn ghost" id="sh-copy-text-btn">Copiar link para o story</button><p class="muted" id="sh-copy-help">Ao baixar ou compartilhar a imagem, tentaremos copiar este link para você colar na figurinha de link.</p></div>
-        <div class="thumbs" id="sh-th" hidden></div><div id="sh-parts" hidden><label for="sh-part">Parte do carrossel</label><select id="sh-part" aria-label="Parte do carrossel"></select></div><div class="acts"><button class="btn solid" id="sh-img">${ic('share')}Compartilhar imagem</button><button class="btn" id="sh-one" hidden>${ic('share')}Compartilhar imagem selecionada</button><button class="btn" id="sh-dl">${ic('baixar')}Baixar imagem</button>
+        <div class="thumbs" id="sh-th" hidden></div><div id="sh-parts" hidden><label for="sh-part">Lote para compartilhar pelo celular</label><select id="sh-part" aria-label="Lote para compartilhar"></select><p class="muted" id="sh-batch-note"></p></div><div class="acts"><button class="btn solid" id="sh-img">${ic('share')}Compartilhar imagem</button><button class="btn" id="sh-one" hidden>${ic('share')}Compartilhar imagem selecionada</button><button class="btn" id="sh-dl">${ic('baixar')}Baixar imagem</button>
         <a class="btn" id="sh-wa" href="https://wa.me/?text=${encodeURIComponent(caption)}" target="_blank" rel="noopener">Enviar legenda e link pelo WhatsApp</a><button class="btn ghost" id="sh-cp">${ic('link')}Copiar link</button><button class="btn ghost" id="sh-native">${ic('share')}Mais opções para o link</button></div><div id="sh-doc"></div></div></div></div></div>`;
     if (x.id === 'portal') $('#sh-modo').remove();
     if (!navigator.share) $('#sh-native').remove();
@@ -1322,9 +1322,19 @@
     };
     openLayer(m); closeable(m);
     window.PUBLICATIONS?.mount($('#sh-doc'), sharePage);
-    let modo = x.shareType === 'page' ? 'uma' : 'seq', seqCv = [], seqThumbs = [], activeSlide = 0, readyFiles = [], slideLinks = [it.link], feedParts = [];
-    const splitFeed = files => { const count = Math.ceil(files.length / 20); if (!count) return []; const size = Math.ceil(files.length / count); return Array.from({length:count}, (_,i)=>files.slice(i*size,(i+1)*size)); };
-    const syncParts = () => { feedParts = fmt === 'feed' && modo === 'seq' ? splitFeed(readyFiles) : []; const el = $('#sh-part'); el.replaceChildren(); feedParts.forEach((part,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent='Parte '+(i+1)+' de '+feedParts.length+' · '+part.length+' imagens';el.appendChild(o);}); $('#sh-parts').hidden = feedParts.length<=1; if(feedParts.length>1) $('#sh-img').textContent='Compartilhar parte selecionada'; };
+    let modo = x.shareType === 'page' ? 'uma' : 'seq', seqCv = [], seqThumbs = [], activeSlide = 0, readyFiles = [], slideLinks = [it.link], feedParts = [], nativeLimit = 10;
+    function nativeBatches(files,max=10,bytes=45*1024*1024) {
+  const parts=[];let part=[],size=0;for(const file of files){if(part.length&&(part.length>=max||size+file.size>bytes)){parts.push(part);part=[];size=0;}part.push(file);size+=file.size;}if(part.length)parts.push(part);return parts;
+}
+    const syncParts = () => {
+      feedParts = modo === 'seq' ? nativeBatches(readyFiles,nativeLimit) : [];
+      const el = $('#sh-part'); el.replaceChildren();
+      let offset=0;
+      feedParts.forEach((part,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent='Lote '+(i+1)+'/'+feedParts.length+' · imagens '+(offset+1)+'–'+(offset+part.length);offset+=part.length;el.appendChild(o);});
+      $('#sh-parts').hidden=feedParts.length<=1;
+      $('#sh-batch-note').textContent=fmt==='feed'?'O limite do menu do navegador é diferente do limite do Instagram. Para publicar até 20 imagens num único carrossel, baixe todas e selecione-as no Instagram.':'Compartilhe um lote por toque, na ordem. Nenhuma imagem é descartada.';
+      $('#sh-img').innerHTML=ic('share')+(modo==='uma'?'Compartilhar imagem':feedParts.length>1?'Compartilhar lote selecionado':'Compartilhar a sequência');
+    };
     const prepareFiles = async (images) => Promise.all(images.map(async (image, i) => { const b = typeof image === 'string' ? await fetch(image).then(r => r.blob()) : await new Promise(resolve => image.toBlob(resolve, 'image/jpeg', .95)); if (!b || !b.size) throw new Error('Imagem vazia'); return new File([b], it.nome + '-' + fmt + (modo === 'seq' ? '-' + String(i+1).padStart(2,'0') : '') + '.jpg', {type:'image/jpeg'}); }));
     if (modo === 'seq') m.querySelectorAll('#sh-modo button').forEach(b => b.classList.toggle('on', b.dataset.m === modo));
     const syncCopy = () => {
@@ -1364,29 +1374,38 @@
       $('#sh-th').innerHTML = ''; seqCv.forEach((c, i) => { const t = document.createElement('img'); t.src = seqThumbs[i]; t.alt = 'Imagem ' + (i + 1); t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Ver imagem ' + (i + 1) + ' de ' + seqCv.length); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } }; t.onclick = () => { activeSlide = i; syncCopy(); let pv = $('#pvimg'); if (!pv) { pv = document.createElement('img'); pv.id = 'pvimg'; pv.style.cssText = 'width:100%;height:auto;display:block'; cv.after(pv); } pv.src = c; cv.style.display = 'none'; $$('#sh-th img').forEach(z => z.classList.toggle('on', z === t)); }; $('#sh-th').appendChild(t); });
       readyFiles = await prepareFiles(seqCv);
       syncParts();
-      $('#sh-dim').textContent = `${seqCv.length} imagens em sequência (${fmt === 'story' ? 'stories 9:16' : 'carrossel do feed 4:5'}). Toque em Compartilhar a sequência para abrir o menu de aplicativos do celular. Se o aparelho não aceitar todas de uma vez, compartilhe a imagem selecionada ou baixe todas.` + (feedParts.length>1 ? ' O Feed foi dividido em '+feedParts.length+' partes, cada uma com até 20 imagens. Selecione e compartilhe uma parte por vez.' : '');
+      $('#sh-dim').textContent = `${seqCv.length} imagens em sequência (${fmt === 'story' ? 'stories 9:16' : 'carrossel do feed 4:5'}). Toque em Compartilhar a sequência para abrir o menu de aplicativos do celular. Se o aparelho não aceitar todas de uma vez, compartilhe a imagem selecionada ou baixe todas.` + (feedParts.length>1 ? ' O menu nativo recebe '+feedParts.length+' lotes de até '+nativeLimit+' imagens. O download mantém a sequência inteira.' : '');
       } catch (e) { console.error('Falha ao gerar compartilhamento', e); $('#sh-dim').textContent = 'Não foi possível gerar as imagens. Feche e reabra o compartilhamento para tentar novamente.'; $('#sh-th').innerHTML = ''; seqCv = []; } finally { controls.forEach(b => b.disabled = false); cv.removeAttribute('aria-busy'); if (!readyFiles.length) { $('#sh-img').disabled = true; $('#sh-one').disabled = true; $('#sh-dl').disabled = true; } }
     };
     $$('#sh-modo button', m).forEach(b => b.onclick = async () => { modo = b.dataset.m; $$('#sh-modo button', m).forEach(x => x.classList.toggle('on', x === b)); await draw(); });
     $$('#sh-fmt button', m).forEach(b => b.onclick = async () => { fmt = b.dataset.f; $$('#sh-fmt button', m).forEach(x => x.classList.toggle('on', x === b)); await draw(); });
-    const openNativeImages = (files, mode) => {
-      if (!files.length) { toast('Nenhuma imagem pronta para compartilhar.'); return; }
-      try {
-        if (!navigator.share || (navigator.canShare && !navigator.canShare({files}))) {
-          $('#sh-copy-help').textContent = files.length > 1 ? 'Este navegador não aceita compartilhar a sequência completa. Selecione uma miniatura e toque em Compartilhar imagem selecionada, ou baixe todas.' : 'Este navegador não oferece compartilhamento de imagens. Use Baixar imagem.';
-          toast('Compartilhamento indisponível para esta seleção.');
-          return;
-        }
-        navigator.share({ files }).then(() => {
-          recordShare(mode).then(r => r && !r.off && $$('[data-eng] [data-c="shares"]').forEach(e => e.textContent = Number(r.shares).toLocaleString('pt-BR'))).catch(()=>{});
-        }).catch(e => {
-          if (e.name === 'AbortError') return;
-          $('#sh-copy-help').textContent = 'O menu de aplicativos não aceitou a seleção. Tente compartilhar uma imagem por vez ou baixar todas.';
-          toast('Não foi possível abrir o compartilhamento.');
-        });
-      } catch(e) { toast('Não foi possível abrir o compartilhamento.'); }
+    let sharingNow=false;
+    const shareFailure=(e,files)=>{
+      console.warn('Falha no menu nativo',e?.name,e?.message);
+      const reason=e?.name||'NotSupportedError';
+      if(reason==='AbortError')return;
+      if(files.length>1 && modo==='seq' && nativeLimit>1){
+        nativeLimit=Math.max(1,Math.min(nativeLimit-1,Math.floor(files.length/2)));
+        syncParts();
+        $('#sh-copy-help').textContent='O navegador recusou o lote ('+reason+'). Reduzimos para até '+nativeLimit+' imagens. Toque novamente em Compartilhar.';
+        toast('Lote reduzido. Toque em Compartilhar novamente.');
+      }else{
+        $('#sh-copy-help').textContent='Não foi possível abrir o menu nativo ('+reason+'). Abra o portal no Chrome, fora de navegadores internos de aplicativos, ou use Baixar imagem.';
+        toast('Falha no compartilhamento: '+reason);
+      }
     };
-    $('#sh-img').onclick = () => { const selected = fmt === 'feed' && modo === 'seq' && feedParts.length ? feedParts[Number($('#sh-part').value)||0] : readyFiles; openNativeImages(selected || [], fmt); };
+    const openNativeImages = (files, mode) => {
+      if (!files.length || sharingNow) return;
+      try {
+        if (!navigator.share || (navigator.canShare && !navigator.canShare({files}))) { shareFailure({name:'NotSupportedError'},files); return; }
+        sharingNow=true;
+        // A chamada ocorre no gesto do usuário; arquivos já estão preparados.
+        navigator.share({ files }).then(()=>{
+          recordShare(mode).then(r=>r&&!r.off&&$$('[data-eng] [data-c="shares"]').forEach(e=>e.textContent=Number(r.shares).toLocaleString('pt-BR'))).catch(()=>{});
+        }).catch(e=>shareFailure(e,files)).finally(()=>{sharingNow=false;});
+      } catch(e){sharingNow=false;shareFailure(e,files);}
+    };
+    $('#sh-img').onclick = () => { const selected = modo === 'seq' && feedParts.length ? feedParts[Number($('#sh-part').value)||0] : readyFiles; openNativeImages(selected || [], fmt); };
     $('#sh-one').onclick = () => openNativeImages(readyFiles.slice(activeSlide, activeSlide+1), fmt+'-single');
     $('#sh-dl').onclick = async () => { await copyText(); if (modo === 'seq') await CARDS.saveMany(seqCv, it.nome + '-' + fmt); else await CARDS.save($('#cv'), it.nome + '-' + fmt); recordShare(fmt + '-download'); };
     $('#sh-wa').onclick = () => { recordShare('whatsapp'); };
