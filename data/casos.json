@@ -27,6 +27,12 @@
       "a) A nomeação tem assinatura. Quem autorizou o lançamento na folha?",
       "Francisco Vilmar Félix Martins assinou, em 8 de janeiro de 2025, a Portaria 030/2025, que nomeou Messias Pinheiro de Oliveira gerente de projetos em comissão na Secretaria da Cultura, com efeitos desde 2 de janeiro. A portaria foi publicada em 16 de janeiro. Em janeiro, a Prefeitura voltou a lançar a matrícula efetiva 0644075, de auxiliar de farmácia, com lotação na Saúde e R$ 2.812,00 em proventos brutos. A ficha anterior localizada é de agosto de 2023. Em fevereiro de 2025, a ficha mantinha o cargo de auxiliar de farmácia e já indicava lotação na Cultura.",
       "A Prefeitura precisa apresentar o registro que justificou o lançamento em janeiro, o ato que levou a matrícula da Saúde à Cultura e a base da remuneração durante a gerência. O RH também pode informar quem validou o lançamento e qual chefia atestou a frequência. A Portaria 0031/2026, de 13 de janeiro, formalizou a exoneração a pedido do cargo efetivo. O histórico anterior inclui uma exoneração informada ao Tribunal de Contas em 2014 e um reaparecimento em 2017, com outros dois documentos a localizar.",
+      "a) Entenda por que o retorno sem fundamento legal é irregular",
+      "Imagine duas pessoas: uma estuda, presta concurso e espera a convocação para trabalhar na Prefeitura; a outra já foi concursada, mas perdeu validamente o cargo. A aprovação antiga não é um passe livre para voltar quando quiser. A Constituição, no art. 37, II, exige concurso para a investidura efetiva. Se o vínculo realmente acabou, a Prefeitura não pode simplesmente recolocar o ex-servidor na folha como efetivo, sem novo ingresso regular ou uma hipótese legal de retorno. Isso contornaria a regra do concurso e poderia ocupar uma vaga que deveria ser preenchida segundo as regras legais.",
+      "Há diferença entre afastamento e perda do cargo. Quem está em licença, cessão ou afastamento autorizado pode conservar o vínculo e retornar regularmente. Quem falta intencionalmente por mais de 30 dias consecutivos pode responder por abandono e sofrer demissão, conforme os arts. 157, II, 163 e 165 do Estatuto de Acopiara (Lei 1.205/2003). A perda por abandono não é automática: exige apuração, defesa e decisão, observados os prazos legais.",
+      "O Estatuto prevê caminhos específicos para o retorno, como reintegração após invalidação da demissão (art. 39), recondução do servidor estável nas hipóteses do art. 40 e aproveitamento de servidor em disponibilidade (art. 41). O art. 44 trata das causas de vacância. Além disso, o art. 25 exige o registro da interrupção e do reinício do exercício nos assentamentos funcionais. É esse histórico, e não apenas o número da matrícula, que permite saber se o retorno é regular.",
+      "Por que isso importa para quem mora em Acopiara? Se a Prefeitura reativa um cargo que já estava legalmente vago sem fundamento válido, pode comprometer a igualdade de acesso ao serviço público e destinar dinheiro da população a uma remuneração sem vínculo regular. Se também não houver exercício ou afastamento remunerado autorizado, existe risco de pagamento sem contraprestação. Esses são riscos a investigar, não conclusões sobre as pessoas citadas.",
+      "No caso de Messias, há uma questão adicional: o art. 116 do Estatuto de Acopiara permite que servidor estável aprovado para outro cargo efetivo inacumulável solicite afastamento sem remuneração enquanto adquire estabilidade no novo cargo, com comunicação periódica da situação funcional. A posse em Iguatu e a saída antes de completar três anos tornam esse dispositivo relevante. É preciso verificar se houve pedido e deferimento de afastamento ou outro ato válido, ou se a Portaria 138/2014 realmente extinguiu o vínculo anterior. Se a exoneração foi válida e não houve fundamento legal para o retorno, reativar a matrícula em 2017 seria irregular. A nomeação em comissão em 2025, por si só, não corrige eventual irregularidade anterior nem recria cargo efetivo perdido.",
       "a) A mesma matrícula reapareceu depois de 37 meses",
       "Em março de 2014, a Prefeitura de Acopiara lançou R$ 236,80 em proventos na matrícula 0644075, de Messias Pinheiro de Oliveira, auxiliar de farmácia da Secretaria de Saúde. Na remessa de abril, o Município informou ao Tribunal de Contas do Estado do Ceará que o vínculo havia sido encerrado por exoneração, com expediente datado de 24 de abril de 2014, sob a Portaria 138/2014. O registro vincula a exoneração à nomeação de 2010.",
       "Conferimos as 37 folhas mensais de abril de 2014 a abril de 2017 disponíveis no portal antigo. Nenhuma delas trazia a matrícula. Em maio de 2017, ela voltou com R$ 937,00 em proventos e lotação na UBS Pedro Alves. Também consta em junho e julho. O cadastro que Acopiara enviou ao TCE em maio de 2017 retomou a mesma matrícula com o expediente 428/2010 e a posse original, de 12 de agosto de 2010. A data em que o sistema voltou a exibir a matrícula está documentada. A data em que houve eventual reapresentação ao serviço depende do assentamento funcional.",
@@ -128,21 +134,21 @@
         "img": "/img/recortes/folha-acopiara/sim-retorno-2017.webp",
         "legenda": "O registro de maio conserva a portaria de nomeação e a posse de 2010. Imagem com campos selecionados das duas bases oficiais.",
         "doc": "Seleção dos campos do cadastro e da folha de maio de 2017",
-        "apos": 5,
+        "apos": 11,
         "url": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0644075&MES=05FN1&ANO=2017"
       },
       {
         "img": "/img/recortes/folha-acopiara/sim-exoneracao-2014.webp",
         "legenda": "O SIM registra o número da portaria e as duas datas. O recorte é uma seleção de campos da remessa municipal.",
         "doc": "Campos selecionados da remessa de abril de 2014 ao Tribunal de Contas",
-        "apos": 8,
+        "apos": 14,
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/desligamentos_agentes_publicos?codigo_municipio=005&exercicio_orcamento=201400&data_referencia_doc=201404"
       },
       {
         "img": "/img/recortes/folha-acopiara/iguatu-portaria-730.webp",
         "legenda": "A Portaria 730/2015 registra a exoneração a pedido do cargo de agente social em Iguatu a partir de 30 de dezembro de 2015. O ato se refere à matrícula de Iguatu.",
         "doc": "Trecho da Portaria 730/2015 de Iguatu",
-        "apos": 12,
+        "apos": 18,
         "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F"
       }
     ],
@@ -306,6 +312,21 @@
         "tipo": "Fonte pública",
         "titulo": "Quatro casos de vínculos efetivos que voltaram à folha de Acopiara exigem explicações",
         "url": "https://acopiaratransparente.com.br/noticia/servidores-efetivos-folha-acopiara-2025-2026/"
+      },
+      {
+        "tipo": "Constituição Federal",
+        "titulo": "Arts. 37, II, e 41 — concurso e estabilidade",
+        "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html"
+      },
+      {
+        "tipo": "Estatuto municipal",
+        "titulo": "Art. 116 — afastamento para outro cargo efetivo, p. 9",
+        "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_7755_2011-03-15_4b61b6e97d694bcf1c6fe2b9a092a00f.pdf&m=sigpub.publicacao#page=9"
+      },
+      {
+        "tipo": "Estatuto municipal",
+        "titulo": "Arts. 39 a 45 — retorno e vacância, p. 4",
+        "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_7755_2011-03-15_4b61b6e97d694bcf1c6fe2b9a092a00f.pdf&m=sigpub.publicacao#page=4"
       }
     ],
     "relacionados": [
@@ -316,7 +337,8 @@
       "Identificar quem autorizou o lançamento de janeiro de 2025 e apresentar o documento de origem, as rubricas e a opção remuneratória adotada durante a gerência.",
       "Apresentar o ato de movimentação da matrícula de auxiliar de farmácia da Saúde para a Cultura e indicar a unidade, a chefia que atestou a frequência e os registros de exercício em 2025.",
       "Apresentar a Portaria 138/2014 na íntegra, a prova de publicação ou afixação e o pedido ou processo de origem. Explicar a data de publicação que o Município informou ao TCE.",
-      "Apresentar o ato ou processo que fundamentou o lançamento de maio de 2017, com decisão, data de exercício e autoridade responsável."
+      "Apresentar o ato ou processo que fundamentou o lançamento de maio de 2017, com decisão, data de exercício e autoridade responsável.",
+      "Informar se foi requerido e concedido afastamento para o cargo de Iguatu nos termos do art. 116, com os registros de estabilidade e as comunicações periódicas, ou se ocorreu vacância definitiva."
     ],
     "numeros": [
       {
@@ -361,7 +383,7 @@
           "d": "O art. 7º, § 3º, da Lei de Acesso à Informação garante acesso aos documentos utilizados como fundamento de decisão administrativa depois da edição do ato."
         }
       ],
-      "consequencias": "O Estatuto municipal prevê hipóteses específicas de reintegração e recondução. A aplicação de cada hipótese depende do motivo da vacância, do teor da decisão e dos atos posteriores.",
+      "consequencias": "A aprovação anterior não autoriza a retomada de cargo efetivo validamente perdido. O retorno depende de fundamento legal e registro funcional; se inexistente, pode contrariar a regra do concurso público e gerar despesa irregular. O art. 116 do Estatuto, relativo ao afastamento para outro cargo inacumulável, deve ser conferido especificamente no histórico de Messias. A exoneração registrada no TCE ainda precisa ser confrontada com a íntegra da portaria.",
       "tomadas": [
         "A apuração cruzou o ato de nomeação assinado pelo prefeito com as duas fichas da folha e conferiu os registros históricos remetidos ao TCE."
       ],
@@ -369,7 +391,8 @@
         "Identificar quem autorizou o lançamento de janeiro de 2025 e apresentar o documento de origem, as rubricas e a opção remuneratória adotada durante a gerência.",
         "Apresentar o ato de movimentação da matrícula de auxiliar de farmácia da Saúde para a Cultura e indicar a unidade, a chefia que atestou a frequência e os registros de exercício em 2025.",
         "Apresentar a Portaria 138/2014 na íntegra, a prova de publicação ou afixação e o pedido ou processo de origem. Explicar a data de publicação que o Município informou ao TCE.",
-        "Apresentar o ato ou processo que fundamentou o lançamento de maio de 2017, com decisão, data de exercício e autoridade responsável."
+        "Apresentar o ato ou processo que fundamentou o lançamento de maio de 2017, com decisão, data de exercício e autoridade responsável.",
+        "Informar se foi requerido e concedido afastamento para o cargo de Iguatu nos termos do art. 116, com os registros de estabilidade e as comunicações periódicas, ou se ocorreu vacância definitiva."
       ],
       "leitura_editorial": {
         "titulo": "A Prefeitura precisa explicar o que lançou",
@@ -383,7 +406,7 @@
       "revisada": true,
       "fatos": "Francisco Vilmar Félix Martins assinou a Portaria 030/2025, que nomeou um gerente de projetos em comissão na Cultura. A folha de janeiro de 2025 voltou a registrar a mesma pessoa no cargo efetivo de auxiliar de farmácia, matrícula 0644075, com R$ 2.812,00 em proventos e lotação na Saúde. A ficha de fevereiro registra o cargo efetivo com lotação na Cultura. O histórico inclui exoneração informada ao TCE em 2014 e reaparecimento em maio de 2017. Solicito a conferência dos documentos que fundamentam os lançamentos e a mudança de lotação.",
       "limites": "A portaria identifica a função de gerência e a autoridade que assinou a nomeação. A folha evidencia os lançamentos do cargo efetivo. A apuração de exercício, responsabilidade pela folha e enquadramento funcional depende dos atos, rubricas, frequência e manifestações dos envolvidos.",
-      "fundamentos": "Lei Municipal 1.205/2003, arts. 39, 40 e 44, conforme o fundamento identificado nos assentamentos."
+      "fundamentos": "Constituição Federal, arts. 37, II, e 41; Lei Municipal 1.205/2003, arts. 25, 39, 40, 44, 45 e 116."
     }
   },
   {
