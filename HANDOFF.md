@@ -303,3 +303,5 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 ## Didaticidade da apuração de efetivos · 15/12/2026
 
 - Notícia e caso Messias passam a explicar concurso, diferença entre afastamento e vacância, abandono e procedimento disciplinar, formas legais de retorno e impacto no acesso igualitário aos cargos e na despesa. Estatuto conferido no Diário Oficial de 16/03/2011, arts. 25, 39–45, 116, 157, 163 e 165. O art. 116 oferece hipótese específica a conferir no histórico de Iguatu. Sem conclusão de ilegalidade individual. Atualização dos PDFs editoriais e validação de produção pendentes nesta etapa.
+
+- Explicação didática incorporada também aos dois PDFs editoriais revisados, após a primeira página; contagens, SHA-256 e manifesto atualizados. PDFs com fontes originais intactos. Verificação estrutural e de integridade remota realizada; renderização visual integral e implantação pública ainda não confirmadas.
