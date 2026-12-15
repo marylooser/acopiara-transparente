@@ -2214,8 +2214,13 @@
         {
           "at": "2026-12-15",
           "description": "Recorte temporal de Messias concentrado em 2025 e 2026; registros anteriores mantidos como antecedentes necessários, sem inferir afastamento contínuo ou aparição pontual."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "PDF editorial sincronizado com a apuração de 2025–2026; manchete do caso enfatiza retorno à folha e nomeação para gerência."
         }
-      ]
+      ],
+      "contentHash": "9cc9b1dd943bb58ade71f9fb8821b5042f2185d335e8a22d3e7d2a9955978277"
     },
     "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
@@ -2260,8 +2265,13 @@
         {
           "at": "2026-12-15",
           "description": "Recorte temporal de Messias concentrado em 2025 e 2026; registros anteriores mantidos como antecedentes necessários, sem inferir afastamento contínuo ou aparição pontual."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "PDF editorial sincronizado com a apuração de 2025–2026; manchete do caso enfatiza retorno à folha e nomeação para gerência."
         }
-      ]
+      ],
+      "contentHash": "a248913428671fa6f5faaf2095cde784c7d0db60421bbeda44085a0c4f47a23c"
     }
   }
 }
