@@ -644,6 +644,13 @@
   }
 
   /* ---------- CASO ---------- */
+  function entendaRegra(item, tematica = false) {
+    const r = item.entenda_regra;
+    if (!r?.paragrafos?.length) return '';
+    const titulo = r.titulo || 'Entenda por que isso pode ser errado';
+    const body = r.paragrafos.map(p => '<p>' + esc(p) + '</p>').join('');
+    return tematica ? '<section class="guia-capitulo"><h2 id="guia-entenda-regra">' + esc(titulo) + '</h2>' + body + '</section>' : secao(null, titulo, body);
+  }
   function caso(id, qs) {
     const c = CASOS.find(x => x.id === id); if (!c) return `<section class="block"><div class="wrap"><h1>Caso não encontrado</h1><a href="#/casos">Voltar aos casos</a></div></section>`;
     const i = CASOS.indexOf(c), prev = CASOS[i - 1], next = CASOS[i + 1], E = engage('caso/' + id);
@@ -668,6 +675,7 @@
     const art = `<div class="prose materia">${M ? nums : ''}
         ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || c.resumo)}</p>`)}
         ${secao(2, 'O problema', `<p>${esc(m.problema || c.resumo)}</p>`)}
+        ${entendaRegra(c)}
         ${destinoRecursos(m)}
         ${secao(3, 'Quem está envolvido', envolvidos)}
         ${secao(4, 'Os fatos', (m.leitura_dos_registros ? `<p>${esc(m.leitura_dos_registros)}</p>` : '') + reviewNotes(c) + fatos)}
@@ -726,7 +734,7 @@
     const groups = gs.map(g => '<section class="guia-capitulo"><h2 id="guia-' + esc(g.id) + '" tabindex="-1">' + esc(g.titulo) + '</h2>' + fatos.slice(g.de, g.ate + 1).map((t, k) => renderItem(t, g.de + k, g)).join('') + (g.quadros || []).map(i => {const q = n.quadros_dados?.[i]; return q ? '<div class="guia-quadro"><h3>' + esc(q.titulo) + '</h3>' + tabela(q.linhas) + '</div>' : '';}).join('') + '</section>').join('');
     const leitura = n.leitura_editorial || m.leitura_editorial;
     const analise = leitura?.paragrafos?.length ? '<section class="guia-capitulo"><h2 id="guia-leitura">Nossa leitura</h2>' + leitura.paragrafos.map(p).join('') + '</section>' : '';
-    return '<div class="prose materia materia-tematica"><div class="kicker">' + esc(e.rotulo || 'Reportagem') + '</div>' + '<div class="guia-lide">' + p(m.intro || n.fato) + '</div><p class="guia-fonte"><a href="' + esc(n.url) + '" target="_blank" rel="noopener">Consultar o documento original ↗</a></p>' + kpis + nav + reviewNotes(n) + groups + recortesBloco(n) + capturasBloco(n) + (m.direitos?.length ? '<section class="guia-capitulo"><h2 id="guia-garantias">Direitos e garantias</h2>' + direitosBloco(m.direitos) + '</section>' : '') + analise + (m.conclusao ? '<p class="guia-limites">' + esc(m.conclusao) + '</p>' : '') + '</div>';
+    return '<div class="prose materia materia-tematica"><div class="kicker">' + esc(e.rotulo || 'Reportagem') + '</div>' + '<div class="guia-lide">' + p(m.intro || n.fato) + '</div><p class="guia-fonte"><a href="' + esc(n.url) + '" target="_blank" rel="noopener">Consultar o documento original ↗</a></p>' + kpis + nav + reviewNotes(n) + entendaRegra(n, true) + groups + recortesBloco(n) + capturasBloco(n) + (m.direitos?.length ? '<section class="guia-capitulo"><h2 id="guia-garantias">Direitos e garantias</h2>' + direitosBloco(m.direitos) + '</section>' : '') + analise + (m.conclusao ? '<p class="guia-limites">' + esc(m.conclusao) + '</p>' : '') + '</div>';
   }
 
   function noticia(id, qs) {
@@ -745,6 +753,7 @@
     const artPadrao = `<div class="prose materia">${n.numeros?.length ? `<div class="kpis">${n.numeros.map(k => `<div class="kpi"><b>${nb(k.n)}</b><span>${esc(k.t)}</span></div>`).join('')}</div>` : ''}
       ${secao(1, 'Introdução', `<p class="intro">${esc(m.intro || n.fato)}</p>`)}
       ${secao(2, 'O problema', `<p>${esc(m.problema || '')}</p>`)}
+      ${entendaRegra(n)}
       ${destinoRecursos(m)}
       ${secao(3, 'Quem está envolvido', papeisBloco(n) + H3(agentesBloco(n.agentes, 'Agentes públicos')))}
       ${secao(4, 'Os fatos', reviewNotes(n) + fatos)}
