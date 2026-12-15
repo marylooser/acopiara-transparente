@@ -1296,7 +1296,7 @@
     };
     openLayer(m); closeable(m);
     window.PUBLICATIONS?.mount($('#sh-doc'), sharePage);
-    let modo = special ? 'seq' : 'uma', seqCv = [], activeSlide = 0;
+    let modo = special ? 'seq' : 'uma', seqCv = [], seqThumbs = [], activeSlide = 0;
     if (special) m.querySelectorAll('#sh-modo button').forEach(b => b.classList.toggle('on', b.dataset.m === modo));
     const syncCopy = () => {
       const story = fmt === 'story';
@@ -1321,15 +1321,17 @@
       $('#sh-th').hidden = modo !== 'seq';
       $('#sh-img').innerHTML = ic('share') + (modo === 'seq' ? 'Compartilhar a sequência' : 'Compartilhar imagem'); $('#sh-dl').innerHTML = ic('baixar') + (modo === 'seq' ? 'Baixar todas' : 'Baixar imagem');
       const pvx = $('#pvimg'); if (pvx) pvx.remove(); cv.style.display = '';
-      if (special && modo === 'seq') await CARDS.slide(cv, special[0], fmt);
+      if (special && modo === 'seq') { const news = NOT.find(n => n.id === 'servidores-efetivos-folha-acopiara-2025-2026') || x; await CARDS.render(cv, { ...it, theme:'light', kicker:'Investigação documental · 1/13', titulo:special[0].titulo, resumo:special[0].texto, imagem:SCENES.source(news), link:special[0].link, fonte:'Folhas, TCE e portarias oficiais', status:null, valor:null }, fmt); }
       else await CARDS.render(cv, it, fmt);
       if (modo === 'uma') { $('#sh-dim').textContent = fmt === 'story' ? 'Imagem vertical de 2160 × 3840 px (9:16), pronta para os stories do Instagram, WhatsApp e Facebook.' : 'Imagem vertical de 2160 × 2700 px (4:5), o formato que ocupa mais espaço no feed do Instagram e do Facebook.'; return; }
-      const S = special ? special.slice(1) : slidesDe(x, it.link); seqCv = [cv];
-      for (const s of S) { const c = document.createElement('canvas'); await CARDS.slide(c, s, fmt); seqCv.push(c); }
+      const S = special ? special.slice(1) : slidesDe(x, it.link); seqCv = []; seqThumbs = [];
+      const stash = c => { if (!special) { seqCv.push(c); return; } seqCv.push(c.toDataURL('image/jpeg', .95)); const t = document.createElement('canvas'); t.width = 180; t.height = Math.round(180 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height); seqThumbs.push(t.toDataURL('image/jpeg', .75)); };
+      stash(cv);
+      for (const s of S) { const c = document.createElement('canvas'); await CARDS.slide(c, s, fmt); stash(c); if (special) { c.width = 1; c.height = 1; } }
       const pv0 = $('#pvimg'); if (pv0) pv0.remove(); cv.style.display = '';
-      $('#sh-th').innerHTML = ''; seqCv.forEach((c, i) => { const t = document.createElement('img'); t.src = c.toDataURL('image/jpeg', .5); t.alt = 'Imagem ' + (i + 1); t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Ver imagem ' + (i + 1) + ' de ' + seqCv.length); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } }; t.onclick = () => { activeSlide = i; syncCopy(); let pv = $('#pvimg'); if (!pv) { pv = document.createElement('img'); pv.id = 'pvimg'; pv.style.cssText = 'width:100%;height:auto;display:block'; cv.after(pv); } pv.src = c.toDataURL('image/jpeg', .85); cv.style.display = 'none'; $$('#sh-th img').forEach(z => z.classList.toggle('on', z === t)); }; $('#sh-th').appendChild(t); });
+      $('#sh-th').innerHTML = ''; seqCv.forEach((c, i) => { const t = document.createElement('img'); t.src = special ? seqThumbs[i] : c.toDataURL('image/jpeg', .5); t.alt = 'Imagem ' + (i + 1); t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Ver imagem ' + (i + 1) + ' de ' + seqCv.length); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } }; t.onclick = () => { activeSlide = i; syncCopy(); let pv = $('#pvimg'); if (!pv) { pv = document.createElement('img'); pv.id = 'pvimg'; pv.style.cssText = 'width:100%;height:auto;display:block'; cv.after(pv); } pv.src = special ? c : c.toDataURL('image/jpeg', .85); cv.style.display = 'none'; $$('#sh-th img').forEach(z => z.classList.toggle('on', z === t)); }; $('#sh-th').appendChild(t); });
       $('#sh-dim').textContent = `${seqCv.length} imagens em sequência (${fmt === 'story' ? 'stories 9:16' : 'carrossel do feed 4:5'}). Baixe todas as imagens numeradas e selecione-as em ordem no Instagram. Toque em cada prévia para copiar seu link nos stories. O compartilhamento múltiplo depende do aplicativo e do dispositivo.`;
-      } finally { controls.forEach(b => b.disabled = false); cv.removeAttribute('aria-busy'); }
+      } catch (e) { console.error('Falha ao gerar compartilhamento', e); $('#sh-dim').textContent = 'Não foi possível gerar as imagens. Feche e reabra o compartilhamento para tentar novamente.'; $('#sh-th').innerHTML = ''; seqCv = []; } finally { controls.forEach(b => b.disabled = false); cv.removeAttribute('aria-busy'); if (modo === 'seq' && !seqCv.length) { $('#sh-img').disabled = true; $('#sh-dl').disabled = true; } }
     };
     $$('#sh-modo button', m).forEach(b => b.onclick = async () => { modo = b.dataset.m; $$('#sh-modo button', m).forEach(x => x.classList.toggle('on', x === b)); await draw(); });
     $$('#sh-fmt button', m).forEach(b => b.onclick = async () => { fmt = b.dataset.f; $$('#sh-fmt button', m).forEach(x => x.classList.toggle('on', x === b)); await draw(); });
