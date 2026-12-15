@@ -141,7 +141,7 @@ window.CARDS = (function () {
         add(tl.length * lh, y => { ctx.fillStyle = colors.text; ctx.font = `800 ${ts}px Fraunces, Georgia, serif`; tl.forEach((l, i) => ctx.fillText(l, L, y + ts + i * lh)); }); h += 26; }
       if (s.destaque) { let vs = Math.round(ts * 1.2); while (vs > 38) { ctx.font = `800 ${vs}px Fraunces, Georgia, serif`; if (ctx.measureText(s.destaque).width <= MW - 20) break; vs -= 2; } ctx.font = `800 ${vs}px Fraunces, Georgia, serif`; const vw = Math.min(ctx.measureText(s.destaque).width, MW);
         add(vs + 30, y => { ctx.fillStyle = M; ctx.fillRect(L - 10, y + vs * .12, vw + 20, vs * .98); ctx.fillStyle = T; ctx.font = `800 ${vs}px Fraunces, Georgia, serif`; ctx.fillText(s.destaque, L, y + vs * .9); }); }
-      if (s.texto) { ctx.font = `400 ${bs}px Inter, Arial`; const paragraphs=String(s.texto).split(/\n\s*\n/),lh=Math.round(bs*1.30),bl=paragraphs.flatMap((p,i)=>i?['',...wrap(ctx,p,MW)]:wrap(ctx,p,MW));
+      if (s.texto) { ctx.font = `400 ${bs}px Inter, Arial`; const lh=Math.round(bs*1.30),bl=wrap(ctx,String(s.texto).replace(/\s+/g,' ').trim(),MW);
         add(bl.length * lh, y => { ctx.fillStyle = colors.body; ctx.font = `400 ${bs}px Inter, Arial`; bl.forEach((l, i) => ctx.fillText(l, L, y + bs + i * lh)); }); h += 24; }
       (s.lista || []).forEach(it => { ctx.font = `500 ${bs}px Inter, Arial`; const bl = wrap(ctx, it, MW - 50), lh = Math.round(bs * 1.38);
         add(bl.length * lh + 22, y => { ctx.fillStyle = colors.green; ctx.fillRect(L, y + bs * .45, 18, 18); ctx.fillStyle = colors.text; ctx.font = `500 ${bs}px Inter, Arial`; bl.forEach((l, i) => ctx.fillText(l, L + 50, y + bs + i * lh)); }); });

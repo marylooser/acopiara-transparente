@@ -341,3 +341,9 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 - Diretrizes editoriais e página pública atualizadas: títulos narrativos, identificação nominal pertinente, explicação de termos e distinção entre lacuna cadastral e ausência de trabalho; evitar pontos decorativos em títulos e artes.
 - Reportagem dos efetivos: manchete, abertura, intertítulos, explicação das contagens, dez cards integrados ao caso Messias e legenda revisados com base no conteúdo documental já catalogado. URLs e documentos originais preservados.
 - O gerador compartilhado evita pontos decorativos em cabeçalhos e títulos. As matérias restantes ainda exigem leitura individual para revisão substantiva; PDFs editoriais anteriores não foram regenerados nesta operação. Renderização física no Android e publicação no domínio precisam ser verificadas.
+
+## Manchetes de impacto e texto corrido nos cards — 15/12/2026
+
+- Regra geral registrada em ambos os padrões editoriais e na linha editorial pública. Manchetes antecipam problema, consequência ou risco fundamentado, em tom de clickbait investigativo responsável.
+- Corpo dos slides normalizado em texto corrido no renderizador compartilhado, sem parágrafos vazios em Feed e Stories; quebra automática, cabeçalho, rodapé e centralização preservados. Sequência dos efetivos e caso Messias revisada, manchete do catálogo atualizada. Páginas estáticas regeneradas e cache versionado.
+- Restam revisão individual das manchetes históricas, PDFs editoriais e conferência visual no dispositivo e no domínio após implantação.
