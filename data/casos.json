@@ -683,6 +683,12 @@
           "Para saber o que o acréscimo comprou, a Prefeitura precisa ligar cada item da planilha a uma entrega mensurável. O número do contrato é o começo da conferência. O aceite do fiscal e a luz funcionando na rua são o que importa ao morador."
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A Prefeitura pode alterar um contrato de iluminação quando a lei permite e a necessidade é demonstrada. Mas cada acréscimo deve ter motivo, quantidade, preço e execução verificáveis. Se o município pagar por postes ou serviços não executados, o dinheiro sai do caixa sem que a rua fique iluminada. O valor do aditivo, sozinho, não comprova isso; a conferência depende das ordens e medições."
+      ]
     }
   },
   {
@@ -832,6 +838,12 @@
       "paragrafos": [
         "Acompanhar quais acordos foram efetivamente firmados, a dívida abrangida e o cumprimento das condições até 10 de dezembro.",
         "Não foi comprovado o estoque da dívida, a assinatura de acordos específicos ou o descumprimento da obrigação."
+      ]
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Contribuições previdenciárias financiam benefícios dos servidores. Parcelar uma dívida pode ser permitido e não é, por si só, irregular; deixar de recolher o devido ou descumprir o acordo transfere custos para o futuro e pode comprometer o regime. Os acordos, vencimentos e comprovantes permitem saber se esse risco se concretizou."
       ]
     }
   },
@@ -993,6 +1005,12 @@
         "O quadro não permite identificar sozinho quanto custa administrar o regime próprio nem explicar a composição de outras despesas previdenciárias.",
         "O registro não comprova ausência de gastos, desvio ou classificação irregular. O demonstrativo de 2025 foi conferido na rodada anterior, mas não reabriu nesta revisão."
       ]
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A contabilidade pública deve permitir identificar o custo da administração da previdência. Se despesas forem classificadas de forma incompatível com sua natureza, o cidadão perde condições de conferir os limites e a destinação dos recursos. Um campo zerado não prova que isso ocorreu: é preciso conciliá-lo com os demais demonstrativos."
+      ]
     }
   },
   {
@@ -1147,6 +1165,12 @@
       "paragrafos": [
         "O custo unitário permite fiscalização, mas é necessário comparar objetos equivalentes e verificar o volume efetivamente recebido.",
         "Não há prova de sobrepreço ou falta de abastecimento. O PDF contratual foi conferido anteriormente e não reabriu nesta revisão; o cadastro oficial foi reconfirmado."
+      ]
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A compra de oxigênio precisa assegurar abastecimento e preço justificado. Pagar mais do que o necessário em condições equivalentes, ou pagar por volume não entregue, reduz recursos para o atendimento. A comparação deve considerar frete, instalação, fornecimento e quantidade; o preço isolado não prova sobrepreço."
       ]
     }
   },
@@ -1319,6 +1343,12 @@
           "A diferença entre a tabela federal e o plano não prova desvio ou descumprimento financeiro: faltam repasses, retificações, extratos, classificação e prestação de contas."
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Verba vinculada a uma política cultural deve seguir a destinação e as regras do programa. Se uma ação obrigatória receber menos do que o previsto sem fundamento válido, produtores culturais podem perder acesso ao recurso que lhes era destinado. É necessário reconciliar os planos e eventuais retificações antes de concluir que houve descumprimento."
+      ]
     }
   },
   {
@@ -1493,6 +1523,12 @@
           "Não há prova de que a nova comissão tenha alterado os resultados ou beneficiado alguém. A coincidência de numeração pode ser erro material; a conclusão depende do processo integral."
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Um edital deve ser julgado pelos critérios anunciados, por pessoas regularmente designadas. Mudar comissão ou resultado sem motivo e procedimento transparentes pode prejudicar concorrentes que obedeceram às regras. A nova designação, sozinha, não comprova alteração indevida do resultado."
+      ]
     }
   },
   {
@@ -1648,6 +1684,12 @@
           "Não se somam valores de atas, adesões de terceiros e pagamentos. Não foram conferidas individualmente as 60 notas ou todos os itens de adesões, nem se comprovou sobrepreço."
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma ata registra condições de compras futuras, mas não comprova que um serviço foi prestado. Cada contratação e pagamento precisa corresponder a um evento, quantidade e entrega verificáveis. Sem isso, não se sabe se a população recebeu o que financiou; o total de pagamentos não prova, por si, prejuízo."
+      ]
     }
   },
   {
@@ -2117,6 +2159,12 @@
           "Não foi obtida a série histórica mensal por tipo de exame e por residência. A Secretaria de Saúde, a Sesa e o consórcio podem apresentar esses dados, a execução financeira e seus esclarecimentos."
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A despesa da saúde deve atender necessidades públicas demonstráveis. Um orçamento maior não é irregular, mas gastar sem acompanhar consultas, exames e atendimento impede avaliar se os recursos melhoraram o serviço. É preciso cruzar despesas, produção, filas e metas, sem confundir empenho com pagamento ou prejuízo."
+      ]
     }
   },
   {
@@ -2383,7 +2431,13 @@
           "R$ 61.592,24"
         ]
       ]
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Um hospital público deve oferecer atendimento em condições adequadas de segurança e funcionamento. Falhas de estrutura ou de pessoal podem expor pacientes e profissionais a riscos. O pedido judicial permite cobrar providências, mas não equivale a uma condenação; é necessário verificar as obrigações e seu cumprimento."
+      ]
+    }
   },
   {
     "id": "sede-camara-acopiara",
@@ -2847,7 +2901,13 @@
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202503",
         "apos": 9
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma obra pública deve ter prazo, fiscalização e pagamentos proporcionais à execução. Atrasos sem justificativa podem prolongar aluguéis e aumentar custos; pagar etapas não realizadas seria especialmente grave. Inauguração e recebimento técnico não são a mesma coisa, e os documentos de obra devem esclarecer a diferença."
+      ]
+    }
   },
   {
     "id": "assessorias-juridicas-camara-acopiara",
@@ -3275,7 +3335,13 @@
         "url": "https://www2.al.ce.gov.br/legislativo/tramit2023/pl1025_23.pdf#page=2",
         "apos": 16
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma Câmara pode contratar apoio jurídico quando existe necessidade e fundamento legal. O problema surge se paga por serviço sem entrega demonstrada ou sem justificativa adequada de contratação e preço. A população precisa saber quais pareceres e trabalhos foram efetivamente produzidos, não apenas quanto foi contratado."
+      ]
+    }
   },
   {
     "id": "consultorias-camara-acopiara",
@@ -3795,7 +3861,13 @@
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202505",
         "apos": 1
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Consultorias podem ser úteis, mas cada objeto precisa corresponder a uma necessidade real e a entregas identificáveis. Se duas empresas forem pagas pelo mesmo trabalho sem justificativa, o município pode desembolsar duas vezes pelo mesmo resultado. A semelhança de nomes dos serviços não basta para provar duplicidade."
+      ]
+    }
   },
   {
     "id": "repasses-obra-russas-acopiara",
@@ -3968,6 +4040,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O registro de uma receita deve identificar corretamente o ente, a origem e a finalidade. Uma descrição incompatível com o município dificulta acompanhar a obra e pode esconder erro de classificação. É preciso conferir os créditos e o convênio antes de tratar os registros como valores distintos ou desvio."
+      ]
     }
   },
   {
@@ -4562,7 +4640,13 @@
         "titulo": "Ricardo",
         "tempo": "14:37–16:43"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Quando existem poucas moradias e muitos candidatos, as regras de renda e classificação precisam ser aplicadas igualmente. Excluir uma família por um limite que não deveria ser usado, ou alterar a ordem sem fundamento, pode tirar dela a oportunidade de concorrer. A comparação entre normas e o resultado exige a planilha e a manifestação dos responsáveis."
+      ]
+    }
   },
   {
     "id": "festeja-2025",
@@ -4818,7 +4902,13 @@
     },
     "conferencia": [
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A contratação direta de artista é permitida nas hipóteses legais, não é um cheque em branco. A Prefeitura precisa justificar a escolha, a representação e o preço. Sem isso, a comunidade não consegue avaliar se a despesa com shows respeitou a lei e foi econômica; inexigibilidade não prova fraude."
+      ]
+    }
   },
   {
     "id": "festeja-2026-pop-som",
@@ -5059,7 +5149,13 @@
     },
     "conferencia": [
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Empresas relacionadas podem participar de negócios lícitos, mas cada contratação direta precisa demonstrar seu próprio fundamento e preço. Se uma justificativa genérica substituir a análise real, abre-se espaço para escolhas sem critérios verificáveis. O sócio em comum não comprova favorecimento."
+      ]
+    }
   },
   {
     "id": "transporte-escolar-aditivos",
@@ -6679,7 +6775,13 @@
           "url": "https://camaraacopiara.ce.gov.br/detalhe-noticia/247"
         }
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A licitação define como o fornecedor será escolhido. Se o procedimento foi efetivamente revogado, não pode servir normalmente de base para contratar sem outro fundamento válido. Alterações de preço também precisam ser justificadas. Isso protege a concorrência e a continuidade do transporte dos alunos; é necessário reconstruir os atos."
+      ]
+    }
   },
   {
     "id": "creches-pro-infancia",
@@ -7156,7 +7258,13 @@
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas.",
       "Não há prova de atraso injustificado ou ausência de atendimento. Os termos foram conferidos na apuração anterior e não reabriram nesta revisão; o anúncio municipal foi reconfirmado.",
       "Não houve pedido de manifestação encaminhado nesta apuração. O portal permanece aberto à resposta, à documentação complementar e à correção de fatos."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Um aditivo de obra pode ser legal quando atende necessidade real, dentro das regras aplicáveis. Se houver acréscimo sem justificativa ou pagamento sem medição, o dinheiro destinado à creche pode não se converter em salas e vagas. O valor adicional sozinho não prova irregularidade."
+      ]
+    }
   },
   {
     "id": "agentes-comunitarios-saude",
@@ -7494,7 +7602,13 @@
           "url": "https://www.youtube.com/watch?v=3QfnwWzyr9Y"
         }
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Recursos destinados aos profissionais devem seguir a forma de pagamento prevista na norma aplicável e permitir identificar os beneficiários. Se a intermediação impedir a conferência da entrega do incentivo, os trabalhadores podem não receber o que lhes cabe. A regra nova não torna automaticamente ilegais todos os pagamentos anteriores."
+      ]
+    }
   },
   {
     "id": "plantoes-integra-med",
@@ -8558,7 +8672,13 @@
     "conferencia": [
       "O cadastro anterior descrevia o processo 3003696-53.2026 como CP-002/2026. O conteúdo do arquivo consultado discute o credenciamento 001/2025-SESA. A autuação e as decisões serão conferidas antes de fixar o objeto e o andamento; não se trata de decisão que tenha reconhecido todas as alegações da parte.",
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O credenciamento precisa oferecer critérios objetivos aos interessados. Se um contrato for atribuído antes da conclusão das etapas necessárias, sem base na regra de distribuição, outros profissionais podem perder oportunidade legítima e a Prefeitura pode contratar sem igualdade. O momento da assinatura exige cotejo com o edital e seus atos."
+      ]
+    }
   },
   {
     "id": "ex-diretor-concorrencia",
@@ -8934,7 +9054,13 @@
     },
     "conferencia": [
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Quem participa de uma contratação pública não deve usar posição oficial para obter vantagem privada. Se um agente com acesso ou influência indevida atuar em favor de sua empresa, outros concorrentes ficam em desvantagem. Ter sido diretor ou ser o único participante não prova isso: as funções, datas e atos precisam ser demonstrados."
+      ]
+    }
   },
   {
     "id": "servidor-credenciado-veterinaria",
@@ -9095,6 +9221,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O agente público não pode usar seu cargo para direcionar contratos a si mesmo. É necessário verificar os impedimentos legais, a natureza do vínculo e a participação no processo. A existência de empresa e vínculo público não resolve a questão sozinha; o risco é a perda de igualdade na contratação e de fiscalização independente."
+      ]
     }
   },
   {
@@ -9219,6 +9351,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Cada aluguel público deve corresponder a uma área, uso e preço justificados. Se duas secretarias pagarem pelo mesmo espaço e período sem necessidade ou base válida, o contribuinte pode arcar duas vezes pelo mesmo imóvel. Endereço e proprietário iguais podem corresponder a áreas distintas; contratos e plantas esclarecem."
+      ]
     }
   },
   {
@@ -9430,7 +9568,13 @@
     },
     "conferencia": [
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Antes de comprar material, a Prefeitura precisa explicar a necessidade pedagógica, as quantidades e o preço. Uma justificativa de outra disciplina pode indicar que o planejamento não corresponde ao objeto comprado. Se isso se confirmar, pode haver compra inadequada às necessidades dos alunos; o erro textual não prova sozinho prejuízo."
+      ]
+    }
   },
   {
     "id": "contabilidade-meritus-metodo",
@@ -10267,7 +10411,13 @@
     "conferencia": [
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas.",
       "Conciliação de Prefeitura e Câmara: foram incluídas as notas 02010010, de 02/01/2025, e 05010013, de 05/01/2026, ambas do órgão 01. Cada uma reserva R$ 144 mil. Os históricos remetem às prorrogações do contrato de assessoria contábil de 2023. A soma por fornecedor preserva a identidade pelo CNPJ, mesmo quando o nome aparece com grafia diferente; incluir esses valores não equivale a atribuir irregularidade a todo pagamento."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Prefeitura e Câmara têm funções distintas, inclusive o controle das contas do Executivo. Serviços de contabilidade contratados pelos dois Poderes exigem independência e clareza de escopo. Se houver conflito que comprometa a fiscalização, o cidadão perde uma garantia de controle; prestar serviços a ambos não é prova automática de irregularidade."
+      ]
+    }
   },
   {
     "id": "dispensas-fracionadas",
@@ -10734,7 +10884,13 @@
     },
     "conferencia": [
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A dispensa por pequeno valor tem limites legais. Dividir artificialmente uma compra previsível para evitar competição pode impedir outros fornecedores de disputar e prejudicar o preço. Compras separadas podem ser legítimas; é preciso aplicar as regras de soma à unidade gestora, ao objeto e ao período."
+      ]
+    }
   },
   {
     "id": "limpeza-urbana",
@@ -11162,7 +11318,13 @@
           "url": "https://www.youtube.com/watch?v=IMjcs5Q5sB4"
         }
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O orçamento de uma contratação deve refletir o serviço necessário e preços justificáveis. Se for superestimado, pode gerar despesa desnecessária; se a coleta não for entregue, a população sofre com lixo acumulado. A cautelar deve ser lida no procedimento que alcançou, sem atribuir automaticamente sua conclusão a contratos posteriores."
+      ]
+    }
   },
   {
     "id": "outros-fatos",
@@ -11316,6 +11478,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Cada despesa pública deve ser autorizada, justificada e acompanhada de prova de entrega. Quando o objeto é genérico ou a medição não está disponível, fica difícil saber o que o cidadão recebeu. É preciso examinar cada ocorrência separadamente; falta de documento localizado não equivale a prova de desvio."
+      ]
     }
   },
   {
@@ -11530,6 +11698,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O planejamento deve descrever a necessidade real de cada compra. Repetir justificativas sem relação com objetos diferentes pode esconder falta de estudo de demanda e de preço. Se confirmado, isso enfraquece o controle do gasto antes da contratação; textos semelhantes não provam fraude por si."
+      ]
     }
   },
   {
@@ -11633,6 +11807,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A publicidade das contratações permite que cidadãos e fornecedores conheçam os atos e fiscalizem os preços. Quando a divulgação no PNCP é legalmente exigida e não é realizada, podem surgir consequências para a eficácia do contrato. A busca sem resultado exige conferir cobertura, prazo e regime aplicável."
+      ]
     }
   },
   {
@@ -11782,6 +11962,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A Administração deve documentar suas decisões, e ordens judiciais devem ser cumpridas nos termos em que foram proferidas. Decidir sem estudo obrigatório ou descumprir uma ordem válida pode comprometer direitos e o controle do gasto. Cada processo tem alcance próprio; uma liminar não equivale a condenação definitiva."
+      ]
     }
   },
   {
@@ -12015,6 +12201,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A comunicação oficial deve servir à informação pública, não substituir os documentos da gestão. Se omite informações essenciais ou confunde anúncio com entrega, dificulta a fiscalização. A eventual promoção pessoal depende do conteúdo e do contexto, não do simples uso de rede social."
+      ]
     }
   },
   {
@@ -12253,6 +12445,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Informar corretamente quem financiou, contratou e executou uma obra permite ao cidadão cobrar o responsável certo. Atribuir a um órgão entrega que não realizou pode distorcer a prestação de contas. A participação de vários entes é legítima; cada papel precisa ser descrito com precisão."
+      ]
     }
   },
   {
@@ -12437,6 +12635,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Recursos vinculados ao turismo devem atender os objetos aprovados e permitir prestação de contas. Se forem gastos fora da finalidade permitida, projetos e serviços previstos podem ficar sem financiamento. Shows podem integrar políticas legítimas; convênios, planos e execução definem o que era autorizado."
+      ]
     }
   },
   {
@@ -12870,7 +13074,13 @@
       "O CNES do hospital reúne 40 registros de ocupação médica correspondentes a 38 nomes distintos; há 33 registros temporários correspondentes a 31 nomes. As exportações da folha já foram obtidas e conferidas para o quadro de jornadas; a correspondência entre cada registro CNES e a folha exige identificador profissional e competência. O cadastro não comprova sozinho vínculo funcional ou presença na escala.",
       "A íntegra do processo 0280002-09.2021.8.06.0029 foi conferida na cópia exportada em 27/11/2026. A sentença de 03/09/2025 condenou os réus em primeiro grau; os embargos foram rejeitados em 13/01/2026 e há apelações à 2ª Câmara de Direito Público do TJCE. A última manifestação juntada nessa cópia é do MP, de 02/10/2026, ratificando suas contrarrazões. Não há acórdão de julgamento dessas apelações no material fornecido. Suspensão dos direitos políticos depende de trânsito em julgado; inelegibilidade tem requisitos próprios e não se confunde com essa sanção.",
       "As peças dos dois procedimentos citados e as folhas municipais já foram consultadas. Isso não transforma parentesco relatado em fato independente: vínculos familiares sem certidão ou declaração oficial continuam a exigir comprovação própria, assim como as escalas e a execução de cada contrato."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Cargos públicos devem atender ao interesse coletivo e às regras de impessoalidade e vedação ao nepotismo. Se a escolha de parentes ocorrer em situação proibida, pessoas qualificadas podem perder oportunidades e a fiscalização pode ser comprometida. Parentesco isolado não prova nepotismo; função, autoridade e circunstâncias importam."
+      ]
+    }
   },
   {
     "id": "quanto-veio-para-onde-foi",
@@ -13094,7 +13304,13 @@
     "conferencia": [
       "O total geral identificado na base federal de janeiro de 2025 a novembro de 2026, parcial, é de R$ 273.927.188,96. Este caso compara R$ 68.628.125,34 de programas selecionados somente até setembro de 2026. FPM, Fundeb e outras ações têm bases e verificações próprias; os períodos e as contas completas estão na página O dinheiro. Os dois valores representam universos diferentes e não devem ser somados.",
       "Revisão financeira de 27/11/2026: somas refeitas no mesmo recorte temporal, com exclusão de pagamentos estornados. A diferença depende da fonte de recurso declarada e não substitui a conferência dos extratos de conta, dos saldos anteriores e dos relançamentos."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Quem recebe verba pública deve demonstrar de onde ela veio, onde foi aplicada e o saldo. Se não houver conciliação, fica difícil distinguir recursos ainda disponíveis de despesas realizadas ou obrigações pendentes. Uma diferença entre bases não é dinheiro desaparecido; extratos e prestações de contas são essenciais."
+      ]
+    }
   },
   {
     "id": "jornadas-impossiveis",
@@ -13477,7 +13693,13 @@
       "A consulta direta ao portal municipal reproduziu os meses, as médias e os máximos das 21 linhas deste quadro nas folhas normais de janeiro de 2025 a outubro de 2026, somando matrículas distintas do cargo indicado. Foram descartadas apenas repetições integralmente idênticas da exportação. Cadastros com o mesmo nome e cargo diferente foram separados, para não confundir vínculo de trabalho com identidade pessoal. As folhas complementares e o décimo final são conjuntos separados; os proventos brutos não demonstram, sozinhos, remuneração permanente, teto remuneratório ou frequência efetiva.",
       "O CNES registra vínculos e cargas declarados pelos estabelecimentos, que podem pertencer a escalas, competências ou cadastros desatualizados. Reproduzir os valores da folha não comprova que todas as horas declaradas sejam cumpridas, nem identifica automaticamente o mesmo profissional em municípios diferentes. A compatibilidade exige identificador profissional, período, escala, deslocamento e controle de frequência.",
       "A íntegra do processo 0280002-09.2021.8.06.0029 foi conferida na cópia exportada em 27/11/2026. A sentença de 03/09/2025 condenou os réus em primeiro grau; os embargos foram rejeitados em 13/01/2026 e há apelações à 2ª Câmara de Direito Público do TJCE. A última manifestação juntada nessa cópia é do MP, de 02/10/2026, ratificando suas contrarrazões. Não há acórdão de julgamento dessas apelações no material fornecido. Suspensão dos direitos políticos depende de trânsito em julgado; inelegibilidade tem requisitos próprios e não se confunde com essa sanção."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O cidadão paga pela jornada contratada e espera encontrar profissionais disponíveis. Se horários de vínculos acumulados forem incompatíveis ou não cumpridos, pode haver atendimento descoberto e pagamento indevido. Cadastros de carga horária são ponto de partida; escalas e frequência demonstram o exercício real."
+      ]
+    }
   },
   {
     "id": "desacato",
@@ -13601,6 +13823,12 @@
       "responsabilidade": "O registro judicial identifica processos e fases. Nas ocorrências, é preciso determinar quais agentes atuaram, como a abordagem foi registrada e quais versões chegaram aos autos. A defesa, o Ministério Público e o Judiciário têm papéis distintos.",
       "leitura_dos_registros": "A contagem do recorte mostra a existência de procedimentos. Para avaliar motivação e contexto, confira boletim de ocorrência, peça acusatória, manifestação da defesa e decisão, respeitando sigilo e estado atual do processo.",
       "situacao_das_medidas": "Os procedimentos foram localizados no recorte da consulta. O teor e o desfecho de cada um precisam ser identificados pelos respectivos autos."
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A população tem direito de formular críticas e cobrar informações, respeitados os limites legais. O uso indevido de medidas coercitivas para impedir crítica legítima restringiria a participação cidadã. A existência de procedimento penal não prova abuso; os fatos e a legalidade de cada atuação precisam ser examinados."
+      ]
     }
   },
   {
@@ -13856,7 +14084,13 @@
       "A Notícia de Fato 01.2026.00037380-6 foi conferida em sua cópia de 116 páginas. Os ofícios de 21/10/2026 pedem informações e documentos funcionais, jornadas e controle de frequência. A certidão 0710/2026, à página 115, registra que Educação e Infraestrutura não responderam aos ofícios 0663 e 0666 até 24/11/2026. A certidão não declara ausência de trabalho nem estende essa falta de resposta a todos os destinatários. A representação contém suspeitas; a apuração depende da documentação requisitada.",
       "As exportações oficiais das folhas normais de 2026 confirmam R$ 37.881,19 de proventos para Ana Paula Henrique Pinho de fevereiro a outubro, a mudança de R$ 1.621 para R$ 3.242 nos proventos de Douglas entre julho e agosto e de R$ 1.621 para R$ 2.431,50 nos de Zenilda entre abril e junho. Maio contém valor diferente nos dois últimos registros; a série completa deve ser lida por competência. O arquivo aberto traz proventos e descontos agregados, sem substituir fichas funcionais, rubricas e ponto.",
       "A íntegra do processo 0280002-09.2021.8.06.0029 foi conferida na cópia exportada em 27/11/2026. A sentença de 03/09/2025 condenou os réus em primeiro grau; os embargos foram rejeitados em 13/01/2026 e há apelações à 2ª Câmara de Direito Público do TJCE. A última manifestação juntada nessa cópia é do MP, de 02/10/2026, ratificando suas contrarrazões. Não há acórdão de julgamento dessas apelações no material fornecido. Suspensão dos direitos políticos depende de trânsito em julgado; inelegibilidade tem requisitos próprios e não se confunde com essa sanção."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A remuneração pública deve corresponder ao exercício do cargo ou a afastamento remunerado previsto em lei. Se uma pessoa recebe sem exercer e sem amparo legal, o contribuinte paga por serviço que não recebe. Documentos de frequência e respostas às requisições permitem apurar; silêncio certificado não prova a ausência do servidor."
+      ]
+    }
   },
   {
     "id": "donos-das-clinicas",
@@ -14976,7 +15210,13 @@
     "conferencia": [
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas.",
       "O histórico de empenhos do caso reúne despesas de mais de uma empresa. Os R$ 664.112,55 empenhados e os R$ 608.500,70 pagos são o recorte de 18 notas da Clínica José Lucena. O valor global de R$ 2.062.948,55 vem do contrato original."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A contratação de serviço privado pode complementar o SUS. O problema ocorre se um impedimento legal ou conflito de interesses influenciar a escolha, ou se o serviço não for entregue. O vínculo de um sócio exige exame das datas, funções e atos; não torna automaticamente o contrato irregular."
+      ]
+    }
   },
   {
     "id": "modo-de-operar",
@@ -15189,6 +15429,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Em seleções públicas, candidatos precisam conhecer as regras e conseguir conferir sua classificação. Se notas ou critérios não forem aplicados de modo igual, quem cumpre os requisitos pode perder a vaga. Resultados e atos de controle devem ser examinados separadamente em cada programa."
+      ]
     }
   },
   {
@@ -15784,7 +16030,13 @@
     },
     "conferencia": [
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Recursos destinados a exames devem se converter em acesso aos serviços previstos. Pagar sem comprovar a produção ou deixar de cumprir obrigações contratuais pode prejudicar pacientes na fila. O pagamento ao consórcio não demonstra sozinho quantos exames cada município recebeu; é preciso verificar cotas e atendimento."
+      ]
+    }
   },
   {
     "id": "diesel-acima-do-mercado",
@@ -17581,7 +17833,13 @@
       "Na série mensal arredondada, os 15 meses acima da referência somam R$ 145.773 de diferenças positivas; os meses abaixo somam R$ 37.456 no sentido contrário. O saldo comparativo dos 19 meses é R$ 108.317. São diferenças de comparação com a média de Iguatu, não dano comprovado. Condições de fornecimento, produto, amostra e execução contratual precisam ser confrontadas.",
       "Entre junho de 2025 e fevereiro de 2026, as médias mensais da Prefeitura variaram de R$ 6,480 a R$ 6,590. Novembro de 2025 registrou R$ 6,59, e julho R$ 6,498 (R$ 6,50 após arredondamento). Não houve um preço exatamente igual a R$ 6,48 durante os nove meses.",
       "Nesta revisão, os valores narrados como empenhos históricos são valores brutos quando isso for indicado. Para o recorte de notas exibido, use o quadro financeiro conciliado abaixo: bruto, anulado, líquido e pago. Valores contratados, estimados e repassados pertencem a etapas diferentes e não devem ser somados como despesas realizadas."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O poder público deve justificar preço e quantidade de combustível, com itens identificáveis. Se pagar acima de valores comparáveis sem razão válida, sobra menos recurso para os serviços. Comparar com preço de posto exige considerar entrega, impostos e condições; a diferença isolada não prova sobrepreço."
+      ]
+    }
   },
   {
     "id": "quadra-ebron",
@@ -17772,7 +18030,13 @@
         "url": "https://www.youtube.com/watch?v=fzH5_7SCsnE",
         "credito": "Câmara Municipal de Acopiara · vídeo oficial"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma obra pública deve ser acompanhada até a entrega conforme o contrato. Se for paga sem conclusão da etapa contratada, estudantes e moradores ficam sem a estrutura pela qual o contribuinte pagou. O histórico de obra inacabada exige confrontar medições, contrato novo e recebimento."
+      ]
+    }
   },
   {
     "id": "psicologia-escolas",
@@ -17935,7 +18199,13 @@
           "url": "https://www.youtube.com/watch?v=3QfnwWzyr9Y"
         }
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Serviços de psicologia e serviço social previstos para a educação pública devem ser implementados conforme as obrigações aplicáveis. Sua falta pode dificultar apoio a estudantes e famílias. O processo judicial discute a situação concreta e a capacidade administrativa; a obrigação e eventual descumprimento precisam ser avaliados nos autos."
+      ]
+    }
   },
   {
     "id": "diarias-camara-acopiara",
@@ -18217,7 +18487,13 @@
     "conferencia": [
       "O achado comprovado é a divergência na divulgação de julho. A realização do seminário foi confirmada. A presença individual e os relatórios de viagem seguem pendentes."
     ],
-    "subtitulo": "Nove pagamentos constam na contabilidade de julho de 2025. A presidente Simone Félix recebeu R$ 1.518 e assinou a declaração que informava falta de registros na lista de diárias."
+    "subtitulo": "Nove pagamentos constam na contabilidade de julho de 2025. A presidente Simone Félix recebeu R$ 1.518 e assinou a declaração que informava falta de registros na lista de diárias.",
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Diárias custeiam deslocamentos a serviço, não são remuneração extra sem finalidade. Se não houver viagem, atividade ou prestação de contas exigida, pode caber restituição. A divergência de registros exige esclarecimento, mas não comprova por si que alguém deixou de viajar."
+      ]
+    }
   },
   {
     "id": "diarias-prefeitura-acopiara",
@@ -18933,7 +19209,13 @@
       "O status comprovado se refere aos pagamentos, ao resultado da consulta municipal e às divergências registradas. A presença individual nos congressos examinados, a publicação de cada ato no prazo e a documentação das exceções seguem em apuração.",
       "As duas edições do Sana foram identificadas em fontes públicas. A eventual participação das pessoas identificadas nas oito notas e a finalidade pública concreta de cada viagem dependem de documentos adicionais."
     ],
-    "subtitulo": "O comparativo usa os mesmos dias de 2025 e 2026. O levantamento também identificou quem recebeu e quanto custaram viagens para congressos e eventos."
+    "subtitulo": "O comparativo usa os mesmos dias de 2025 e 2026. O levantamento também identificou quem recebeu e quanto custaram viagens para congressos e eventos.",
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Diárias devem corresponder a deslocamentos de interesse público e ser transparentes. Se o dinheiro for utilizado sem a finalidade ou a comprovação exigida, pode haver despesa indevida. O aumento do total não prova abuso: viagens, motivos, valores e prestações de contas precisam ser analisados."
+      ]
+    }
   },
   {
     "id": "rodoviaria-acopiara",
@@ -19626,6 +19908,12 @@
     ],
     "relacionados": [
       "repasses-obra-russas-acopiara"
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma obra deve ter cronograma, fiscalização e entrega verificáveis. Atraso injustificado ou pagamento por etapa não executada pode deixar moradores sem o terminal e aumentar custos. A prorrogação pode ser legal; anúncios, contrato e medições devem ser confrontados."
+      ]
+    }
   }
 ]
