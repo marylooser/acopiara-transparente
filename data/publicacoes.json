@@ -1,6 +1,104 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "publications": [
+    {
+      "id": "messias-pinheiro-retorno-folha",
+      "kind": "caso",
+      "title": "Messias voltou à folha de Acopiara. Qual ato autorizou o retorno?",
+      "url": "https://acopiaratransparente.com.br/caso/messias-pinheiro-retorno-folha/",
+      "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha.pdf",
+      "pages": 5,
+      "bytes": 602564,
+      "sha256": "5a8b44640478ec4ca92363002d5750970f9761185ad26ee27948e32e3eea879c",
+      "exported": "2026-12-14",
+      "withSources": {
+        "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha-com-fontes.pdf",
+        "pages": 9,
+        "bytes": 1143164,
+        "sha256": "b0cd164ed8c29d0bc5e7fcdd00761fe369d1e39a396d51edfbfdb5054b6289bc",
+        "documents": [
+          {
+            "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 030/2025 de Acopiara. Nomeação para gerência em comissão",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/DAA576C2",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0031/2026 de Acopiara. Exoneração a pedido do cargo efetivo",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/4C74E7E4",
+            "pages": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "servidores-efetivos-folha-acopiara-2025-2026",
+      "kind": "noticia",
+      "title": "Gestão Vilmar voltou a registrar 39 servidores efetivos na folha de Acopiara",
+      "url": "https://acopiaratransparente.com.br/noticia/servidores-efetivos-folha-acopiara-2025-2026/",
+      "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026.pdf",
+      "pages": 16,
+      "bytes": 1726011,
+      "sha256": "b22d7bfa02891b803391dfdad8fef8aa345ad8b7f3811885229cf7723ceaf6c1",
+      "exported": "2026-12-14",
+      "withSources": {
+        "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-com-fontes.pdf",
+        "pages": 39,
+        "bytes": 3056838,
+        "sha256": "b42e2f094c37e9ea53afd9d60df8b06fb16bed19c786c7892d28dde12230ab7a",
+        "documents": [
+          {
+            "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 030/2025 de Acopiara. Nomeação para gerência em comissão",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/DAA576C2",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0031/2026 de Acopiara. Exoneração a pedido do cargo efetivo",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/4C74E7E4",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0472/2016. Lotação de Elaine na Educação",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/F2A931C4#page=21",
+            "pages": 2
+          },
+          {
+            "title": "Portaria 0423/2016. Unificação de matrículas da Educação",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/047F7D5F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0072/2026. Cessão de Ana Paula a Cascavel",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/A1412BA4",
+            "pages": 1
+          },
+          {
+            "title": "Certidão do MPCE 0710/2026. Recorte da folha 115 do procedimento",
+            "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0440/2025. Exoneração a pedido de Camylla do cargo de auxiliar de farmácia",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/1855B2E4",
+            "pages": 1
+          },
+          {
+            "title": "Sentença da ação 0280002-09.2021.8.06.0029. Cópia pública da decisão de primeiro grau",
+            "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=25090309054742800000167058794",
+            "pages": 13
+          }
+        ]
+      }
+    },
     {
       "id": "natal-de-luz-acopiara-2026",
       "kind": "noticia",

@@ -2174,6 +2174,28 @@
       ],
       "updatedAt": "2026-12-13T17:05:30-03:00",
       "contentHash": "d10b578578a8787c213f41143b9505594dff9106da2430406d25d96646d5a246"
+    },
+    "caso/messias-pinheiro-retorno-folha": {
+      "registeredAt": "2026-12-14T22:30:55-03:00",
+      "updatedAt": "2026-12-14T22:30:55-03:00",
+      "contentHash": "82cebb885ff397e80acb4f31cb18e42cd7913ad7273d13002f17ef16d74d7fe5",
+      "events": [
+        {
+          "at": "2026-12-14T22:30:55-03:00",
+          "description": "Primeira edição pública, com fontes documentais."
+        }
+      ]
+    },
+    "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
+      "registeredAt": "2026-12-14T22:30:55-03:00",
+      "updatedAt": "2026-12-14T22:30:55-03:00",
+      "contentHash": "cd0352d8c8bb2a29aa14e0c32c9d6502c3b6b81d03f496e90a5418b05892dd42",
+      "events": [
+        {
+          "at": "2026-12-14T22:30:55-03:00",
+          "description": "Primeira edição pública, com fontes documentais."
+        }
+      ]
     }
   }
 }

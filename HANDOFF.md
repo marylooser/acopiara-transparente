@@ -1,5 +1,12 @@
 # Handoff da publicação da Câmara de Acopiara
 
+## Folha de efetivos e caso Messias · 14/12/2026
+
+- Caso permanente sobre a Portaria 138/2014 e a falta do ato que explique a inclusão da matrícula 0644075 em 2017. A reportagem relaciona 42 reaparecimentos de 39 pessoas e seis provimentos novos por concurso, com fontes por vínculo na planilha. O recorte geral termina em outubro. Novembro foi examinado para as dez prioridades.
+- A edição acrescenta um caso e uma notícia aos catálogos e o caso aos destaques. Início, balanço e O dinheiro foram conciliados com as mesmas notas de execução existentes. Os valores analisados na matéria são proventos brutos de fichas individuais. A edição não adiciona empenhos nem amplia o período da base de execução financeira.
+- PDFs da matéria e da matéria com fontes constam do manifesto. Os anexos usam páginas de atos públicos, a sentença de primeiro grau e o recorte identificado da certidão do MPCE. A portaria de 2014, o ato de 2017 e os assentamentos funcionais permanecem como diligências.
+- A charge da reportagem usa personagens fictícios. As versões diurna e noturna seguem o tema do leitor. O texto mantém a situação da apelação e dos ofícios verificada em 14/12/2026.
+
 ## Edição de 30 de novembro de 2026
 
 - Publica três casos sobre a sede e sua fiscalização, as assessorias jurídicas e os gastos administrativos, com uma notícia que conecta repasses, folha e contratos.
