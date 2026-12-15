@@ -360,11 +360,13 @@ window.EDITORIAL_IMAGES = {
       "nightSha256": "0337666c5fae967b7c923222836b5d8c3f2329e844895b56fe0b10e7f091554d"
     },
     "messias-pinheiro-retorno-folha": {
-      "src": "img/editorial/caso-gestao-vilmar-folha.webp",
+      "src": "img/editorial/caso-so-no-papel.webp",
       "width": 1774,
       "height": 887,
-      "alt": "Cartela do caso sobre o lançamento de R$ 2.812 em janeiro de 2025, a lacuna de 15 competências e a Portaria 030/2025.",
-      "sha256": "795c1a467405b9f807591a1049cde4f28aaa5888f7022ec72bce0bc43b86f163"
+      "alt": "Ilustração editorial do portal com pastas de arquivo e uma ficha de documentos",
+      "sha256": "e1377c439c222d757260204861ba193f2a878065b9d4f4bc23137f57c09f5f30",
+      "nightSrc": "img/editorial/night/caso-so-no-papel.webp",
+      "nightSha256": "ccaa399fb17b71c0befb227826fc8ec2d1780c88a26db6ec3068fe4131035617"
     }
   },
   "noticias": {
