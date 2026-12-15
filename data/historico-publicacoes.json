@@ -2177,12 +2177,16 @@
     },
     "caso/messias-pinheiro-retorno-folha": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
-      "updatedAt": "2026-12-14T22:30:55-03:00",
-      "contentHash": "82cebb885ff397e80acb4f31cb18e42cd7913ad7273d13002f17ef16d74d7fe5",
+      "updatedAt": "2026-12-14T22:49:35-03:00",
+      "contentHash": "a6b45cfa0f351b769cd862e895ef153fff08cb49ac648d3695e49a8e34a83161",
       "events": [
         {
           "at": "2026-12-14T22:30:55-03:00",
           "description": "Primeira edição pública, com fontes documentais."
+        },
+        {
+          "at": "2026-12-14T22:49:35-03:00",
+          "description": "Revisão editorial de título e responsabilidades, com recorte da Portaria 030/2025 e comparação das folhas de janeiro e fevereiro."
         }
       ]
     },

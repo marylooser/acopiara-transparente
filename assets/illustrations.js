@@ -360,11 +360,11 @@ window.EDITORIAL_IMAGES = {
       "nightSha256": "0337666c5fae967b7c923222836b5d8c3f2329e844895b56fe0b10e7f091554d"
     },
     "messias-pinheiro-retorno-folha": {
-      "src": "img/editorial/caso-messias-pinheiro-retorno-folha.webp",
+      "src": "img/editorial/caso-gestao-vilmar-folha.webp",
       "width": 1774,
       "height": 887,
-      "alt": "Cartela editorial de Messias, com os marcos de 2014 e 2017 e a lacuna de 37 competências",
-      "sha256": "d891af34dce921a94f3de5cf30ebf20a1b13bf15e5106a0bbba99fdf1decd297"
+      "alt": "Cartela do caso sobre o lançamento de R$ 2.812 em janeiro de 2025, a lacuna de 15 competências e a Portaria 030/2025.",
+      "sha256": "795c1a467405b9f807591a1049cde4f28aaa5888f7022ec72bce0bc43b86f163"
     }
   },
   "noticias": {
