@@ -1297,7 +1297,7 @@
     openLayer(m); closeable(m);
     window.PUBLICATIONS?.mount($('#sh-doc'), sharePage);
     let modo = special ? 'seq' : 'uma', seqCv = [], activeSlide = 0;
-    if (special) $('#sh-modo button', m).forEach(b => b.classList.toggle('on', b.dataset.m === modo));
+    if (special) m.querySelectorAll('#sh-modo button').forEach(b => b.classList.toggle('on', b.dataset.m === modo));
     const syncCopy = () => {
       const story = fmt === 'story';
       $('#sh-copy-label').textContent = story ? 'Link para a figurinha do story' : 'Legenda para a publicação no feed';
