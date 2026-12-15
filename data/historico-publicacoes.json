@@ -2177,8 +2177,7 @@
     },
     "caso/messias-pinheiro-retorno-folha": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
-      "updatedAt": "2026-12-14T22:49:35-03:00",
-      "contentHash": "a6b45cfa0f351b769cd862e895ef153fff08cb49ac648d3695e49a8e34a83161",
+      "updatedAt": "2026-12-15",
       "events": [
         {
           "at": "2026-12-14T22:30:55-03:00",
@@ -2187,6 +2186,14 @@
         {
           "at": "2026-12-14T22:49:35-03:00",
           "description": "Revisão editorial de título e responsabilidades, com recorte da Portaria 030/2025 e comparação das folhas de janeiro e fevereiro."
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Recorte editorial limitado aos quatro casos prioritários; demais hipóteses permanecem em investigação. Preservada a documentação original e retiradas referências à triagem ampla da edição atual.",
+          "nota": {
+            "tipo": "correcao",
+            "texto": "A cobertura passa a destacar Messias, Ana Paula, Elaine e Loyana. Os demais casos permanecem em investigação, até confirmação documental dos vínculos. Lacunas de folha não comprovam abandono de cargo."
+          }
         }
       ]
     },
@@ -2208,6 +2215,14 @@
           "nota": {
             "tipo": "correcao",
             "texto": "Restringimos a reportagem às oito matrículas com lacunas superiores a dois anos e ao caso específico de Messias. Intervalos curtos e novos ingressos não constituem indício de abandono. As lacunas são de registros de folha, não prova de ausência no serviço."
+          }
+        },
+        {
+          "at": "2026-12-15",
+          "description": "Recorte editorial limitado aos quatro casos prioritários; demais hipóteses permanecem em investigação. Preservada a documentação original e retiradas referências à triagem ampla da edição atual.",
+          "nota": {
+            "tipo": "correcao",
+            "texto": "A cobertura passa a destacar Messias, Ana Paula, Elaine e Loyana. Os demais casos permanecem em investigação, até confirmação documental dos vínculos. Lacunas de folha não comprovam abandono de cargo."
           }
         }
       ]
