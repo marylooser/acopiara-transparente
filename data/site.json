@@ -949,7 +949,8 @@
       {
         "titulo": "Como cada matéria é escrita",
         "paragrafos": [
-          "A identidade visual e os compromissos de apuração são comuns, mas a estrutura é adaptada à finalidade jornalística de cada publicação. A informação mais relevante abre o texto; os intertítulos, os quadros e as provas seguem o assunto, não um formulário obrigatório."
+          "A identidade visual e os compromissos de apuração são comuns, mas a estrutura é adaptada à finalidade jornalística de cada publicação. A informação mais relevante abre o texto; os intertítulos, os quadros e as provas seguem o assunto, não um formulário obrigatório.",
+          "Usamos títulos que expliquem o fato em uma frase, linguagem cotidiana, parágrafos curtos e termos técnicos explicados no primeiro uso. Evitamos pontos decorativos como separadores. Identificamos nominalmente os agentes públicos, servidores e demais envolvidos quando os documentos sustentam a informação e ela tem relevância pública. Não confundimos ausência de registro com ausência de trabalho, nem hipótese com fato comprovado. Preservamos dados pessoais desnecessários, fontes, direito de resposta e anonimato de denunciantes."
         ],
         "lista": [
           "Notícia informativa: lide, fatos em ordem de importância, contexto, fontes e desdobramentos.",

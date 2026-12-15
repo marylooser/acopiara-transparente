@@ -2,8 +2,8 @@
   {
     "id": "servidores-efetivos-folha-acopiara-2025-2026",
     "data": "2026-12-14",
-    "titulo": "Servidores concursados são recolocados na folha pela gestão Vilmar após lacunas de até 9 anos e 5 meses, sem novos concursos identificados e sem esclarecimento sobre possível abandono de cargo",
-    "subtitulo": "Quatro casos apresentam lacunas ou divergências nos registros funcionais. A investigação busca identificar os atos que justificaram os afastamentos, a manutenção dos vínculos efetivos e os retornos à folha em 2025 e 2026.",
+    "titulo": "Quatro servidores efetivos reaparecem na folha da gestão Vilmar: Prefeitura precisa explicar os registros",
+    "subtitulo": "Em três casos, matrículas ficaram mais de oito anos sem aparecer nas folhas consultadas. No quarto, há uma exoneração informada em 2014 e novo registro em 2025. Os documentos ainda não esclarecem todos os vínculos e pagamentos.",
     "veiculo": "Portal da folha de Acopiara, TCE-CE e MPCE",
     "url": "https://www.acopiara.ce.gov.br/folhadepagamento.php?ANO=2026",
     "cena": "Servidores e folha",
@@ -12,7 +12,7 @@
       "Servidores efetivos",
       "Fiscalização"
     ],
-    "fato": "A apuração concentra-se em quatro casos: Messias Pinheiro de Oliveira, Ana Paula Henrique Pinho, Elaine Teixeira Feitosa Tavares e Loyana Democrática Lima Diniz. Os registros anteriores e posteriores apresentam divergências ou lacunas que exigem esclarecimento individualizado do RH.",
+    "fato": "A reportagem investiga quatro situações diferentes na folha de Acopiara. As matrículas de Ana Paula Henrique Pinho, Elaine Teixeira Feitosa Tavares e Loyana Democrática Lima Diniz ficaram mais de oito anos sem aparecer nas folhas consultadas. Messias Pinheiro de Oliveira tem uma exoneração informada em 2014 e voltou a constar na folha efetiva em janeiro de 2025. O Município precisa esclarecer os atos que sustentam cada vínculo.",
     "numeros": [
       {
         "n": "4",
@@ -24,7 +24,7 @@
       },
       {
         "n": "15",
-        "t": "competências na lacuna anterior a janeiro de 2025 de Messias"
+        "t": "meses de folha consultados sem registro da matrícula de Messias antes de janeiro de 2025"
       }
     ],
     "casos": [
@@ -38,37 +38,37 @@
       "grupos": [
         {
           "id": "lancamentos",
-          "titulo": "O que a gestão atual lançou na folha",
+          "titulo": "Quais matrículas apareceram na gestão Vilmar",
           "de": 0,
           "ate": 3
         },
         {
           "id": "regra-concurso",
-          "titulo": "Por que voltar a um cargo perdido sem amparo legal é errado",
+          "titulo": "Quando um servidor pode voltar legalmente ao cargo",
           "de": 4,
           "ate": 8
         },
         {
           "id": "ana-paula",
-          "titulo": "Ana Paula e a matrícula substituída em 2016",
+          "titulo": "Ana Paula Henrique Pinho: mudança de matrícula e cessão a Cascavel",
           "de": 9,
           "ate": 14
         },
         {
           "id": "elaine",
-          "titulo": "Elaine e os registros funcionais contraditórios",
+          "titulo": "Elaine Teixeira Feitosa Tavares: divergências entre folha e registros judiciais",
           "de": 15,
           "ate": 20
         },
         {
           "id": "messias",
-          "titulo": "Messias e o vínculo efetivo registrado em 2025 e 2026",
+          "titulo": "Messias Pinheiro de Oliveira: exoneração anterior e novo registro",
           "de": 21,
           "ate": 25
         },
         {
           "id": "outros-casos",
-          "titulo": "Loyana e o vínculo temporário durante a lacuna",
+          "titulo": "Loyana Democrática Lima Diniz: contrato temporário e vínculo efetivo",
           "de": 26,
           "ate": 27
         },
@@ -500,9 +500,9 @@
       "Havia processo disciplinar pendente quando Messias foi exonerado a pedido em janeiro de 2026?"
     ],
     "materia": {
-      "intro": "Estatuto municipal limita a licença particular a seis anos consecutivos e determina a apuração de eventual abandono. A reportagem investiga os concursos, afastamentos e lançamentos em 2025 e 2026. As lacunas são de matrículas, não prova de ausência física; os quatro históricos têm particularidades.",
+      "intro": "A Prefeitura de Acopiara voltou a registrar matrículas de quatro servidores efetivos na folha de 2025 e 2026: Ana Paula Henrique Pinho, Elaine Teixeira Feitosa Tavares, Loyana Democrática Lima Diniz e Messias Pinheiro de Oliveira. A investigação compara folhas de pagamento, portarias, dados do Tribunal de Contas do Estado (TCE) e registros judiciais. Três matrículas ficaram mais de oito anos sem aparecer nas folhas consultadas. No caso de Messias, existe um registro de exoneração em 2014. É preciso esclarecer se os vínculos permaneceram válidos, onde os servidores trabalhavam e o que autorizou os lançamentos. A ausência de uma matrícula não prova ausência ao trabalho.",
       "fatos_editoriais": [
-        "A reportagem concentra-se em Messias, Ana Paula, Elaine e Loyana. As três últimas matrículas têm lacunas superiores a oito anos. Messias integra a apuração pela exoneração informada ao TCE em 2014 e pelo reaparecimento da matrícula efetiva na gestão atual, em janeiro de 2025.",
+        "Os quatro casos têm situações diferentes. Ana Paula, Elaine e Loyana apresentam intervalos superiores a oito anos sem registro das matrículas pesquisadas. Messias foi incluído porque o Município informou sua exoneração ao Tribunal de Contas do Estado em 2014 e sua matrícula efetiva voltou a aparecer na gestão Vilmar em janeiro de 2025.",
         "A ausência de uma matrícula na folha não equivale à ausência física no trabalho. Licenças sem remuneração, cessões, unificação de vínculos, alterações de cadastro e falhas de cobertura podem explicar parte dos intervalos. A pergunta é se o cargo efetivo permaneceu regularmente ocupado e, se houve vacância, qual ato permitiu o retorno.",
         "a) Houve abandono de cargo?",
         "O Estatuto de Acopiara exige ausência intencional ao serviço por mais de 30 dias consecutivos e prevê apuração disciplinar com defesa. A folha indica quando uma matrícula foi lançada. Para apurar abandono, o Município precisa mostrar a lotação, a frequência, os afastamentos autorizados e, se houve procedimento disciplinar, suas datas e conclusão. Se houve desligamento, precisa identificar o ato e a base para ocupar novamente o cargo. No caso de Messias, a remessa ao Tribunal de Contas registra exoneração em 2014 e há registros posteriores da matrícula, inclusive em 2025. O motivo do ato depende da íntegra da portaria.",
@@ -511,25 +511,25 @@
         "O Estatuto prevê caminhos específicos para o retorno, como reintegração após invalidação da demissão (art. 39), recondução do servidor estável nas hipóteses do art. 40 e aproveitamento de servidor em disponibilidade (art. 41). O art. 44 trata das causas de vacância. Além disso, o art. 25 exige o registro da interrupção e do reinício do exercício nos assentamentos funcionais. É esse histórico, e não apenas o número da matrícula, que permite saber se o retorno é regular.",
         "Por que isso importa para quem mora em Acopiara? Se a Prefeitura reativa um cargo que já estava legalmente vago sem fundamento válido, pode comprometer a igualdade de acesso ao serviço público e destinar dinheiro da população a uma remuneração sem vínculo regular. Se também não houver exercício ou afastamento remunerado autorizado, existe risco de pagamento sem contraprestação. Esses são riscos a investigar, não conclusões sobre as pessoas citadas.",
         "Nos quatro casos, a pergunta tem uma origem concreta: em Messias, o desligamento informado ao TCE; em Ana Paula, a matrícula cuja prevalência foi alterada por portaria; em Elaine, os registros funcionais divergentes; em Loyana, o vínculo temporário durante a lacuna do efetivo. Só o primeiro apresenta registro de exoneração anterior identificado nesta apuração. Nos demais, ainda não se demonstrou perda do cargo. A Prefeitura precisa informar se os vínculos permaneceram válidos e qual documento explica os lançamentos atuais.",
-        "a) Ana Paula · a cessão e o número da matrícula",
+        "a) Ana Paula Henrique Pinho: mudança de matrícula e cessão a Cascavel",
         "Em 2016, a Portaria 0423 unificou as cargas de Ana Paula e determinou que prevalecesse a matrícula 0600652. A folha de janeiro de 2017 exibe essa matrícula com R$ 2.987,96, valor indicado no anexo como remuneração unificada. Em fevereiro de 2026, a folha usa a outra matrícula, 0648451. A remessa ao TCE associa a ela a nomeação 053/1998, associada à matrícula preservada na remessa de 2017. O histórico de alteração dos dois identificadores e um eventual ato posterior à unificação são necessários para explicar a divergência.",
         "No mesmo mês, a Portaria 0072/2026 cedeu a professora a Cascavel até 31 de dezembro de 2028. O ato prevê pagamento por Acopiara e ressarcimento por Cascavel. A cessão identifica o Município onde a servidora foi designada para prestar serviços. O termo de cooperação, a apresentação no órgão cessionário, a frequência e a comprovação do ressarcimento permitem conferir como a cessão foi executada. A portaria não informa o número da matrícula cedida. A lotação que aparece na ficha da folha exige leitura conjunta com a cessão.",
-        "As 113 competências dizem respeito à matrícula 0648451, e não a um período comprovado de ausência da professora. A unificação de 2016 torna essencial reconstruir também a matrícula 0600652 e os atos posteriores, para saber se houve apenas alteração cadastral ou reativação de vínculo já encerrado. A unificação formal é uma explicação cadastral concreta a verificar; 113 competências sem a matrícula substituída não demonstram 113 meses de afastamento. A nomeação 053/1998 consta do cadastro, mas edital e posse originais não foram localizados.",
+        "A matrícula 0648451 não apareceu em 113 meses de folha consultados, o equivalente a 9 anos e 5 meses. Em 2016, a Prefeitura já havia unificado as cargas da professora e mantido a outra matrícula, 0600652. Por isso, a falta do número substituído pode ser uma consequência da mudança de cadastro, e não um afastamento do trabalho. O Município precisa apresentar o histórico das duas matrículas e os atos posteriores, para explicar por que a matrícula substituída reapareceu em 2026. A nomeação 053/1998 consta do cadastro do TCE, mas o edital e o termo de posse originais não foram localizados.",
         "A consulta do Ministério Público do Ceará (MPCE) identifica Ana Paula Henrique Pinho, professora efetiva, Douglas Teixeira de Sousa, agente administrativo efetivo, e Zenilda Josielle Matos Guilherme, digitadora efetiva, na Notícia de Fato 01.2026.00037380-6. O objeto registrado é uma representação que pede apuração sobre remuneração e efetivo exercício. A consulta exportada em 30 de setembro registra instauração em 29 de setembro de 2026. Em 9 de outubro, a 1ª Promotoria de Justiça de Acopiara determinou requisições de fichas funcionais, lotações, horários e registros de frequência. O despacho trata esses documentos como necessários para apurar a prestação de serviço.",
         "A Certidão 0710/2026, de 24 de novembro, registra que a Secretaria de Educação e o secretário de Infraestrutura não responderam no prazo aos ofícios 0663/2026 e 0666/2026, respectivamente. Na Pasta Digital do Cidadão consultada em 14 de dezembro de 2026, a certidão está na p. 115 e a conclusão de 24 de novembro encerra os autos disponíveis na p. 116. Até essa consulta, nenhuma resposta aos dois ofícios constava na pasta. A apuração do efetivo exercício depende dos registros funcionais e de frequência requisitados pelo MP.",
-        "a) Elaine · dez anos de registros com naturezas diferentes",
+        "a) Elaine Teixeira Feitosa Tavares: registros da folha e da Justiça divergem",
         "A Portaria 0472/2016 lista Elaine Teixeira Feitosa na EEF Prof. Francisco Uchoa com 100 horas. Em dezembro de 2017, um contracheque complementar do FUNDEF identifica a mesma escola, a professora com sobrenome Souza e a matrícula 00529230. Em agosto de 2026, a folha normal volta a registrar a matrícula, com um zero inicial a menos, como Elaine Teixeira Feitosa Tavares. A ficha indica EEF Elodia Tavares e 200 horas. O SIM de agosto informa o expediente de origem 083/1998. São registros de um vínculo antigo, de uma folha complementar e de um lançamento atual em escola diferente.",
-        "Nas fontes municipais consultadas, há 102 competências observáveis entre esse contracheque e o reaparecimento em agosto de 2026. Na base de folha do TCE, a busca individualizada também passou por 103 competências seguidas, de janeiro de 2018 a julho de 2026, com dados de outros servidores e sem correspondência para a matrícula e o expediente pesquisados. As contagens usam fontes e cobertura diferentes. Na folha municipal de agosto a novembro de 2026, os proventos foram de R$ 7.673,20 mensais, somando R$ 30.692,80 brutos. O histórico funcional e as folhas analíticas são os documentos que podem revelar a causa do intervalo, a autorização para a inclusão em agosto e o fundamento da lotação e da carga horária que aparecem em 2026. O expediente 083/1998 não substitui o edital e termo de posse. Se a lacuna refletir ausência contínua, 102 competências ultrapassam o limite de uma licença particular; é necessário identificar outra hipótese legal ou períodos efetivos de exercício.",
+        "Nas fontes municipais consultadas, há 102 meses de folha consultados sem registro da matrícula entre esse contracheque e o reaparecimento em agosto de 2026. Na base de folha do TCE, a busca individualizada também passou por 103 meses seguidos, de janeiro de 2018 a julho de 2026, com dados de outros servidores e sem correspondência para a matrícula e o expediente pesquisados. As contagens usam fontes e cobertura diferentes. Na folha municipal de agosto a novembro de 2026, os proventos foram de R$ 7.673,20 mensais, somando R$ 30.692,80 brutos. O histórico funcional e as folhas analíticas são os documentos que podem revelar a causa do intervalo, a autorização para a inclusão em agosto e o fundamento da lotação e da carga horária que aparecem em 2026. O expediente 083/1998 não substitui o edital e termo de posse. Se a lacuna refletir ausência contínua, 102 meses ultrapassam o limite de uma licença particular; é necessário identificar outra hipótese legal ou períodos efetivos de exercício.",
         "a) O que o processo judicial de Elaine decidiu",
         "No processo 0017556-22.2019.8.06.0029, a sentença de 30 de junho de 2020 condenou o Município a devolver R$ 20.324,78 de imposto de renda retido sobre o abono do FUNDEF e a retificar a declaração fiscal correspondente. A sentença transitou em julgado em novembro de 2020. O cumprimento trata da cobrança do crédito tributário. Nas requisições de pagamento de 2024, o campo da beneficiária registra “É servidor público: Não”. Nas peças de outubro e novembro de 2026, ela aparece como servidora ativa de Acopiara. Os formulários de 2024 não apontam a fonte do primeiro preenchimento. A natureza do processo, o teor da sentença e o preenchimento do campo deixam pendente a situação funcional no período entre as folhas.",
         "A sentença tributária não determinou reintegração ao cargo. É preciso verificar se existiu outro ato administrativo ou judicial de retorno, ou licença que manteve o vínculo, e por que os formulários judiciais passaram de uma classificação negativa para servidora ativa.",
-        "a) Messias voltou à folha efetiva em janeiro de 2025",
+        "a) Messias Pinheiro de Oliveira: matrícula efetiva reaparece em janeiro de 2025",
         "Em janeiro de 2025, Messias voltou a aparecer como auxiliar de farmácia, matrícula 0644075, com R$ 2.812,00 em proventos brutos na Saúde. No mesmo mês, Vilmar assinou a Portaria 030/2025, nomeando-o gerente de projetos em comissão na Cultura. Em fevereiro, a ficha do cargo efetivo passou a indicar lotação na Cultura.",
-        "O antecedente que exige esclarecimento é a exoneração informada ao TCE em 2014, sob a Portaria 138/2014. Há registros intermediários, inclusive em 2017 e agosto de 2023. Eles impedem afirmar uma ausência contínua desde 2014. A lacuna imediatamente anterior a janeiro de 2025 corresponde a 15 competências observáveis.",
+        "O antecedente que exige esclarecimento é a exoneração informada ao TCE em 2014, sob a Portaria 138/2014. Há registros intermediários, inclusive em 2017 e agosto de 2023. Eles impedem afirmar uma ausência contínua desde 2014. A lacuna imediatamente anterior a janeiro de 2025 corresponde a 15 meses de folha consultados sem registro da matrícula.",
         "A Prefeitura precisa demonstrar qual era a situação jurídica do cargo em janeiro de 2025, o ato que sustentava o vínculo efetivo, as rubricas da remuneração e a frequência. A nomeação em comissão, por si só, não restabelece cargo efetivo validamente perdido. Em 13 de janeiro de 2026, a Portaria 0031/2026 formalizou a exoneração a pedido do cargo efetivo. O concurso 001/2009 é pista para o ingresso em 2010; a classificação nominal e a data exata ainda não foram confirmadas. O afastamento para Iguatu previsto no art. 116 e eventual processo disciplinar anterior à exoneração de 2026 devem ser conferidos.",
         "O foco desta apuração é a legalidade do vínculo registrado em 2025 e 2026. A exoneração antiga e os registros intermediários devem ser confrontados com os assentamentos funcionais. A lacuna de folha não comprova abandono.",
-        "a) Loyana · 100 competências e outro vínculo na rede",
-        "Loyana Democrática Lima Diniz aparece como efetiva em janeiro de 2017 e julho de 2025, com o mesmo expediente de nomeação 251/2009 no cadastro enviado ao Tribunal de Contas. O nome também aparece em matrícula temporária em março de 2024. O Município informou ao TCE o encerramento do contrato temporário em abril de 2024. O histórico da matrícula de 2009 e o documento que fundamentou seu lançamento em julho de 2025 seguem pendentes. O expediente 251/2009 é indício documental do ingresso original, não confirmação do edital ou da posse. Cem competências excedem o máximo de uma licença particular se corresponderem a afastamento contínuo. O contrato temporário de 2024 exige explicação quanto à situação do vínculo efetivo.",
+        "a) Loyana Democrática Lima Diniz: contrato temporário durante intervalo do registro efetivo",
+        "Loyana Democrática Lima Diniz aparece como efetiva em janeiro de 2017 e julho de 2025, com o mesmo expediente de nomeação 251/2009 no cadastro enviado ao Tribunal de Contas. O nome também aparece em matrícula temporária em março de 2024. O Município informou ao TCE o encerramento do contrato temporário em abril de 2024. O histórico da matrícula de 2009 e o documento que fundamentou seu lançamento em julho de 2025 seguem pendentes. O expediente 251/2009 é indício documental do ingresso original, não confirmação do edital ou da posse. Em 100 meses de folha consultados, a matrícula efetiva não foi localizada. Se esse intervalo corresponder a um afastamento contínuo, ultrapassa o limite de uma licença particular. O contrato temporário de 2024 exige explicação quanto à situação do vínculo efetivo.",
         "O quadro reúne os três maiores intervalos nas matrículas selecionadas e a cronologia distinta de Messias. Outros casos continuam em investigação, sem identificação nesta reportagem, até que os vínculos anteriores e posteriores e os respectivos atos possam ser conferidos.",
         "A retomada da remuneração sem documentação adequada representa um risco para o controle da folha, inclusive o risco de pagamentos sem prestação de serviço, popularmente chamados de casos de servidores fantasmas. É preciso verificar a frequência e os atos de pessoal antes de concluir que houve pagamento indevido.",
         "A Notícia de Fato 01.2026.00037380-6 trata de possível falta de efetivo exercício e tem objeto próprio. Os demais servidores nela mencionados não integram a seleção de lacunas prolongadas desta reportagem; os documentos e a tramitação estão no caso relacionado.",
@@ -543,7 +543,7 @@
         "A despesa de pessoal remunera as atribuições do cargo e também pode cobrir períodos autorizados pelo regime funcional. O cidadão que usa a UBS, a escola ou o CAPS precisa conseguir conferir a lotação, a jornada e quem responde por atestá-las. Os valores desta reportagem são proventos brutos registrados em folha. Para verificar a execução de cada despesa, o Município deve apresentar as rubricas, a competência de origem e o registro de lotação, frequência ou afastamento que justifica o pagamento. Na cessão com ressarcimento, deve demonstrar quanto adiantou em folha e quanto recebeu do órgão cessionário.",
         "Esses registros respondem a perguntas simples para o cidadão. Quem podia ocupar o cargo? Quem autorizou o lançamento? Em qual escola ou unidade a pessoa deveria trabalhar? Quem acompanhou a frequência? Se havia cessão, qual Município recebeu o serviço e quem arcou de fato com o custo? São perguntas que podem ser respondidas com atos e documentos que integram a rotina da Administração.",
         "O levantamento original foi uma triagem ampla de folhas, cadastros e atos. A reportagem publica somente quatro casos com elementos documentais específicos sobre vínculos antigos e lançamentos posteriores. Os demais permanecem em investigação. Interrupções breves e novos ingressos por concurso em matrículas diferentes não constituem, por si, indícios de abandono.",
-        "A contagem exclui agosto de 2024 dos intervalos que atravessam o mês, pela cobertura insuficiente. As fontes têm finalidades diferentes. O cadastro do TCE informa a situação que a Prefeitura declarou, enquanto a ficha municipal registra a folha por competência. Atos de pessoal e frequência são necessários para reconstruir o que ocorreu no serviço.",
+        "A contagem exclui agosto de 2024 dos intervalos que atravessam o mês, pela cobertura insuficiente. As fontes têm finalidades diferentes. O cadastro do TCE informa a situação que a Prefeitura declarou, enquanto a ficha municipal registra a folha por competência. Atos de pessoal e frequência são necessários para reconstruir o que ocorreu no serviço. Neste levantamento, competência significa o mês de referência da folha de pagamento; um mês sem registro da matrícula não equivale automaticamente a um mês sem trabalho.",
         "Os dados publicados são uma triagem, não uma declaração de vacância. É necessária a confirmação dos assentamentos funcionais, registros de exercício e atos de afastamento, desligamento ou retorno."
       ]
     },

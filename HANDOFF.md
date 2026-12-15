@@ -335,3 +335,9 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 
 ## Padrão editorial e compartilhamento consolidado · 15/12/2026
 - Manual PADRAO_EDITORIAL_E_COMPARTILHAMENTO.md vinculado às diretrizes, com regras de redação, visual, curadoria, script e aceite. App v67/cards v38/cache v92; 84 páginas estáticas regeneradas. Teste direto das funções editoriais em 84 registros: 5–10 cards, encerramentos e numeração corretos, legenda máxima 2199 caracteres e casos relacionados representados nas 26 notícias com vínculos válidos. Adicionado scripts/conferir-compartilhamento.mjs para replicar teste. Curadoria automática não equivale à revisão factual individual; revisar prioritárias, rodar verificação de prévias e testar ambos os formatos e menu Android no domínio público. Não houve mudança dos catálogos, fatos, PDFs, URLs ou publicação em rede social.
+
+## Revisão de linguagem investigativa — 15/12/2026
+
+- Diretrizes editoriais e página pública atualizadas: títulos narrativos, identificação nominal pertinente, explicação de termos e distinção entre lacuna cadastral e ausência de trabalho; evitar pontos decorativos em títulos e artes.
+- Reportagem dos efetivos: manchete, abertura, intertítulos, explicação das contagens, dez cards integrados ao caso Messias e legenda revisados com base no conteúdo documental já catalogado. URLs e documentos originais preservados.
+- O gerador compartilhado evita pontos decorativos em cabeçalhos e títulos. As matérias restantes ainda exigem leitura individual para revisão substantiva; PDFs editoriais anteriores não foram regenerados nesta operação. Renderização física no Android e publicação no domínio precisam ser verificadas.

@@ -14,6 +14,8 @@ window.CARDS = (function () {
     do { ctx.font = `600 ${size}px Inter, Arial`; lines = wrap(ctx, text.replace('/#/', '/# /'), width); if (lines.length <= 2) break; size -= 1; } while (size > 24);
     ctx.fillStyle = color; lines.slice(0, 2).forEach((line, i) => ctx.fillText(line.replace('/# ', '/#'), x, y + i * (size + 9)));
   }
+  // Evitar pontos decorativos como separadores em cabeçalhos e títulos editoriais.
+  const editorialHeading = value => String(value || '').replace(/\s*[·•]\s*/g, ': ');
   const L = 84, R = W - 84, MW = R - L;
   function wrap(ctx, text, maxW) {
     const words = String(text || '').split(/\s+/).filter(Boolean), lines = []; let cur = '';
@@ -72,9 +74,9 @@ window.CARDS = (function () {
       const ops = []; let h = 0;
       const add = (dh, fn) => { const y0 = h; ops.push((c, base) => fn(c, base + y0)); h += dh; };
       ctx.font = '700 28px Inter, Arial';
-      add(40, (c, y) => { c.fillStyle = colors.blue; c.font = '700 28px Inter, Arial'; c.fillText(clip(c, (it.kicker || '').toUpperCase(), MW, 1)[0] || '', L, y + 28); });
+      add(40, (c, y) => { c.fillStyle = colors.blue; c.font = '700 28px Inter, Arial'; c.fillText(clip(c, editorialHeading(it.kicker).toUpperCase(), MW, 1)[0] || '', L, y + 28); });
       h += 24;
-      ctx.font = `800 ${ts}px Fraunces, Georgia, serif`; const tl = item.compact ? wrap(ctx,it.titulo,MW) : clip(ctx, it.titulo, MW, 5), lh = Math.round(ts * 1.12);
+      ctx.font = `800 ${ts}px Fraunces, Georgia, serif`; const tl = item.compact ? wrap(ctx,editorialHeading(it.titulo),MW) : clip(ctx, editorialHeading(it.titulo), MW, 5), lh = Math.round(ts * 1.12);
       add(tl.length * lh, (c, y) => { c.fillStyle = colors.text; c.font = `800 ${ts}px Fraunces, Georgia, serif`; tl.forEach((l, i) => c.fillText(l, L, y + ts + i * lh)); });
       if (it.valor) {
         h += gap; const v = brl(it.valor); let vs = Math.round(ts * 1.25);
@@ -116,7 +118,7 @@ window.CARDS = (function () {
     ctx.fillStyle = V; ctx.fillRect(0, 0, W / 3, 16); ctx.fillStyle = '#fff'; ctx.fillRect(W / 3, 0, W / 3, 16); ctx.fillStyle = A; ctx.fillRect(2 * W / 3, 0, W / 3, 16);
     // cabeçalho: contador e seção
     const hy = story ? 180 : 76;
-    ctx.font = '700 28px Inter, Arial'; ctx.fillStyle = colors.blue; ctx.fillText(clip(ctx,(s.secao || '').toUpperCase(),MW-105,1)[0]||'',L,hy);
+    ctx.font = '700 28px Inter, Arial'; ctx.fillStyle = colors.blue; ctx.fillText(clip(ctx,editorialHeading(s.secao).toUpperCase(),MW-105,1)[0]||'',L,hy);
     const cnt = s.n + '/' + s.total; ctx.textAlign = 'right'; ctx.fillStyle = colors.muted; ctx.fillText(cnt, R, hy); ctx.textAlign = 'left';
     ctx.fillStyle = M; ctx.fillRect(L, hy + 24, 90, 8);
     // rodapé
@@ -135,7 +137,7 @@ window.CARDS = (function () {
     return canvas;
     function lay(ts, bs) {
       const ops = []; let h = 0; const add = (dh, fn) => { const y0 = h; ops.push(b => fn(b + y0)); h += dh; };
-      if (s.titulo) { ctx.font = `800 ${ts}px Fraunces, Georgia, serif`; const tl = wrap(ctx, s.titulo, MW), lh = Math.round(ts * 1.12);
+      if (s.titulo) { ctx.font = `800 ${ts}px Fraunces, Georgia, serif`; const tl = wrap(ctx, editorialHeading(s.titulo), MW), lh = Math.round(ts * 1.12);
         add(tl.length * lh, y => { ctx.fillStyle = colors.text; ctx.font = `800 ${ts}px Fraunces, Georgia, serif`; tl.forEach((l, i) => ctx.fillText(l, L, y + ts + i * lh)); }); h += 26; }
       if (s.destaque) { let vs = Math.round(ts * 1.2); while (vs > 38) { ctx.font = `800 ${vs}px Fraunces, Georgia, serif`; if (ctx.measureText(s.destaque).width <= MW - 20) break; vs -= 2; } ctx.font = `800 ${vs}px Fraunces, Georgia, serif`; const vw = Math.min(ctx.measureText(s.destaque).width, MW);
         add(vs + 30, y => { ctx.fillStyle = M; ctx.fillRect(L - 10, y + vs * .12, vw + 20, vs * .98); ctx.fillStyle = T; ctx.font = `800 ${vs}px Fraunces, Georgia, serif`; ctx.fillText(s.destaque, L, y + vs * .9); }); }
