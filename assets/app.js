@@ -1218,65 +1218,88 @@
 
   // Edição integrada: reportagem dos efetivos e dossiê individual, com links próprios.
   function efetivosSequence(x) {
-  if (!['servidores-efetivos-folha-acopiara-2025-2026','messias-pinheiro-retorno-folha'].includes(x.id) || x.shareType === 'page') return null;
-  const n = shareLink('noticia/servidores-efetivos-folha-acopiara-2025-2026'), c = shareLink('caso/messias-pinheiro-retorno-folha');
-  const data = [
-    ['Investigação documental','Servidores efetivos voltam à folha após lacunas de até 9 anos e 5 meses sem registro','Quatro vínculos efetivos reaparecem nos registros da gestão Vilmar em 2025 e 2026. O que explica os retornos?',n],
-    ['O que foi encontrado','Quatro históricos sob análise','Ana Paula: 113 competências sem registro (jul/2016 → fev/2026). Elaine: 102 (dez/2017 → ago/2026). Loyana: 100 (jan/2017 → jul/2025). Messias: 15 (ago/2023 → jan/2025). São lacunas das matrículas, não prova de ausência ao trabalho.',n],
-    ['Concurso público','A aprovação antiga não autoriza qualquer retorno','O art. 37, II, da Constituição exige concurso para o cargo efetivo. Se o vínculo foi validamente extinto, a Prefeitura precisa demonstrar novo ingresso regular ou hipótese legal de retorno, como reintegração ou recondução. Uma nomeação em comissão não recria o cargo efetivo.',n],
-    ['Estatuto municipal','Uma licença particular não explica tudo','A Lei 1.205/2003, arts. 105–107, permite licença particular sem remuneração de três anos, prorrogável uma vez por mais três. Nova licença exige intervalo de dois anos após a prorrogação. Cessão e outros afastamentos legais têm requisitos próprios.',n],
-    ['Abandono de cargo','O que deve ser apurado','Ausência intencional ao serviço por mais de 30 dias consecutivos caracteriza abandono. A demissão exige processo e defesa; não é automática. A autoridade deve apurar irregularidades conhecidas, observados os prazos legais. Arts. 157, 163, 165, 168 e 169.',n],
-    ['Ana Paula Henrique Pinho','Professora: origem em 1998','Nomeação 053/1998 informada no cadastro. A matrícula 0648451 reaparece em fevereiro de 2026 após 113 competências sem registro. Mas a Portaria 0423/2016 unificou cargas e determinou a prevalência de outra matrícula, a 0600652. Isso pode explicar a lacuna cadastral.',n],
-    ['Ana Paula · cessão','Quem paga e onde trabalha?','Portaria 0072/2026: cessão para Cascavel até 31/12/2028, com pagamento por Acopiara e previsão de ressarcimento. A Prefeitura deve apresentar o termo, a frequência, os valores ressarcidos e o ato que explica a reutilização da matrícula em 2026.',n],
-    ['Elaine Teixeira Feitosa Tavares','Professora: expediente de 1998','Em dezembro de 2017, folha complementar do FUNDEF registra a matrícula. Após 102 competências observáveis sem registro municipal localizado, reaparece em agosto de 2026, na EEF Elodia Tavares, com 200 horas. Até novembro: R$ 30.692,80 brutos registrados.',n],
-    ['Elaine · processo judicial','A sentença não mandou reintegrar','Processo 0017556-22.2019.8.06.0029: sentença de 2020 determinou restituição de R$ 20.324,78 de IR sobre abono FUNDEF, não reintegração. Requisitórios de 2024 indicam que não era servidora pública; peças de 2026 a classificam como ativa. A divergência exige esclarecimento.',n],
-    ['Loyana Democrática Lima Diniz','Vínculo efetivo de 2009','Nomeação 251/2009 informada ao TCE. A matrícula 0640641 aparece em janeiro de 2017 e volta em julho de 2025, após 100 competências sem registro. O nome consta em vínculo temporário em março de 2024, encerrado em abril. É preciso explicar a situação do efetivo naquele período.',n],
-    ['Messias Pinheiro de Oliveira','O concurso e a exoneração de 2014','O TCE registra ingresso por concurso em 2010 como auxiliar de farmácia. A Prefeitura informou exoneração sob a Portaria 138/2014. A íntegra do ato não foi localizada; a data de publicação declarada é anterior ao ato. O edital 001/2009 é uma pista, sem confirmação nominal.',c],
-    ['Messias · antecedentes','Não houve ausência contínua comprovada','Em maio de 2014, assumiu cargo efetivo em Iguatu e foi exonerado a pedido em dezembro de 2015. Há registros em Acopiara em maio, junho e julho de 2017 e agosto de 2023. Deve-se conferir eventual afastamento autorizado pelo art. 116 e a situação do vínculo.',c],
-    ['Messias · gestão Vilmar','O retorno em janeiro de 2025','Após 15 competências observáveis sem registro, a matrícula 0644075 volta à folha como auxiliar de farmácia na Saúde: R$ 2.812,00 brutos em janeiro. A Portaria 030/2025, assinada por Vilmar em 8 de janeiro, nomeou-o gerente de projetos na Cultura. Em fevereiro, a folha efetiva indica Cultura.',c],
-    ['Messias · exonerações','Dois desligamentos distintos','A Portaria 0488/2025 exonerou-o da gerência com efeitos desde 1º/11/2025. A Portaria 0031/2026 formalizou a exoneração a pedido do efetivo em janeiro de 2026. Falta esclarecer o fundamento do vínculo anterior, a opção remuneratória e eventual processo disciplinar.',c],
-    ['Messias · Cultura','Do poder público à sociedade civil','Em janeiro de 2025, a Portaria 0127 o designou representante do poder público no Conselho de Cultura. Em julho de 2026, foi designado representante da sociedade civil em comissão do edital Cultura Viva 04/2025. A apuração busca esclarecer representação, atribuições e eventuais impedimentos.',c],
-    ['Ministério Público','Documentos requisitados, respostas pendentes','Na Notícia de Fato 01.2026.00037380-6, que inclui Ana Paula e outros servidores, o MP requisitou fichas, lotações, horários e frequência. Certidão de 24/11/2026 registra falta de resposta da Educação e Infraestrutura aos respectivos ofícios. A apuração tem objeto próprio.',n],
-    ['Outro processo judicial','Por que verificar a frequência?','Em 03/09/2025, a Justiça condenou Vilmar e Ozemar da Silva em primeiro grau por pagamentos de 2013–2016 sem contraprestação, com dano de R$ 46.200. A apelação estava pendente em 14/12/2026. Trata-se de outro processo; não prova irregularidade nos quatro vínculos atuais.',n],
-    ['Como conferimos','Lacuna não significa abandono','Foram comparados registros municipais, remessas ao TCE, portarias e documentos judiciais. Agosto de 2024 foi excluído dos intervalos que atravessam o mês por cobertura insuficiente. Os valores são proventos brutos registrados, não comprovação independente de pagamento ou falta de serviço.',n],
-    ['O que falta esclarecer','A Prefeitura precisa apresentar os atos','Editais e posses, históricos de matrículas, licenças e prorrogações, lotações, frequência, processos disciplinares, atos de retorno e rubricas. Quem autorizou cada lançamento? Quem atestou o exercício? Os documentos devem permitir verificar a regularidade e o destino do dinheiro público.',n],
-    ['Leia e confira','Reportagem e caso individual','Acesse a reportagem dos quatro vínculos e o dossiê de Messias. Os links dos cards levam às respectivas publicações, com fontes e documentos. Não há conclusão de abandono nem de pagamento indevido nos quatro casos.',c]
-  ];
-  return data.map(([secao,titulo,texto,link],i)=>({secao,titulo,texto,link,n:i+1,total:data.length,theme:'light',fonte:'Reportagem e documentos públicos'}));
-}
+    if (!['servidores-efetivos-folha-acopiara-2025-2026','messias-pinheiro-retorno-folha'].includes(x.id) || x.shareType === 'page') return null;
+    const n=shareLink('noticia/servidores-efetivos-folha-acopiara-2025-2026'), c=shareLink('caso/messias-pinheiro-retorno-folha');
+    const data=[["Investigação documental","Servidores efetivos voltam à folha após lacunas de até 9 anos e 5 meses sem registro","Quatro históricos de vínculos efetivos reaparecem na folha da gestão Vilmar em 2025 e 2026, sem que tenham sido localizados todos os atos necessários para explicar os lançamentos.","n"],["O que encontramos","Quatro vínculos precisam de esclarecimento","Ana Paula: 113 competências sem registro da matrícula. Elaine: 102. Loyana: 100. Messias: 15. Não foi localizado novo concurso que explique esses lançamentos. Lacuna na folha não prova falta ao trabalho, abandono ou perda do cargo. É preciso conferir os assentamentos funcionais, atos de afastamento e retorno.","n"],["Ana Paula Henrique Pinho","113 competências · professora","Nomeação 053/1998 informada ao TCE. Em 2016, a Portaria 0423 unificou cargas e preservou a matrícula 0600652; a outra, 0648451, reaparece em fevereiro de 2026. A unificação pode explicar a lacuna cadastral. A Portaria 0072/2026 cedeu a professora a Cascavel até 31/12/2028, com pagamento por Acopiara e ressarcimento previsto. Falta conferir frequência, ressarcimento e histórico das matrículas.","n"],["Elaine Teixeira Feitosa Tavares","102 competências · professora","Expediente de origem 083/1998. Após registro complementar do FUNDEF em dezembro de 2017, reaparece na folha normal em agosto de 2026, na EEF Elodia Tavares, com 200 horas. De agosto a novembro: R$ 30.692,80 brutos. A sentença de 2020 restituiu imposto de renda, não ordenou reintegração. Requisições de 2024 indicavam que não era servidora pública; peças de 2026 a classificam como ativa. A divergência exige esclarecimento.","n"],["Loyana Democrática Lima Diniz","100 competências · vínculo efetivo","Expediente de nomeação 251/2009 informado ao TCE. A matrícula 0640641 consta em janeiro de 2017 e reaparece em julho de 2025. O nome também aparece em contrato temporário em março de 2024, encerrado em abril. Falta explicar a situação do cargo efetivo naquele intervalo e apresentar os atos que sustentam o lançamento de 2025.","n"],["Messias Pinheiro de Oliveira","Exoneração informada em 2014","O TCE informa ingresso por concurso em 2010 como auxiliar de farmácia e exoneração em abril de 2014, Portaria 138/2014. A íntegra do ato não foi localizada e a data de publicação declarada é anterior ao ato. Assumiu cargo efetivo em Iguatu em maio de 2014 e saiu em dezembro de 2015. Registros em Acopiara em 2017 e agosto de 2023 impedem afirmar ausência contínua desde 2014.","c"],["Messias · gestão Vilmar","Retorno à folha e gerência na Cultura","Em janeiro de 2025, após 15 competências observáveis sem registro, a matrícula efetiva 0644075 reaparece na Saúde com R$ 2.812,00 brutos. No mesmo mês, Vilmar assinou a Portaria 030/2025, nomeando Messias gerente de projetos na Cultura. Em fevereiro a folha do cargo efetivo indica Cultura. A nomeação em comissão não restabelece, por si só, cargo efetivo extinto. Falta esclarecer a base legal, a remuneração e a frequência.","c"],["Messias · 2025 e 2026","Duas exonerações e nova representação","A Portaria 0488/2025 encerrou a gerência com efeitos desde 1º/11/2025. A Portaria 0031/2026 formalizou a exoneração a pedido do efetivo em janeiro de 2026. Em 2025 representava o poder público no Conselho de Cultura; em julho de 2026 foi designado representante da sociedade civil em comissão do Cultura Viva. É preciso esclarecer os atos de representação e eventuais impedimentos.","c"],["Fiscalização e controle","Ministério Público cobrou documentos","A Notícia de Fato 01.2026.00037380-6 inclui Ana Paula e outros servidores. O MP requisitou fichas, lotações, horários e frequência; certidão de 24/11/2026 registra falta de resposta da Educação e Infraestrutura. Em outro processo, Vilmar e Ozemar foram condenados em primeiro grau por pagamentos sem contraprestação de 2013–2016 (dano de R$ 46.200); apelação pendente em 14/12/2026. Esse processo não prova irregularidade nos quatro vínculos atuais.","n"],["O que falta explicar","Quem autorizou e quem fiscalizou?","A Prefeitura deve apresentar concursos e posses, licenças, cessões, frequência, assentamentos e atos de retorno. A licença particular tem limite de três anos, prorrogável por mais três; abandono exige ausência intencional superior a 30 dias, apuração e defesa. Não é automático. Confira a reportagem e o caso Messias, com documentos. Não há conclusão de abandono ou pagamento indevido nesses quatro casos.","n"]];
+    return data.map(([secao,titulo,texto,t],i)=>({secao,titulo,texto,link:t==='c'?c:n,n:i+1,total:data.length,theme:'light',fonte:'Reportagem e documentos públicos'}));
+  }
 
   function articleSequence(x,link,allCases,allNews) {
-  const m=x.materia||{}, S=[], seen=new Set(), isNews=!!x.fato, kind=isNews?'noticia':'caso';
+  const m=x.materia||{}, candidates=[], seen=new Set(), isNews=!!x.fato;
   const clean=v=>typeof v==='string'?v.replace(/\s+/g,' ').trim():'';
   const flat=v=>Array.isArray(v)?v.flatMap(flat):typeof v==='string'?[clean(v)]:v&&typeof v==='object'?flat(v.paragrafos||v.texto||v.t||[]):[];
-  const chunks=(v,max=390)=>{const out=[];for(const p of flat(v)){let rest=p;while(rest.length>max){let end=rest.lastIndexOf('. ',max);if(end<max*.5)end=rest.lastIndexOf(' ',max);if(end<1)end=max;else if(rest[end]==='.')end++;out.push(rest.slice(0,end).trim());rest=rest.slice(end).trim();}if(rest)out.push(rest);}return out;};
-  const add=(secao,titulo,txt,url=link)=>{const p=clean(txt);const k=p.toLowerCase();if(!p||seen.has(k))return;seen.add(k);S.push({secao,titulo,texto:p,link:url,theme:'light'});};
-  const addText=(secao,titulo,v,url=link,limit=2)=>chunks(v).slice(0,limit).forEach((p,i)=>add(secao,titulo+(i?' · continuação':''),p,url));
-  addText('O que aconteceu','O achado principal',x.fato||x.resumo||m.intro,link,2);
-  addText('Contexto','Por que a questão merece atenção',m.problema,link,1);
+  const max=640;
+  const units=v=>flat(v).filter(p=>p&&!/^[a-z]\) /.test(p)).flatMap(p=>{
+    if(p.length<=max)return [p];
+    // Preserve sentence boundaries and the whole paragraph in consecutive candidates.
+    const sentences=p.match(/[^.!?]+(?:[.!?](?=\s|$)|$)|[^.!?]+[.!?]/g)||[p];
+    // Avoid splitting decimal numbers or initials; fall back to original if reconstruction differs.
+    const reconstructed=sentences.join('').replace(/\s+/g,' ').trim();
+    if(reconstructed!==p)return [];
+    const result=[];let b='';
+    for(const sentence of sentences){const t=sentence.trim();if(t.length>max)return [];if(b&&(b+' '+t).length>max){result.push(b);b='';}b+=(b?' ':'')+t;}if(b)result.push(b);
+    // Keep caveats attached, not separated into potentially misleading excerpts.
+    if(result.length>1&&/\b(não|depende|falta|hipótese|indício|recurso|pendente|por si só|exige)\b/i.test(p))return [];
+    return result;
+  });
+  const score=t=>Math.min(18,(t.match(/R\$\s*[\d.,]+|\b\d{1,2}\/\d{1,2}\/\d{2,4}\b|\b\d{4}\b|\b\d+(?:[,.]\d+)?\s*(?:%|milhões|mil|meses|anos|dias|famílias|servidores|competências|horas)\b/gi)||[]).length*3)+(/\b(portaria|contrato|edital|empenho|sentença|certidão|diário oficial|tribunal|ministério público|pagamento|licitação)\b/i.test(t)?5:0)+(/\b(não|falta|pendente|recurso|divergência|ressalva|depende)\b/i.test(t)?2:0);
+  const add=(secao,titulo,v,base,url=link,group=secao)=>{
+    units(v).forEach(p=>{let k=p.toLowerCase();if(seen.has(k))return;seen.add(k);candidates.push({secao,titulo,texto:p,link:url,theme:'light',group,rank:base+score(p),order:candidates.length});});
+  };
+  add('O achado principal','O que foi encontrado',m.problema||x.fato||x.resumo||m.intro,35,link,'intro');
   const fatos=flat(m.fatos_editoriais||x.o_que_aconteceu);
   const groups=x.estrutura_editorial?.grupos;
   if(Array.isArray(groups)&&groups.length){
-    for(const g of groups){const p=fatos.slice(g.de,g.ate+1).filter(t=>! /^[a-z]\) /.test(t));if(p.length)addText('Documentos e fatos',g.titulo,p,link,Math.min(2,Math.max(1,Math.floor(10/groups.length))));}
+    for(const g of groups){const title=g.titulo||'O que os documentos mostram';const generic=/constituição|regra.concurso|fundamento jurídico|como os dados|metodologia|o que diz a lei/i.test(title);add('Documentos e fatos',title,fatos.slice(g.de,g.ate+1),generic?10:31,link,'fato:'+g.id);}
   }else{
-    let heading='O que os documentos mostram', blocks=[];
-    for(const p of fatos){if(/^[a-z]\) /.test(p)){heading=p.replace(/^[a-z]\) /,'');continue;}blocks.push({heading,p});}
-    // Distribuição pelo começo, meio e fim, sem inventar sínteses ou alterar qualificadores.
-    const limit=blocks.length<=8?blocks.length:8;
-    for(let i=0;i<limit;i++){const b=blocks[Math.floor(i*blocks.length/limit)];addText('Documentos e fatos',b.heading,b.p,link,1);}
+    let heading='O que os documentos mostram',idx=0;for(const p of fatos){if(/^[a-z]\) /.test(p)){heading=p.replace(/^[a-z]\) /,'');idx++;continue;}const generic=/constituição|entenda por que|o que diz a lei/i.test(heading);add('Documentos e fatos',heading,p,generic?10:31,link,'fato:'+idx);}
   }
-  const law=x.entenda_regra?.paragrafos||m.consequencias||x.o_que_diz_a_lei;
-  addText('O que diz a regra',x.entenda_regra?.titulo||'Fundamento e consequências',law,link,2);
-  if(!law&&m.direitos?.length)addText('Direitos','Direitos e normas',m.direitos,link,1);
-  addText('Impacto público','Por que isso importa',m.impactos_editoriais?.populacao||m.efeitos_coletivos||x.por_que_importa,link,1);
-  addText('Recursos públicos','Destinação e execução',m.destino_recursos||m.efeitos_bem_publico,link,1);
-  addText('Providências','Medidas já tomadas',m.tomadas,link,1);
+  add('Impacto público','Consequências para a população',m.impactos_editoriais?.populacao||m.efeitos_coletivos||x.por_que_importa,23);
+  add('Recursos públicos','Destinação dos recursos',m.destino_recursos||m.efeitos_bem_publico,26);
+  add('Providências','Medidas já tomadas',m.tomadas,28);
   const related=isNews?(x.casos||[]).map(id=>allCases.find(c=>c.id===id)).filter(Boolean):allNews.filter(n=>(n.casos||[]).includes(x.id));
-  for(const rel of related.slice(0,3)){const relLink=shareLink((isNews?'caso/':'noticia/')+rel.id);addText(isNews?'Caso relacionado':'Notícia relacionada',rel.titulo,rel.resumo||rel.fato||rel.subtitulo,relLink,1);}
-  addText('O que falta saber','Questões ainda abertas',x.perguntas||x.o_que_falta_explicar||m.cabiveis,link,2);
-  addText('Análise e ressalvas',m.leitura_editorial?.titulo||'Conclusão da apuração',m.leitura_editorial?.paragrafos||m.conclusao||x.analise,link,2);
-  add('Confira as fontes','Leia a publicação completa','Acesse o texto integral, os documentos disponíveis, as ressalvas e os casos relacionados no portal. A situação de cada achado deve ser lida no contexto da publicação.',link);
-  return S;
+  for(const rel of related.slice(0,3))add(isNews?'Caso relacionado':'Notícia relacionada',rel.titulo,rel.resumo||rel.fato||rel.subtitulo,24,shareLink((isNews?'caso/':'noticia/')+rel.id),'rel:'+rel.id);
+  add('Questões abertas','O que falta esclarecer',x.perguntas||x.o_que_falta_explicar||m.cabiveis,29,link,'pendente');
+  add('Análise e ressalvas',m.leitura_editorial?.titulo||'Conclusão da apuração',m.conclusao||m.leitura_editorial?.paragrafos||x.analise,30,link,'ressalva');
+  add('Regra aplicada','Fundamento diretamente relacionado',x.entenda_regra?.paragrafos||x.o_que_diz_a_lei,9,link,'regra');
+  const sort=(a,b)=>b.rank-a.rank||a.order-b.order;
+  const selected=[], used=new Set();
+  const pick=v=>{if(v&&!used.has(v.order)&&selected.length<9){selected.push(v);used.add(v.order);}};
+  const best=g=>candidates.filter(v=>v.group===g).sort(sort)[0];
+  // Reserve concrete findings and closing caveats, then distribute among substantive sections.
+  pick(best('intro'));
+  pick(best('pendente'));pick(best('ressalva'));
+  const pool=candidates.filter(v=>v.group!=='regra'&&!used.has(v.order)).sort(sort);
+  const groupsUsed=new Set(selected.map(v=>v.group));
+  for(const v of pool){if(!groupsUsed.has(v.group)){pick(v);groupsUsed.add(v.group);}}
+  for(const v of pool)pick(v);
+  if(selected.length<4)for(const v of candidates.filter(v=>v.group==='regra').sort(sort))pick(v);
+  const order=(v)=>v.group==='intro'?-2:v.group==='pendente'?10000:v.group==='ressalva'?10001:v.order;
+  selected.sort((a,b)=>order(a)-order(b));
+  // Merge adjacent complete paragraphs from the same section where space permits.
+  const result=[];
+  for(const v of selected){const prev=result[result.length-1];if(prev&&prev.group===v.group&&prev.link===v.link&&prev.texto.length+v.texto.length+2<=640){prev.texto+='\n\n'+v.texto;}else result.push({...v});}
+  return result.map(({group,rank,order,...v})=>v);
+}
+
+  function editorialCaption(x,url,slides,extraLinks,special) {
+  const clean=t=>String(t||'').replace(/\s+/g,' ').trim();
+  const title=special?special[0].titulo:x.titulo;
+  const ending='Leia a publicação completa e confira as fontes:\n'+url+(extraLinks?'\n\nPublicações relacionadas:\n'+extraLinks:'')+'\n\nAcopiara Transparente';
+  const limit=2200-ending.length-2;
+  const intro=special?'A apuração compara folhas, atos de pessoal, registros do TCE e documentos judiciais. Quatro vínculos efetivos reaparecem em 2025 e 2026. Não há conclusão de abandono ou pagamento indevido.':clean(x.fato||x.resumo||x.materia?.intro);
+  let body=title+'\n\n'+intro;
+  if(body.length>limit){const cut=body.lastIndexOf('. ',limit);body=cut>title.length?body.slice(0,cut+1):title;}
+  // Use complete sentences/paragraphs; retain source qualifications and prioritize concrete data.
+  const items=special?[
+    'Ana Paula: 113 competências da matrícula substituída; unificação em 2016 e cessão a Cascavel até 2028. Elaine: 102 competências; R$ 30.692,80 brutos entre agosto e novembro de 2026 e sentença tributária sem ordem de reintegração.',
+    'Loyana: 100 competências e registro de contrato temporário em 2024. Messias: exoneração informada em 2014, registros intermediários e retorno da matrícula efetiva em janeiro de 2025 (15 competências), com R$ 2.812,00 brutos e nomeação para gerência na Cultura.',
+    'O Estatuto prevê licença particular de até seis anos, nas condições legais; ausência intencional superior a 30 dias exige apuração e defesa. Se o vínculo foi validamente extinto, novo ingresso ou hipótese legal de retorno deve ser demonstrado.',
+    'O MP requisitou documentos em investigação que inclui Ana Paula; certidão de 24/11/2026 indica falta de resposta de Educação e Infraestrutura. As folhas não demonstram ausência física: é necessário conferir frequência, licenças, cessões, atos de retorno e a base da remuneração.',
+    'Agosto de 2024 foi excluído dos intervalos que atravessam o mês por cobertura insuficiente. Os valores referem-se a proventos brutos registrados em folha.'
+  ]:slides.map(v=>v.texto);
+  for(const p of items){const t=clean(p);if(t&&!body.includes(t)&&body.length+2+t.length<=limit)body+='\n\n'+t;}
+  return body+'\n\n'+ending;
 }
 
   function slidesDe(x, link) {
@@ -1302,9 +1325,9 @@
     const it = shareItem(x), m = $('#modal'); let fmt = 'story';
     const url = 'https://' + it.link;
     const special = efetivosSequence(x);
-    const relatedLinks = special ? [...new Set(special.map(s=>s.link))] : x.shareType === 'page' ? [] : [...new Set(slidesDe(x,it.link).map(s=>s.link))];
+    const relatedLinks = special ? [...new Set(special.map(s=>s.link))] : x.shareType === 'page' ? [] : [...new Set([...slidesDe(x,it.link).map(s=>s.link),...(x.casos||[]).map(id=>shareLink('caso/'+id))])];
     const extraLinks = relatedLinks.filter(l=>l!==it.link).slice(0,3).map(l=>'https://'+l).join('\n');
-    const caption = extraLinks ? feedCaption(x, url).split('\n\nLeia a publicação e confira as fontes:')[0].slice(0, 1650 - extraLinks.length).trimEnd() + '\n\nLeia a publicação e confira as fontes:\n' + url + '\n\nPublicações relacionadas:\n' + extraLinks + '\n\nAcopiara Transparente' : feedCaption(x, url);
+    const caption = x.shareType==='page' ? feedCaption(x,url) : editorialCaption(x,url,special||slidesDe(x,it.link),extraLinks,special);
     const sharePage = p || (x.shareType === 'page' ? (x.route || 'inicio').split('?')[0] : '');
     const recordShare = mode => sharePage ? API.share(sharePage, mode) : Promise.resolve({ off: true });
     m.innerHTML = `<div class="in" role="dialog" aria-label="Compartilhar"><div class="mh"><h3>Compartilhar</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><div class="share">
