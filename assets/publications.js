@@ -35,7 +35,8 @@ window.PUBLICATIONS = (() => {
     actions.append(download);
     const annex = item.withSources;
     const hasSources = annex && filePath(annex.pdf) && annex.documents?.length;
-    if (hasSources) actions.append(editionLink(annex, 'Baixar PDF com fontes', 'btn ghost'));
+    if (hasSources) actions.append(editionLink(annex, annex.editionNote ? 'Baixar edição histórica com fontes' : 'Baixar PDF com fontes', 'btn ghost'));
+    if (item.editionNote) info.textContent += ' · ' + item.editionNote;
     const message=document.createElement('p');message.className='document-export-status muted';message.setAttribute('role','status');
     if(!inline && navigator.share && navigator.canShare){
       const button=document.createElement('button');button.type='button';button.className='btn ghost';button.textContent='Preparar PDF para enviar';
