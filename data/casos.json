@@ -9,9 +9,9 @@
       "inicio": "2014-04-24",
       "fim": "2026-01-13"
     },
-    "titulo": "Servidor concursado volta à folha na gestão Vilmar quase 11 anos após exoneração registrada",
-    "subtitulo": "A Prefeitura voltou a registrar Messias como servidor efetivo em janeiro de 2025, sem que a investigação tenha localizado ato administrativo ou decisão judicial que fundamentasse seu retorno.",
-    "resumo": "Na gestão Vilmar, a matrícula efetiva de Messias Pinheiro de Oliveira voltou à folha em janeiro de 2025, no mesmo mês em que o prefeito o nomeou gerente na Cultura. O Município já havia informado uma exoneração em 2014. O histórico funcional precisa esclarecer a validade do vínculo e os lançamentos de 2025 e 2026.",
+    "titulo": "Messias voltou à folha na gestão Vilmar sem esclarecimento documental dos afastamentos anteriores",
+    "subtitulo": "Concurso, exoneração informada em 2014, registros intermediários e nova exoneração em 2026 exigem apuração de eventual abandono e do fundamento dos lançamentos atuais.",
+    "resumo": "A matrícula efetiva de auxiliar de farmácia reapareceu em janeiro de 2025, no mês da nomeação em comissão na Cultura. O cadastro informa ingresso por concurso em 2010 e exoneração em 2014, mas os registros intermediários impedem afirmar ausência contínua. Não foram localizados documentos suficientes para explicar os afastamentos e os lançamentos em 2025–2026.",
     "status": "indício a apurar",
     "pessoas": [
       {
@@ -29,6 +29,8 @@
       "A Prefeitura precisa apresentar o fundamento do lançamento de janeiro de 2025, a movimentação da matrícula da Saúde à Cultura e a base da remuneração durante a gerência. O RH deve identificar quem validou o lançamento e qual chefia atestou a frequência. Em 13 de janeiro de 2026, a Portaria 0031/2026 formalizou a exoneração a pedido do cargo efetivo.",
       "a) Entenda por que o retorno sem fundamento legal é irregular",
       "Imagine duas pessoas: uma estuda, presta concurso e espera a convocação para trabalhar na Prefeitura; a outra já foi concursada, mas perdeu validamente o cargo. A aprovação antiga não é um passe livre para voltar quando quiser. A Constituição, no art. 37, II, exige concurso para a investidura efetiva. Se o vínculo realmente acabou, a Prefeitura não pode simplesmente recolocar o ex-servidor na folha como efetivo, sem novo ingresso regular ou uma hipótese legal de retorno. Isso contornaria a regra do concurso e poderia ocupar uma vaga que deveria ser preenchida segundo as regras legais.",
+      "O Estatuto municipal distingue ausência autorizada de abandono. Os arts. 105–107 permitem licença particular sem remuneração ao servidor estável por três anos, prorrogável uma vez por igual período; nova licença exige intervalo de dois anos após a prorrogação. Assim, uma única licença particular não explica lacuna contínua superior a seis anos. Outros fundamentos podem existir, como cessão formal (art. 115), afastamento para outro cargo efetivo inacumulável nas condições do art. 116, acompanhamento de cônjuge (art. 102) ou estudo e missão no exterior (art. 118). Cada hipótese exige conferência dos requisitos e atos correspondentes. A ausência intencional superior a 30 dias consecutivos caracteriza abandono (arts. 157, II, e 163); o art. 164 trata da inassiduidade habitual. O art. 169 impõe apuração imediata da irregularidade conhecida, observados o procedimento, a defesa e a prescrição (arts. 165 e 168). O art. 198 restringe exoneração a pedido durante processo disciplinar. O abandono não extingue automaticamente o vínculo e a lacuna na folha não prova falta ao serviço. Não foi localizado conjunto documental suficiente para justificar integralmente os intervalos investigados. O Município precisa identificar os atos de ingresso, afastamento, prorrogação, exercício e retorno e os responsáveis pela validação dos lançamentos.",
+      "O concurso nº 001/2009, com provas em 2010, é uma pista para a origem do cargo; o cadastro do TCE informa ingresso por concurso em 2010. A relação nominal e a data exata de admissão não foram confirmadas. A hipótese de afastamento do art. 116 para o cargo de Iguatu precisa ser demonstrada com requerimento, concessão e registros semestrais. A exoneração de janeiro de 2026 não comprova abandono nem sana irregularidade anterior; é preciso apurar se havia procedimento disciplinar pendente, para aplicação do art. 198.",
       "Há diferença entre afastamento e perda do cargo. Quem está em licença, cessão ou afastamento autorizado pode conservar o vínculo e retornar regularmente. Quem falta intencionalmente por mais de 30 dias consecutivos pode responder por abandono e sofrer demissão, conforme os arts. 157, II, 163 e 165 do Estatuto de Acopiara (Lei 1.205/2003). A perda por abandono não é automática: exige apuração, defesa e decisão, observados os prazos legais.",
       "O Estatuto prevê caminhos específicos para o retorno, como reintegração após invalidação da demissão (art. 39), recondução do servidor estável nas hipóteses do art. 40 e aproveitamento de servidor em disponibilidade (art. 41). O art. 44 trata das causas de vacância. Além disso, o art. 25 exige o registro da interrupção e do reinício do exercício nos assentamentos funcionais. É esse histórico, e não apenas o número da matrícula, que permite saber se o retorno é regular.",
       "Por que isso importa para quem mora em Acopiara? Se a Prefeitura reativa um cargo que já estava legalmente vago sem fundamento válido, pode comprometer a igualdade de acesso ao serviço público e destinar dinheiro da população a uma remuneração sem vínculo regular. Se também não houver exercício ou afastamento remunerado autorizado, existe risco de pagamento sem contraprestação. Esses são riscos a investigar, não conclusões sobre as pessoas citadas.",
@@ -320,6 +322,11 @@
         "tipo": "documento oficial",
         "titulo": "Lei municipal 2.221/2024, Sistema Municipal de Cultura",
         "url": "https://www.diariomunicipal.com.br/aprece/materia/8B428B6A"
+      },
+      {
+        "tipo": "Estatuto municipal",
+        "titulo": "Lei 1.205/2003 — concurso, licenças, abandono, prescrição e apuração",
+        "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_7755_2011-03-15_4b61b6e97d694bcf1c6fe2b9a092a00f.pdf&m=sigpub.publicacao"
       }
     ],
     "relacionados": [
@@ -328,13 +335,18 @@
       "editais-comissoes-cultura-acopiara"
     ],
     "o_que_falta_explicar": [
+      "Apresentar edital, resultado nominal, nomeação, termo de posse e data de início de exercício de cada vínculo, com histórico de todas as matrículas.",
+      "Apresentar atos e processos de licença, cessão ou afastamento, datas, prorrogações e registros de retorno, esclarecendo cada intervalo e os requisitos dos arts. 102, 105–107, 115, 116 e 118 quando invocados.",
+      "Apresentar frequência e lotação durante os intervalos; informar se houve apuração de abandono ou inassiduidade, ciência da autoridade, procedimento, decisão e eventual prescrição; justificar a ausência de apuração quando cabível.",
+      "Identificar os agentes que autorizaram e validaram a reinclusão em 2025–2026, o fundamento legal, rubricas, frequência e eventuais pagamentos indevidos, com apuração e ressarcimento quando demonstrados.",
       "Identificar quem autorizou o lançamento de janeiro de 2025 e apresentar o documento de origem, as rubricas e a opção remuneratória adotada durante a gerência.",
       "Apresentar o ato de movimentação da matrícula de auxiliar de farmácia da Saúde para a Cultura e indicar a unidade, a chefia que atestou a frequência e os registros de exercício em 2025.",
       "Apresentar a Portaria 138/2014 na íntegra, a prova de publicação ou afixação e o pedido ou processo de origem. Explicar a data de publicação que o Município informou ao TCE.",
       "Apresentar o histórico funcional e os atos que demonstram a validade do vínculo efetivo em janeiro de 2025, inclusive eventual restabelecimento anterior, e os registros de remuneração e frequência até a exoneração de janeiro de 2026.",
       "Informar se foi requerido e concedido afastamento para o cargo de Iguatu nos termos do art. 116, com os registros de estabilidade e as comunicações periódicas, ou se ocorreu vacância definitiva.",
       "Apresentar as folhas analíticas, rubricas e frequência de novembro de 2025 a janeiro de 2026, inclusive eventual pagamento após a exoneração retroativa e situação do cargo efetivo.",
-      "Apresentar os atos de designação e substituição do representante do poder público no Conselho de Cultura, identificação da representação civil na comissão de julho de 2026, atas, avaliações e declarações de impedimento."
+      "Apresentar os atos de designação e substituição do representante do poder público no Conselho de Cultura, identificação da representação civil na comissão de julho de 2026, atas, avaliações e declarações de impedimento.",
+      "Informar se havia processo disciplinar pendente em janeiro de 2026, quando foi concedida exoneração a pedido, e apresentar o processo de origem."
     ],
     "numeros": [
       {
@@ -351,8 +363,8 @@
       }
     ],
     "materia": {
-      "intro": "A gestão Vilmar voltou a registrar a matrícula de auxiliar de farmácia de Messias em janeiro de 2025, no mesmo mês em que o prefeito o nomeou gerente na Cultura. A exoneração a pedido do cargo efetivo foi formalizada em janeiro de 2026. A investigação busca saber por que o vínculo efetivo constava na folha dessa gestão e como foram autorizados remuneração, lotação e exercício.",
-      "problema": "A Portaria 030/2025 mostra a assinatura do prefeito e a função em comissão. As fichas de janeiro e fevereiro mostram a matrícula efetiva em duas secretarias. Nas fontes públicas consultadas, a apuração ainda não localizou o registro que autorizou o lançamento de janeiro, a base remuneratória durante a gerência ou o ato que levou a matrícula à Cultura.",
+      "intro": "A matrícula efetiva de auxiliar de farmácia reapareceu em janeiro de 2025, no mês da nomeação em comissão na Cultura. O cadastro informa ingresso por concurso em 2010 e exoneração em 2014, mas os registros intermediários impedem afirmar ausência contínua. Não foram localizados documentos suficientes para explicar os afastamentos e os lançamentos em 2025–2026.",
+      "problema": "O Estatuto municipal distingue ausência autorizada de abandono. Os arts. 105–107 permitem licença particular sem remuneração ao servidor estável por três anos, prorrogável uma vez por igual período; nova licença exige intervalo de dois anos após a prorrogação. Assim, uma única licença particular não explica lacuna contínua superior a seis anos. Outros fundamentos podem existir, como cessão formal (art. 115), afastamento para outro cargo efetivo inacumulável nas condições do art. 116, acompanhamento de cônjuge (art. 102) ou estudo e missão no exterior (art. 118). Cada hipótese exige conferência dos requisitos e atos correspondentes. A ausência intencional superior a 30 dias consecutivos caracteriza abandono (arts. 157, II, e 163); o art. 164 trata da inassiduidade habitual. O art. 169 impõe apuração imediata da irregularidade conhecida, observados o procedimento, a defesa e a prescrição (arts. 165 e 168). O art. 198 restringe exoneração a pedido durante processo disciplinar. O abandono não extingue automaticamente o vínculo e a lacuna na folha não prova falta ao serviço. Não foi localizado conjunto documental suficiente para justificar integralmente os intervalos investigados. O Município precisa identificar os atos de ingresso, afastamento, prorrogação, exercício e retorno e os responsáveis pela validação dos lançamentos.",
       "responsabilidade": "Francisco Vilmar Félix Martins assinou a nomeação de gerente na Cultura. A Prefeitura lançou os proventos do cargo efetivo. Cabe ao RH identificar quem autorizou o lançamento e a mudança de lotação. As secretarias de Saúde e Cultura devem indicar quem acompanhou e atestou o exercício.",
       "destino_recursos": {
         "previsto": "A folha registra remuneração vinculada ao cargo efetivo de auxiliar de farmácia. A lotação, o ato de movimentação, as rubricas e os registros de exercício permitem identificar a qual atividade o lançamento corresponde.",
@@ -398,9 +410,9 @@
     },
     "noticia_de_fato": {
       "revisada": true,
-      "fatos": "Em janeiro de 2025, a Prefeitura registrou a matrícula efetiva 0644075 de Messias Pinheiro de Oliveira, auxiliar de farmácia, com R$ 2.812,00 em proventos, no mês da nomeação em comissão na Cultura. A ficha de fevereiro indica lotação na Cultura. Em 13 de janeiro de 2026, foi formalizada exoneração a pedido do cargo efetivo. Há registro de exoneração informada ao TCE em 2014 e registros intermediários. Solicita-se apuração da situação jurídica do vínculo e da remuneração, lotação e frequência em 2025 e 2026.",
-      "limites": "A portaria identifica a função de gerência e a autoridade que assinou a nomeação. A folha evidencia os lançamentos do cargo efetivo. A apuração de exercício, responsabilidade pela folha e enquadramento funcional depende dos atos, rubricas, frequência e manifestações dos envolvidos.",
-      "fundamentos": "Constituição Federal, arts. 37, II, e 41; Lei Municipal 1.205/2003, arts. 25, 39, 40, 44, 45 e 116."
+      "fatos": "Em janeiro de 2025, a Prefeitura registrou a matrícula efetiva 0644075 de Messias Pinheiro de Oliveira, auxiliar de farmácia, com R$ 2.812,00 em proventos, no mês da nomeação em comissão na Cultura. A ficha de fevereiro indica lotação na Cultura. Em 13 de janeiro de 2026, foi formalizada exoneração a pedido do cargo efetivo. Há registro de exoneração informada ao TCE em 2014 e registros intermediários. Solicita-se apuração da situação jurídica do vínculo e da remuneração, lotação e frequência em 2025 e 2026. Solicita-se, ainda, apuração dos concursos originais, dos afastamentos autorizados e respectivos limites, do eventual abandono ou inassiduidade, do dever de apuração e dos responsáveis pelos lançamentos em 2025–2026.",
+      "limites": "A portaria identifica a função de gerência e a autoridade que assinou a nomeação. A folha evidencia os lançamentos do cargo efetivo. A apuração de exercício, responsabilidade pela folha e enquadramento funcional depende dos atos, rubricas, frequência e manifestações dos envolvidos. Não foi localizado conjunto documental suficiente para explicar integralmente os intervalos. Ausência de matrícula não equivale à ausência de exercício; eventual responsabilidade exige prova e contraditório.",
+      "fundamentos": "Constituição Federal, arts. 37, II, e 41; Lei Municipal 1.205/2003, arts. 12, 14, 25, 39–45, 102, 105–107, 115, 116, 118, 157, II, 163–165, 168, 169 e 198, conforme aplicáveis."
     }
   },
   {
