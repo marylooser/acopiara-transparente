@@ -2,8 +2,8 @@
   {
     "id": "servidores-efetivos-folha-acopiara-2025-2026",
     "data": "2026-12-14",
-    "titulo": "39 servidores efetivos voltam à folha de Acopiara após lacunas de até 9 anos e 5 meses",
-    "subtitulo": "Na gestão Vilmar, dez matrículas voltaram à folha após pelo menos 12 competências sem registro localizado. Nos casos ainda sem explicação documental, a Prefeitura deve dizer por que as matrículas ficaram fora da folha e o que autorizou os novos lançamentos.",
+    "titulo": "Oito matrículas de efetivos voltam à folha de Acopiara após lacunas de mais de dois anos",
+    "subtitulo": "Três intervalos superam oito anos. A Prefeitura precisa esclarecer a situação dos cargos e a base dos lançamentos de 2025 e 2026. O caso Messias inclui ainda uma exoneração registrada em 2014.",
     "veiculo": "Portal da folha de Acopiara, TCE-CE e MPCE",
     "url": "https://www.acopiara.ce.gov.br/folhadepagamento.php?ANO=2026",
     "cena": "Servidores e folha",
@@ -12,19 +12,19 @@
       "Servidores efetivos",
       "Fiscalização"
     ],
-    "fato": "De janeiro de 2025 a outubro de 2026, 39 servidores efetivos voltaram a constar na folha com a mesma matrícula. O maior intervalo sem registro localizado equivale a 9 anos e 5 meses.",
+    "fato": "O cruzamento das folhas e dos registros históricos identificou oito matrículas de servidores efetivos com mais de dois anos de competências sem registro de folha localizado antes de reaparecerem em 2025 ou 2026. As três maiores lacunas são de Ana Paula Henrique Pinho, Elaine Teixeira Feitosa Tavares e Loyana Democrática Lima Diniz.",
     "numeros": [
       {
-        "n": "39",
-        "t": "servidores na mesma matrícula"
+        "n": "8",
+        "t": "matrículas com mais de dois anos de lacuna observável"
       },
       {
-        "n": "42",
-        "t": "reaparecimentos em folha"
+        "n": "3",
+        "t": "lacunas superiores a oito anos"
       },
       {
-        "n": "9 anos e 5 meses",
-        "t": "maior lacuna observável da mesma matrícula"
+        "n": "113",
+        "t": "competências na maior lacuna de matrícula"
       }
     ],
     "casos": [
@@ -40,89 +40,79 @@
           "id": "lancamentos",
           "titulo": "O que a gestão atual lançou na folha",
           "de": 0,
-          "ate": 5
+          "ate": 3
         },
         {
-          "id": "messias",
-          "titulo": "Messias voltou à mesma matrícula em 2017 e 2025",
-          "de": 6,
+          "id": "ana-paula",
+          "titulo": "Ana Paula e a matrícula substituída em 2016",
+          "de": 4,
           "ate": 9
         },
         {
           "id": "elaine",
-          "titulo": "Elaine · dez anos de registros com naturezas diferentes",
+          "titulo": "Elaine e os registros funcionais contraditórios",
           "de": 10,
-          "ate": 14
+          "ate": 15
         },
         {
-          "id": "ministerio-publico",
-          "titulo": "Os casos que já chegaram ao Ministério Público",
-          "de": 15,
-          "ate": 25
+          "id": "messias",
+          "titulo": "Messias e o retorno após exoneração registrada",
+          "de": 16,
+          "ate": 20
         },
         {
           "id": "outros-casos",
-          "titulo": "Outros casos que exigem respostas do RH",
-          "de": 26,
-          "ate": 37
+          "titulo": "Outras cinco matrículas que exigem conferência",
+          "de": 21,
+          "ate": 29
         },
         {
-          "id": "sentenca",
-          "titulo": "O que a Justiça considerou provado em outro processo",
-          "de": 38,
-          "ate": 43
+          "id": "relacao",
+          "titulo": "Oito lacunas superiores a dois anos",
+          "de": 30,
+          "ate": 30,
+          "quadros": [
+            1
+          ]
+        },
+        {
+          "id": "frequencia",
+          "titulo": "Por que conferir o efetivo exercício",
+          "de": 31,
+          "ate": 36
         },
         {
           "id": "responsabilidades",
           "titulo": "Quem está envolvido",
-          "de": 44,
-          "ate": 47
+          "de": 37,
+          "ate": 39
         },
         {
           "id": "destinacao",
           "titulo": "Para onde deveria ir o dinheiro?",
-          "de": 48,
-          "ate": 49
+          "de": 40,
+          "ate": 40
         },
         {
           "id": "documentos-cobrados",
           "titulo": "O que Acopiara precisa apresentar",
-          "de": 50,
+          "de": 41,
+          "ate": 41,
           "quadros": [
             0
-          ],
-          "ate": 51
-        },
-        {
-          "id": "relacao-completa",
-          "titulo": "Todos os reaparecimentos na mesma matrícula",
-          "de": 52,
-          "quadros": [
-            1,
-            2
-          ],
-          "ate": 53
-        },
-        {
-          "id": "concursos",
-          "titulo": "Seis novos ingressos por concurso",
-          "de": 54,
-          "quadros": [
-            3
-          ],
-          "ate": 55
+          ]
         },
         {
           "id": "metodo",
           "titulo": "Como os dados foram conferidos",
-          "de": 56,
-          "ate": 58
+          "de": 42,
+          "ate": 44
         }
       ]
     },
     "quadros_dados": [
       {
-        "titulo": "Pedidos por caso",
+        "titulo": "Documentos a cobrar",
         "linhas": [
           [
             "Caso",
@@ -141,17 +131,13 @@
             "Histórico da unificação e da alteração cadastral, termo de cooperação da cessão, matrícula usada, documentos de exercício em Cascavel e comprovantes de ressarcimento a Acopiara."
           ],
           [
-            "Frequência sob apuração no MP",
-            "Cópia das respostas posteriores, se existentes, aos ofícios 0663 e 0666. Fichas funcionais, lotação, horários, controle da frequência e identificação de quem atestou o exercício."
-          ],
-          [
-            "Jornadas da Saúde",
-            "Contratos e escalas por unidade, com registros de frequência que permitam cotejar horários e pagamentos."
+            "Loyana e demais matrículas",
+            "Assentamentos funcionais, atos de afastamento, vacância ou retorno, lotação, frequência e folhas analíticas; nos casos de cessão, termo e ressarcimento."
           ]
         ]
       },
       {
-        "titulo": "2025",
+        "titulo": "Matrículas com mais de dois anos de lacuna observável",
         "linhas": [
           [
             "Servidor e matrícula",
@@ -159,235 +145,6 @@
             "Folha em que reapareceu",
             "Competências sem registro",
             "O que os documentos mostram"
-          ],
-          [
-            "Joao Joab Matias de Sousa · 0528099",
-            "12/2024 · 13º",
-            "01/2025",
-            "0",
-            "Verificação pontual. O portal registra 13º na matrícula efetiva e outro registro com o mesmo nome em dezembro de 2024."
-          ],
-          [
-            "Mardonio Cunha de Medeiros · 0660909",
-            "06/2024 · Normal",
-            "01/2025",
-            "5",
-            "Verificação pontual. Dois intervalos na mesma matrícula. O segundo contém folha complementar em março de 2025."
-          ],
-          [
-            "Marianne Ferreira Duarte · 0645656",
-            "12/2024 · 13º",
-            "01/2025",
-            "0",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar."
-          ],
-          [
-            "Messias Pinheiro de Oliveira · 0644075",
-            "08/2023 · Normal",
-            "01/2025",
-            "15",
-            "Prioridade alta. Intervalo de 15 competências. Em janeiro de 2025, a portaria nomeia para gerência em comissão e a folha volta a registrar a matrícula efetiva de auxiliar de farmácia. Exoneração a pedido do cargo efetivo em 13/01/2026. Ato ou fonte"
-          ],
-          [
-            "Ana Patricia Lima Duarte · 0640135",
-            "12/2024 · Normal",
-            "02/2025",
-            "1",
-            "Conferência de rotina. Intervalo curto na folha consultada, com lançamento anterior e retorno na mesma matrícula."
-          ],
-          [
-            "Camila Machado Pinheiro · 0666068",
-            "12/2024 · Normal",
-            "02/2025",
-            "1",
-            "Conferência de rotina. Intervalo curto na folha consultada, com lançamento anterior e retorno na mesma matrícula."
-          ],
-          [
-            "Camylla Aparecida Moreira Ribeiro · 0644084",
-            "12/2023 · Normal",
-            "02/2025",
-            "12",
-            "Prioridade alta. A matrícula de auxiliar de farmácia aparece em fevereiro de 2025 com R$ 94,13. Outras matrículas de enfermagem aparecem em dezembro de 2024 e em 2026. A nomeação de 2026 é por concurso e se refere à enfermagem. Ato ou fonte"
-          ],
-          [
-            "Douglas Teixeira de Sousa · 0420000",
-            "12/2024 · Normal",
-            "02/2025",
-            "1",
-            "Verificação pontual. Um mês sem folha normal entre dezembro de 2024 e fevereiro de 2025. Há apuração do MPCE sobre frequência em período posterior. Ato ou fonte"
-          ],
-          [
-            "Maria Ivanuza Viana · 0645772",
-            "12/2024 · Normal",
-            "02/2025",
-            "1",
-            "Conferência de rotina. Intervalo curto na folha consultada, com lançamento anterior e retorno na mesma matrícula."
-          ],
-          [
-            "Zenilda Josielle Matos Guilherme · 0420255",
-            "12/2024 · Normal",
-            "02/2025",
-            "1",
-            "Verificação pontual. Um mês sem folha normal entre dezembro de 2024 e fevereiro de 2025. Há apuração do MPCE sobre frequência em período posterior. Ato ou fonte"
-          ],
-          [
-            "Edivania Freitas de Oliveira · 0665704",
-            "12/2024 · 13º",
-            "03/2025",
-            "2",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar."
-          ],
-          [
-            "Maria Artemisia Alves Holanda · 0643824",
-            "12/2024 · 13º",
-            "03/2025",
-            "2",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar."
-          ],
-          [
-            "Kalel Saldanha Araujo · 0667714",
-            "03/2025 · Complementar",
-            "04/2025",
-            "0",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar."
-          ],
-          [
-            "Katiuscia Moreira de Oliveira · 0647507",
-            "04/2022 · Normal",
-            "04/2025",
-            "34",
-            "Verificação pontual. Portaria 0281/2025 registra cessão a Fortaleza desde 02/04/2025, mês do reaparecimento, com ressarcimento previsto. A situação do vínculo durante a lacuna anterior segue em aberto. Ato ou fonte"
-          ],
-          [
-            "Mardonio Cunha de Medeiros · 0660909",
-            "03/2025 · Complementar",
-            "04/2025",
-            "0",
-            "Verificação pontual. Dois intervalos na mesma matrícula. O segundo contém folha complementar em março de 2025."
-          ],
-          [
-            "Maria Lidiane Camilo Martins Silva · 0635307",
-            "03/2025 · Portal antigo",
-            "04/2025",
-            "0",
-            "Verificação pontual. A mesma matrícula aparece no portal antigo em março de 2025, com proventos de R$ 3.390,20. Também há registro com o mesmo nome sob outra matrícula em dezembro de 2024."
-          ],
-          [
-            "Maria das Dores de Souza · 0635094",
-            "03/2025 · Portal antigo",
-            "04/2025",
-            "0",
-            "Verificação pontual. A mesma matrícula aparece no portal antigo em março de 2025, com proventos de R$ 3.036,00. A folha normal atual só volta a trazê-la em abril."
-          ],
-          [
-            "Antonio Rodrigues de Souza · 0645993",
-            "01/2025 · Normal",
-            "06/2025",
-            "4",
-            "Verificação pontual. Quatro ou mais competências sem novo lançamento encontrado da mesma matrícula."
-          ],
-          [
-            "Cristianne Cunha da Silva · 0635245",
-            "05/2022 · Normal",
-            "06/2025",
-            "35",
-            "Prioridade alta. Intervalo de 35 competências observáveis sem registro da matrícula ou do nome nas folhas consultadas."
-          ],
-          [
-            "Francisco Faustino de Araujo Filho · 0642783",
-            "05/2025 · Complementar",
-            "06/2025",
-            "0",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar."
-          ],
-          [
-            "Loyana Democratica Lima Diniz · 0640641",
-            "01/2017 · Normal",
-            "07/2025",
-            "100",
-            "Prioridade alta. A matrícula efetiva ficou 100 competências observáveis sem registro. Há ocorrência com o mesmo nome em matrícula temporária em março de 2024. Ato ou fonte"
-          ],
-          [
-            "Antonio Rafael Guedes Cavalcante · 0644492",
-            "01/2025 · Normal",
-            "08/2025",
-            "6",
-            "Verificação pontual. Dois intervalos na mesma matrícula, de seis e oito competências, com proventos reduzidos nos meses de retorno e rubrica de cargo alternando entre vigia e vigilante."
-          ],
-          [
-            "Francisco Carlos Moreira · 0317470",
-            "07/2025 · Normal",
-            "09/2025",
-            "1",
-            "Conferência de rotina. Intervalo curto na folha consultada, com lançamento anterior e retorno na mesma matrícula."
-          ],
-          [
-            "Jose Andreolli Faustino Andrade · 0666052",
-            "08/2025 · Normal",
-            "10/2025",
-            "1",
-            "Prioridade alta. Dois vínculos médicos na folha normal em maio, junho, julho, agosto e outubro de 2025. Em maio cada matrícula registra 200 horas mensais. Também consta em lista preliminar do Mais Médicos. Ato ou fonte"
-          ],
-          [
-            "Claudenisia Felix da Silva do Vale · 0635334",
-            "12/2024 · Normal",
-            "11/2025",
-            "10",
-            "Transição documentada. Foi secretária da Saúde em 2025. O cadastro municipal encerra a gestão em 17/11 e a folha de novembro volta a registrar a matrícula de auxiliar de laboratório. As duas rubricas aparecem no mês de transição. Ato ou fonte"
-          ],
-          [
-            "Renato Neto da Silva · 0419931",
-            "06/2025 · Normal",
-            "11/2025",
-            "4",
-            "Verificação pontual. Quatro ou mais competências sem novo lançamento encontrado da mesma matrícula."
-          ]
-        ]
-      },
-      {
-        "titulo": "2026",
-        "linhas": [
-          [
-            "Servidor e matrícula",
-            "Último registro localizado",
-            "Folha em que reapareceu",
-            "Competências sem registro",
-            "O que os documentos mostram"
-          ],
-          [
-            "Ana Vieira Lemos · 0316628",
-            "12/2025 · 13º",
-            "01/2026",
-            "0",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar."
-          ],
-          [
-            "Debora Cristina Alves Holanda · 0420069",
-            "12/2025 · 13º",
-            "01/2026",
-            "0",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar."
-          ],
-          [
-            "Joao Neto Fernandes da Silva · 0318027",
-            "12/2025 · 13º",
-            "01/2026",
-            "0",
-            "Verificação pontual. Dois reaparecimentos em 2026. O primeiro segue o 13º de dezembro de 2025. Na segunda ocorrência há quatro meses sem registro."
-          ],
-          [
-            "Maira Ferreira Duarte Teixeira · 0645702",
-            "12/2022 · Normal",
-            "01/2026",
-            "35",
-            "Prioridade alta. Intervalo de 35 competências observáveis. A folha de retorno registra cargo de agente postal e lotação na Saúde. A exoneração de 2019 alcançava cargo em comissão. Ato ou fonte"
-          ],
-          [
-            "Rita Maria Alves Batista · 0316822",
-            "12/2025 · 13º",
-            "01/2026",
-            "0",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar. A ficha de setembro de 2026 registra data de saída posterior ao reaparecimento."
           ],
           [
             "Ana Paula Henrique Pinho · 0648451",
@@ -397,34 +154,6 @@
             "Prioridade alta. Duas matrículas de professora em julho de 2016 e datas de admissão distintas. A Portaria 0072/2026 registra cessão para Cascavel, com pagamento por Acopiara e previsão de ressarcimento. Ato ou fonte"
           ],
           [
-            "Antonia Monalisa Santos Sousa · 0643532",
-            "12/2025 · 13º",
-            "02/2026",
-            "1",
-            "Verificação pontual. Entre as duas folhas normais houve lançamento de 13º na mesma matrícula. A partir desse lançamento sobra uma competência antes do retorno."
-          ],
-          [
-            "Sidney Bezerra de Albuquerque · 0655376",
-            "12/2025 · 13º",
-            "02/2026",
-            "1",
-            "Conferência de rotina. Lacuna de folha normal com lançamento mais recente no 13º ou em folha complementar."
-          ],
-          [
-            "Dionizia de Oliveira Neta · 0315885",
-            "08/2023 · Normal",
-            "06/2026",
-            "32",
-            "Prioridade alta. Intervalo de 32 competências observáveis. A folha volta a registrar a matrícula em junho de 2026."
-          ],
-          [
-            "Maria do Socorro Alves Sales · 0647543",
-            "04/2026 · Normal",
-            "07/2026",
-            "2",
-            "Conferência de rotina. Intervalo curto na folha consultada, com lançamento anterior e retorno na mesma matrícula."
-          ],
-          [
             "Elaine Teixeira Feitosa Tavares · 0529230",
             "12/2017 · Contracheque complementar FUNDEF",
             "08/2026",
@@ -432,11 +161,32 @@
             "Prioridade alta. Cadastro efetivo confirmado no contracheque complementar de 2017. Requisitórios de 2024 e 2026 têm classificações funcionais divergentes. Retorno à folha normal em agosto de 2026. Ato ou fonte"
           ],
           [
-            "Kyoma Melo Albuquerque · 0645665",
-            "12/2025 · 13º",
-            "08/2026",
-            "7",
-            "Verificação pontual. Há 13º em dezembro de 2025. A Portaria 0383/2026 cede ao Município de Iguatu a partir de outubro de 2026, com ônus do cessionário, após o retorno de agosto. Ato ou fonte"
+            "Loyana Democratica Lima Diniz · 0640641",
+            "01/2017 · Normal",
+            "07/2025",
+            "100",
+            "Prioridade alta. A matrícula efetiva ficou 100 competências observáveis sem registro. Há ocorrência com o mesmo nome em matrícula temporária em março de 2024. Ato ou fonte"
+          ],
+          [
+            "Cristianne Cunha da Silva · 0635245",
+            "05/2022 · Normal",
+            "06/2025",
+            "35",
+            "Prioridade alta. Intervalo de 35 competências observáveis sem registro da matrícula ou do nome nas folhas consultadas."
+          ],
+          [
+            "Maira Ferreira Duarte Teixeira · 0645702",
+            "12/2022 · Normal",
+            "01/2026",
+            "35",
+            "Prioridade alta. Intervalo de 35 competências observáveis. A folha de retorno registra cargo de agente postal e lotação na Saúde. A exoneração de 2019 alcançava cargo em comissão. Ato ou fonte"
+          ],
+          [
+            "Katiuscia Moreira de Oliveira · 0647507",
+            "04/2022 · Normal",
+            "04/2025",
+            "34",
+            "Verificação pontual. Portaria 0281/2025 registra cessão a Fortaleza desde 02/04/2025, mês do reaparecimento, com ressarcimento previsto. A situação do vínculo durante a lacuna anterior segue em aberto. Ato ou fonte"
           ],
           [
             "Cicera Gomes da Silva · 0644324",
@@ -446,72 +196,11 @@
             "Prioridade alta. Intervalo de 33 competências observáveis e retorno em setembro de 2026 com proventos de R$ 432,27."
           ],
           [
-            "Maria Eliane Nogueira Lima · 0669501",
-            "07/2026 · Normal",
-            "09/2026",
-            "1",
-            "Verificação pontual. Uma competência sem registro e proventos de R$ 12.075,80 no reaparecimento, ante R$ 6.037,90 na última aparição anterior."
-          ],
-          [
-            "Antonio Rafael Guedes Cavalcante · 0644492",
-            "01/2026 · Normal",
-            "10/2026",
-            "8",
-            "Verificação pontual. Dois intervalos na mesma matrícula, de seis e oito competências, com proventos reduzidos nos meses de retorno e rubrica de cargo alternando entre vigia e vigilante."
-          ],
-          [
-            "Joao Neto Fernandes da Silva · 0318027",
-            "05/2026 · Normal",
-            "10/2026",
-            "4",
-            "Verificação pontual. Dois reaparecimentos em 2026. O primeiro segue o 13º de dezembro de 2025. Na segunda ocorrência há quatro meses sem registro."
-          ]
-        ]
-      },
-      {
-        "titulo": "Nomeações publicadas",
-        "linhas": [
-          [
-            "Servidor",
-            "Registro anterior",
-            "Primeira folha efetiva",
-            "Nomeação e contexto"
-          ],
-          [
-            "Antonia Jozana Cavalcante Alencar",
-            "07/2021 · 0663434",
-            "12/2025 · 0669685",
-            "Vínculo anterior de cessão. A Portaria 0461/2025 registra novo provimento pelo concurso do Edital 001/2022. O edital de convocação vincula a nomeação a decisão judicial. A publicação de Iguatu registra outra função em 2025. Portaria"
-          ],
-          [
-            "Dayane Olinda Moreira",
-            "04/2016 · 0660749",
-            "07/2025 · 0669493",
-            "Vínculo anterior temporário. A Portaria 0290/2025 registra novo provimento pelo concurso do Edital 001/2022. Portaria"
-          ],
-          [
-            "Edjalma Araujo do Carmo",
-            "09/2013 · 0657634",
-            "07/2025 · 0669492",
-            "Vínculo anterior temporário. A Portaria 0288/2025 registra novo provimento pelo concurso do Edital 001/2022. Portaria"
-          ],
-          [
-            "Leidy Dayane Silva Holanda",
-            "12/2021 · 0663663",
-            "07/2025 · 0669503",
-            "Vínculo anterior temporário. A Portaria 0307/2025 registra novo provimento pelo concurso do Edital 001/2022. Portaria"
-          ],
-          [
-            "Renata Kelly Cesar Alves",
-            "01/2014 · 0657999",
-            "07/2025 · 0669494",
-            "Vínculo anterior temporário. A Portaria 0287/2025 registra novo provimento pelo concurso do Edital 001/2022. Portaria"
-          ],
-          [
-            "Tuanny Martins Teixeira Florentino Dias",
-            "12/2016 · 0660647",
-            "07/2025 · 0669489",
-            "Vínculo anterior temporário. A Portaria 0292/2025 registra novo provimento pelo concurso do Edital 001/2022. Portaria"
+            "Dionizia de Oliveira Neta · 0315885",
+            "08/2023 · Normal",
+            "06/2026",
+            "32",
+            "Prioridade alta. Intervalo de 32 competências observáveis. A folha volta a registrar a matrícula em junho de 2026."
           ]
         ]
       }
@@ -521,7 +210,7 @@
         "img": "/img/recortes/folha-acopiara/sim-exoneracao-2014.webp",
         "legenda": "A data de publicação foi preenchida cinco anos antes da data do ato. Imagem com campos selecionados da remessa municipal ao TCE-CE.",
         "doc": "Extrato com os campos da Portaria 138/2014 conforme a remessa ao TCE",
-        "apos": 8,
+        "apos": 18,
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/desligamentos_agentes_publicos?codigo_municipio=005&exercicio_orcamento=201400&data_referencia_doc=201404"
       },
       {
@@ -556,45 +245,45 @@
         "img": "/img/recortes/folha-acopiara/mpce-despacho.jpg",
         "legenda": "Despacho de 09/10/2026. O promotor pediu ao Município os documentos de lotação, funções, horário e frequência.",
         "doc": "Trecho do despacho que determina a requisição das fichas funcionais",
-        "apos": 18,
+        "apos": 9,
         "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/"
       },
       {
         "img": "/img/recortes/folha-acopiara/mpce-certidao.jpg",
         "legenda": "A certidão de 24/11/2026 menciona os ofícios à Educação e à Infraestrutura.",
         "doc": "Certidão de 24 de novembro sobre dois ofícios sem resposta no prazo",
-        "apos": 18,
+        "apos": 9,
         "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/"
       },
       {
         "img": "/img/recortes/folha-acopiara/ana-matriculas.webp",
         "legenda": "Seleção dos campos da portaria de unificação e dos registros de 2026.",
         "doc": "Comparação da matrícula preservada em 2016 com a que aparece em fevereiro de 2026",
-        "apos": 21,
+        "apos": 6,
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/agentes_publicos_municipais?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202602"
       },
       {
         "img": "/img/recortes/folha-acopiara/ana-portaria-cessao.webp",
         "legenda": "A cessão para Cascavel prevê que Acopiara faça o pagamento e receba o ressarcimento. Recorte com o CPF suprimido.",
         "doc": "Recorte da portaria de cessão de Ana Paula para Cascavel",
-        "apos": 21,
+        "apos": 6,
         "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/874CB616#page=4"
       },
       {
         "img": "/img/recortes/folha-acopiara/tjce-improbidade-dispositivo.webp",
         "legenda": "Trecho do dispositivo relativo a Francisco Vilmar Félix Martins. A sentença é de primeiro grau e foi apelada.",
         "doc": "Trecho do dispositivo da sentença sobre o prefeito e as sanções fixadas em primeiro grau",
-        "apos": 40,
+        "apos": 35,
         "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=25090309054742800000167058794"
       }
     ],
     "documentos": [
       {
-        "t": "Baixar PDF da publicação com documentos probatórios",
+        "t": "Documentação probatória preservada da edição anterior (recorte editorial original)",
         "u": "https://acopiaratransparente.com.br/publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-com-fontes.pdf"
       },
       {
-        "t": "Planilha com 48 ocorrências, competências e links por matrícula",
+        "t": "Base de triagem original (48 ocorrências; inclui intervalos curtos e novos concursos)",
         "u": "https://acopiaratransparente.com.br/data/folha-efetivos-acopiara-2025-2026.csv"
       },
       {
@@ -1241,78 +930,65 @@
     "perguntas": [
       "Qual foi a situação funcional de cada matrícula durante a lacuna e qual registro explica o lançamento em 2025 ou 2026?",
       "Nos casos com afastamento ou baixa, quais são o ato, o processo e o fundamento da movimentação posterior?",
-      "Quais unidades, jornadas, rubricas e registros de frequência sustentam os lançamentos, sobretudo nas dez prioridades da apuração?",
+      "Qual ato esclarece a substituição da matrícula de Ana Paula em 2016 e sua utilização em 2026?",
+      "Qual ato explica a inclusão de Elaine em agosto de 2026 e as classificações divergentes nos requisitórios?",
       "Onde estão a íntegra da Portaria 138/2014 e o ato ou processo que fundamentou a inclusão da matrícula de Messias na folha de maio de 2017?",
       "As secretarias responderam aos ofícios 0663/2026 e 0666/2026? Em que data e sob qual protocolo?"
     ],
     "materia": {
-      "intro": "O reaparecimento mais longo reúne 113 competências sem registro localizado na mesma matrícula. A reportagem reúne o que a Prefeitura publicou sobre os 39 servidores, os atos que ajudam a explicar algumas lacunas e os documentos que ainda faltam.",
+      "intro": "O que aconteceu com os vínculos efetivos durante anos sem registro de remuneração? A investigação busca identificar se os cargos permaneceram regularmente ocupados, se houve afastamento autorizado ou desligamento e qual ato fundamentou a retomada dos lançamentos. A divergência entre atos de pessoal e folha é o ponto central.",
       "fatos_editoriais": [
-        "a) O que a gestão atual lançou na folha",
-        "A charge da capa usa personagens fictícios e alude à fiscalização da frequência no serviço público.",
-        "Entre janeiro de 2025 e outubro de 2026, a Prefeitura de Francisco Vilmar Félix Martins voltou a registrar 39 servidores efetivos nas mesmas matrículas, em 42 ocorrências. Para dez pessoas, houve 12 ou mais competências sem registro localizado da mesma matrícula nas fontes de folha pesquisadas. Em 11 ocorrências, o registro anterior em outra folha ou no portal histórico deixou zero competências de lacuna pela contagem adotada. A relação desta reportagem mostra as datas, as fontes e o que foi encontrado em cada caso.",
-        "Os maiores intervalos sem registro localizado da mesma matrícula foram os de Ana Paula Henrique Pinho (113 competências, o equivalente a 9 anos e 5 meses), Elaine Teixeira Feitosa Tavares (102) e Loyana Democrática Lima Diniz (100). A Prefeitura deve informar se o cargo permaneceu ocupado, se houve licença ou outro afastamento e qual foi a base para o lançamento na folha da gestão atual. Em alguns casos, há cessão, relotação ou registro em outro vínculo. O histórico funcional é o documento que pode confirmar a duração de eventual afastamento.",
+        "Entre janeiro de 2025 e outubro de 2026, oito matrículas efetivas reapareceram depois de 32 a 113 competências observáveis sem registro de folha localizado. O levantamento prioriza intervalos superiores a dois anos, não interrupções de poucos meses nem novos provimentos por concurso. Três das lacunas superam oito anos.",
+        "A ausência de uma matrícula na folha não equivale à ausência física no trabalho. Licenças sem remuneração, cessões, unificação de vínculos, alterações de cadastro e falhas de cobertura podem explicar parte dos intervalos. A pergunta é se o cargo efetivo permaneceu regularmente ocupado e, se houve vacância, qual ato permitiu o retorno.",
         "a) Houve abandono de cargo?",
         "O Estatuto de Acopiara exige ausência intencional ao serviço por mais de 30 dias consecutivos e prevê apuração disciplinar com defesa. A folha indica quando uma matrícula foi lançada. Para apurar abandono, o Município precisa mostrar a lotação, a frequência, os afastamentos autorizados e, se houve procedimento disciplinar, suas datas e conclusão. Se houve desligamento, precisa identificar o ato e a base para ocupar novamente o cargo. No caso de Messias, a remessa ao Tribunal de Contas registra exoneração em 2014 e a folha volta a exibir a matrícula em 2017. O motivo do ato depende da íntegra da portaria.",
-        "a) Messias voltou à mesma matrícula em 2017 e 2025",
-        "Em maio de 2017, a Prefeitura registrou R$ 937,00 em proventos para Messias Pinheiro de Oliveira, auxiliar de farmácia na UBS Pedro Alves. A matrícula 0644075 voltou depois de 37 meses sem aparecer nas folhas consultadas. A própria Prefeitura havia informado ao Tribunal de Contas do Estado do Ceará (TCE-CE) que o vínculo fora encerrado por exoneração em 24 de abril de 2014, sob a Portaria 138/2014. Em 2017, o cadastro enviado pela Prefeitura voltou a usar a nomeação e a posse de 2010.",
-        "Há dois documentos decisivos que ainda não apareceram nas fontes públicas consultadas. O primeiro é a íntegra da Portaria 138/2014, com prova de publicação. O segundo é o ato ou processo que autorizou o RH a voltar a lançar a matrícula em maio de 2017. A Prefeitura também precisa explicar por que informou 25 de junho de 2009 como data de publicação do desligamento de 2014. Essa é a data da lei apontada como amparo da nomeação no cadastro anterior. A inconsistência se repete em todos os 34 registros da remessa mensal de desligamentos quando se comparam as datas de publicação e de expediente.",
-        "O cadastro de Iguatu registra posse de Messias por concurso em 2 de maio de 2014, oito dias depois da data do expediente informado por Acopiara. Iguatu publicou sua exoneração a pedido dos postos de agente social e coordenador, com efeitos de 30 de dezembro de 2015. A busca pública ainda não localizou decisão de recondução, anulação ou outro ato que esclareça o reaparecimento em 2017. Na gestão atual, a mesma matrícula efetiva voltou em janeiro de 2025, depois de 15 competências sem registro localizado, no mês da nomeação para uma gerência em comissão na Cultura. O ato da gerência identifica a função comissionada. O histórico do efetivo precisa mostrar a base do pagamento e da movimentação entre Saúde e Cultura. A portaria de 13 de janeiro de 2026 formaliza a exoneração a pedido do cargo efetivo.",
+        "a) Ana Paula · a cessão e o número da matrícula",
+        "Em 2016, a Portaria 0423 unificou as cargas de Ana Paula e determinou que prevalecesse a matrícula 0600652. A folha de janeiro de 2017 exibe essa matrícula com R$ 2.987,96, valor indicado no anexo como remuneração unificada. Em fevereiro de 2026, a folha usa a outra matrícula, 0648451. A remessa ao TCE associa a ela a nomeação 053/1998, associada à matrícula preservada na remessa de 2017. O histórico de alteração dos dois identificadores e um eventual ato posterior à unificação são necessários para explicar a divergência.",
+        "No mesmo mês, a Portaria 0072/2026 cedeu a professora a Cascavel até 31 de dezembro de 2028. O ato prevê pagamento por Acopiara e ressarcimento por Cascavel. A cessão identifica o Município onde a servidora foi designada para prestar serviços. O termo de cooperação, a apresentação no órgão cessionário, a frequência e a comprovação do ressarcimento permitem conferir como a cessão foi executada. A portaria não informa o número da matrícula cedida. A lotação que aparece na ficha da folha exige leitura conjunta com a cessão.",
+        "As 113 competências dizem respeito à matrícula 0648451, e não a um período comprovado de ausência da professora. A unificação de 2016 torna essencial reconstruir também a matrícula 0600652 e os atos posteriores, para saber se houve apenas alteração cadastral ou reativação de vínculo já encerrado.",
+        "A consulta do Ministério Público do Ceará (MPCE) identifica Ana Paula Henrique Pinho, professora efetiva, Douglas Teixeira de Sousa, agente administrativo efetivo, e Zenilda Josielle Matos Guilherme, digitadora efetiva, na Notícia de Fato 01.2026.00037380-6. O objeto registrado é uma representação que pede apuração sobre remuneração e efetivo exercício. A consulta exportada em 30 de setembro registra instauração em 29 de setembro de 2026. Em 9 de outubro, a 1ª Promotoria de Justiça de Acopiara determinou requisições de fichas funcionais, lotações, horários e registros de frequência. O despacho trata esses documentos como necessários para apurar a prestação de serviço.",
+        "A Certidão 0710/2026, de 24 de novembro, registra que a Secretaria de Educação e o secretário de Infraestrutura não responderam no prazo aos ofícios 0663/2026 e 0666/2026, respectivamente. Na Pasta Digital do Cidadão consultada em 14 de dezembro de 2026, a certidão está na p. 115 e a conclusão de 24 de novembro encerra os autos disponíveis na p. 116. Até essa consulta, nenhuma resposta aos dois ofícios constava na pasta. A apuração do efetivo exercício depende dos registros funcionais e de frequência requisitados pelo MP.",
         "a) Elaine · dez anos de registros com naturezas diferentes",
         "A Portaria 0472/2016 lista Elaine Teixeira Feitosa na EEF Prof. Francisco Uchoa com 100 horas. Em dezembro de 2017, um contracheque complementar do FUNDEF identifica a mesma escola, a professora com sobrenome Souza e a matrícula 00529230. Em agosto de 2026, a folha normal volta a registrar a matrícula, com um zero inicial a menos, como Elaine Teixeira Feitosa Tavares. A ficha indica EEF Elodia Tavares e 200 horas. O SIM de agosto informa o expediente de origem 083/1998. São registros de um vínculo antigo, de uma folha complementar e de um lançamento atual em escola diferente.",
         "Nas fontes municipais consultadas, há 102 competências observáveis entre esse contracheque e o reaparecimento em agosto de 2026. Na base de folha do TCE, a busca individualizada também passou por 103 competências seguidas, de janeiro de 2018 a julho de 2026, com dados de outros servidores e sem correspondência para a matrícula e o expediente pesquisados. As contagens usam fontes e cobertura diferentes. Na folha municipal de agosto a novembro de 2026, os proventos foram de R$ 7.673,20 mensais, somando R$ 30.692,80 brutos. O histórico funcional e as folhas analíticas são os documentos que podem revelar a causa do intervalo, a autorização para a inclusão em agosto e o fundamento da lotação e da carga horária que aparecem em 2026.",
         "a) O que o processo judicial de Elaine decidiu",
         "No processo 0017556-22.2019.8.06.0029, a sentença de 30 de junho de 2020 condenou o Município a devolver R$ 20.324,78 de imposto de renda retido sobre o abono do FUNDEF e a retificar a declaração fiscal correspondente. A sentença transitou em julgado em novembro de 2020. O cumprimento trata da cobrança do crédito tributário. Nas requisições de pagamento de 2024, o campo da beneficiária registra “É servidor público: Não”. Nas peças de outubro e novembro de 2026, ela aparece como servidora ativa de Acopiara. Os formulários de 2024 não apontam a fonte do primeiro preenchimento. A natureza do processo, o teor da sentença e o preenchimento do campo deixam pendente a situação funcional no período entre as folhas.",
-        "a) Os casos que já chegaram ao Ministério Público",
-        "a) Três servidores na mesma Notícia de Fato",
-        "A consulta do Ministério Público do Ceará (MPCE) identifica Ana Paula Henrique Pinho, professora efetiva, Douglas Teixeira de Sousa, agente administrativo efetivo, e Zenilda Josielle Matos Guilherme, digitadora efetiva, na Notícia de Fato 01.2026.00037380-6. O objeto registrado é uma representação que pede apuração sobre remuneração e efetivo exercício. A consulta exportada em 30 de setembro registra instauração em 29 de setembro de 2026. Em 9 de outubro, a 1ª Promotoria de Justiça de Acopiara determinou requisições de fichas funcionais, lotações, horários e registros de frequência. O despacho trata esses documentos como necessários para apurar a prestação de serviço.",
-        "A Certidão 0710/2026, de 24 de novembro, registra que a Secretaria de Educação e o secretário de Infraestrutura não responderam no prazo aos ofícios 0663/2026 e 0666/2026, respectivamente. Na Pasta Digital do Cidadão consultada em 14 de dezembro de 2026, a certidão está na p. 115 e a conclusão de 24 de novembro encerra os autos disponíveis na p. 116. Até essa consulta, nenhuma resposta aos dois ofícios constava na pasta. A apuração do efetivo exercício depende dos registros funcionais e de frequência requisitados pelo MP.",
-        "a) Ana Paula · a cessão e o número da matrícula",
-        "Em 2016, a Portaria 0423 unificou as cargas de Ana Paula e determinou que prevalecesse a matrícula 0600652. A folha de janeiro de 2017 exibe essa matrícula com R$ 2.987,96, valor indicado no anexo como remuneração unificada. Em fevereiro de 2026, a folha usa a outra matrícula, 0648451. A remessa ao TCE associa a ela a nomeação 053/1998, associada à matrícula preservada na remessa de 2017. O histórico de alteração dos dois identificadores e um eventual ato posterior à unificação são necessários para explicar a divergência.",
-        "No mesmo mês, a Portaria 0072/2026 cedeu a professora a Cascavel até 31 de dezembro de 2028. O ato prevê pagamento por Acopiara e ressarcimento por Cascavel. A cessão identifica o Município onde a servidora foi designada para prestar serviços. O termo de cooperação, a apresentação no órgão cessionário, a frequência e a comprovação do ressarcimento permitem conferir como a cessão foi executada. A portaria não informa o número da matrícula cedida. A lotação que aparece na ficha da folha exige leitura conjunta com a cessão.",
-        "Para Douglas, os documentos requeridos permitem conferir em que órgão o serviço foi prestado depois da mudança de lotação para a Procuradoria, quem atestou a frequência e a composição do pagamento. Para Zenilda, a requisição à Infraestrutura alcança os registros da unidade, a jornada e o responsável pelo ponto. A representação aponta atividades externas para os três servidores. Cada identificação e cada eventual sobreposição de horários precisam ser confirmadas pelos documentos pertinentes.",
-        "a) Procedimento sobre jornadas da Saúde",
-        "A representação na Notícia de Fato menciona o Procedimento Preparatório 06.2026.00000595-0, também na 1ª Promotoria de Acopiara. A peça o descreve como apuração de possível acumulação de vínculos com horários incompatíveis na Saúde. A apuração do portal sobre José Andreolli Faustino Andrade mostra o que se consegue testar com bases abertas. Em maio de 2025, duas matrículas municipais, uma efetiva em UBS e outra temporária no hospital, informavam 200 horas cada. A folha publicou proventos de R$ 7.500,00 e R$ 11.208,00. O cadastro do TCE associa a temporária ao expediente 399/2025. Esse cruzamento pede contrato, escalas e frequência. A peça que menciona o procedimento preparatório não permite atribuí-lo a José.",
-        "Até 14 de dezembro de 2026, esta apuração não havia protocolado representação ao MPCE sobre o caso de Elaine. Para Messias, a busca não localizou procedimento ministerial sobre o reaparecimento de 2017. O processo judicial localizado em nome de Elaine, 0017556-22.2019.8.06.0029, trata da devolução de imposto de renda retido sobre o abono do FUNDEF.",
-        "a) Outros casos que exigem respostas do RH",
+        "A sentença tributária não determinou reintegração ao cargo. É preciso verificar se existiu outro ato administrativo ou judicial de retorno, ou licença que manteve o vínculo, e por que os formulários judiciais passaram de uma classificação negativa para servidora ativa.",
+        "a) Messias voltou à mesma matrícula em 2017 e 2025",
+        "Em maio de 2017, a Prefeitura registrou R$ 937,00 em proventos para Messias Pinheiro de Oliveira, auxiliar de farmácia na UBS Pedro Alves. A matrícula 0644075 voltou depois de 37 meses sem aparecer nas folhas consultadas. A própria Prefeitura havia informado ao Tribunal de Contas do Estado do Ceará (TCE-CE) que o vínculo fora encerrado por exoneração em 24 de abril de 2014, sob a Portaria 138/2014. Em 2017, o cadastro enviado pela Prefeitura voltou a usar a nomeação e a posse de 2010.",
+        "Há dois documentos decisivos que ainda não apareceram nas fontes públicas consultadas. O primeiro é a íntegra da Portaria 138/2014, com prova de publicação. O segundo é o ato ou processo que autorizou o RH a voltar a lançar a matrícula em maio de 2017. A Prefeitura também precisa explicar por que informou 25 de junho de 2009 como data de publicação do desligamento de 2014. Essa é a data da lei apontada como amparo da nomeação no cadastro anterior. A inconsistência se repete em todos os 34 registros da remessa mensal de desligamentos quando se comparam as datas de publicação e de expediente.",
+        "O cadastro de Iguatu registra posse de Messias por concurso em 2 de maio de 2014, oito dias depois da data do expediente informado por Acopiara. Iguatu publicou sua exoneração a pedido dos postos de agente social e coordenador, com efeitos de 30 de dezembro de 2015. A busca pública ainda não localizou decisão de recondução, anulação ou outro ato que esclareça o reaparecimento em 2017. Na gestão atual, a mesma matrícula efetiva voltou em janeiro de 2025, depois de 15 competências sem registro localizado, no mês da nomeação para uma gerência em comissão na Cultura. O ato da gerência identifica a função comissionada. O histórico do efetivo precisa mostrar a base do pagamento e da movimentação entre Saúde e Cultura. A portaria de 13 de janeiro de 2026 formaliza a exoneração a pedido do cargo efetivo.",
+        "O caso integra a reportagem por uma razão distinta do filtro de dois anos na gestão atual: o reaparecimento de 2017 após 37 competências e a exoneração informada em 2014. A lacuna mais recente, antes de janeiro de 2025, é de 15 competências. Nenhum desses intervalos, isoladamente, prova abandono.",
         "a) Loyana · 100 competências e outro vínculo na rede",
         "Loyana Democrática Lima Diniz aparece como efetiva em janeiro de 2017 e julho de 2025, com o mesmo expediente de nomeação 251/2009 no cadastro enviado ao Tribunal de Contas. O nome também aparece em matrícula temporária em março de 2024. O Município informou ao TCE o encerramento do contrato temporário em abril de 2024. O histórico da matrícula de 2009 e o documento que fundamentou seu lançamento em julho de 2025 seguem pendentes.",
         "a) Cristianne, Maira e Cícera · cadastros durante a lacuna",
         "Cristianne Cunha da Silva, terapeuta ocupacional do CAPS, teve 35 competências entre as folhas de maio de 2022 e junho de 2025. O cadastro enviado ao TCE já trazia sua matrícula em janeiro de 2025. Depois do reaparecimento, a folha normal voltou a registrá-la até julho de 2026. A consulta de agosto a novembro de 2026 não encontrou nova linha. O ponto a esclarecer é o histórico de lotação, licenças e frequência, além da origem do lançamento de junho.",
         "Maira Ferreira Duarte Teixeira teve 35 competências entre dezembro de 2022 e janeiro de 2026. Em 2026, a ficha registra o cargo efetivo de agente postal com lotação na Saúde. O cadastro de janeiro de 2025 já exibia o expediente 456/2010SA. A exoneração de 2019 que a apuração localizou diz respeito à antiga gerência em comissão. A Prefeitura precisa indicar o ato de lotação do cargo efetivo e as funções exercidas na Saúde.",
         "Cícera Gomes da Silva voltou em setembro de 2026 com R$ 432,27 em proventos, após 33 competências sem registro localizado entre a folha de outubro de 2023 e a de setembro de 2026. Em outubro, a ficha trouxe R$ 1.621,00. O cadastro do TCE manteve a matrícula em janeiro de 2025 e janeiro de 2026. A rubrica de setembro, a competência de origem do valor, o histórico de afastamentos e a frequência no CAPS são as peças que faltam.",
-        "a) Dionizia e Camylla · os atos que mudam a leitura da folha",
         "Dionizia de Oliveira Neta teve 32 competências sem registro de folha localizado. Uma portaria de maio de 2024, dentro do intervalo, manteve a matrícula na Educação e indicou 200 horas no CDI Miguel Galdino de Oliveira e Anexo Sede Urbana. Em junho de 2026, a folha registra a servidora na EEF Umbelino Roque, com 100 horas. É necessário obter o ato que mudou lotação e carga e os registros de frequência do período.",
-        "Camylla Aparecida Moreira Ribeiro teve um lançamento de R$ 94,13 na matrícula de auxiliar de farmácia em fevereiro de 2025, após 12 competências sem registro localizado desse vínculo. Durante o intervalo, a folha registrou uma matrícula diferente, de enfermagem. O Município exonerou Camylla, a pedido, da função efetiva de auxiliar de farmácia em outubro de 2025 e a nomeou por concurso para o cargo efetivo de enfermeira de UBS em janeiro de 2026. A rubrica e a competência de origem dos R$ 94,13 são necessárias para esclarecer o reaparecimento de fevereiro.",
-        "a) Cessão e mudança de cargo também aparecem no levantamento",
-        "Katiuscia Moreira de Oliveira reapareceu em abril de 2025, após 34 competências sem registro localizado. A cessão para Fortaleza é daquele mesmo mês e prevê ressarcimento a Acopiara. Kyoma Melo Albuquerque reapareceu em agosto de 2026, após último registro no 13º de dezembro de 2025. Sua cessão para Iguatu começou em outubro, com ônus do cessionário. Claudenísia Félix da Silva do Vale voltou à folha do cargo de auxiliar de laboratório no mês em que deixou a Secretaria da Saúde. São três exemplos em que as datas e a natureza dos atos alteram a interpretação do intervalo.",
+        "Katiuscia Moreira de Oliveira voltou à folha em abril de 2025 após 34 competências sem registro localizado. A Portaria 0281/2025 registra cessão a Fortaleza naquele mês, com ressarcimento previsto. É necessário esclarecer a situação funcional anterior à cessão.",
+        "O vínculo temporário de Loyana em 2024, os cadastros mantidos durante as lacunas e a portaria de Dionizia de 2024 são elementos de contexto que podem alterar a interpretação dos intervalos. A investigação não os trata como prova de abandono.",
+        "O quadro ordena as matrículas pelo número de competências observáveis sem registro localizado. Ana Paula tem uma matrícula distinta documentada após a unificação. Para Messias, a cronologia histórica foi apresentada separadamente.",
+        "A retomada da remuneração sem documentação adequada representa um risco para o controle da folha, inclusive o risco de pagamentos sem prestação de serviço, popularmente chamados de casos de servidores fantasmas. É preciso verificar a frequência e os atos de pessoal antes de concluir que houve pagamento indevido.",
+        "A Notícia de Fato 01.2026.00037380-6 trata de possível falta de efetivo exercício e tem objeto próprio. Os demais servidores nela mencionados não integram a seleção de lacunas prolongadas desta reportagem; os documentos e a tramitação estão no caso relacionado.",
         "a) O que a Justiça considerou provado em outro processo",
         "Em 3 de setembro de 2025, a 1ª Vara Cível de Acopiara condenou, em primeiro grau, Francisco Vilmar Félix Martins e Francisco Ozemar da Silva na ação civil pública por improbidade administrativa 0280002-09.2021.8.06.0029, ajuizada pelo Ministério Público. O processo trata de um cargo comissionado de assessor de articulação intersetorial e dos pagamentos de 2013 a 2016. A defesa sustentou que Ozemar prestava serviços de comunicação e apoio a eventos do Município. Após a instrução, a sentença entendeu que houve pagamento sem a contraprestação devida e fixou o dano em R$ 46.200,00.",
         "O dispositivo impôs a Vilmar multa civil de R$ 46.200,00, suspensão de direitos políticos por oito anos e proibição de contratar ou receber benefícios públicos nas condições da sentença por cinco anos. A Ozemar, impôs perda dos valores acrescidos ao patrimônio (R$ 46.200,00), multa civil de igual valor, suspensão de direitos políticos por oito anos e proibição pelo prazo de dez anos. Os embargos foram rejeitados em janeiro de 2026. A apelação cível foi distribuída em 19 de maio de 2026 ao 5º Gabinete da 2ª Câmara de Direito Público. Em 2 de outubro, o TJCE registra, às 16h47, a juntada do parecer do MP que reitera as contrarrazões e, às 17h45, a conclusão para decisão, último andamento exibido. Na consulta pública de 14 de dezembro de 2026, o segundo grau indica “Pendente de Julgamento”. A suspensão dos direitos políticos só se efetiva com o trânsito em julgado, conforme a Lei de Improbidade.",
         "O caso de Ozemar mostra o tipo de prova que uma decisão de mérito exige. O juiz confrontou nomeação, pagamentos, funções alegadas pela defesa e prova colhida durante a instrução. Messias, Elaine e os três servidores citados na Notícia de Fato têm registros e questões próprias. A condenação é referente aos réus e ao cargo comissionado identificados naquele processo.",
-        "a) Outras ações do MP sobre pessoal na Educação",
-        "Na ação 3001048-08.2023.8.06.0029, o MP questionou contratos temporários de professores durante a validade do concurso municipal. O TJCE negou provimento à apelação de Acopiara, segundo o acórdão publicado no DJEN em setembro de 2026. O comando judicial trata de contratações temporárias irregulares para necessidades permanentes e preserva as hipóteses excepcionais previstas em lei. Outra ação do MP, 3001589-70.2025.8.06.0029, discute a seleção de professores temporários do Edital 01/2025. Esses processos discutem a forma de ingresso e de contratação, enquanto os documentos cobrados nesta reportagem dizem respeito à lotação, aos atos de pessoal e ao exercício de vínculos específicos.",
-        "a) Quem está envolvido",
         "Prefeitura de Acopiara. A gestão de Francisco Vilmar Félix Martins, iniciada em 1º de janeiro de 2025, publicou as folhas do período central do levantamento. O RH detém os assentamentos funcionais e os atos de movimentação. As secretarias e as chefias das unidades podem indicar quem homologou a frequência e com quais registros.",
         "1ª Promotoria de Justiça de Acopiara. Requisitou fichas funcionais, lotações, horários e frequência na Notícia de Fato sobre Ana Paula, Douglas e Zenilda. Educação e Infraestrutura são os destinatários dos dois ofícios sem resposta certificada.",
         "Tribunal de Contas e Tribunal de Justiça. O primeiro recebe os dados funcionais transmitidos pelo Município. O segundo julga a apelação ligada à sentença de primeiro grau sobre Vilmar e Ozemar.",
-        "a) Para onde deveria ir o dinheiro?",
         "A despesa de pessoal remunera as atribuições do cargo e também pode cobrir períodos autorizados pelo regime funcional. O cidadão que usa a UBS, a escola ou o CAPS precisa conseguir conferir a lotação, a jornada e quem responde por atestá-las. Os valores desta reportagem são proventos brutos registrados em folha. Para verificar a execução de cada despesa, o Município deve apresentar as rubricas, a competência de origem e o registro de lotação, frequência ou afastamento que justifica o pagamento. Na cessão com ressarcimento, deve demonstrar quanto adiantou em folha e quanto recebeu do órgão cessionário.",
-        "a) O que Acopiara precisa apresentar",
         "Esses registros respondem a perguntas simples para o cidadão. Quem podia ocupar o cargo? Quem autorizou o lançamento? Em qual escola ou unidade a pessoa deveria trabalhar? Quem acompanhou a frequência? Se havia cessão, qual Município recebeu o serviço e quem arcou de fato com o custo? São perguntas que podem ser respondidas com atos e documentos que integram a rotina da Administração.",
-        "a) Todos os reaparecimentos na mesma matrícula",
-        "São 42 ocorrências. Três pessoas aparecem duas vezes por terem dois intervalos distintos. A coluna do registro anterior inclui também o 13º, folhas complementares e o portal histórico quando essas fontes trouxeram a aparição mais recente. A contagem usa competências inteiras observáveis. Zero indica que o cruzamento encontrou registro até a competência anterior. A prioridade é da apuração documental.",
-        "a) Seis novos ingressos por concurso",
-        "Os seis nomes abaixo já apareciam na folha em outro vínculo. As portarias do concurso do Edital 001/2022 registram novo provimento e a Prefeitura publicou a primeira folha efetiva sob outra matrícula. Essas admissões integram a varredura geral.",
-        "a) Como os dados foram conferidos",
-        "De janeiro de 2025 a outubro de 2026, foram 42 reaparecimentos de 39 pessoas sob a mesma matrícula. Em 40 ocorrências, a matrícula já figurava em folha normal. Em duas, o registro anterior veio de fonte histórica fora dessa série. Foram 25 pessoas em 2025 e 15 até outubro de 2026, com uma pessoa nos dois anos. O levantamento completo somou 48 ocorrências, incluindo seis novos ingressos por concurso de pessoas com matrícula anterior diferente. A apuração confrontou fichas municipais, portal histórico, remessas ao TCE, diários e processos. A folha de novembro de 2026 foi conferida para os dez casos prioritários.",
-        "A contagem exclui agosto de 2024 dos intervalos que atravessam o mês, pela cobertura insuficiente. As fontes têm finalidades diferentes. O cadastro do TCE informa a situação que a Prefeitura declarou, enquanto a ficha municipal registra a folha por competência. Atos de pessoal e frequência são necessários para reconstruir o que ocorreu no serviço."
+        "O levantamento inicial reunia 42 reaparecimentos de 39 pessoas, inclusive ocorrências sem lacuna real, além de seis novos provimentos por concurso. A revisão restringe a reportagem às oito matrículas com mais de 24 competências sem lançamento localizado e ao histórico específico de Messias. Novos ingressos por concurso em matrículas distintas e intervalos curtos não constituem, por si, indício de abandono.",
+        "A contagem exclui agosto de 2024 dos intervalos que atravessam o mês, pela cobertura insuficiente. As fontes têm finalidades diferentes. O cadastro do TCE informa a situação que a Prefeitura declarou, enquanto a ficha municipal registra a folha por competência. Atos de pessoal e frequência são necessários para reconstruir o que ocorreu no serviço.",
+        "Os dados publicados são uma triagem, não uma declaração de vacância. É necessária a confirmação dos assentamentos funcionais, registros de exercício e atos de afastamento, desligamento ou retorno."
       ]
     },
     "noticia_de_fato": {
       "revisada": true,
-      "fatos": "O Portal da Transparência de Acopiara registrou 42 reaparecimentos de 39 servidores sob as mesmas matrículas, de janeiro de 2025 a outubro de 2026. Dez matrículas ficaram ao menos 12 competências observáveis sem registro localizado. A planilha indicada reúne datas e fontes. Entre os registros, houve exoneração de Messias informada ao TCE em 2014 e reaparecimento na mesma matrícula em maio de 2017. Há também dois ofícios sem resposta juntada na Notícia de Fato 01.2026.00037380-6 até a conferência da pasta digital em 14 de dezembro de 2026.",
-      "limites": "As lacunas medem registros de folha. Frequência, intenção, situação funcional, atos de pessoal e explicações dos envolvidos precisam ser apurados individualmente.",
+      "fatos": "O cruzamento documental identificou oito matrículas efetivas com mais de dois anos de competências sem registro de folha localizado antes de reaparecerem em 2025 ou 2026. Destacam-se as divergências cadastrais de Ana Paula e Elaine e a exoneração de Messias informada ao TCE em 2014, seguida de novo registro da mesma matrícula em 2017. Solicita-se a apuração individualizada da situação funcional, dos atos de pessoal e do efetivo exercício.",
+      "limites": "As lacunas dizem respeito a matrículas, não comprovam falta ao serviço, intenção de abandonar o cargo ou vacância. Devem ser consideradas licenças, cessões, mudanças cadastrais e demais causas legítimas.",
       "fundamentos": "Lei Municipal 1.205/2003, arts. 39, 44 e 163 a 166, conforme o objeto de cada diligência."
     }
   },
