@@ -2,8 +2,8 @@
   {
     "id": "servidores-efetivos-folha-acopiara-2025-2026",
     "data": "2026-12-14",
-    "titulo": "Oito matrículas de efetivos voltam à folha de Acopiara após lacunas de mais de dois anos",
-    "subtitulo": "Três intervalos superam oito anos. A Prefeitura precisa esclarecer a situação dos cargos e a base dos lançamentos de 2025 e 2026. O caso Messias inclui ainda uma exoneração registrada em 2014.",
+    "titulo": "Quatro casos de vínculos efetivos que voltaram à folha de Acopiara exigem explicações",
+    "subtitulo": "Messias tem registro de exoneração anterior ao retorno de 2017. Ana Paula, Elaine e Loyana têm lacunas de mais de oito anos nas matrículas pesquisadas. A situação funcional de cada servidor ainda precisa ser esclarecida.",
     "veiculo": "Portal da folha de Acopiara, TCE-CE e MPCE",
     "url": "https://www.acopiara.ce.gov.br/folhadepagamento.php?ANO=2026",
     "cena": "Servidores e folha",
@@ -12,19 +12,19 @@
       "Servidores efetivos",
       "Fiscalização"
     ],
-    "fato": "O cruzamento das folhas e dos registros históricos identificou oito matrículas de servidores efetivos com mais de dois anos de competências sem registro de folha localizado antes de reaparecerem em 2025 ou 2026. As três maiores lacunas são de Ana Paula Henrique Pinho, Elaine Teixeira Feitosa Tavares e Loyana Democrática Lima Diniz.",
+    "fato": "A apuração concentra-se em quatro casos: Messias Pinheiro de Oliveira, Ana Paula Henrique Pinho, Elaine Teixeira Feitosa Tavares e Loyana Democrática Lima Diniz. Os registros anteriores e posteriores apresentam divergências ou lacunas que exigem esclarecimento individualizado do RH.",
     "numeros": [
       {
-        "n": "8",
-        "t": "matrículas com mais de dois anos de lacuna observável"
+        "n": "4",
+        "t": "casos prioritários em apuração"
       },
       {
         "n": "3",
-        "t": "lacunas superiores a oito anos"
+        "t": "lacunas de matrícula superiores a oito anos"
       },
       {
-        "n": "113",
-        "t": "competências na maior lacuna de matrícula"
+        "n": "37",
+        "t": "competências entre os registros de Messias em 2014 e 2017"
       }
     ],
     "casos": [
@@ -62,15 +62,15 @@
         },
         {
           "id": "outros-casos",
-          "titulo": "Outras seis matrículas que exigem conferência",
+          "titulo": "Loyana e o vínculo temporário durante a lacuna",
           "de": 21,
-          "ate": 29
+          "ate": 22
         },
         {
           "id": "relacao",
-          "titulo": "Oito lacunas superiores a dois anos",
-          "de": 30,
-          "ate": 30,
+          "titulo": "Os quatro casos prioritários",
+          "de": 23,
+          "ate": 23,
           "quadros": [
             1
           ]
@@ -78,26 +78,26 @@
         {
           "id": "frequencia",
           "titulo": "Por que conferir o efetivo exercício",
-          "de": 31,
-          "ate": 36
+          "de": 24,
+          "ate": 29
         },
         {
           "id": "responsabilidades",
           "titulo": "Quem está envolvido",
-          "de": 37,
-          "ate": 39
+          "de": 30,
+          "ate": 32
         },
         {
           "id": "destinacao",
           "titulo": "Para onde deveria ir o dinheiro?",
-          "de": 40,
-          "ate": 40
+          "de": 33,
+          "ate": 33
         },
         {
           "id": "documentos-cobrados",
           "titulo": "O que Acopiara precisa apresentar",
-          "de": 41,
-          "ate": 41,
+          "de": 34,
+          "ate": 34,
           "quadros": [
             0
           ]
@@ -105,8 +105,8 @@
         {
           "id": "metodo",
           "titulo": "Como os dados foram conferidos",
-          "de": 42,
-          "ate": 44
+          "de": 35,
+          "ate": 37
         }
       ]
     },
@@ -131,13 +131,13 @@
             "Histórico da unificação e da alteração cadastral, termo de cooperação da cessão, matrícula usada, documentos de exercício em Cascavel e comprovantes de ressarcimento a Acopiara."
           ],
           [
-            "Loyana e demais matrículas",
+            "Loyana",
             "Assentamentos funcionais, atos de afastamento, vacância ou retorno, lotação, frequência e folhas analíticas; nos casos de cessão, termo e ressarcimento."
           ]
         ]
       },
       {
-        "titulo": "Matrículas com mais de dois anos de lacuna observável",
+        "titulo": "Casos prioritários e intervalos documentados",
         "linhas": [
           [
             "Servidor e matrícula",
@@ -168,39 +168,11 @@
             "Prioridade alta. A matrícula efetiva ficou 100 competências observáveis sem registro. Há ocorrência com o mesmo nome em matrícula temporária em março de 2024. Ato ou fonte"
           ],
           [
-            "Cristianne Cunha da Silva · 0635245",
-            "05/2022 · Normal",
-            "06/2025",
-            "35",
-            "Prioridade alta. Intervalo de 35 competências observáveis sem registro da matrícula ou do nome nas folhas consultadas."
-          ],
-          [
-            "Maira Ferreira Duarte Teixeira · 0645702",
-            "12/2022 · Normal",
-            "01/2026",
-            "35",
-            "Prioridade alta. Intervalo de 35 competências observáveis. A folha de retorno registra cargo de agente postal e lotação na Saúde. A exoneração de 2019 alcançava cargo em comissão. Ato ou fonte"
-          ],
-          [
-            "Katiuscia Moreira de Oliveira · 0647507",
-            "04/2022 · Normal",
-            "04/2025",
-            "34",
-            "Verificação pontual. Portaria 0281/2025 registra cessão a Fortaleza desde 02/04/2025, mês do reaparecimento, com ressarcimento previsto. A situação do vínculo durante a lacuna anterior segue em aberto. Ato ou fonte"
-          ],
-          [
-            "Cicera Gomes da Silva · 0644324",
-            "10/2023 · Normal",
-            "09/2026",
-            "33",
-            "Prioridade alta. Intervalo de 33 competências observáveis e retorno em setembro de 2026 com proventos de R$ 432,27."
-          ],
-          [
-            "Dionizia de Oliveira Neta · 0315885",
-            "08/2023 · Normal",
-            "06/2026",
-            "32",
-            "Prioridade alta. Intervalo de 32 competências observáveis. A folha volta a registrar a matrícula em junho de 2026."
+            "Messias Pinheiro de Oliveira · 0644075",
+            "03/2014 · Normal; exoneração informada em 04/2014",
+            "05/2017; novo registro em 01/2025",
+            "37 em 2014–2017; 15 antes de 01/2025",
+            "Exoneração registrada no TCE e retorno na matrícula original; ato de retorno não localizado."
           ]
         ]
       }
@@ -273,19 +245,11 @@
         "img": "/img/recortes/folha-acopiara/tjce-improbidade-dispositivo.webp",
         "legenda": "Trecho do dispositivo relativo a Francisco Vilmar Félix Martins. A sentença é de primeiro grau e foi apelada.",
         "doc": "Trecho do dispositivo da sentença sobre o prefeito e as sanções fixadas em primeiro grau",
-        "apos": 35,
+        "apos": 28,
         "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=25090309054742800000167058794"
       }
     ],
     "documentos": [
-      {
-        "t": "Documentação probatória preservada da edição anterior (recorte editorial original)",
-        "u": "https://acopiaratransparente.com.br/publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-com-fontes.pdf"
-      },
-      {
-        "t": "Base de triagem original (48 ocorrências; inclui intervalos curtos e novos concursos)",
-        "u": "https://acopiaratransparente.com.br/data/folha-efetivos-acopiara-2025-2026.csv"
-      },
       {
         "t": "Galeria de gestores da Prefeitura",
         "u": "https://www.acopiara.ce.gov.br/galeriagestores.php"
@@ -411,22 +375,6 @@
         "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0648451&MES=11FN&ANO=2026"
       },
       {
-        "t": "Caso sobre jornadas e fontes",
-        "u": "https://acopiaratransparente.com.br/caso/jornadas-impossiveis/"
-      },
-      {
-        "t": "Vínculo efetivo em maio de 2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0666052&MES=05FN&ANO=2025"
-      },
-      {
-        "t": "Vínculo temporário em maio de 2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0669406&MES=05FN&ANO=2025"
-      },
-      {
-        "t": "Cadastro do SIM de maio",
-        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/agentes_publicos_municipais?codigo_municipio=005&exercicio_orcamento=202500&data_referencia_doc=202505"
-      },
-      {
         "t": "Folha efetiva de 2017",
         "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0640641&MES=01FN1&ANO=2017"
       },
@@ -437,74 +385,6 @@
       {
         "t": "Remessa de desligamentos de abril de 2024",
         "u": "https://api-dados-abertos.tce.ce.gov.br/sim/desligamentos_agentes_publicos?codigo_municipio=005&exercicio_orcamento=202400&data_referencia_doc=202404"
-      },
-      {
-        "t": "Folha de maio de 2022",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0635245&MES=05FN1&ANO=2022"
-      },
-      {
-        "t": "Folha de junho de 2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0635245&MES=06FN&ANO=2025"
-      },
-      {
-        "t": "Cadastro no TCE em janeiro de 2025",
-        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/agentes_publicos_municipais?codigo_municipio=005&exercicio_orcamento=202500&data_referencia_doc=202501"
-      },
-      {
-        "t": "Folha de dezembro de 2022",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0645702&MES=12FN1&ANO=2022"
-      },
-      {
-        "t": "Folha de janeiro de 2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0645702&MES=01FN&ANO=2026"
-      },
-      {
-        "t": "Exoneração da gerência em 2019",
-        "u": "https://www.acopiara.ce.gov.br/portaria.php?id=131"
-      },
-      {
-        "t": "Folha de outubro de 2023",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0644324&MES=10FN&ANO=2023"
-      },
-      {
-        "t": "Folha de setembro de 2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0644324&MES=09FN&ANO=2026"
-      },
-      {
-        "t": "Folha de outubro de 2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0644324&MES=10FN&ANO=2026"
-      },
-      {
-        "t": "Portaria de relotação de 2024",
-        "u": "https://www.diariomunicipal.com.br/aprece/materia/16982F1A"
-      },
-      {
-        "t": "Folha de junho de 2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0315885&MES=06FN&ANO=2026"
-      },
-      {
-        "t": "Folha de fevereiro de 2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0644084&MES=02FN&ANO=2025"
-      },
-      {
-        "t": "Exoneração do cargo anterior",
-        "u": "https://www.diariomunicipal.com.br/aprece/materia/1855B2E4"
-      },
-      {
-        "t": "Nomeação de 2026",
-        "u": "https://www.diariomunicipal.com.br/aprece/materia/9478CD2F"
-      },
-      {
-        "t": "Cessão de Katiuscia",
-        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/43D28D55#page=4"
-      },
-      {
-        "t": "Cessão de Kyoma",
-        "u": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116924_2026-09-29_28f4b7c4d8afcb85c1c92b8859dc2a23.pdf&m=sigpub.publicacao#page=3"
-      },
-      {
-        "t": "Histórico de gestores da Saúde",
-        "u": "https://www.acopiara.ce.gov.br/secretaria.php?sec=13"
       },
       {
         "t": "Sentença publicada no DJEN",
@@ -527,14 +407,6 @@
         "u": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
       },
       {
-        "t": "Acórdão da ação de 2023",
-        "u": "https://pje.tjce.jus.br/pje2grau/Processo/ConsultaDocumento/listView.seam?x=26083118110869300000041448423"
-      },
-      {
-        "t": "Ação do Edital 01/2025",
-        "u": "https://comunica.pje.jus.br/consulta?numeroProcesso=3001589-70.2025.8.06.0029"
-      },
-      {
         "t": "Portaria de cessão para Cascavel",
         "u": "https://www.diariomunicipal.com.br/aprece/materia/A1412BA4"
       },
@@ -547,30 +419,6 @@
         "u": "https://www.acopiara.ce.gov.br/ouvidoria"
       },
       {
-        "t": "Joao Joab Matias de Sousa · 0528099 · 12/2024 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12DF1&id=0528099"
-      },
-      {
-        "t": "Joao Joab Matias de Sousa · 0528099 · 01/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0528099&MES=01FN&ANO=2025"
-      },
-      {
-        "t": "Mardonio Cunha de Medeiros · 0660909 · 06/2024 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=06FN&id=0660909"
-      },
-      {
-        "t": "Mardonio Cunha de Medeiros · 0660909 · 01/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0660909&MES=01FN&ANO=2025"
-      },
-      {
-        "t": "Marianne Ferreira Duarte · 0645656 · 12/2024 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12DF1&id=0645656"
-      },
-      {
-        "t": "Marianne Ferreira Duarte · 0645656 · 01/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0645656&MES=01FN&ANO=2025"
-      },
-      {
         "t": "Messias Pinheiro de Oliveira · 0644075 · 08/2023 · Normal",
         "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2023&MES=08FN&id=0644075"
       },
@@ -579,344 +427,12 @@
         "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/5ED44078#page=5"
       },
       {
-        "t": "Ana Patricia Lima Duarte · 0640135 · 12/2024 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12FN&id=0640135"
-      },
-      {
-        "t": "Ana Patricia Lima Duarte · 0640135 · 02/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0640135&MES=02FN&ANO=2025"
-      },
-      {
-        "t": "Camila Machado Pinheiro · 0666068 · 12/2024 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12FN&id=0666068"
-      },
-      {
-        "t": "Camila Machado Pinheiro · 0666068 · 02/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0666068&MES=02FN&ANO=2025"
-      },
-      {
-        "t": "Camylla Aparecida Moreira Ribeiro · 0644084 · 12/2023 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2023&MES=12FN&id=0644084"
-      },
-      {
-        "t": "Camylla Aparecida Moreira Ribeiro · 0644084 · Ato ou fonte",
-        "u": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116736_2026-01-05_164fe44dba19f03dd754b9fca45d01d1.pdf&m=sigpub.publicacao#page=4"
-      },
-      {
-        "t": "Douglas Teixeira de Sousa · 0420000 · 12/2024 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12FN&id=0420000"
-      },
-      {
-        "t": "Douglas Teixeira de Sousa · 0420000 · 02/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0420000&MES=02FN&ANO=2025"
-      },
-      {
-        "t": "Maria Ivanuza Viana · 0645772 · 12/2024 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12FN&id=0645772"
-      },
-      {
-        "t": "Maria Ivanuza Viana · 0645772 · 02/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0645772&MES=02FN&ANO=2025"
-      },
-      {
-        "t": "Zenilda Josielle Matos Guilherme · 0420255 · 12/2024 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12FN&id=0420255"
-      },
-      {
-        "t": "Zenilda Josielle Matos Guilherme · 0420255 · 02/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0420255&MES=02FN&ANO=2025"
-      },
-      {
-        "t": "Edivania Freitas de Oliveira · 0665704 · 12/2024 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12DF1&id=0665704"
-      },
-      {
-        "t": "Edivania Freitas de Oliveira · 0665704 · 03/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0665704&MES=03FN&ANO=2025"
-      },
-      {
-        "t": "Maria Artemisia Alves Holanda · 0643824 · 12/2024 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12DF1&id=0643824"
-      },
-      {
-        "t": "Maria Artemisia Alves Holanda · 0643824 · 03/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0643824&MES=03FN&ANO=2025"
-      },
-      {
-        "t": "Kalel Saldanha Araujo · 0667714 · 03/2025 · Complementar",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=03FC1&id=0667714"
-      },
-      {
-        "t": "Kalel Saldanha Araujo · 0667714 · 04/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0667714&MES=04FN&ANO=2025"
-      },
-      {
-        "t": "Katiuscia Moreira de Oliveira · 0647507 · 04/2022 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2022&MES=04FN1&id=0647507"
-      },
-      {
-        "t": "Katiuscia Moreira de Oliveira · 0647507 · 04/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0647507&MES=04FN&ANO=2025"
-      },
-      {
-        "t": "Mardonio Cunha de Medeiros · 0660909 · 03/2025 · Complementar",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=03FC1&id=0660909"
-      },
-      {
-        "t": "Mardonio Cunha de Medeiros · 0660909 · 04/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0660909&MES=04FN&ANO=2025"
-      },
-      {
-        "t": "Maria Lidiane Camilo Martins Silva · 0635307 · 03/2025 · Portal antigo",
-        "u": "https://folha.governotransparente.com.br/230030901/foff/listar-por/export-funcionarios-csv?competencia=202503&orgaos=0&vinculos=0&cargos=0&setores=0&lotacoes=0&nome=MARIA+LIDIANE+CAMILO+MARTINS+SILVA"
-      },
-      {
-        "t": "Maria Lidiane Camilo Martins Silva · 0635307 · 04/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0635307&MES=04FN&ANO=2025"
-      },
-      {
-        "t": "Maria das Dores de Souza · 0635094 · 03/2025 · Portal antigo",
-        "u": "https://folha.governotransparente.com.br/230030901/foff/listar-por/export-funcionarios-csv?competencia=202503&orgaos=0&vinculos=0&cargos=0&setores=0&lotacoes=0&nome=MARIA+DAS+DORES+DE+SOUZA"
-      },
-      {
-        "t": "Maria das Dores de Souza · 0635094 · 04/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0635094&MES=04FN&ANO=2025"
-      },
-      {
-        "t": "Antonio Rodrigues de Souza · 0645993 · 01/2025 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=01FN&id=0645993"
-      },
-      {
-        "t": "Antonio Rodrigues de Souza · 0645993 · 06/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0645993&MES=06FN&ANO=2025"
-      },
-      {
-        "t": "Cristianne Cunha da Silva · 0635245 · 05/2022 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2022&MES=05FN1&id=0635245"
-      },
-      {
-        "t": "Francisco Faustino de Araujo Filho · 0642783 · 05/2025 · Complementar",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=05FC1&id=0642783"
-      },
-      {
-        "t": "Francisco Faustino de Araujo Filho · 0642783 · 06/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0642783&MES=06FN&ANO=2025"
-      },
-      {
         "t": "Loyana Democratica Lima Diniz · 0640641 · 01/2017 · Normal",
         "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2017&MES=01FN1&id=0640641"
       },
       {
-        "t": "Antonio Rafael Guedes Cavalcante · 0644492 · 01/2025 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=01FN&id=0644492"
-      },
-      {
-        "t": "Antonio Rafael Guedes Cavalcante · 0644492 · 08/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0644492&MES=08FN&ANO=2025"
-      },
-      {
-        "t": "Francisco Carlos Moreira · 0317470 · 07/2025 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=07FN&id=0317470"
-      },
-      {
-        "t": "Francisco Carlos Moreira · 0317470 · 09/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0317470&MES=09FN&ANO=2025"
-      },
-      {
-        "t": "Jose Andreolli Faustino Andrade · 0666052 · 08/2025 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=08FN&id=0666052"
-      },
-      {
-        "t": "Jose Andreolli Faustino Andrade · 0666052 · 10/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0666052&MES=10FN&ANO=2025"
-      },
-      {
-        "t": "Jose Andreolli Faustino Andrade · 0666052 · Ato ou fonte",
-        "u": "https://www.gov.br/saude/pt-br/composicao/sgtes/mais-medicos/avaliacao-de-desempenho-anual/publicacoes/lista-preliminar-dos-medicos-que-serao-avaliados.pdf/%40%40download/file#page=68"
-      },
-      {
-        "t": "Claudenisia Felix da Silva do Vale · 0635334 · 12/2024 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2024&MES=12FN&id=0635334"
-      },
-      {
-        "t": "Claudenisia Felix da Silva do Vale · 0635334 · 11/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0635334&MES=11FN&ANO=2025"
-      },
-      {
-        "t": "Renato Neto da Silva · 0419931 · 06/2025 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=06FN&id=0419931"
-      },
-      {
-        "t": "Renato Neto da Silva · 0419931 · 11/2025",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0419931&MES=11FN&ANO=2025"
-      },
-      {
-        "t": "Ana Vieira Lemos · 0316628 · 12/2025 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=12DF3&id=0316628"
-      },
-      {
-        "t": "Ana Vieira Lemos · 0316628 · 01/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0316628&MES=01FN&ANO=2026"
-      },
-      {
-        "t": "Debora Cristina Alves Holanda · 0420069 · 12/2025 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=12DF3&id=0420069"
-      },
-      {
-        "t": "Debora Cristina Alves Holanda · 0420069 · 01/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0420069&MES=01FN&ANO=2026"
-      },
-      {
-        "t": "Joao Neto Fernandes da Silva · 0318027 · 12/2025 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=12DF3&id=0318027"
-      },
-      {
-        "t": "Joao Neto Fernandes da Silva · 0318027 · 01/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0318027&MES=01FN&ANO=2026"
-      },
-      {
-        "t": "Maira Ferreira Duarte Teixeira · 0645702 · 12/2022 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2022&MES=12FN1&id=0645702"
-      },
-      {
-        "t": "Rita Maria Alves Batista · 0316822 · 12/2025 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=12DF3&id=0316822"
-      },
-      {
-        "t": "Rita Maria Alves Batista · 0316822 · 01/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0316822&MES=01FN&ANO=2026"
-      },
-      {
         "t": "Ana Paula Henrique Pinho · 0648451 · 07/2016 · Portal antigo",
         "u": "https://folha.governotransparente.com.br/230030901/foff/listar-por/export-funcionarios-csv?competencia=201607&orgaos=0&vinculos=0&cargos=0&setores=0&lotacoes=0&nome=ANA+PAULA+HENRIQUE+PINHO"
-      },
-      {
-        "t": "Antonia Monalisa Santos Sousa · 0643532 · 12/2025 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=12DF3&id=0643532"
-      },
-      {
-        "t": "Antonia Monalisa Santos Sousa · 0643532 · 02/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0643532&MES=02FN&ANO=2026"
-      },
-      {
-        "t": "Sidney Bezerra de Albuquerque · 0655376 · 12/2025 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=12DF3&id=0655376"
-      },
-      {
-        "t": "Sidney Bezerra de Albuquerque · 0655376 · 02/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0655376&MES=02FN&ANO=2026"
-      },
-      {
-        "t": "Dionizia de Oliveira Neta · 0315885 · 08/2023 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2023&MES=08FN&id=0315885"
-      },
-      {
-        "t": "Maria do Socorro Alves Sales · 0647543 · 04/2026 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2026&MES=04FN&id=0647543"
-      },
-      {
-        "t": "Maria do Socorro Alves Sales · 0647543 · 07/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0647543&MES=07FN&ANO=2026"
-      },
-      {
-        "t": "Kyoma Melo Albuquerque · 0645665 · 12/2025 · 13º",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=12DF3&id=0645665"
-      },
-      {
-        "t": "Kyoma Melo Albuquerque · 0645665 · 08/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0645665&MES=08FN&ANO=2026"
-      },
-      {
-        "t": "Cicera Gomes da Silva · 0644324 · 10/2023 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2023&MES=10FN&id=0644324"
-      },
-      {
-        "t": "Maria Eliane Nogueira Lima · 0669501 · 07/2026 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2026&MES=07FN&id=0669501"
-      },
-      {
-        "t": "Maria Eliane Nogueira Lima · 0669501 · 09/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0669501&MES=09FN&ANO=2026"
-      },
-      {
-        "t": "Antonio Rafael Guedes Cavalcante · 0644492 · 01/2026 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2026&MES=01FN&id=0644492"
-      },
-      {
-        "t": "Antonio Rafael Guedes Cavalcante · 0644492 · 10/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0644492&MES=10FN&ANO=2026"
-      },
-      {
-        "t": "Joao Neto Fernandes da Silva · 0318027 · 05/2026 · Normal",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2026&MES=05FN&id=0318027"
-      },
-      {
-        "t": "Joao Neto Fernandes da Silva · 0318027 · 10/2026",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?id=0318027&MES=10FN&ANO=2026"
-      },
-      {
-        "t": "Antonia Jozana Cavalcante Alencar · 07/2021 · 0663434",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2021&MES=07FN1&id=0663434"
-      },
-      {
-        "t": "Antonia Jozana Cavalcante Alencar · 12/2025 · 0669685",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=12FN&id=0669685"
-      },
-      {
-        "t": "Antonia Jozana Cavalcante Alencar · Portaria",
-        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/B528E498#page=2"
-      },
-      {
-        "t": "Dayane Olinda Moreira · 04/2016 · 0660749",
-        "u": "https://folha.governotransparente.com.br/230030901/foff/listar-por/export-funcionarios-csv?competencia=201604&orgaos=0&vinculos=0&cargos=0&setores=0&lotacoes=0&nome=DAYANE+OLINDA+MOREIRA"
-      },
-      {
-        "t": "Dayane Olinda Moreira · 07/2025 · 0669493",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=07FN&id=0669493"
-      },
-      {
-        "t": "Dayane Olinda Moreira · Portaria",
-        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/C5BF5DAC#page=4"
-      },
-      {
-        "t": "Edjalma Araujo do Carmo · 09/2013 · 0657634",
-        "u": "https://folha.governotransparente.com.br/230030901/foff/listar-por/export-funcionarios-csv?competencia=201309&orgaos=0&vinculos=0&cargos=0&setores=0&lotacoes=0&nome=EDJALMA+ARAUJO+DO+CARMO"
-      },
-      {
-        "t": "Edjalma Araujo do Carmo · 07/2025 · 0669492",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=07FN&id=0669492"
-      },
-      {
-        "t": "Leidy Dayane Silva Holanda · 12/2021 · 0663663",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2021&MES=12FN1&id=0663663"
-      },
-      {
-        "t": "Leidy Dayane Silva Holanda · 07/2025 · 0669503",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=07FN&id=0669503"
-      },
-      {
-        "t": "Leidy Dayane Silva Holanda · Portaria",
-        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/C5BF5DAC#page=8"
-      },
-      {
-        "t": "Renata Kelly Cesar Alves · 01/2014 · 0657999",
-        "u": "https://folha.governotransparente.com.br/230030901/foff/listar-por/export-funcionarios-csv?competencia=201401&orgaos=0&vinculos=0&cargos=0&setores=0&lotacoes=0&nome=RENATA+KELLY+CESAR+ALVES"
-      },
-      {
-        "t": "Renata Kelly Cesar Alves · 07/2025 · 0669494",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=07FN&id=0669494"
-      },
-      {
-        "t": "Renata Kelly Cesar Alves · Portaria",
-        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/C5BF5DAC#page=3"
-      },
-      {
-        "t": "Tuanny Martins Teixeira Florentino Dias · 12/2016 · 0660647",
-        "u": "https://folha.governotransparente.com.br/230030901/foff/listar-por/export-funcionarios-csv?competencia=201612&orgaos=0&vinculos=0&cargos=0&setores=0&lotacoes=0&nome=TUANNY+MARTINS+TEIXEIRA+FLORENTINO+DIAS"
-      },
-      {
-        "t": "Tuanny Martins Teixeira Florentino Dias · 07/2025 · 0669489",
-        "u": "https://www.acopiara.ce.gov.br/recursoshumanos.php?ANO=2025&MES=07FN&id=0669489"
       },
       {
         "t": "Portal histórico",
@@ -936,9 +452,9 @@
       "As secretarias responderam aos ofícios 0663/2026 e 0666/2026? Em que data e sob qual protocolo?"
     ],
     "materia": {
-      "intro": "O que aconteceu com os vínculos efetivos durante anos sem registro de remuneração? A investigação busca identificar se os cargos permaneceram regularmente ocupados, se houve afastamento autorizado ou desligamento e qual ato fundamentou a retomada dos lançamentos. A divergência entre atos de pessoal e folha é o ponto central.",
+      "intro": "Quatro casos de vínculos efetivos antigos registrados novamente na folha de Acopiara em 2025 ou 2026 exigem esclarecimento: qual era a situação funcional durante os intervalos e qual ato sustenta os lançamentos atuais? Em um deles, o Município já havia informado uma exoneração ao Tribunal de Contas. Nos demais, há lacunas prolongadas de matrícula e elementos documentais específicos a conferir.",
       "fatos_editoriais": [
-        "Entre janeiro de 2025 e outubro de 2026, oito matrículas efetivas reapareceram depois de 32 a 113 competências observáveis sem registro de folha localizado. O levantamento prioriza intervalos superiores a dois anos, não interrupções de poucos meses nem novos provimentos por concurso. Três das lacunas superam oito anos.",
+        "A reportagem concentra-se em Messias, Ana Paula, Elaine e Loyana, cujos registros funcionais antigos e recentes apresentam questões concretas a esclarecer. Os três últimos têm lacunas superiores a oito anos nas matrículas pesquisadas. Messias tem um registro de exoneração de 2014, reaparecimento em 2017 e nova lacuna antes de janeiro de 2025.",
         "A ausência de uma matrícula na folha não equivale à ausência física no trabalho. Licenças sem remuneração, cessões, unificação de vínculos, alterações de cadastro e falhas de cobertura podem explicar parte dos intervalos. A pergunta é se o cargo efetivo permaneceu regularmente ocupado e, se houve vacância, qual ato permitiu o retorno.",
         "a) Houve abandono de cargo?",
         "O Estatuto de Acopiara exige ausência intencional ao serviço por mais de 30 dias consecutivos e prevê apuração disciplinar com defesa. A folha indica quando uma matrícula foi lançada. Para apurar abandono, o Município precisa mostrar a lotação, a frequência, os afastamentos autorizados e, se houve procedimento disciplinar, suas datas e conclusão. Se houve desligamento, precisa identificar o ato e a base para ocupar novamente o cargo. No caso de Messias, a remessa ao Tribunal de Contas registra exoneração em 2014 e a folha volta a exibir a matrícula em 2017. O motivo do ato depende da íntegra da portaria.",
@@ -958,17 +474,10 @@
         "Em maio de 2017, a Prefeitura registrou R$ 937,00 em proventos para Messias Pinheiro de Oliveira, auxiliar de farmácia na UBS Pedro Alves. A matrícula 0644075 voltou depois de 37 meses sem aparecer nas folhas consultadas. A própria Prefeitura havia informado ao Tribunal de Contas do Estado do Ceará (TCE-CE) que o vínculo fora encerrado por exoneração em 24 de abril de 2014, sob a Portaria 138/2014. Em 2017, o cadastro enviado pela Prefeitura voltou a usar a nomeação e a posse de 2010.",
         "Há dois documentos decisivos que ainda não apareceram nas fontes públicas consultadas. O primeiro é a íntegra da Portaria 138/2014, com prova de publicação. O segundo é o ato ou processo que autorizou o RH a voltar a lançar a matrícula em maio de 2017. A Prefeitura também precisa explicar por que informou 25 de junho de 2009 como data de publicação do desligamento de 2014. Essa é a data da lei apontada como amparo da nomeação no cadastro anterior. A inconsistência se repete em todos os 34 registros da remessa mensal de desligamentos quando se comparam as datas de publicação e de expediente.",
         "O cadastro de Iguatu registra posse de Messias por concurso em 2 de maio de 2014, oito dias depois da data do expediente informado por Acopiara. Iguatu publicou sua exoneração a pedido dos postos de agente social e coordenador, com efeitos de 30 de dezembro de 2015. A busca pública ainda não localizou decisão de recondução, anulação ou outro ato que esclareça o reaparecimento em 2017. Na gestão atual, a mesma matrícula efetiva voltou em janeiro de 2025, depois de 15 competências sem registro localizado, no mês da nomeação para uma gerência em comissão na Cultura. O ato da gerência identifica a função comissionada. O histórico do efetivo precisa mostrar a base do pagamento e da movimentação entre Saúde e Cultura. A portaria de 13 de janeiro de 2026 formaliza a exoneração a pedido do cargo efetivo.",
-        "O caso integra a reportagem por uma razão distinta do filtro de dois anos na gestão atual: o reaparecimento de 2017 após 37 competências e a exoneração informada em 2014. A lacuna mais recente, antes de janeiro de 2025, é de 15 competências. Nenhum desses intervalos, isoladamente, prova abandono.",
+        "Messias integra a reportagem pelo registro de exoneração de 2014 e o reaparecimento em 2017 após 37 competências, além dos lançamentos de 2025. A lacuna mais recente é de 15 competências. Nenhum desses intervalos, isoladamente, prova abandono.",
         "a) Loyana · 100 competências e outro vínculo na rede",
         "Loyana Democrática Lima Diniz aparece como efetiva em janeiro de 2017 e julho de 2025, com o mesmo expediente de nomeação 251/2009 no cadastro enviado ao Tribunal de Contas. O nome também aparece em matrícula temporária em março de 2024. O Município informou ao TCE o encerramento do contrato temporário em abril de 2024. O histórico da matrícula de 2009 e o documento que fundamentou seu lançamento em julho de 2025 seguem pendentes.",
-        "a) Cristianne, Maira e Cícera · cadastros durante a lacuna",
-        "Cristianne Cunha da Silva, terapeuta ocupacional do CAPS, teve 35 competências entre as folhas de maio de 2022 e junho de 2025. O cadastro enviado ao TCE já trazia sua matrícula em janeiro de 2025. Depois do reaparecimento, a folha normal voltou a registrá-la até julho de 2026. A consulta de agosto a novembro de 2026 não encontrou nova linha. O ponto a esclarecer é o histórico de lotação, licenças e frequência, além da origem do lançamento de junho.",
-        "Maira Ferreira Duarte Teixeira teve 35 competências entre dezembro de 2022 e janeiro de 2026. Em 2026, a ficha registra o cargo efetivo de agente postal com lotação na Saúde. O cadastro de janeiro de 2025 já exibia o expediente 456/2010SA. A exoneração de 2019 que a apuração localizou diz respeito à antiga gerência em comissão. A Prefeitura precisa indicar o ato de lotação do cargo efetivo e as funções exercidas na Saúde.",
-        "Cícera Gomes da Silva voltou em setembro de 2026 com R$ 432,27 em proventos, após 33 competências sem registro localizado entre a folha de outubro de 2023 e a de setembro de 2026. Em outubro, a ficha trouxe R$ 1.621,00. O cadastro do TCE manteve a matrícula em janeiro de 2025 e janeiro de 2026. A rubrica de setembro, a competência de origem do valor, o histórico de afastamentos e a frequência no CAPS são as peças que faltam.",
-        "Dionizia de Oliveira Neta teve 32 competências sem registro de folha localizado. Uma portaria de maio de 2024, dentro do intervalo, manteve a matrícula na Educação e indicou 200 horas no CDI Miguel Galdino de Oliveira e Anexo Sede Urbana. Em junho de 2026, a folha registra a servidora na EEF Umbelino Roque, com 100 horas. É necessário obter o ato que mudou lotação e carga e os registros de frequência do período.",
-        "Katiuscia Moreira de Oliveira voltou à folha em abril de 2025 após 34 competências sem registro localizado. A Portaria 0281/2025 registra cessão a Fortaleza naquele mês, com ressarcimento previsto. É necessário esclarecer a situação funcional anterior à cessão.",
-        "O vínculo temporário de Loyana em 2024, os cadastros mantidos durante as lacunas e a portaria de Dionizia de 2024 são elementos de contexto que podem alterar a interpretação dos intervalos. A investigação não os trata como prova de abandono.",
-        "O quadro ordena as matrículas pelo número de competências observáveis sem registro localizado. Ana Paula tem uma matrícula distinta documentada após a unificação. Para Messias, a cronologia histórica foi apresentada separadamente.",
+        "O quadro reúne os três maiores intervalos nas matrículas selecionadas e a cronologia distinta de Messias. Outros casos continuam em investigação, sem identificação nesta reportagem, até que os vínculos anteriores e posteriores e os respectivos atos possam ser conferidos.",
         "A retomada da remuneração sem documentação adequada representa um risco para o controle da folha, inclusive o risco de pagamentos sem prestação de serviço, popularmente chamados de casos de servidores fantasmas. É preciso verificar a frequência e os atos de pessoal antes de concluir que houve pagamento indevido.",
         "A Notícia de Fato 01.2026.00037380-6 trata de possível falta de efetivo exercício e tem objeto próprio. Os demais servidores nela mencionados não integram a seleção de lacunas prolongadas desta reportagem; os documentos e a tramitação estão no caso relacionado.",
         "a) O que a Justiça considerou provado em outro processo",
@@ -980,15 +489,15 @@
         "Tribunal de Contas e Tribunal de Justiça. O primeiro recebe os dados funcionais transmitidos pelo Município. O segundo julga a apelação ligada à sentença de primeiro grau sobre Vilmar e Ozemar.",
         "A despesa de pessoal remunera as atribuições do cargo e também pode cobrir períodos autorizados pelo regime funcional. O cidadão que usa a UBS, a escola ou o CAPS precisa conseguir conferir a lotação, a jornada e quem responde por atestá-las. Os valores desta reportagem são proventos brutos registrados em folha. Para verificar a execução de cada despesa, o Município deve apresentar as rubricas, a competência de origem e o registro de lotação, frequência ou afastamento que justifica o pagamento. Na cessão com ressarcimento, deve demonstrar quanto adiantou em folha e quanto recebeu do órgão cessionário.",
         "Esses registros respondem a perguntas simples para o cidadão. Quem podia ocupar o cargo? Quem autorizou o lançamento? Em qual escola ou unidade a pessoa deveria trabalhar? Quem acompanhou a frequência? Se havia cessão, qual Município recebeu o serviço e quem arcou de fato com o custo? São perguntas que podem ser respondidas com atos e documentos que integram a rotina da Administração.",
-        "O levantamento inicial reunia 42 reaparecimentos de 39 pessoas, inclusive ocorrências sem lacuna real, além de seis novos provimentos por concurso. A revisão restringe a reportagem às oito matrículas com mais de 24 competências sem lançamento localizado e ao histórico específico de Messias. Novos ingressos por concurso em matrículas distintas e intervalos curtos não constituem, por si, indício de abandono.",
+        "O levantamento original foi uma triagem ampla de folhas, cadastros e atos. A reportagem publica somente quatro casos com elementos documentais específicos sobre vínculos antigos e lançamentos posteriores. Os demais permanecem em investigação. Interrupções breves e novos ingressos por concurso em matrículas diferentes não constituem, por si, indícios de abandono.",
         "A contagem exclui agosto de 2024 dos intervalos que atravessam o mês, pela cobertura insuficiente. As fontes têm finalidades diferentes. O cadastro do TCE informa a situação que a Prefeitura declarou, enquanto a ficha municipal registra a folha por competência. Atos de pessoal e frequência são necessários para reconstruir o que ocorreu no serviço.",
         "Os dados publicados são uma triagem, não uma declaração de vacância. É necessária a confirmação dos assentamentos funcionais, registros de exercício e atos de afastamento, desligamento ou retorno."
       ]
     },
     "noticia_de_fato": {
       "revisada": true,
-      "fatos": "O cruzamento documental identificou oito matrículas efetivas com mais de dois anos de competências sem registro de folha localizado antes de reaparecerem em 2025 ou 2026. Destacam-se as divergências cadastrais de Ana Paula e Elaine e a exoneração de Messias informada ao TCE em 2014, seguida de novo registro da mesma matrícula em 2017. Solicita-se a apuração individualizada da situação funcional, dos atos de pessoal e do efetivo exercício.",
-      "limites": "As lacunas dizem respeito a matrículas, não comprovam falta ao serviço, intenção de abandonar o cargo ou vacância. Devem ser consideradas licenças, cessões, mudanças cadastrais e demais causas legítimas.",
+      "fatos": "A apuração documental concentra-se em quatro casos: Messias, com exoneração informada ao TCE em 2014 e reaparecimento da matrícula em 2017 e 2025; Ana Paula, com divergência entre as matrículas de 2016 e 2026; Elaine, com classificações funcionais divergentes em requisições judiciais e novo lançamento em 2026; e Loyana, com lacuna de 100 competências na matrícula efetiva e registro temporário em 2024. Solicita-se apuração individualizada dos atos de pessoal, situação funcional e efetivo exercício.",
+      "limites": "As lacunas são de registros de folha, não prova de abandono ou vacância. É necessário confirmar os atos de provimento, licenças, cessões, eventuais desligamentos, retorno e frequência. Outros casos ainda estão em investigação.",
       "fundamentos": "Lei Municipal 1.205/2003, arts. 39, 44 e 163 a 166, conforme o objeto de cada diligência."
     }
   },
