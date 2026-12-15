@@ -1215,6 +1215,30 @@
     return { theme, kicker: x.area + (x.periodo ? ' · ' + per(x.periodo) : ''), titulo: x.titulo, valor: x.valor, valor_rotulo: x.valor_rotulo, resumo: x.resumo, status: x.status, cena: cenaKey(x.cena || x.area), imagem: SCENES.source(x), link: shareLink('caso/' + x.id), fonte: (x.fontes && x.fontes[0] && x.fontes[0].tipo) || 'documentos públicos', nome: 'acopiara-caso-' + x.id };
   }
 
+
+  // Edição integrada: reportagem dos efetivos e dossiê individual, com links próprios.
+  function efetivosSequence(x) {
+    if (!['servidores-efetivos-folha-acopiara-2025-2026','messias-pinheiro-retorno-folha'].includes(x.id) || x.shareType === 'page') return null;
+    const n = shareLink('noticia/servidores-efetivos-folha-acopiara-2025-2026');
+    const c = shareLink('caso/messias-pinheiro-retorno-folha');
+    const data = [
+      ['Investigação documental','Servidores efetivos voltam à folha após lacunas de até 9 anos e 5 meses','Quatro históricos exigem esclarecimento sobre os vínculos e os lançamentos de 2025 e 2026.',n],
+      ['Os registros','Até 113 competências sem registro','Ana Paula: 113; Elaine: 102; Loyana: 100; Messias: 15. Lacunas de matrícula não provam ausência do serviço.',n],
+      ['O Estatuto municipal','Licença particular: até seis anos','Três anos sem remuneração, com uma única prorrogação por mais três. Outras hipóteses legais exigem documentação própria. Arts. 105–107.',n],
+      ['Abandono de cargo','Mais de 30 dias consecutivos','Ausência intencional caracteriza abandono. A administração deve apurar, com defesa e observância da prescrição. Arts. 163, 165, 168 e 169.',n],
+      ['Ana Paula Henrique Pinho','113 competências sem registro','Nomeação informada em 1998. Matrícula reaparece em fevereiro de 2026. A unificação de 2016 pode explicar a lacuna cadastral; há cessão para Cascavel em 2026.',n],
+      ['Elaine Teixeira Feitosa Tavares','102 competências sem registro','Expediente de 1998. Folha normal em agosto de 2026. R$ 30.692,80 brutos registrados até novembro. Sentença tributária não ordenou reintegração.',n],
+      ['Loyana Democrática Lima Diniz','100 competências sem registro','Nomeação informada em 2009. Matrícula efetiva reaparece em julho de 2025. Em 2024 consta vínculo temporário; atos de afastamento e retorno a esclarecer.',n],
+      ['Messias Pinheiro de Oliveira','15 competências sem registro','Ingresso por concurso em 2010, informado ao TCE. Exoneração informada em 2014. Matrícula efetiva volta à folha em janeiro de 2025.',c],
+      ['Cronologia de Messias','De 2010 a 2025','Posse em Acopiara em 2010; exoneração informada em 2014; ingresso em Iguatu em 2014 e saída em 2015; registros em 2017 e 2023; novo lançamento em 2025.',c],
+      ['Gestão de 2025','Auxiliar de farmácia e gerente na Cultura','R$ 2.812,00 brutos registrados no cargo efetivo em janeiro de 2025. No mesmo mês, Portaria 030/2025 nomeou-o gerente de projetos.',c],
+      ['Desligamentos em 2025–2026','Nova exoneração do cargo efetivo','Saída da gerência com efeitos em novembro de 2025. Portaria 0031/2026 formalizou exoneração a pedido do efetivo em janeiro de 2026.',c],
+      ['Fiscalização','O Ministério Público requisitou documentos','Em investigação que inclui Ana Paula, foram solicitadas fichas e frequência. Certidão de 24/11/2026 registra falta de resposta aos ofícios da Educação e Infraestrutura.',n],
+      ['Controle social','Quais documentos faltam?','Concursos, posses, licenças, frequência, processos disciplinares e atos de retorno. Leia a reportagem e o caso Messias. Não há conclusão de abandono.',n]
+    ];
+    return data.map(([secao,titulo,texto,link],i)=>({secao,titulo,texto,link,n:i+1,total:data.length,theme:'light',fonte:i>=7&&i<=10?'Folhas, TCE e portarias oficiais':'Reportagem e documentos públicos'}));
+  }
+
   function slidesDe(x, link) {
     if (x.shareType === 'page') {
       const slides = [];
@@ -1253,7 +1277,8 @@
   async function openShare(x, p) {
     const it = shareItem(x), m = $('#modal'); let fmt = 'story';
     const url = 'https://' + it.link;
-    const caption = feedCaption(x, url);
+    const special = efetivosSequence(x);
+    const caption = special ? feedCaption(x, url) + '\n\nReportagem: https://' + special[0].link + '\nCaso Messias: https://' + special[7].link : feedCaption(x, url);
     const sharePage = p || (x.shareType === 'page' ? (x.route || 'inicio').split('?')[0] : '');
     const recordShare = mode => sharePage ? API.share(sharePage, mode) : Promise.resolve({ off: true });
     m.innerHTML = `<div class="in" role="dialog" aria-label="Compartilhar"><div class="mh"><h3>Compartilhar</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><div class="share">
@@ -1271,11 +1296,12 @@
     };
     openLayer(m); closeable(m);
     window.PUBLICATIONS?.mount($('#sh-doc'), sharePage);
-    let modo = 'uma', seqCv = [];
+    let modo = special ? 'seq' : 'uma', seqCv = [], activeSlide = 0;
+    if (special) $('#sh-modo button', m).forEach(b => b.classList.toggle('on', b.dataset.m === modo));
     const syncCopy = () => {
       const story = fmt === 'story';
       $('#sh-copy-label').textContent = story ? 'Link para a figurinha do story' : 'Legenda para a publicação no feed';
-      $('#sh-copy-text').value = story ? url : caption;
+      $('#sh-copy-text').value = story ? (special && modo === 'seq' ? 'https://' + special[activeSlide].link : url) : caption;
       $('#sh-copy-text').rows = story ? 3 : 7;
       $('#sh-copy-text-btn').textContent = story ? 'Copiar link para o story' : 'Copiar legenda';
       $('#sh-copy-help').textContent = story ? 'Ao baixar ou compartilhar a imagem, tentaremos copiar este link para você colar na figurinha de link.' : 'Ao baixar ou compartilhar a imagem, tentaremos copiar esta legenda para você colar na publicação.';
@@ -1290,17 +1316,19 @@
       const controls = $$('#sh-modo button, #sh-fmt button, #sh-img, #sh-dl', m);
       controls.forEach(b => b.disabled = true); cv.setAttribute('aria-busy', 'true');
       try {
+      activeSlide = 0;
       syncCopy();
       $('#sh-th').hidden = modo !== 'seq';
       $('#sh-img').innerHTML = ic('share') + (modo === 'seq' ? 'Compartilhar a sequência' : 'Compartilhar imagem'); $('#sh-dl').innerHTML = ic('baixar') + (modo === 'seq' ? 'Baixar todas' : 'Baixar imagem');
       const pvx = $('#pvimg'); if (pvx) pvx.remove(); cv.style.display = '';
-      await CARDS.render(cv, it, fmt);
+      if (special && modo === 'seq') await CARDS.slide(cv, special[0], fmt);
+      else await CARDS.render(cv, it, fmt);
       if (modo === 'uma') { $('#sh-dim').textContent = fmt === 'story' ? 'Imagem vertical de 2160 × 3840 px (9:16), pronta para os stories do Instagram, WhatsApp e Facebook.' : 'Imagem vertical de 2160 × 2700 px (4:5), o formato que ocupa mais espaço no feed do Instagram e do Facebook.'; return; }
-      const S = slidesDe(x, it.link); seqCv = [cv];
+      const S = special ? special.slice(1) : slidesDe(x, it.link); seqCv = [cv];
       for (const s of S) { const c = document.createElement('canvas'); await CARDS.slide(c, s, fmt); seqCv.push(c); }
       const pv0 = $('#pvimg'); if (pv0) pv0.remove(); cv.style.display = '';
-      $('#sh-th').innerHTML = ''; seqCv.forEach((c, i) => { const t = document.createElement('img'); t.src = c.toDataURL('image/jpeg', .5); t.alt = 'Imagem ' + (i + 1); t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Ver imagem ' + (i + 1) + ' de ' + seqCv.length); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } }; t.onclick = () => { let pv = $('#pvimg'); if (!pv) { pv = document.createElement('img'); pv.id = 'pvimg'; pv.style.cssText = 'width:100%;height:auto;display:block'; cv.after(pv); } pv.src = c.toDataURL('image/jpeg', .85); cv.style.display = 'none'; $$('#sh-th img').forEach(z => z.classList.toggle('on', z === t)); }; $('#sh-th').appendChild(t); });
-      $('#sh-dim').textContent = `${seqCv.length} imagens em sequência (${fmt === 'story' ? 'stories 9:16' : 'carrossel do feed 4:5'}). No celular, toque em "Compartilhar a sequência" e escolha o Instagram: no feed elas viram um carrossel; nos stories, entram uma depois da outra. No computador, as imagens são baixadas numeradas.`;
+      $('#sh-th').innerHTML = ''; seqCv.forEach((c, i) => { const t = document.createElement('img'); t.src = c.toDataURL('image/jpeg', .5); t.alt = 'Imagem ' + (i + 1); t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Ver imagem ' + (i + 1) + ' de ' + seqCv.length); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } }; t.onclick = () => { activeSlide = i; syncCopy(); let pv = $('#pvimg'); if (!pv) { pv = document.createElement('img'); pv.id = 'pvimg'; pv.style.cssText = 'width:100%;height:auto;display:block'; cv.after(pv); } pv.src = c.toDataURL('image/jpeg', .85); cv.style.display = 'none'; $$('#sh-th img').forEach(z => z.classList.toggle('on', z === t)); }; $('#sh-th').appendChild(t); });
+      $('#sh-dim').textContent = `${seqCv.length} imagens em sequência (${fmt === 'story' ? 'stories 9:16' : 'carrossel do feed 4:5'}). Baixe todas as imagens numeradas e selecione-as em ordem no Instagram. Toque em cada prévia para copiar seu link nos stories. O compartilhamento múltiplo depende do aplicativo e do dispositivo.`;
       } finally { controls.forEach(b => b.disabled = false); cv.removeAttribute('aria-busy'); }
     };
     $$('#sh-modo button', m).forEach(b => b.onclick = async () => { modo = b.dataset.m; $$('#sh-modo button', m).forEach(x => x.classList.toggle('on', x === b)); await draw(); });
