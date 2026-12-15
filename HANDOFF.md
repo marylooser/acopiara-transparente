@@ -347,3 +347,14 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 - Regra geral registrada em ambos os padrões editoriais e na linha editorial pública. Manchetes antecipam problema, consequência ou risco fundamentado, em tom de clickbait investigativo responsável.
 - Corpo dos slides normalizado em texto corrido no renderizador compartilhado, sem parágrafos vazios em Feed e Stories; quebra automática, cabeçalho, rodapé e centralização preservados. Sequência dos efetivos e caso Messias revisada, manchete do catálogo atualizada. Páginas estáticas regeneradas e cache versionado.
 - Restam revisão individual das manchetes históricas, PDFs editoriais e conferência visual no dispositivo e no domínio após implantação.
+
+## Auditoria de compartilhamento e ilustrações — 15/12/2026
+
+
+## Correspondência entre publicação e compartilhamento e faixa de ilustração (15/12/2026)
+
+- Cada notícia e caso tem carrossel próprio, capa com manchete e ilustração da página, legenda com a mesma manchete e cards vinculados à URL da publicação. Não reutilizar sequências de outras matérias. Referências relacionadas ficam na legenda, em bloco separado. Priorizar os fatos da publicação selecionada.
+- Ilustrações das capas e imagens únicas ocupam faixa fixa de aproximadamente 25% da altura do formato, independentemente da matéria, da proporção original da imagem ou do modo de compartilhamento: 480 de 1920 unidades em Stories e 338 de 1350 no Feed (960 e 676 px na exportação). Recorte proporcional centralizado, sem distorção. Cards internos textuais continuam sem ilustração. Manter a área de texto, a centralização e o rodapé, sem inserir imagens onde não estão previstas.
+- Testar correspondência de manchete, legenda, URL e conteúdo da sequência em toda a base a cada alteração. A revisão automática não substitui a conferência editorial de fatos, títulos e renderização real.
+
+Auditoria automatizada: 84 publicações, 54 apresentavam cards de outras URLs (incluindo referências deliberadas); 1 com capa personalizada divergente. Separadas as duas curadorias e removida a inserção automática de cards relacionados. Teste posterior de identidade, links, numeração, texto e tamanho de legenda passou na base. Faixa de ilustração uniformizada; falta inspeção visual real no dispositivo e revisão editorial manual dos demais recortes.

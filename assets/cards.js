@@ -1,7 +1,7 @@
 // Imagens para compartilhar: Stories (9:16) e Feed (4:5), em alta resolução (2160 px de largura).
 // O texto fica centralizado na vertical no espaço livre entre a ilustração e o rodapé.
 window.CARDS = (function () {
-  const K = 2, W = 1080, FMT = { story: { H: 1920, img: 540, title: 80, body: 42, foot: 250 }, feed: { H: 1350, img: 420, title: 64, body: 36, foot: 220 } };
+  const K = 2, W = 1080, FMT = { story: { H: 1920, img: 480, title: 80, body: 42, foot: 250 }, feed: { H: 1350, img: 338, title: 64, body: 36, foot: 220 } };
   const V = '#244F3D', A = '#233F5D', P = '#F6F3EA', T = '#1E2B24', M = '#E2CB86', C = '#627067';
   const palette = item => {
     const dark = (item.theme || document.documentElement.dataset.theme) === 'dark' || item.tema === 'escuro';
@@ -40,13 +40,13 @@ window.CARDS = (function () {
 
   // item: { kicker, titulo, valor, valor_rotulo, resumo, status, cena, link, fonte }
   async function render(canvas, item, formato) {
-    const base = FMT[formato] || FMT.story, F = item.compact ? {...base,img:formato==='feed'?320:460,foot:formato==='feed'?180:230} : base, H = F.H, colors = palette(item);
+    const base = FMT[formato] || FMT.story, F = item.compact ? {...base,foot:formato==='feed'?180:230} : base, H = F.H, colors = palette(item);
     try { await Promise.all(['800 80px Fraunces', '700 30px Inter', '400 40px Inter', '600 30px Inter'].map(f => document.fonts.load(f))); } catch (e) { }
     canvas.width = W * K; canvas.height = H * K; const ctx = canvas.getContext('2d'); ctx.setTransform(K, 0, 0, K, 0, 0); ctx.imageSmoothingQuality = 'high';
     ctx.fillStyle = colors.paper; ctx.fillRect(0, 0, W, H);
     // ilustração no topo, recortada para preencher a faixa
     const imageSource = item.imagem || (item.cena ? 'img/cenas/' + item.cena + '.jpg' : null);
-    let top = 16, im = imageSource ? await load(imageSource) : null;
+    let top = imageSource ? 16 + F.img : 16, im = imageSource ? await load(imageSource) : null;
     if (im) { const ar = W / F.img, iar = im.width / im.height; let sw = im.width, sh = im.height, sx = 0, sy = 0; if (iar > ar) { sw = im.height * ar; sx = (im.width - sw) / 2; } else { sh = im.width / ar; sy = (im.height - sh) / 2; } ctx.drawImage(im, sx, sy, sw, sh, 0, 16, W, F.img); top = 16 + F.img; }
     // faixa da bandeira
     ctx.fillStyle = V; ctx.fillRect(0, 0, W / 3, 16); ctx.fillStyle = '#fff'; ctx.fillRect(W / 3, 0, W / 3, 16); ctx.fillStyle = A; ctx.fillRect(2 * W / 3, 0, W / 3, 16);
