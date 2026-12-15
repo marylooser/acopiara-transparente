@@ -331,3 +331,7 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 
 ## Compartilhamento editorial v66 · 15/12/2026
 - Curadoria de máximo dez cards incluindo capa e encerramento obrigatório “Compartilhe esta postagem”, com site e link na bio. Sequência dos efetivos preserva os quatro históricos e ressalvas; parte do fundamento jurídico está na legenda. Sincronizadas as 84 páginas estáticas com app v66/cards v36/cache v89. Revisar seleção factual e legibilidade, rodar verificação das prévias, confirmar implantação pública e testar menu nativo no Android. Não houve postagem automática.
+
+
+## Padrão editorial e compartilhamento consolidado · 15/12/2026
+- Manual PADRAO_EDITORIAL_E_COMPARTILHAMENTO.md vinculado às diretrizes, com regras de redação, visual, curadoria, script e aceite. App v67/cards v38/cache v92; 84 páginas estáticas regeneradas. Teste direto das funções editoriais em 84 registros: 5–10 cards, encerramentos e numeração corretos, legenda máxima 2199 caracteres e casos relacionados representados nas 26 notícias com vínculos válidos. Adicionado scripts/conferir-compartilhamento.mjs para replicar teste. Curadoria automática não equivale à revisão factual individual; revisar prioritárias, rodar verificação de prévias e testar ambos os formatos e menu Android no domínio público. Não houve mudança dos catálogos, fatos, PDFs, URLs ou publicação em rede social.

@@ -1,0 +1,43 @@
+# Padrão editorial, visual e técnico do Acopiara Transparente
+
+**Escopo:** todas as notícias, casos e artes de compartilhamento, atuais e futuras. Este documento consolida as decisões editoriais de 15/12/2026 sobre apresentação e distribuição. Complementa as demais diretrizes institucionais, documentais, de anonimato, conciliação financeira e direito de resposta; não as substitui.
+
+## 1. Redação e estrutura do portal
+
+- Notícias são narrativas jornalísticas autônomas sobre fato ou desdobramento; casos são dossiês permanentes. Manter os vínculos recíprocos, sem duplicar textos ou valores.
+- Título direto, factual e específico, com verbo, recorte temporal e dado relevante quando confirmados. Não criar imputações nem converter suspeitas em certezas. Linha fina em uma ou duas frases, com achado e relevância.
+- Lide com o que aconteceu, quando, onde e de que modo se documentou. Organizar corpo por relevância, cronologia ou tema, conforme gênero. Subtítulos curtos e informativos, parágrafos legíveis, quadros quando úteis.
+- Apresentar valores com natureza (previsto, homologado, contratado, empenhado, liquidado, pago etc.), período, origem e limite da prova. Identificar responsabilidades documentadas, versões, fase de processos e lacunas.
+- Manter na matéria integral a explicação específica da regra e de sua finalidade, bem como documentos, fontes próximas das alegações e direito de resposta. Dispensar explicações legais genéricas nas artes, não eliminar a fundamentação do site.
+- Não alterar URLs, títulos históricos, datas, provas ou conteúdo material em lote só para adequar a aparência. Revisão substantiva exige confronto documental e, quando cabível, registro de atualização e regeneração dos PDFs editoriais. Preservar originais probatórios.
+
+## 2. Curadoria das sequências
+
+- Gerar por padrão sequência para notícia e caso, com opção de imagem única. Máximo de **10 cards no total** em Stories (9:16) e Feed (4:5), já incluídos capa e encerramento; não preencher até dez artificialmente.
+- Capa ilustrada, identidade oficial, manchete e subtítulo/achado curto; numeração desde 1/N. A sequência específica aprovada dos efetivos e Messias mantém sua manchete e recorte.
+- Cards intermediários: priorizar achados específicos, pessoas e funções documentadas, datas, valores qualificados, atos, cronologia, impactos, providências e questões abertas. Preferir títulos temáticos, uma ideia central e trechos completos. Consolidar conteúdo sem separar ressalvas que mudem o sentido.
+- Quando houver caso relacionado à notícia, reservar espaço para seu núcleo factual quando sustentado pelos dados, com link próprio; outras referências pertinentes entram na legenda. Não confundir correlação com causalidade. Não duplicar o dossiê integral.
+- Excluir primeiro fundamentos constitucionais genéricos, explicações introdutórias e repetições; usar regra diretamente pertinente apenas quando esclarece o fato. Preservar qualificadores, limitações de cobertura, fase processual e contrapontos.
+- Último card obrigatório: **Compartilhe esta postagem**. Convidar a conhecer os fatos, ler a publicação completa e conferir documentos e fontes no site Acopiara Transparente, **pelo link na bio do Instagram**.
+- Legenda editorial: título, achado, fatos concretos e ressalvas relevantes, convite ao compartilhamento e leitura completa, link na bio e URLs pertinentes. Máximo de 2.200 caracteres, inclusive links. Não cortar uma ressalva no meio para preencher o limite.
+
+## 3. Identidade visual
+
+- Preservar paleta, tipografia, logotipo, ilustrações oficiais, faixa superior, margens, cabeçalho, rodapé e numeração. Sequência em modo claro.
+- Título e texto constituem um único bloco alinhado horizontalmente à esquerda e centralizado verticalmente na área útil. Cabeçalho e rodapé permanecem fixos; na capa, a ilustração mantém sua faixa. A regra vale também no último card.
+- Ajustar tamanho e espaçamento à quantidade de texto. Usar bem a área central sem reduzir a legibilidade, sobrepor elementos ou truncar dados essenciais. Conferir os dois formatos no celular.
+- Resolução atualmente adotada: 2160 × 3840 px em Stories e 2160 × 2700 px no Feed.
+
+## 4. Comportamento técnico
+
+- O gerador compartilhado em `assets/app.js` define a curadoria, a numeração, os links por card e a legenda. `assets/cards.js` controla a composição visual. Não criar implementações divergentes por página.
+- Preparar arquivos JPEG e miniaturas antes do clique. O botão Compartilhar deve chamar o menu nativo do dispositivo diretamente durante o gesto, sem conversão ou cópia de área de transferência antes da chamada. Não publicar automaticamente em rede social.
+- Disponibilizar compartilhamento de toda a sequência, imagem selecionada, download numerado independente e cópia da legenda/link. Caso o dispositivo recuse a seleção, mostrar motivo e oferecer lotes menores, nunca baixar automaticamente nem descartar cards. O limite editorial de dez permanece; não confundir com capacidade de cada aplicativo.
+- Alterações no gerador devem atualizar versões/cache e regenerar todas as páginas estáticas de notícia e caso pelo padrão de `scripts/gerar-previas.mjs`.
+
+## 5. Critérios de aceite
+
+- Antes de cada entrega, executar `node scripts/conferir-compartilhamento.mjs`, `node scripts/gerar-previas.mjs --check` e, quando houver revisão substantiva de matéria, `node scripts/conferir-atualizacoes.mjs`.
+- Conferir título, conteúdo, ordem, fontes, ressalvas, links, numeração, máximo de dez e encerramento obrigatório. Legenda até 2.200 caracteres.
+- O teste textual não substitui a curadoria humana. Revisar editorialmente as sequências de matérias prioritárias, principalmente acusações, valores, situações processuais e casos extensos. Ajustar recortes específicos quando necessário.
+- Verificar renderização no Feed e Stories, menu nativo no Android, download e domínio público. Se qualquer etapa estiver indisponível, registrar o que não foi validado em HANDOFF.md. Não declarar implantação concluída sem confirmação.

@@ -1269,23 +1269,25 @@
   // Reserve concrete findings and closing caveats, then distribute among substantive sections.
   pick(best('intro'));
   pick(best('pendente'));pick(best('ressalva'));
-  const pool=candidates.filter(v=>v.group!=='regra'&&!used.has(v.order)).sort(sort);
+  // A notícia e seu dossiê devem ser apresentados juntos; reservar a melhor conexão factual.
+  pick(candidates.filter(v=>v.group.startsWith('rel:')).sort(sort)[0]);
+  const pool=candidates.filter(v=>v.group!=='regra'&&v.rank>=23&&!used.has(v.order)).sort(sort);
   const groupsUsed=new Set(selected.map(v=>v.group));
   for(const v of pool){if(!groupsUsed.has(v.group)){pick(v);groupsUsed.add(v.group);}}
   for(const v of pool)pick(v);
-  if(selected.length<4)for(const v of candidates.filter(v=>v.group==='regra').sort(sort))pick(v);
+  if(selected.length<3)for(const v of candidates.filter(v=>v.rank<23).sort(sort)){if(selected.length>=3)break;pick(v);}
   const order=(v)=>v.group==='intro'?-2:v.group==='pendente'?10000:v.group==='ressalva'?10001:v.order;
   selected.sort((a,b)=>order(a)-order(b));
   // Merge adjacent complete paragraphs from the same section where space permits.
   const result=[];
   for(const v of selected){const prev=result[result.length-1];if(prev&&prev.group===v.group&&prev.link===v.link&&prev.texto.length+v.texto.length+2<=640){prev.texto+='\n\n'+v.texto;}else result.push({...v});}
-  return [...result.map(({group,rank,order,...v})=>v), shareClosing(link)];
+  return [...result.map(({group,rank,order,...v},i)=>({...v,titulo:i&&result[i-1].titulo===v.titulo?v.titulo+' · continuação':v.titulo})), shareClosing(link)];
 }
 
   function editorialCaption(x,url,slides,extraLinks,special) {
   const clean=t=>String(t||'').replace(/\s+/g,' ').trim();
   const title=special?special[0].titulo:x.titulo;
-  const ending='Leia a publicação completa e confira as fontes:\n'+url+(extraLinks?'\n\nPublicações relacionadas:\n'+extraLinks:'')+'\n\nAcopiara Transparente';
+  const ending='Compartilhe esta postagem. Leia a publicação completa e confira as fontes no site. Link na bio do Instagram.\n'+url+(extraLinks?'\n\nPublicações relacionadas:\n'+extraLinks:'')+'\n\nAcopiara Transparente';
   const limit=2200-ending.length-2;
   const intro=special?'A apuração compara folhas, atos de pessoal, registros do TCE e documentos judiciais. Quatro vínculos efetivos reaparecem em 2025 e 2026. Não há conclusão de abandono ou pagamento indevido.':clean(x.fato||x.resumo||x.materia?.intro);
   let body=title+'\n\n'+intro;
@@ -1297,7 +1299,11 @@
     'O Estatuto prevê licença particular de até seis anos, nas condições legais; ausência intencional superior a 30 dias exige apuração e defesa. Se o vínculo foi validamente extinto, novo ingresso ou hipótese legal de retorno deve ser demonstrado.',
     'O MP requisitou documentos em investigação que inclui Ana Paula; certidão de 24/11/2026 indica falta de resposta de Educação e Infraestrutura. As folhas não demonstram ausência física: é necessário conferir frequência, licenças, cessões, atos de retorno e a base da remuneração.',
     'Agosto de 2024 foi excluído dos intervalos que atravessam o mês por cobertura insuficiente. Os valores referem-se a proventos brutos registrados em folha.'
-  ]:slides.filter(v=>v.titulo!=='Compartilhe esta postagem').map(v=>v.texto);
+  ]:[
+    ...slides.filter(v=>v.secao==='Análise e ressalvas'||v.secao==='Questões abertas').map(v=>v.texto),
+    ...slides.filter(v=>v.titulo!=='Compartilhe esta postagem'&&v.secao!=='Análise e ressalvas'&&v.secao!=='Questões abertas').map(v=>v.texto),
+    ...(Array.isArray(x.entenda_regra?.paragrafos)?x.entenda_regra.paragrafos:[]).filter(p=>typeof p==='string'&&p.length<=380)
+  ];
   for(const p of items){const t=clean(p);if(t&&!body.includes(t)&&body.length+2+t.length<=limit)body+='\n\n'+t;}
   return body+'\n\n'+ending;
 }
@@ -1331,9 +1337,10 @@
     const it = shareItem(x), m = $('#modal'); let fmt = 'story';
     const url = 'https://' + it.link;
     const special = efetivosSequence(x);
-    const relatedLinks = special ? [...new Set(special.map(s=>s.link))] : x.shareType === 'page' ? [] : [...new Set([...slidesDe(x,it.link).map(s=>s.link),...(x.casos||[]).map(id=>shareLink('caso/'+id))])];
+    const editorialSlides = special ? special.slice(1) : slidesDe(x,it.link);
+    const relatedLinks = special ? [...new Set(special.map(s=>s.link))] : x.shareType === 'page' ? [] : [...new Set([...editorialSlides.map(s=>s.link),...(x.casos||[]).filter(id=>CASOS.some(c=>c.id===id)).map(id=>shareLink('caso/'+id))])];
     const extraLinks = relatedLinks.filter(l=>l!==it.link).slice(0,3).map(l=>'https://'+l).join('\n');
-    const caption = x.shareType==='page' ? feedCaption(x,url) : editorialCaption(x,url,special||slidesDe(x,it.link),extraLinks,special);
+    const caption = x.shareType==='page' ? feedCaption(x,url) : editorialCaption(x,url,special||editorialSlides,extraLinks,special);
     const sharePage = p || (x.shareType === 'page' ? (x.route || 'inicio').split('?')[0] : '');
     const recordShare = mode => sharePage ? API.share(sharePage, mode) : Promise.resolve({ off: true });
     m.innerHTML = `<div class="in" role="dialog" aria-label="Compartilhar"><div class="mh"><h3>Compartilhar</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><div class="share">
@@ -1361,7 +1368,7 @@
       let offset=0;
       feedParts.forEach((part,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent='Lote '+(i+1)+'/'+feedParts.length+' · imagens '+(offset+1)+'–'+(offset+part.length);offset+=part.length;el.appendChild(o);});
       $('#sh-parts').hidden=feedParts.length<=1;
-      $('#sh-batch-note').textContent=fmt==='feed'?'O limite do menu do navegador é diferente do limite do Instagram. Para publicar até 20 imagens num único carrossel, baixe todas e selecione-as no Instagram.':'Compartilhe um lote por toque, na ordem. Nenhuma imagem é descartada.';
+      $('#sh-batch-note').textContent=fmt==='feed'?'A sequência editorial tem até dez imagens. Se o navegador não aceitar todas de uma vez, baixe a sequência inteira e selecione as imagens em ordem no Instagram.':'Compartilhe um lote por toque, na ordem. Nenhuma imagem é descartada.';
       $('#sh-img').innerHTML=ic('share')+(modo==='uma'?'Compartilhar imagem':feedParts.length>1?'Compartilhar lote selecionado':'Compartilhar a sequência');
     };
     const prepareFiles = async (images) => Promise.all(images.map(async (image, i) => { const b = typeof image === 'string' ? await fetch(image).then(r => r.blob()) : await new Promise(resolve => image.toBlob(resolve, 'image/jpeg', .95)); if (!b || !b.size) throw new Error('Imagem vazia'); return new File([b], it.nome + '-' + fmt + (modo === 'seq' ? '-' + String(i+1).padStart(2,'0') : '') + '.jpg', {type:'image/jpeg'}); }));
@@ -1393,9 +1400,9 @@
       $('#sh-img').innerHTML = ic('share') + (modo === 'seq' ? 'Compartilhar a sequência' : 'Compartilhar imagem'); $('#sh-dl').innerHTML = ic('baixar') + (modo === 'seq' ? 'Baixar todas' : 'Baixar imagem');
       const pvx = $('#pvimg'); if (pvx) pvx.remove(); cv.style.display = '';
       if (special && modo === 'seq') { const news = NOT.find(n => n.id === 'servidores-efetivos-folha-acopiara-2025-2026') || x; await CARDS.render(cv, { ...it, compact:true, theme:'light', kicker:'Investigação documental · 1/'+special.length, titulo:special[0].titulo, resumo:special[0].texto, imagem:SCENES.source(news), link:special[0].link, fonte:'Folhas, TCE e portarias oficiais', status:null, valor:null }, fmt); }
-      else await CARDS.render(cv, modo === 'seq' && x.shareType !== 'page' ? {...it,compact:true,theme:'light'} : it, fmt);
+      else await CARDS.render(cv, modo === 'seq' ? {...it,compact:true,theme:'light',kicker:'1/'+(editorialSlides.length+1)+' · '+(it.kicker||'Acopiara Transparente'),resumo:x.subtitulo||it.resumo} : it, fmt);
       if (modo === 'uma') { readyFiles = await prepareFiles([cv]); $('#sh-dim').textContent = fmt === 'story' ? 'Imagem vertical de 2160 × 3840 px (9:16), pronta para os stories do Instagram, WhatsApp e Facebook.' : 'Imagem vertical de 2160 × 2700 px (4:5), o formato que ocupa mais espaço no feed do Instagram e do Facebook.'; return; }
-      const S = special ? special.slice(1) : slidesDe(x, it.link); seqCv = []; seqThumbs = []; slideLinks = [special ? special[0].link : it.link, ...S.map(s=>s.link||it.link)]; syncCopy();
+      const S = editorialSlides; if(S.length>9||S[S.length-1]?.titulo!=='Compartilhe esta postagem')throw new Error('Sequência fora do padrão editorial'); seqCv = []; seqThumbs = []; slideLinks = [special ? special[0].link : it.link, ...S.map(s=>s.link||it.link)]; syncCopy();
       const stash = c => { seqCv.push(c.toDataURL('image/jpeg', .95)); const t = document.createElement('canvas'); t.width = 180; t.height = Math.round(180 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height); seqThumbs.push(t.toDataURL('image/jpeg', .75)); };
       stash(cv);
       for (const s of S) { const c = document.createElement('canvas'); await CARDS.slide(c, s, fmt); stash(c); c.width = 1; c.height = 1; }
