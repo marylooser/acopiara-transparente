@@ -698,7 +698,13 @@
         "titulo": "Ricardo",
         "tempo": "14:37–16:43"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A convocação deve dar condições reais de comparecimento e aplicar os critérios de renda pertinentes ao programa. Se uma família apta perder a oportunidade por aviso insuficiente ou limite inadequado, a igualdade da seleção pode ser prejudicada. É preciso conferir a divulgação, os critérios efetivamente usados e a chance de correção."
+      ]
+    }
   },
   {
     "id": "vaquejada-acopiara-aracoiaba-projeto-665-2026",
@@ -843,7 +849,13 @@
         "titulo": "Projeto da vaquejada",
         "tempo": "46:07–47:20"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma medida pública deve identificar corretamente o evento e a localidade a que se destina. Se documentos oficiais divergem, moradores e autoridades podem cobrar o município errado ou interpretar incorretamente o ato. A divergência precisa ser corrigida ou esclarecida; não prova irregularidade financeira."
+      ]
+    }
   },
   {
     "id": "sessao-camara-36a-dezembro-2026",
@@ -1189,7 +1201,13 @@
         "titulo": "Votação da ata anterior",
         "tempo": "45:30–46:07"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A aprovação de um requerimento não entrega automaticamente um terreno. Para que a proposta se converta em benefício público, é preciso identificar imóveis, autorização, critérios iguais e execução. Prometer ou selecionar sem essas etapas pode frustrar famílias; a deliberação em si não é irregular."
+      ]
+    }
   },
   {
     "id": "natal-de-luz-acopiara-2026",
@@ -1474,7 +1492,13 @@
         "titulo": "Decoração de Natal",
         "tempo": "30:56–32:30"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Gastos com decoração e eventos podem ser legítimos. Cada contratação deve ter objeto necessário, preço justificado e entrega fiscalizada. Se houver pagamento por enfeites ou serviços que não chegaram, o cidadão financia algo que não recebeu. A homologação não significa pagamento ou execução."
+      ]
+    }
   },
   {
     "id": "execucao-orcamentaria-acopiara-2025-2026",
@@ -1598,6 +1622,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O orçamento público deve permitir acompanhar receitas, despesas e resultados dos serviços. Confundir operações internas com recursos novos ou despesas empenhadas com pagamentos distorce a prestação de contas. Crescimento do gasto não é automaticamente errado; a classificação e a entrega precisam ser verificadas."
+      ]
     }
   },
   {
@@ -1724,6 +1754,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A previsão orçamentária autoriza e planeja gastos, mas não comprova contratação ou pagamento. Empréstimos exigem condições e autorizações próprias. Se a execução desrespeitar essas regras, pode comprometer recursos futuros; a previsão isolada não é dívida já contraída."
+      ]
     }
   },
   {
@@ -2596,6 +2632,12 @@
           "inicio": 13
         }
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Regras de ética parlamentar protegem a confiança no Legislativo e devem ser aplicadas com procedimento, defesa e competência. Se sanções forem impostas fora das regras ou denúncias não puderem ser recebidas nos termos previstos, o controle se enfraquece. A aprovação do código em si não é uma irregularidade."
+      ]
     }
   },
   {
@@ -2731,6 +2773,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Inaugurar uma creche não comprova que todas as obras e serviços foram recebidos. A prorrogação pode ter razão legítima, mas precisa ser explicada. Se despesas forem pagas por etapas não entregues, crianças podem continuar sem vagas enquanto o município já desembolsou recursos."
+      ]
     }
   },
   {
@@ -3006,6 +3054,12 @@
           "Os pagamentos são documentados; presença, tarefas e resultados de cada viagem não foram todos comprovados. A base foi consolidada em 29/11, com último pagamento do Executivo em 18/11. Não se afirma que toda viagem foi irregular."
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A lista de diárias deve permitir ao cidadão conferir beneficiário, finalidade e custo. Se existem pagamentos mas a consulta específica não os mostra, a transparência fica prejudicada. A divergência não prova viagem fictícia; a administração deve demonstrar atividade e prestação de contas."
+      ]
     }
   },
   {
@@ -3130,6 +3184,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Comprar software público pode melhorar as contratações, mas exige demonstrar necessidade, preço e funcionalidade. Se uma ferramenta duplicar serviço já disponível sem vantagem demonstrada, o gasto pode ser desnecessário. A dispensa é uma hipótese legal, não evidência de ilegalidade por si."
+      ]
     }
   },
   {
@@ -3270,6 +3330,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma reforma deve corresponder a projeto, orçamento, prazo e medição. Se for paga sem executar os serviços, os moradores perdem tanto a melhoria quanto o recurso. A assinatura do contrato é regular em tese; é a execução documentada que permite fiscalizar."
+      ]
     }
   },
   {
@@ -3412,6 +3478,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma ata de eficiência energética deve ter demanda e preços justificáveis. Para avaliar vantagem, compare consumo anterior, economia prevista e serviço entregue. O valor máximo registrado não é gasto realizado; eventual falta de planejamento ou entrega exige documentos específicos."
+      ]
     }
   },
   {
@@ -3674,7 +3746,13 @@
         "titulo": "Ricardo",
         "tempo": "14:37–16:43"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Famílias que concorrem a moradias precisam poder verificar notas, critérios e desempates. Se a classificação não for auditável, não conseguem identificar eventual erro nem exercer contestação. A fala de um vereador não demonstra como a lista foi formada; as planilhas são decisivas."
+      ]
+    }
   },
   {
     "id": "sessao-camara-35a-dezembro-2026",
@@ -3871,6 +3949,12 @@
           "Os moradores das quatro localidades podem acompanhar a resposta pelo Requerimento 224/2026. A Prefeitura tem como informar quais serviços serão executados em cada ladeira, a previsão de início e a data de conclusão."
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Requerimentos e projetos discutidos em plenário devem ter encaminhamento verificável. Se problemas de vias permanecem sem providência ou uma seleção pública não divulga critérios necessários, moradores não conseguem cobrar o serviço ou conferir direitos. Cada demanda tem procedimento próprio; votar um pedido não garante execução."
+      ]
     }
   },
   {
@@ -4596,7 +4680,13 @@
       "Qual a natureza do vínculo de Davyson com o hospital e como se distingue do contrato da clínica?",
       "Quais são as justificativas de admissão e as jornadas dos três filhos do prefeito?",
       "Quantos exames por código foram autorizados, realizados e pagos, e quais cotas públicas Acopiara utilizou?"
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A compra de exames privados deve atender necessidade do SUS, com preço e entrega verificáveis e respeito aos impedimentos legais. Se relações particulares influenciarem indevidamente a escolha ou serviços forem pagos sem prestação, pacientes e concorrentes podem ser prejudicados. Parentesco ou vínculo público isolado não prova favorecimento."
+      ]
+    }
   },
   {
     "id": "medicamentos-estoque-desatualizado",
@@ -4791,6 +4881,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A informação atualizada de estoque ajuda o paciente a procurar o medicamento e o gestor a planejar reposição. Se a lista está desatualizada, o cidadão não consegue confiar nela e pode fazer deslocamentos inúteis. Mostrar zero em um cadastro antigo não prova falta física na farmácia."
+      ]
     }
   },
   {
@@ -4997,7 +5093,13 @@
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos_folhas?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202501",
         "apos": 2
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Repasses ao Legislativo precisam obedecer aos limites e regras orçamentárias, e suas despesas precisam ser justificadas. Uma receita maior não é irregular por si só. Se recursos forem usados sem entrega ou fora dos limites aplicáveis, reduz-se a capacidade de controle e a confiança na gestão."
+      ]
+    }
   },
   {
     "id": "repasse-estadual-cultura-acopiara-2026",
@@ -5129,7 +5231,13 @@
         ]
       }
     },
-    "fonte_data": "2026-07-03"
+    "fonte_data": "2026-07-03",
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Recursos transferidos para cultura devem seguir o objeto e os beneficiários previstos no instrumento. Se forem aplicados fora da finalidade autorizada, ações culturais podem deixar de ocorrer. O registro de receita não identifica o destinatário final; plano e prestação de contas são necessários."
+      ]
+    }
   },
   {
     "id": "repasses-hospital-suzana-gurgel-2026",
@@ -5363,7 +5471,13 @@
         ]
       }
     },
-    "fonte_data": "2026-03-04"
+    "fonte_data": "2026-03-04",
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Verba destinada ao hospital deve financiar as ações permitidas nas resoluções e instrumentos aplicáveis. Se for aplicada em outro objeto sem autorização, o atendimento pode ser prejudicado. A entrada do recurso não demonstra por si a compra, pagamento ou entrega; é preciso rastrear sua aplicação."
+      ]
+    }
   },
   {
     "id": "repasses-estradas-vicinais-2026",
@@ -5536,7 +5650,13 @@
         ]
       }
     },
-    "fonte_data": "2026-02-02"
+    "fonte_data": "2026-02-02",
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Dinheiro destinado às estradas deve corresponder a trechos e serviços definidos. Sem medição e localização, moradores não conseguem saber se a via foi atendida. Se houver pagamento sem manutenção, o contribuinte paga e continua enfrentando o problema; o repasse sozinho não prova isso."
+      ]
+    }
   },
   {
     "id": "diarias-sana-festival-animes-acopiara",
@@ -5883,7 +6003,13 @@
         "url": "https://www.youtube.com/watch?v=n9Acd5JfM4Y"
       }
     ],
-    "capturas_contexto": "O canal oficial do Sana publicou registros das duas edições. Eles documentam a programação do evento. Nas buscas públicas, ainda não foi localizada postagem que registre a presença ou o trabalho dos beneficiários das diárias de Acopiara. Parte do histórico do Instagram e do Facebook ficou indisponível na consulta aberta."
+    "capturas_contexto": "O canal oficial do Sana publicou registros das duas edições. Eles documentam a programação do evento. Nas buscas públicas, ainda não foi localizada postagem que registre a presença ou o trabalho dos beneficiários das diárias de Acopiara. Parte do histórico do Instagram e do Facebook ficou indisponível na consulta aberta.",
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Diárias para um evento precisam ter interesse público, autorização e comprovação da viagem conforme a norma municipal. Um festival pode ter atividade institucional legítima; se não houver finalidade ou prestação de contas exigida, o gasto pode ser indevido. É necessário conferir a agenda e os resultados."
+      ]
+    }
   },
   {
     "id": "aumento-assessores-camara-acopiara-2027",
@@ -6212,7 +6338,13 @@
         "t": "Leia também a matéria sobre a eleição da Mesa e os 12 votos proclamados",
         "u": "https://acopiaratransparente.com.br/#/noticia/eleicao-mesa-camara-acopiara-2027-2028"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Aumentos de remuneração podem ser legais, mas exigem autorização e observância dos limites e requisitos fiscais. Se a despesa for criada sem a estimativa ou condições exigidas, pode comprometer recursos futuros. O custo projetado não prova descumprimento; depende da ocupação e dos demonstrativos."
+      ]
+    }
   },
   {
     "id": "eleicao-mesa-camara-acopiara-2027-2028",
@@ -6417,7 +6549,13 @@
         "t": "Leia também a matéria sobre o aumento de 50% dos assessores",
         "u": "https://acopiaratransparente.com.br/#/noticia/aumento-assessores-camara-acopiara-2027"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A eleição da Mesa deve seguir o regimento em vigor e o procedimento previsto para eventual antecipação. Alterar datas de modo regular pode ser permitido. Se os requisitos não forem observados, a legitimidade da deliberação pode ser questionada; ata, requerimento e votação esclarecem."
+      ]
+    }
   },
   {
     "id": "contratos-acopiara-445-milhoes",
@@ -6622,7 +6760,13 @@
       "A soma de R$ 44.495.354,96 reúne oito contratos originais. Aditivos, estimativas, limites de renda e registros de execução têm tratamento próprio na planilha.",
       "As lacunas de pagamento na manutenção viária correspondem às bases consultadas. A ausência de registro no recorte não estabelece que a despesa ficou definitivamente sem pagamento."
     ],
-    "subtitulo": "O registro da primeira medição localizada não discrimina os trechos atendidos. A planilha do Acopiara Transparente identifica oito contratos ligados a pautas da Câmara, que somam R$ 44,5 milhões em valores originais."
+    "subtitulo": "O registro da primeira medição localizada não discrimina os trechos atendidos. A planilha do Acopiara Transparente identifica oito contratos ligados a pautas da Câmara, que somam R$ 44,5 milhões em valores originais.",
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Manutenção viária paga deve corresponder a locais, quantidades e serviços comprovados. Se o município paga por uma estrada que não foi recuperada conforme o contrato, o morador continua enfrentando o problema e o caixa público perde recursos. O registro de pagamento exige cotejo com ordens e medições."
+      ]
+    }
   },
   {
     "id": "conselho-habitacao-regimento-2026",
@@ -6774,7 +6918,13 @@
         "credito": "Câmara Municipal de Acopiara · quadro da gravação",
         "img": "img/sessao/2910.jpg"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O conselho precisa ter acesso aos elementos necessários para acompanhar a seleção de famílias. Sem classificação verificável, é difícil identificar erros ou cobrar aplicação igual dos critérios. A existência do regimento não demonstra que a fiscalização ocorreu; atas e documentos de seleção devem ser conferidos."
+      ]
+    }
   },
   {
     "id": "oncologia-cariri-2026",
@@ -6926,7 +7076,13 @@
     },
     "conferencia": [
       "R$ 172.376 é arredondamento da estimativa de R$ 172.375,56 registrada no PNCP. Não se trata, por si, de contrato assinado nem de pagamento. O recorte de R$ 28.249 não autoriza concluir que o apoio total a pacientes se limitou a esse valor."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A contratação de apoio a pacientes deve definir acesso, encaminhamento e atendimento. Se vagas ou serviços forem distribuídos sem critérios previstos ou pagos sem entrega, pacientes podem ficar desassistidos. Uma estimativa de edital não prova gasto indevido; execução e prestação de contas são necessárias."
+      ]
+    }
   },
   {
     "id": "sessao-camara-mcmv-2026",
@@ -7109,7 +7265,13 @@
         "doc": "Diário Oficial dos Municípios · edição 4100 · código 3D0C7896",
         "url": "https://www.diariomunicipal.com.br/aprece/materia/3D0C7896"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Apresentar o total de famílias não substitui explicar como foram classificadas. Sem notas e desempates, quem ficou de fora não consegue conferir eventual erro. Se as regras forem aplicadas de modo desigual, perde-se a igualdade de acesso; a lista precisa ser cotejada com o edital."
+      ]
+    }
   },
   {
     "id": "diesel-acima-da-bomba",
@@ -7249,7 +7411,13 @@
     "conferencia": [
       "Na série mensal arredondada, os 15 meses acima da referência somam R$ 145.773 de diferenças positivas; os meses abaixo somam R$ 37.456 no sentido contrário. O saldo comparativo dos 19 meses é R$ 108.317. São diferenças de comparação com a média de Iguatu, não dano comprovado. Condições de fornecimento, produto, amostra e execução contratual precisam ser confrontadas.",
       "Entre junho de 2025 e fevereiro de 2026, as médias mensais da Prefeitura variaram de R$ 6,480 a R$ 6,590. Novembro de 2025 registrou R$ 6,59, e julho R$ 6,498 (R$ 6,50 após arredondamento). Não houve um preço exatamente igual a R$ 6,48 durante os nove meses."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O município deve demonstrar que o preço contratado é compatível com condições equivalentes. Pagar valor maior sem justificativa válida pode desperdiçar dinheiro, mas comparar com a bomba exige considerar volume, entrega e encargos. A diferença é motivo de fiscalização, não prova automática de sobrepreço."
+      ]
+    }
   },
   {
     "id": "ce-166-ebron-contrato-2026",
@@ -7392,7 +7560,13 @@
           "url": "https://www.youtube.com/watch?v=3QfnwWzyr9Y"
         }
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O prazo da obra deve ser contado conforme o contrato e a ordem de serviço. Sem esses marcos, moradores não conseguem distinguir atraso de obra ainda não iniciada regularmente. Pagar etapas sem execução ou descumprir prazo sem justificativa seria irregular; o contrato sozinho não demonstra isso."
+      ]
+    }
   },
   {
     "id": "mcmv-agendamento-2026",
@@ -7612,7 +7786,13 @@
         "doc": "Diário Oficial dos Municípios · edição 4089 · código 78C83014",
         "url": "https://www.diariomunicipal.com.br/aprece/materia/78C83014"
       }
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Inscrições e seleção de moradia pública devem dar acesso igual e resultado conferível. Se o agendamento impedir candidatos aptos de participar ou se a classificação não seguir a regra, famílias podem perder oportunidade. Ordem alfabética da divulgação não prova classificação errada; notas e desempates permitem conferir."
+      ]
+    }
   },
   {
     "id": "estado-saude-1-2mi-2026",
@@ -7784,7 +7964,13 @@
         "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=11090096&org=06&uni=02"
       }
     ],
-    "fonte_data": "2026-07-01"
+    "fonte_data": "2026-07-01",
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Recursos de saúde vinculados devem financiar as ações previstas e ser rastreáveis. Se não forem aplicados na finalidade autorizada, o atendimento pode ser prejudicado. O registro da entrada não comprova pagamento ou entrega; extratos, empenhos e prestação de contas esclarecem."
+      ]
+    }
   },
   {
     "id": "agora-tem-especialistas-2026",
@@ -7964,7 +8150,13 @@
     },
     "conferencia": [
       "Duas profissionais aparecem com duas especialidades no cadastro. As horas, os registros de ocupação e as pessoas não são unidades intercambiáveis. O cadastro e o anúncio de reforço federal não demonstram, isoladamente, a capacidade assistencial efetiva nem a causa da fila; são necessárias escalas, produção e dados de regulação."
-    ]
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "A adesão a um programa de especialistas deve resultar nas ações e atendimentos pactuados. Se a oferta anunciada não se concretizar, pacientes podem continuar aguardando. O cadastro de profissionais e a adesão não comprovam consultas realizadas; a produção e as filas precisam ser verificadas."
+      ]
+    }
   },
   {
     "id": "vice-exonerada-2026",
@@ -8110,6 +8302,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Cargos em comissão podem ser de livre nomeação e exoneração dentro das regras aplicáveis. A gestão deve respeitar impessoalidade e finalidade pública. Se uma decisão usar o cargo para finalidade ilícita, pode ser questionada; divergência política e versões públicas não bastam para provar desvio de finalidade."
+      ]
     }
   },
   {
@@ -8338,6 +8536,12 @@
           }
         ]
       }
+    },
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "Uma seleção de professores deve oferecer igualdade de acesso, critérios objetivos e possibilidade de conferir a classificação. Se prazos ou avaliações excluírem candidatos indevidamente, a disputa pode perder legitimidade e as escolas sofrer com a contratação. Recomendação do Ministério Público não é sentença; é necessário examinar os atos."
+      ]
     }
   }
 ]
