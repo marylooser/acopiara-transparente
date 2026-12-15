@@ -111,6 +111,7 @@ window.CARDS = (function () {
     try { await Promise.all(['800 80px Fraunces', '700 30px Inter', '400 40px Inter'].map(f => document.fonts.load(f))); } catch (e) { }
     canvas.width = W * K; canvas.height = H * K; const ctx = canvas.getContext('2d'); ctx.setTransform(K, 0, 0, K, 0, 0);
     const colors = palette(s);
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
     ctx.fillStyle = colors.paper; ctx.fillRect(0, 0, W, H);
     ctx.fillStyle = V; ctx.fillRect(0, 0, W / 3, 16); ctx.fillStyle = '#fff'; ctx.fillRect(W / 3, 0, W / 3, 16); ctx.fillStyle = A; ctx.fillRect(2 * W / 3, 0, W / 3, 16);
     // cabeçalho: contador e seção
@@ -125,12 +126,12 @@ window.CARDS = (function () {
     ctx.font = '800 32px Fraunces, Georgia, serif'; ctx.fillStyle = colors.text; ctx.fillText('Acopiara Transparente', L + ls + 24, fy + 30 + ls / 2 - 4);
     footerLink(ctx, s.link, L + ls + 24, fy + 30 + ls / 2 + 34, MW - ls - 24, colors.muted, 26);
     if (s.n < s.total) { ctx.font = '700 28px Inter, Arial'; ctx.fillStyle = colors.green; ctx.textAlign = 'right'; ctx.fillText('arraste →', R, fy - 28); ctx.textAlign = 'left'; }
-    // conteúdo centralizado e ajustado
+    // Âncora superior fixa para todos os cards, inclusive encerramento
     const zt = hy + 65, zb = fy - 65, avail = zb - zt;
     let ts = story ? 88 : 70, bs = story ? 56 : 45, plan;
     for (let i=0;i<50;i++){plan=lay(ts,bs);if(plan.h<=avail)break;if(ts>52&&i%2===0)ts-=4;else if(bs>32)bs-=2;else if(ts>42)ts-=2;else if(bs>26)bs-=2;else break;}
     if(plan.h>avail){const scale=avail/plan.h;ctx.save();ctx.translate(L,zt);ctx.scale(scale,scale);ctx.translate(-L,-zt);plan.ops.forEach(o=>o(zt));ctx.restore();return canvas;}
-    let y = zt + Math.max(0, (avail - plan.h) * .22); plan.ops.forEach(o => o(y));
+    const y = zt; plan.ops.forEach(o => o(y));
     return canvas;
     function lay(ts, bs) {
       const ops = []; let h = 0; const add = (dh, fn) => { const y0 = h; ops.push(b => fn(b + y0)); h += dh; };
