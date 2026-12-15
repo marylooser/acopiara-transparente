@@ -299,3 +299,7 @@ Na próxima conferência, procurar ordens, medições, atestes e identificação
 ## Regularização dos PDFs · 15/12/2026
 
 - Novas edições editoriais da notícia e do caso Messias em PDFs próprios, com texto, cronologia, quadros em formato textual, links e referências a recortes. Os cinco nomes da triagem de lacunas prolongadas aparecem apenas em anexo da notícia, sem imputação e com ressalva expressa sobre vínculos ainda não confirmados. PDFs históricos e com fontes preservados. O manifesto ativa os novos PDFs e identifica os anexos como edições históricas. Hashes SHA-256 conferidos na leitura remota; histórico recalculado sobre o objeto JSON serializado. A composição alternativa não incorpora as imagens originais; essas continuam no site e nos PDFs probatórios. Verificação visual integral dos PDFs e validação do domínio pendentes. Não alterados os indicadores financeiros.
+
+## Didaticidade da apuração de efetivos · 15/12/2026
+
+- Notícia e caso Messias passam a explicar concurso, diferença entre afastamento e vacância, abandono e procedimento disciplinar, formas legais de retorno e impacto no acesso igualitário aos cargos e na despesa. Estatuto conferido no Diário Oficial de 16/03/2011, arts. 25, 39–45, 116, 157, 163 e 165. O art. 116 oferece hipótese específica a conferir no histórico de Iguatu. Sem conclusão de ilegalidade individual. Atualização dos PDFs editoriais e validação de produção pendentes nesta etapa.
