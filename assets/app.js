@@ -1304,7 +1304,7 @@
     const special = efetivosSequence(x);
     const relatedLinks = special ? [...new Set(special.map(s=>s.link))] : x.shareType === 'page' ? [] : [...new Set(slidesDe(x,it.link).map(s=>s.link))];
     const extraLinks = relatedLinks.filter(l=>l!==it.link).slice(0,3).map(l=>'https://'+l).join('\n');
-    const caption = feedCaption(x, url).slice(0, 2150 - (extraLinks ? extraLinks.length+32 : 0)).trimEnd() + (extraLinks ? '\n\nPublicações relacionadas:\n'+extraLinks : '');
+    const caption = extraLinks ? feedCaption(x, url).split('\n\nLeia a publicação e confira as fontes:')[0].slice(0, 1650 - extraLinks.length).trimEnd() + '\n\nLeia a publicação e confira as fontes:\n' + url + '\n\nPublicações relacionadas:\n' + extraLinks + '\n\nAcopiara Transparente' : feedCaption(x, url);
     const sharePage = p || (x.shareType === 'page' ? (x.route || 'inicio').split('?')[0] : '');
     const recordShare = mode => sharePage ? API.share(sharePage, mode) : Promise.resolve({ off: true });
     m.innerHTML = `<div class="in" role="dialog" aria-label="Compartilhar"><div class="mh"><h3>Compartilhar</h3><button class="ibtn" data-x aria-label="Fechar">${ic('x')}</button></div><div class="mb"><div class="share">
@@ -1351,7 +1351,7 @@
       $('#sh-img').innerHTML = ic('share') + (modo === 'seq' ? 'Compartilhar a sequência' : 'Compartilhar imagem'); $('#sh-dl').innerHTML = ic('baixar') + (modo === 'seq' ? 'Baixar todas' : 'Baixar imagem');
       const pvx = $('#pvimg'); if (pvx) pvx.remove(); cv.style.display = '';
       if (special && modo === 'seq') { const news = NOT.find(n => n.id === 'servidores-efetivos-folha-acopiara-2025-2026') || x; await CARDS.render(cv, { ...it, theme:'light', kicker:'Investigação documental · 1/'+special.length, titulo:special[0].titulo, resumo:special[0].texto, imagem:SCENES.source(news), link:special[0].link, fonte:'Folhas, TCE e portarias oficiais', status:null, valor:null }, fmt); }
-      else await CARDS.render(cv, it, fmt);
+      else await CARDS.render(cv, modo === 'seq' && x.shareType !== 'page' ? {...it,theme:'light'} : it, fmt);
       if (modo === 'uma') { readyFiles = await prepareFiles([cv]); $('#sh-dim').textContent = fmt === 'story' ? 'Imagem vertical de 2160 × 3840 px (9:16), pronta para os stories do Instagram, WhatsApp e Facebook.' : 'Imagem vertical de 2160 × 2700 px (4:5), o formato que ocupa mais espaço no feed do Instagram e do Facebook.'; return; }
       const S = special ? special.slice(1) : slidesDe(x, it.link); seqCv = []; seqThumbs = []; slideLinks = [special ? special[0].link : it.link, ...S.map(s=>s.link||it.link)]; syncCopy();
       const stash = c => { seqCv.push(c.toDataURL('image/jpeg', .95)); const t = document.createElement('canvas'); t.width = 180; t.height = Math.round(180 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height); seqThumbs.push(t.toDataURL('image/jpeg', .75)); };
