@@ -2,8 +2,8 @@
   {
     "id": "servidores-efetivos-folha-acopiara-2025-2026",
     "data": "2026-12-14",
-    "titulo": "Gestão Vilmar voltou a registrar 39 servidores efetivos na folha de Acopiara",
-    "subtitulo": "Dez matrículas ficaram pelo menos 12 competências observáveis sem registro localizado. Em três casos, o intervalo chegou a 100 competências ou mais. Fichas funcionais, atos de pessoal e registros de frequência podem esclarecer as lacunas e o fundamento dos novos lançamentos.",
+    "titulo": "39 servidores efetivos voltam à folha de Acopiara após lacunas de até 9 anos e 5 meses",
+    "subtitulo": "Na gestão Vilmar, dez matrículas voltaram à folha após pelo menos 12 competências sem registro localizado. Nos casos ainda sem explicação documental, a Prefeitura deve dizer por que as matrículas ficaram fora da folha e o que autorizou os novos lançamentos.",
     "veiculo": "Portal da folha de Acopiara, TCE-CE e MPCE",
     "url": "https://www.acopiara.ce.gov.br/folhadepagamento.php?ANO=2026",
     "cena": "Servidores e folha",
@@ -12,7 +12,7 @@
       "Servidores efetivos",
       "Fiscalização"
     ],
-    "fato": "De janeiro de 2025 a outubro de 2026, foram 42 reaparecimentos em folha de 39 efetivos com a mesma matrícula. Em dez matrículas, a lacuna observável chegou a pelo menos 12 competências.",
+    "fato": "De janeiro de 2025 a outubro de 2026, 39 servidores efetivos voltaram a constar na folha com a mesma matrícula. O maior intervalo sem registro localizado equivale a 9 anos e 5 meses.",
     "numeros": [
       {
         "n": "39",
@@ -23,8 +23,8 @@
         "t": "reaparecimentos em folha"
       },
       {
-        "n": "10",
-        "t": "matrículas com pelo menos 12 competências sem registro"
+        "n": "9 anos e 5 meses",
+        "t": "maior lacuna observável da mesma matrícula"
       }
     ],
     "casos": [
@@ -1246,12 +1246,12 @@
       "As secretarias responderam aos ofícios 0663/2026 e 0666/2026? Em que data e sob qual protocolo?"
     ],
     "materia": {
-      "intro": "A folha de Acopiara publicada na gestão de Francisco Vilmar Félix Martins voltou a exibir servidores efetivos após intervalos de meses e, em alguns casos, de anos. Os históricos funcionais e os atos de pessoal podem explicar cada lacuna e indicar quem respondeu pela lotação e pela frequência.",
+      "intro": "O reaparecimento mais longo reúne 113 competências sem registro localizado na mesma matrícula. A reportagem reúne o que a Prefeitura publicou sobre os 39 servidores, os atos que ajudam a explicar algumas lacunas e os documentos que ainda faltam.",
       "fatos_editoriais": [
         "a) O que a gestão atual lançou na folha",
         "A charge da capa usa personagens fictícios e alude à fiscalização da frequência no serviço público.",
         "Entre janeiro de 2025 e outubro de 2026, a Prefeitura de Francisco Vilmar Félix Martins voltou a registrar 39 servidores efetivos nas mesmas matrículas, em 42 ocorrências. Para dez pessoas, houve 12 ou mais competências sem registro localizado da mesma matrícula nas fontes de folha pesquisadas. Em 11 ocorrências, o registro anterior em outra folha ou no portal histórico deixou zero competências de lacuna pela contagem adotada. A relação desta reportagem mostra as datas, as fontes e o que foi encontrado em cada caso.",
-        "Os maiores intervalos da matrícula foram os de Ana Paula Henrique Pinho (113), Elaine Teixeira Feitosa Tavares (102) e Loyana Democrática Lima Diniz (100). A Prefeitura deve dizer, em cada caso, se o cargo permaneceu ocupado, se houve licença ou outro afastamento e qual foi a base para o lançamento na folha da gestão atual. Em alguns casos, já há cessão, relotação ou registro em outro vínculo. Cada documento precisa ser confrontado com a matrícula, o período e a unidade a que se refere.",
+        "Os maiores intervalos sem registro localizado da mesma matrícula foram os de Ana Paula Henrique Pinho (113 competências, o equivalente a 9 anos e 5 meses), Elaine Teixeira Feitosa Tavares (102) e Loyana Democrática Lima Diniz (100). A Prefeitura deve informar se o cargo permaneceu ocupado, se houve licença ou outro afastamento e qual foi a base para o lançamento na folha da gestão atual. Em alguns casos, há cessão, relotação ou registro em outro vínculo. O histórico funcional é o documento que pode confirmar a duração de eventual afastamento.",
         "a) Houve abandono de cargo?",
         "O Estatuto de Acopiara exige ausência intencional ao serviço por mais de 30 dias consecutivos e prevê apuração disciplinar com defesa. A folha indica quando uma matrícula foi lançada. Para apurar abandono, o Município precisa mostrar a lotação, a frequência, os afastamentos autorizados e, se houve procedimento disciplinar, suas datas e conclusão. Se houve desligamento, precisa identificar o ato e a base para ocupar novamente o cargo. No caso de Messias, a remessa ao Tribunal de Contas registra exoneração em 2014 e a folha volta a exibir a matrícula em 2017. O motivo do ato depende da íntegra da portaria.",
         "a) Messias voltou à mesma matrícula em 2017 e 2025",

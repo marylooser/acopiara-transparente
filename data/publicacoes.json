@@ -8,14 +8,14 @@
       "url": "https://acopiaratransparente.com.br/caso/messias-pinheiro-retorno-folha/",
       "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha.pdf",
       "pages": 6,
-      "bytes": 1032166,
-      "sha256": "23fb99cacf492b47c2655366304360a927d99c9690175e0977cde6939f1bb120",
+      "bytes": 1032004,
+      "sha256": "f8eb8822dc04610a1ef9b6817d56724f03452fb4b81ca2fc507e65d38eda73d4",
       "exported": "2026-12-14",
       "withSources": {
         "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha-com-fontes.pdf",
         "pages": 10,
-        "bytes": 1572518,
-        "sha256": "e9859cfc363588e6802ea9d09e39a302027b44c90ffcee46e2db498cfebea276",
+        "bytes": 1572356,
+        "sha256": "2d7cc67d93b0ebad83354f7a028680b19b9001a1e7ebb298c7780f7e13029fc8",
         "documents": [
           {
             "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
@@ -38,18 +38,18 @@
     {
       "id": "servidores-efetivos-folha-acopiara-2025-2026",
       "kind": "noticia",
-      "title": "Gestão Vilmar voltou a registrar 39 servidores efetivos na folha de Acopiara",
+      "title": "39 servidores efetivos voltam à folha de Acopiara após lacunas de até 9 anos e 5 meses",
       "url": "https://acopiaratransparente.com.br/noticia/servidores-efetivos-folha-acopiara-2025-2026/",
       "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026.pdf",
       "pages": 16,
-      "bytes": 1726011,
-      "sha256": "b22d7bfa02891b803391dfdad8fef8aa345ad8b7f3811885229cf7723ceaf6c1",
+      "bytes": 1725677,
+      "sha256": "3f55ee65243356aaf21d8a32dbe2e8a5180889c379aaa50c92146feb792a281b",
       "exported": "2026-12-14",
       "withSources": {
         "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-com-fontes.pdf",
         "pages": 39,
-        "bytes": 3056838,
-        "sha256": "b42e2f094c37e9ea53afd9d60df8b06fb16bed19c786c7892d28dde12230ab7a",
+        "bytes": 3056504,
+        "sha256": "63356b808d8d48c9dbf0565ee4edccab812df930b67459761df29220fdb9f1ba",
         "documents": [
           {
             "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",

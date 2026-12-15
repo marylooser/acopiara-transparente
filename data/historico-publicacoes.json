@@ -2192,12 +2192,16 @@
     },
     "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
-      "updatedAt": "2026-12-14T22:30:55-03:00",
-      "contentHash": "cd0352d8c8bb2a29aa14e0c32c9d6502c3b6b81d03f496e90a5418b05892dd42",
+      "updatedAt": "2026-12-14T22:57:43-03:00",
+      "contentHash": "141597eac60ee20bf89fecd90f93072758f3839eae7576424aece5cb097c86ad",
       "events": [
         {
           "at": "2026-12-14T22:30:55-03:00",
           "description": "Primeira edição pública, com fontes documentais."
+        },
+        {
+          "at": "2026-12-14T22:57:43-03:00",
+          "description": "Revisão de manchete e abertura para explicitar a maior lacuna observada e a cobrança de explicação à Prefeitura."
         }
       ]
     }
