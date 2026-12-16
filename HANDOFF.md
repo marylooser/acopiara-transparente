@@ -1,5 +1,12 @@
 # Handoff da publicação da Câmara de Acopiara
 
+## Compartilhamento · legenda automática e tema do leitor · 15/12/2026
+
+- Em Stories e Feed, os botões Compartilhar e Compartilhar imagem individual disparam a cópia da legenda sem await antes de chamar o menu nativo. O botão Copiar legenda e o link para a figurinha do Story permanecem disponíveis.
+- Os cards acompanham o tema ativo do leitor, com a expressão inline nas funções de sequência e renderização; cards.js permanece inalterado. Atualização de app.js?v=71 para v72 em 86 arquivos e cache do service worker de at-v96 para at-v97.
+- Testes informados pelo colaborador na base 15ebda3 com o patch local: conferir-compartilhamento.mjs (84 publicações e 51 páginas), gerar-previas.mjs --check (84 páginas) e Chrome headless nos temas claro e escuro, incluindo a cópia da legenda. Não reexecutados pelo conector.
+- Pendências: conferir a implantação no domínio e testar fisicamente no Android/Chrome, Stories e Feed, nos dois temas, colando a legenda no Instagram. A reescrita dos metadados legados do Git permanece pendente. Identidade de publicação marylooser/noreply autorizada pelo editor.
+
 ## Cobertura da Câmara em 14 e 15 de dezembro de 2026
 
 - Atualiza o caso da rodoviária com o pronunciamento de Marcos Sobreira, a entrevista do prefeito, a captura de 1h34min08s da sessão solene e o PDF da matéria. O vídeo, a previsão de inauguração e as declarações públicas foram conferidos separadamente do prazo contratual e do saldo da conta.

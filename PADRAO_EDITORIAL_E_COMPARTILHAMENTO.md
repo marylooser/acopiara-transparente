@@ -23,7 +23,7 @@
 
 ## 3. Identidade visual
 
-- Preservar paleta, tipografia, logotipo, ilustrações oficiais, faixa superior, margens, cabeçalho, rodapé e numeração. Sequência em modo claro.
+- Preservar paleta, tipografia, logotipo, ilustrações oficiais, faixa superior, margens, cabeçalho, rodapé e numeração. As imagens seguem o tema ativo do leitor no momento do compartilhamento: claro com paleta e ilustração diurnas; escuro com paleta escura, logotipo escuro e ilustração noturna (regra de 15/12/2026, a pedido do editor).
 - Título e texto constituem um único bloco alinhado horizontalmente à esquerda e centralizado verticalmente na área útil. Cabeçalho e rodapé permanecem fixos; na capa, a ilustração mantém sua faixa. A regra vale também no último card.
 - Ajustar tamanho e espaçamento à quantidade de texto. Usar bem a área central sem reduzir a legibilidade, sobrepor elementos ou truncar dados essenciais. Conferir os dois formatos no celular.
 - Resolução atualmente adotada: 2160 × 3840 px em Stories e 2160 × 2700 px no Feed.
@@ -31,7 +31,7 @@
 ## 4. Comportamento técnico
 
 - O gerador compartilhado em `assets/app.js` define a curadoria, a numeração, os links por card e a legenda. `assets/cards.js` controla a composição visual. Não criar implementações divergentes por página.
-- Preparar arquivos JPEG e miniaturas antes do clique. O botão Compartilhar deve chamar o menu nativo do dispositivo diretamente durante o gesto, sem conversão ou cópia de área de transferência antes da chamada. Não publicar automaticamente em rede social.
+- Preparar arquivos JPEG e miniaturas antes do clique. O botão Compartilhar deve chamar o menu nativo do dispositivo diretamente durante o gesto, sem conversão antes da chamada. No mesmo toque, a legenda é copiada automaticamente para a área de transferência, em Stories e Feed, por chamada disparada sem await logo antes do menu nativo; se o navegador negar, o botão Copiar legenda continua como alternativa (regra de 15/12/2026, a pedido do editor). Não publicar automaticamente em rede social.
 - Disponibilizar compartilhamento de toda a sequência, imagem selecionada, download numerado independente e cópia da legenda/link. Caso o dispositivo recuse a seleção, mostrar motivo e oferecer lotes menores, nunca baixar automaticamente nem descartar cards. O limite editorial de dez permanece; não confundir com capacidade de cada aplicativo.
 - Alterações no gerador devem atualizar versões/cache e regenerar todas as páginas estáticas de notícia e caso pelo padrão de `scripts/gerar-previas.mjs`.
 
@@ -66,4 +66,4 @@
 
 ## Compartilhamento institucional, guias e trechos
 
-- Todo botão de compartilhamento deve respeitar a página ou o trecho acionado. Páginas institucionais e de consulta usam uma sequência temática própria, com capa, conteúdo substantivo não repetitivo e encerramento. A Linha Editorial completa cobre propósito, princípios, didaticidade, critérios de transparência, compromisso público, formatos, rigor e metas. O botão de trecho usa somente o conteúdo daquele trecho; não inclui seções vizinhas, formulários, dados digitados ou resultados sensíveis. Guias completos apresentam temas e tutoriais individuais incluem passos, dicas e fonte oficial. Não selecionar amostras espaçadas que descartem informações sem aviso. Se exceder o limite, explicitar o recorte e remeter à página ou ao trecho integral. Legenda até 2.200 caracteres, link correto, modo claro, texto corrido, até dez imagens, ilustração fixa e encerramento obrigatório. A sequência é a opção inicial, com imagem única disponível. Não inventar problema em página de serviço ou institucional.
+- Todo botão de compartilhamento deve respeitar a página ou o trecho acionado. Páginas institucionais e de consulta usam uma sequência temática própria, com capa, conteúdo substantivo não repetitivo e encerramento. A Linha Editorial completa cobre propósito, princípios, didaticidade, critérios de transparência, compromisso público, formatos, rigor e metas. O botão de trecho usa somente o conteúdo daquele trecho; não inclui seções vizinhas, formulários, dados digitados ou resultados sensíveis. Guias completos apresentam temas e tutoriais individuais incluem passos, dicas e fonte oficial. Não selecionar amostras espaçadas que descartem informações sem aviso. Se exceder o limite, explicitar o recorte e remeter à página ou ao trecho integral. Legenda até 2.200 caracteres, link correto, tema do leitor, texto corrido, até dez imagens, ilustração fixa e encerramento obrigatório. A sequência é a opção inicial, com imagem única disponível. Não inventar problema em página de serviço ou institucional.
