@@ -1,5 +1,11 @@
 # Handoff da publicação da Câmara de Acopiara
 
+## Cobertura da Câmara em 14 e 15 de dezembro de 2026
+
+- Atualiza o caso da rodoviária com o pronunciamento de Marcos Sobreira, a entrevista do prefeito, a captura de 1h34min08s da sessão solene e o PDF da matéria. O vídeo, a previsão de inauguração e as declarações públicas foram conferidos separadamente do prazo contratual e do saldo da conta.
+- Os dois talões de abril confirmados no portal municipal e no SIM/TCE-CE somam R$ 600 mil. Na consulta por unidade até outubro, não apareceu outro talão vinculado ao convênio. Novembro e dezembro retornaram sem registros da unidade. Os dois empenhos da rodoviária somam R$ 563.500,60 pagos dentro do recorte da base de execução, até 30/09/2026.
+- O início, o balanço e O dinheiro foram conciliados com os 897 empenhos de 18 casos já contabilizados. O saldo da conta vinculada, o cronograma vigente e a data de retorno das plataformas continuam como diligências. As atas assinadas das 34ª, 35ª e 36ª ordinárias seguem pendentes.
+
 ## Folha de efetivos e caso Messias · 14/12/2026
 
 - Revisão do caso no mesmo endereço. Novo enfoque na portaria assinada pelo prefeito e nos lançamentos de janeiro e fevereiro de 2025. A manchete, a arte, os recortes e os dois PDFs foram atualizados. Os catálogos e as bases de execução foram conciliados sem novas ocorrências financeiras.

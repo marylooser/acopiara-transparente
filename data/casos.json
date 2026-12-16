@@ -19266,15 +19266,15 @@
   {
     "id": "rodoviaria-acopiara",
     "secao": "Obras e infraestrutura",
-    "titulo": "Prometeram a rodoviária de Acopiara para 2025. Em novembro de 2026, a Câmara ainda cobrava a obra",
+    "titulo": "Prometeram a rodoviária de Acopiara para 2025. Agora a previsão é inaugurar em 2027",
     "area": "Obras e infraestrutura",
     "secretaria": "Secretaria Municipal de Infraestrutura",
     "periodo": {
       "inicio": "2025-03",
-      "fim": "2026-11"
+      "fim": "2026-12"
     },
     "status": "comprovado",
-    "resumo": "A Prefeitura prometeu entregar o terminal em 2025. O contrato de conclusão foi assinado em 2026, subiu R$ 152.666,27 e foi prorrogado. Em novembro, vereadores ainda discutiam a retomada. Dois contratos de reforma somam R$ 996.251,59 em pagamentos identificados. O portal municipal registra duas entradas do convênio do Detran, somando R$ 600 mil.",
+    "resumo": "O prefeito anunciou a entrega em 2025. Em dezembro de 2026, o deputado Marcos Sobreira falou em inaugurar no primeiro semestre de 2027 e disse que o dinheiro estava na conta. A apuração confirmou R$ 600 mil em dois repasses registrados em abril. O saldo atual, o cronograma de conclusão e a data de retorno dos embarques ainda precisam de comprovação.",
     "valor": 996251.59,
     "valor_rotulo": "nove pagamentos identificados às empresas ACS e P2J entre 2023 e 2026",
     "pessoas": [
@@ -19293,11 +19293,15 @@
       {
         "nome": "Maria Simone Félix Gurgel Vieira",
         "papel": "Presidente da Câmara, relatou que o serviço vinha sem andamento"
+      },
+      {
+        "nome": "Marcos Marcel Rodrigues Sobreira",
+        "papel": "Deputado estadual, autor da proposta que deu novo nome ao terminal e da previsão de inauguração apresentada em 14/12/2026"
       }
     ],
     "materia": {
-      "intro": "A previsão divulgada em março de 2025 era entregar a rodoviária de Acopiara naquele ano. O município só assinou o contrato para concluir a reforma em janeiro de 2026. Em julho, prorrogou a execução. Em 3 de novembro, o vereador Ricardo Costa disse que a obra estava parada. A presidente da Câmara, Simone Félix, afirmou que o serviço vinha sem andar e falou em retomada após a troca do mestre de obras.",
-      "problema": "O terminal tem uma nova denominação oficial, contrato aditado e pagamentos registrados. No período pesquisado, a documentação aberta ainda não permitiu confirmar o dia em que as plataformas reformadas foram liberadas aos passageiros, nem as datas e causas de cada interrupção. As falas de novembro mostram a necessidade de confrontar o cronograma com o que aconteceu no canteiro.",
+      "intro": "Em março de 2025, o prefeito Vilmar Félix anunciou que entregaria a rodoviária de Acopiara naquele ano. A obra ganhou contrato em janeiro de 2026, teve o prazo prorrogado em julho e voltou à Câmara em novembro, quando vereadores relataram que os serviços vinham parados e que passageiros esperavam sob sol e chuva. Na sessão solene de 14 de dezembro, o deputado estadual Marcos Sobreira disse que queria inaugurar o terminal no primeiro semestre de 2027 e afirmou que o dinheiro estava na conta.",
+      "problema": "O último aditivo localizado prorrogou execução e vigência por seis meses a partir de 6 de julho de 2026. O portal da Prefeitura cadastra 30 de janeiro de 2027 como data final. A previsão política feita na solenidade admite uma inauguração depois dessa data e não esclarece quando serão concluídas as obras, quando ocorrerá o recebimento nem quando as linhas voltarão a embarcar no prédio.",
       "responsabilidade": "O município é titular do equipamento e contrata a obra pela Secretaria de Infraestrutura. O Detran-CE é o parceiro do convênio estadual. A ACS Engenharia assinou o contrato de 2023 e a P2J Empreendimentos assumiu o contrato de conclusão em 2026. Marcos Sobreira apresentou o projeto de denominação e o governador Elmano de Freitas sancionou a lei.",
       "direitos": [
         {
@@ -19320,24 +19324,25 @@
       "consequencias": "O aditivo amplia o prazo de execução. A data de término anunciada em 2025, os valores e as falas na Câmara podem ser verificados. Para atribuir atraso contratual a uma empresa, identificar uma cobrança em duplicidade ou avaliar a regularidade da publicidade, ainda é preciso consultar o processo específico e os documentos da fiscalização. A pesquisa não encontrou ordem de suspensão capaz de datar cada paralisação.",
       "tomadas": [
         "O Município publicou os contratos e os dois aditivos de 2026. O Detran respondeu à Assembleia sobre a execução e o financiamento.",
-        "A Câmara registrou a cobrança de 3 de novembro e as explicações dadas no expediente. As notas de pagamento localizadas foram cruzadas com os empenhos e estão disponíveis na planilha."
+        "A Câmara registrou a cobrança de 3 de novembro e as explicações dadas no expediente. As notas de pagamento localizadas foram cruzadas com os empenhos e estão disponíveis na planilha.",
+        "Em 14 de dezembro, Marcos Sobreira afirmou que havia dinheiro em conta e falou em inaugurar a rodoviária no primeiro semestre de 2027. No dia seguinte, Vilmar Félix afirmou em entrevista que o Município havia retomado a administração do terminal. São informações sobre etapas diferentes: a gestão do prédio, a reforma e a abertura aos passageiros."
       ],
       "cabiveis": [
         "Publicar o cronograma vigente, o diário de obra, as ordens de interrupção e retomada, as medições e a justificativa técnica do acréscimo.",
         "Apresentar a ordem de serviço de cada fase, as peças de encerramento do contrato de 2023, o extrato da conta vinculada e os relatórios do convênio.",
         "Informar a situação de funcionamento do prédio, o local de embarque por linha e a data formal de recebimento da reforma.",
         "Localizar o ato de inauguração original e as demais sessões em que a obra foi debatida. A gravação original pode esclarecer a promessa de campanha citada no plenário.",
-        "Conciliar os R$ 600 mil em receitas do convênio do Detran com os pagamentos e as medições da conta da obra."
+        "Conciliar o extrato atualizado da conta vinculada com os talões de receita, os repasses do Detran, os pagamentos e as medições da obra. Explicar a diferença entre o prazo do aditivo, a data do cadastro e a previsão de inauguração."
       ],
-      "conclusao": "A Prefeitura deixou passar o prazo que divulgou, prorrogou a obra e chegou a novembro tendo de explicar por que ela não andava. O morador que depende do ônibus precisa saber onde embarcar e quando terá um terminal acessível e protegido da chuva. A Administração pode responder com as últimas medições, o cronograma, o termo de recebimento e o aviso de volta das linhas ao prédio.",
+      "conclusao": "Do anúncio de entrega em 2025 à previsão para o primeiro semestre de 2027, a data mudou e os passageiros continuam sem uma data de retorno às plataformas comprovada nos documentos consultados. A Prefeitura e o Detran podem esclarecer quanto entrou na conta, quanto foi usado, o que falta executar e quando o embarque volta ao terminal.",
       "leitura_editorial": {
         "titulo": "O passageiro precisa de data, plataforma e abrigo",
         "paragrafos": [
-          "A Prefeitura deixou passar o prazo que divulgou, prorrogou a obra e chegou a novembro tendo de explicar por que ela não andava. O morador que depende do ônibus precisa saber onde embarcar e quando terá um terminal acessível e protegido da chuva. A Administração pode responder com as últimas medições, o cronograma, o termo de recebimento e o aviso de volta das linhas ao prédio."
+          "Do anúncio de entrega em 2025 à previsão para o primeiro semestre de 2027, a data mudou e os passageiros continuam sem uma data de retorno às plataformas comprovada nos documentos consultados. A Prefeitura e o Detran podem esclarecer quanto entrou na conta, quanto foi usado, o que falta executar e quando o embarque volta ao terminal."
         ]
       },
       "destino_recursos": {
-        "previsto": "O convênio do Detran tem por objeto a reforma da rodoviária. O portal registra R$ 600 mil em duas entradas. Os R$ 996.251,59 da apuração correspondem a pagamentos identificados em dois contratos, de períodos diferentes. O extrato sozinho não mostra quanto de cada repasse pagou cada medição.",
+        "previsto": "O convênio 025/2026 prevê R$ 1,3 milhão do Detran-CE e R$ 601.883,98 da Prefeitura para a reforma. A consulta encontrou R$ 600 mil em dois talões de abril na unidade de Infraestrutura, confirmados no TCE-CE. Os dados dessa unidade vão até outubro e novembro e dezembro retornaram vazios na consulta. O extrato da conta vinculada é necessário para confirmar o saldo, outros depósitos e o vínculo entre cada repasse e cada medição. Os R$ 996.251,59 correspondem aos pagamentos identificados em dois contratos de períodos diferentes.",
         "usos": "O dinheiro deve se transformar nos serviços de reforma previstos no plano, como melhorias nas instalações para embarque e atendimento aos passageiros, conforme os itens contratados. As medições devem mostrar o ponto atendido e o que foi entregue para uso, com indicação da fonte estadual ou municipal de cada pagamento.",
         "fontes": [
           {
@@ -19363,6 +19368,10 @@
           {
             "titulo": "Lei 4.320/1964, arts. 62 e 63",
             "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
+          },
+          {
+            "titulo": "SIM/TCE-CE: consulta de outubro na unidade de Infraestrutura",
+            "url": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202610&codigo_orgao=09&codigo_unidade_orcamentaria=01&%24count=1000"
           }
         ]
       }
@@ -19380,13 +19389,16 @@
       "O contrato da P2J foi assinado em 6 de janeiro de 2026. Em fevereiro, a Prefeitura divulgou a assinatura da ordem de serviço e apresentou rampas, boxes, espaços infantis, cobertura, restaurantes e até chafariz. A notícia da assinatura comprova a divulgação. O primeiro diário de obra pode fixar o começo dos trabalhos no local e as etapas retomadas.",
       "O primeiro aditivo, de abril, acrescentou R$ 152.666,27, ou 10,08%, e elevou o contrato a R$ 1.666.763,46. Em julho, o segundo aditivo prorrogou execução e vigência por seis meses a partir de 6 de julho. O portal municipal cadastra 30 de janeiro de 2027 como data final. A Prefeitura precisa esclarecer a relação entre a data cadastrada e o prazo expresso no aditivo.",
       "No reel de 20 de julho, a Prefeitura citou a rodoviária entre as obras em andamento. Em 3 de novembro, Ricardo Costa disse no plenário que o canteiro estava parado e atribuiu a Vilmar uma promessa de campanha de 90 dias. A fala está gravada. A postagem original da promessa de campanha ainda precisa ser localizada. Simone Félix relatou que o mestre de obras foi trocado e disse que a engenharia esperava progresso em cerca de 15 dias.",
-      "d) Mudança de nome, pagamentos e entrega",
+      "d) A nova previsão de inauguração e o anúncio sobre a gestão do terminal",
+      "Ao receber o título de cidadão acopiarense, Marcos Sobreira disse que a construtora havia dado trabalho, afirmou que o dinheiro estava na conta e falou em inaugurar a rodoviária no primeiro semestre de 2027. A fala, a partir de 1h34min07s no vídeo oficial, não informa o valor depositado nem traz data específica, novo cronograma ou documentos que expliquem a demora. Os mais de R$ 50 milhões mencionados no discurso dizem respeito a um conjunto de obras e ações, incluindo a estrada do Ebron e outros projetos.",
+      "No dia 15, o prefeito disse ao Programa do Rubão que a Prefeitura retomou a gestão da rodoviária e de dois mercados. Para confirmar o alcance formal da retomada do terminal, faltam o ato de transferência ou a decisão integral aplicável ao imóvel. Para verificar o retorno do serviço, seguem necessários o termo de recebimento e um aviso que indique o ponto de embarque das linhas.",
+      "e) Mudança de nome, pagamentos e entrega",
       "O deputado Marcos Sobreira apresentou em abril de 2026 o projeto que deu ao terminal o nome de Raimunda Félix Martins, mãe de Vilmar, conforme a biografia oficial do prefeito. A lei foi aprovada em junho e sancionada em 18 de junho. O parecer da Assembleia usou o percentual de financiamento estadual para fundamentar sua competência. A denominação entrou em vigor com a publicação. A reinauguração e a liberação das plataformas ainda pedem documentos próprios.",
       "O convênio 025/2026 prevê R$ 1.901.883,98, com R$ 1,3 milhão do Detran-CE e R$ 601.883,98 de contrapartida municipal. O contrato de janeiro já cita o programa estadual MAPP 174, e o extrato do convênio informa assinatura em 20 de fevereiro e publicação em 11 de março. O calendário de transferências efetivas depende dos extratos e da prestação de contas.",
       "Foram identificados cinco pagamentos à P2J, no total de R$ 563.500,60. O valor corresponde a 33,8% do contrato aditado e mede apenas o dinheiro pago. Para conhecer o avanço físico é preciso consultar as medições. O empenho 01040088 relançou o 02020081. Os pagamentos foram contados uma vez. Na abertura do site, os dois empenhos com pagamentos conciliados em 2026 entram no corte geral até setembro. As notas da ACS de 2023 e 2024 continuam na planilha histórica deste caso.",
-      "e) Quem depende das ligações de ônibus",
+      "f) Quem depende das ligações de ônibus",
       "A agência reguladora do Ceará inclui Acopiara na Área 6, com Iguatu como polo. A consulta localizou ligações com Fortaleza e Iguatu. O percurso Juazeiro do Norte–Canoa Quebrada divulgado em 2025 passou a listar Acopiara entre cidades como Crato, Farias Brito, Várzea Alegre, Mombaça, Quixeramobim, Quixadá, Morada Nova, Limoeiro do Norte, Russas e Aracati. Cobertura regional e itinerário têm alcances diferentes. Os registros consultados não estabelecem onde cada linha estava embarcando durante a obra.",
-      "f) O paralelo com o Hospital Geral em 2016",
+      "g) O paralelo com o Hospital Geral em 2016",
       "Em 2015, o Governo do Ceará registrou o compromisso de reabrir o Hospital Geral Suzana Gurgel do Vale. A cobertura local anunciou cerimônia para 19 de agosto de 2016, 44 dias antes da eleição, e publicou em setembro que o hospital havia reaberto. Depois do pleito, o mesmo veículo apontou a reabertura como realização do prefeito.",
       "O resultado final do TSE deu 15.715 votos a Antônio Almeida e 15.486 a Vilmar, diferença de 229. O resultado definitivo veio depois do deferimento do registro de Antônio Almeida. A documentação permite comparar como o governo e a imprensa divulgaram a obra e cobrar o funcionamento depois da cerimônia. A influência do hospital na votação e eventual uso eleitoral da rodoviária exigem provas próprias.",
       "O convênio 025/2026, MAPP 174, aparece em dois talões de receita da Prefeitura. São R$ 50 mil em 09/04 e R$ 550 mil em 22/04. Os dois registros aparecem no SIM/TCE-CE. A relação entre esses R$ 600 mil e os pagamentos da reforma depende de conciliação com a conta vinculada e as medições."
@@ -19459,6 +19471,14 @@
       {
         "data": "2026-11-03",
         "evento": "Ricardo Costa relata obra parada em plenário. Simone Félix fala em retomada"
+      },
+      {
+        "data": "2026-12-14",
+        "evento": "Marcos Sobreira afirma que o dinheiro está na conta e fala em inauguração no primeiro semestre de 2027"
+      },
+      {
+        "data": "2026-12-15",
+        "evento": "Vilmar Félix diz em entrevista que a Prefeitura retomou a gestão da rodoviária e de dois mercados"
       }
     ],
     "tabelas": [
@@ -19644,8 +19664,8 @@
       {
         "img": "img/recortes/rodoviaria-aditivo-prazo.webp",
         "legenda": "O aditivo registrou mais seis meses de execução e vigência a partir de 6 de julho de 2026.",
-        "doc": "Contrato 2026.01.06.02 · aditivo de 03/07/2026",
-        "url": "https://www.acopiara.ce.gov.br/contratos/3319/2026.01.06.02_2026_0000001.PDF"
+        "doc": "Segundo aditivo ao contrato 2026.01.06.02, cláusula segunda, p. 1",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3319/2026.01.06.02_2026_0000001.PDF#page=1"
       },
       {
         "img": "img/recortes/repasse-2026-22040022.png",
@@ -19688,6 +19708,14 @@
           "titulo": "Resumo oficial da sessão pela Câmara",
           "url": "https://www.youtube.com/watch?v=IMjcs5Q5sB4"
         }
+      },
+      {
+        "data": "2026-12-14",
+        "titulo": "Marcos Sobreira fala em inauguração no primeiro semestre de 2027",
+        "credito": "TV Câmara de Acopiara, sessão solene de 14/12/2026, 1h34min07s",
+        "descricao": "O deputado atribuiu dificuldades à construtora e afirmou que o dinheiro estava na conta. O vídeo registra a declaração e a previsão de inauguração.",
+        "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=5647s",
+        "img": "img/recortes/rodoviaria-solene-2026-12-14.webp"
       }
     ],
     "fontes": [
@@ -19945,12 +19973,34 @@
         "tipo": "Documento público",
         "titulo": "SIM/TCE-CE · Infraestrutura, abril de 2026",
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202604&codigo_orgao=09&codigo_unidade_orcamentaria=01&%24count=1000"
+      },
+      {
+        "titulo": "Marcos Sobreira fala da rodoviária na sessão solene de 14/12, a partir de 1h34min07s",
+        "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=5647s",
+        "tipo": "TV Câmara"
+      },
+      {
+        "titulo": "Vilmar Félix fala sobre a retomada da administração em 15/12",
+        "url": "https://www.youtube.com/shorts/e_gHXvBbNDc",
+        "tipo": "Entrevista em vídeo"
+      },
+      {
+        "titulo": "Reportagem que acompanha a declaração do prefeito de 15/12",
+        "url": "https://www.programadorubao.com.br/prefeito-dr-vilmar-felix-afirma-ter-recuperado-mercados-e-rodoviaria-de-acopiara-e-planeja-reformas/",
+        "tipo": "Programa do Rubão"
+      },
+      {
+        "titulo": "SIM/TCE-CE: consulta de outubro na unidade de Infraestrutura",
+        "url": "https://api-dados-abertos.tce.ce.gov.br/sim/taloes_receitas_orcamentarias?codigo_municipio=005&exercicio_orcamento=202600&data_referencia_doc=202610&codigo_orgao=09&codigo_unidade_orcamentaria=01&%24count=1000",
+        "tipo": "TCE-CE"
       }
     ],
     "conferencia": [
       "O status comprovado se refere aos contratos, aos pagamentos identificados, ao prazo anunciado em 2025, à lei do nome e às manifestações registradas em plenário.",
       "Os marcos ainda em apuração são a inauguração original, o primeiro anúncio do projeto nas redes, as ordens de paralisação e retomada e a data em que as instalações reformadas voltaram a receber passageiros.",
-      "Os nove pagamentos do quadro incluem dois exercícios anteriores ao recorte da abertura. Para o total da abertura entraram apenas os R$ 563.500,60 da P2J conciliados no TCE-CE até setembro de 2026."
+      "Os nove pagamentos do quadro incluem dois exercícios anteriores ao recorte da abertura. Para o total da abertura entraram apenas os R$ 563.500,60 da P2J conciliados no TCE-CE até setembro de 2026.",
+      "A gravação de 14 de dezembro comprova a fala de Marcos Sobreira. As verificações de receita confirmam os R$ 600 mil de abril. A confirmação do saldo e de repasses posteriores depende do extrato e da atualização das bases. A previsão de inauguração não substitui o prazo de execução ou o aviso de embarque.",
+      "A afirmação do prefeito de 15 de dezembro sobre a gestão do prédio foi documentada em entrevista. Ainda faltam o ato formal e a confirmação do retorno das operações."
     ],
     "relacionados": [
       "repasses-obra-russas-acopiara"

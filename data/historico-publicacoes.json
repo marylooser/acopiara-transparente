@@ -1510,8 +1510,8 @@
     },
     "caso/rodoviaria-acopiara": {
       "registeredAt": "2026-11-29T21:05:37-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "c1263982c864655e767e8ec8b1b8dcb41cb06730da567a52dc8290cb22a89905",
+      "updatedAt": "2026-12-15T21:16:39-03:00",
+      "contentHash": "ef2eb2e31c39e79c0af203a7a52bea8fdf8f68431cc6c83647359ccdc01526f3",
       "events": [
         {
           "at": "2026-11-29T21:05:37-03:00",
@@ -1524,6 +1524,14 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-15T21:16:39-03:00",
+          "description": "Inclui a previsão de inauguração apresentada em 14 de dezembro, a declaração do prefeito sobre a gestão do terminal e a conferência dos repasses registrados.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Inclui a previsão de inauguração apresentada em 14 de dezembro, a declaração do prefeito sobre a gestão do terminal e a conferência dos repasses registrados."
+          }
         }
       ]
     },
