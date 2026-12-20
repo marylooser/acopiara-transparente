@@ -2359,8 +2359,8 @@
     },
     "noticia/livros-camara-acopiara-572-reais-exemplar": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T12:43:00-03:00",
-      "contentHash": "cfbc8c38414363224d3dfe2fa7cb749191a36875e5bebab6b5532755450a20ba",
+      "updatedAt": "2026-12-20T13:59:08-03:00",
+      "contentHash": "d0bb523098843400ae7a7d7b06450ab658de3586973a6ce0736bcc98a58ca111",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2373,13 +2373,21 @@
             "tipo": "documento",
             "texto": "Ampliamos a reportagem com o aviso da dispensa, as condições de recebimento, o cadastro estadual de escolas e o alcance da consulta aos pagamentos."
           }
+        },
+        {
+          "at": "2026-12-20T13:59:08-03:00",
+          "description": "Preço por exemplar, subtotais por título e conferência da distribuição.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Discriminamos o valor unitário e os dois subtotais. Conferimos o carrossel institucional, o Reel e a fala sobre as entregas sem confundir as comendas com os livros."
+          }
         }
       ]
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T13:18:36-03:00",
-      "contentHash": "99ee16b7fa579d848bbf16bae93f0b7a4d586ba53509bd667d32cfc8bcc6e4d0",
+      "updatedAt": "2026-12-20T13:59:08-03:00",
+      "contentHash": "32fd80f42b5a3ea00a0ca36a06643068f672cd0419b132bf6114461cba5db798",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2391,6 +2399,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Conferimos a NF 687 mencionada no portal, a liquidação de 7/12, o pagamento de 9/12 e os seis preços do buffet. Os registros ainda não permitem atribuir um total à sessão de 14/12."
+          }
+        },
+        {
+          "at": "2026-12-20T13:59:08-03:00",
+          "description": "Quadro de despesas e conferência dos fornecedores.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Separamos valores contratados, pagamento de buffet sem vínculo demonstrado com a sessão e total ainda indeterminado. Identificamos representantes, registros societários de consulta e buscas pelo CNPJ."
           }
         }
       ]

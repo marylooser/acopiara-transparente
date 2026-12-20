@@ -511,7 +511,10 @@
           "id": "cap-2",
           "titulo": "Dois títulos comprados em um lote",
           "de": 5,
-          "ate": 9
+          "ate": 9,
+          "quadros": [
+            0
+          ]
         },
         {
           "id": "cap-3",
@@ -590,6 +593,18 @@
           "titulo": "Até onde vai a consulta aos pagamentos",
           "de": 72,
           "ate": 76
+        },
+        {
+          "id": "subtotal-por-titulo",
+          "titulo": "Quanto foi contratado por exemplar e por título",
+          "de": 77,
+          "ate": 79
+        },
+        {
+          "id": "destinatarios-documentados",
+          "titulo": "Quem recebeu os livros, segundo os registros disponíveis",
+          "de": 80,
+          "ate": 82
         }
       ]
     },
@@ -649,6 +664,26 @@
       {
         "t": "Prefeitura, diretório de unidades da educação",
         "u": "https://www.acopiara.ce.gov.br/unidadeeducacao.php"
+      },
+      {
+        "t": "Câmara de Acopiara, carrossel publicado em 20/12, foto 1",
+        "u": "https://www.instagram.com/camaradeacopiara/p/DhK5J_NIPce/"
+      },
+      {
+        "t": "Pronunciamento: menção de entrega aos vereadores e vereadoras, 1h09min05s",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=4145s"
+      },
+      {
+        "t": "Contrato oficial dos livros, E. T. de Medeiros",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/94/resumo/"
+      },
+      {
+        "t": "E. T. de Medeiros, espelho do quadro societário e administrativo",
+        "u": "https://www.econodata.com.br/consulta-empresa/59268240000114-e-t-de-medeiros-ltda"
+      },
+      {
+        "t": "Prefeitura de Acopiara, consulta de contratos pelo CNPJ da gráfica",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?cnpj=59268240000114&orderlist=D"
       }
     ],
     "materia": {
@@ -730,14 +765,20 @@
         "A consulta reflete os registros que estavam disponíveis no arquivo consultado. O último lançamento é anterior à solenidade e à publicação do contrato no PNCP. Seria especialmente arriscado usar esse recorte para descrever o movimento de toda a segunda quinzena de dezembro. Tampouco se devem somar linhas de empenho, liquidação e pagamento como se fossem compras diferentes.",
         "O empenho reserva o crédito para a obrigação. Na liquidação, a Administração verifica o direito do credor com base nos documentos da entrega. O pagamento é a saída financeira. Neste projeto, o item 11 prevê ordem bancária em até 30 dias da apresentação da nota fiscal atestada e estabelece que erros documentais podem suspender a liquidação. A autoridade que ordena o pagamento e o fiscal que verifica os bens respondem a perguntas distintas.",
         "A Câmara pode fechar a prestação de contas com a pesquisa de mercado, as propostas, os registros da sessão, a ordem de compra, o atesto e a identificação da ordem bancária, se emitida. A gráfica pode esclarecer a preparação dos arquivos e a data do fornecimento. A Educação e a Câmara podem indicar as versões disponibilizadas e os registros de remessa. O que se pode afirmar com segurança hoje é o compromisso assumido com dois títulos e 36 volumes. O alcance público da edição se mede pelo acesso que esses registros puderem demonstrar.",
-        "A cláusula 11.4 do projeto define como data do pagamento a emissão da ordem bancária. O item 11.3 prevê que erro na nota fiscal ou documentação que impeça a liquidação pode manter o pagamento suspenso até o saneamento. A investigação não identificou esse tipo de ocorrência no caso da gráfica. As cláusulas explicam por que não é possível presumir uma data somando 30 dias a 7 ou a 14 de dezembro. Para uma busca posterior, os melhores identificadores são o número do contrato, o CNPJ da empresa e o número da nota de empenho. Eles permitem distinguir esta edição de outra compra do mesmo credor, mesmo se a descrição bancária for abreviada."
+        "A cláusula 11.4 do projeto define como data do pagamento a emissão da ordem bancária. O item 11.3 prevê que erro na nota fiscal ou documentação que impeça a liquidação pode manter o pagamento suspenso até o saneamento. A investigação não identificou esse tipo de ocorrência no caso da gráfica. As cláusulas explicam por que não é possível presumir uma data somando 30 dias a 7 ou a 14 de dezembro. Para uma busca posterior, os melhores identificadores são o número do contrato, o CNPJ da empresa e o número da nota de empenho. Eles permitem distinguir esta edição de outra compra do mesmo credor, mesmo se a descrição bancária for abreviada.",
+        "O contrato trabalha com dois itens de 18 volumes. R$ 572,29 é o preço de um exemplar já com os serviços gráficos previstos. R$ 10.301,22 é o subtotal de 18 exemplares de um título. O Regimento tem a mesma tiragem e o mesmo subtotal. A soma contratada é R$ 20.602,44, não R$ 10 mil por exemplar.",
+        "O total assinado é um compromisso da Câmara com a fornecedora E. T. de Medeiros Ltda. O instrumento identifica Emanuel Torres de Medeiros como representante da empresa. Não foi localizado pagamento à gráfica na exportação do portal consultada em 20 de dezembro, que só trazia lançamentos até dia 9. Isso não prova que a Câmara não tenha pago depois. A consulta não se confunde com o documento de execução do contrato.",
+        "Separar título, quantidade, preço e subtotal é necessário também na distribuição. A Câmara comprou 36 volumes, não 36 exemplares da Lei Orgânica. Uma pessoa que recebeu os dois títulos corresponde a dois volumes e um destinatário. Uma escola que recebeu a Lei Orgânica eletronicamente pode ter sido atendida sem retirar nenhum dos 18 livros físicos. Os recibos de envio é que permitiriam fechar ambas as contas.",
+        "No vídeo da sessão de 14 de dezembro, aos 18min33, o cerimonial chama a secretária e o cerimonialista para a entrega da Lei Orgânica e do Regimento. Aos 23min19, a fala menciona vereadores e população sem informar nomes. Por volta de 1h09min05s, o pronunciamento afirma que cada vereador e vereadora recebeu cópia impressa de ambos. Essa é uma declaração coletiva registrada pela Câmara. Não é um termo de entrega assinado nem indica o destino das outras cópias.",
+        "O Reel oficial das homenagens, publicado em 17 de dezembro, mostra material encadernado passando em mãos a Dênis Bastos, identificado pela placa na bancada, por volta de 1min04s. Os títulos das capas não ficam legíveis nesse trecho. As fotografias do carrossel oficial de 20 de dezembro mostram pilhas de material encadernado numa mesa separada das comendas. A proximidade das imagens com o anúncio orienta a busca, mas não permite dizer quais títulos cada pessoa levou.",
+        "Até o fechamento desta atualização, não foi encontrada lista que associe cada exemplar impresso a uma pessoa, escola ou entidade. Quem foi homenageado com comenda ou título de cidadão não deve ser contado como recebedor de livro só por aparecer no mesmo vídeo. Para saber a distribuição por título, a Câmara pode divulgar uma relação com data, quantidade, destino e suporte, distinguindo entrega física de remessa eletrônica e sem expor dados pessoais desnecessários."
       ]
     },
     "perguntas": [],
     "recortes": [
       {
-        "img": "/img/recortes/reforma-camara-2026/contrato-livros.png",
-        "legenda": "Página inicial com as partes e o objeto contratual.",
+        "img": "/img/recortes/reforma-camara-2026/contrato-livros.png?v=2",
+        "legenda": "Cláusula do objeto: 18 volumes da Lei Orgânica e 18 do Regimento Interno.",
         "doc": "Contrato 202612070001",
         "apos": 0,
         "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
@@ -755,6 +796,50 @@
         "legenda": "Capa da publicação da Câmara de Acopiara em 17 de dezembro sobre as homenagens de 14 de dezembro.",
         "doc": "Câmara de Acopiara",
         "url": "https://www.instagram.com/reel/DhD-CmDyj-J/"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/encadernados-solenidade-14dez.webp",
+        "legenda": "Duas pilhas de encadernados aparecem à esquerda, numa mesa distinta das placas e comendas. A imagem não permite ler os títulos nas capas ou identificar quem recebeu cada volume.",
+        "doc": "Câmara Municipal de Acopiara / @camaradeacopiara. Foto 1 do carrossel de 20/12, solenidade de 14/12.",
+        "url": "https://www.instagram.com/camaradeacopiara/p/DhK5J_NIPce/",
+        "apos": 81
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Valor contratado por título, não por destinatário",
+        "linhas": [
+          [
+            "Título",
+            "Exemplares",
+            "Preço por exemplar",
+            "Subtotal"
+          ],
+          [
+            "Lei Orgânica",
+            "18",
+            "R$ 572,29",
+            "R$ 10.301,22"
+          ],
+          [
+            "Regimento Interno",
+            "18",
+            "R$ 572,29",
+            "R$ 10.301,22"
+          ],
+          [
+            "Total do contrato",
+            "36",
+            "—",
+            "R$ 20.602,44"
+          ],
+          [
+            "Pagamento à gráfica no recorte consultado",
+            "—",
+            "—",
+            "Não identificado até o corte da consulta: lançamentos até 09/12"
+          ]
+        ]
       }
     ]
   },
@@ -784,7 +869,10 @@
           "id": "cap-1",
           "titulo": "Três horas de imagens, uma pergunta em aberto",
           "de": 0,
-          "ate": 3
+          "ate": 3,
+          "quadros": [
+            0
+          ]
         },
         {
           "id": "cap-2",
@@ -881,6 +969,21 @@
           "titulo": "As respostas que permitiriam publicar um total",
           "de": 66,
           "ate": 69
+        },
+        {
+          "id": "quadro-despesas-14",
+          "titulo": "O que é possível somar na conta de 14 de dezembro",
+          "de": 70,
+          "ate": 72
+        },
+        {
+          "id": "fornecedores-documentados",
+          "titulo": "Quem aparece nos contratos e o que se sabe dos vínculos",
+          "de": 73,
+          "ate": 75,
+          "quadros": [
+            1
+          ]
         }
       ]
     },
@@ -1024,6 +1127,50 @@
       {
         "t": "Câmara, transmissão de 14/12, 1h46, chamada para título",
         "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=6360"
+      },
+      {
+        "t": "Câmara de Acopiara, carrossel publicado em 20/12, foto 1",
+        "u": "https://www.instagram.com/camaradeacopiara/p/DhK5J_NIPce/"
+      },
+      {
+        "t": "Contrato oficial do buffet assinado, Y.M.L., p. 1",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/contrato-servicos-de_tmChahW.pdf"
+      },
+      {
+        "t": "Câmara, contrato 202610140002 da R.N.L. Costa",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/91/resumo/"
+      },
+      {
+        "t": "Diário Oficial do Ceará, 20/06/2022, representante da R.N.L., p. 48",
+        "u": "https://imagens.seplag.ce.gov.br/PDF/20220620/do20220620p01.pdf#page=48"
+      },
+      {
+        "t": "Contrato oficial dos livros, E. T. de Medeiros",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/94/resumo/"
+      },
+      {
+        "t": "Y.M.L., espelho público do quadro societário e administrativo",
+        "u": "https://olhobr.com.br/empresa/41766364000164"
+      },
+      {
+        "t": "R.N.L., espelho público do quadro societário e administrativo",
+        "u": "https://www.mixvale.com.br/gastometro/empresa/16880883000101-r-n-l-costa/"
+      },
+      {
+        "t": "E. T. de Medeiros, espelho do quadro societário e administrativo",
+        "u": "https://www.econodata.com.br/consulta-empresa/59268240000114-e-t-de-medeiros-ltda"
+      },
+      {
+        "t": "Prefeitura de Acopiara, consulta de contratos pelo CNPJ da Y.M.L.",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?cnpj=41766364000164&orderlist=D"
+      },
+      {
+        "t": "Prefeitura de Acopiara, consulta de contratos pelo CNPJ da R.N.L.",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?cnpj=16880883000101&orderlist=D"
+      },
+      {
+        "t": "Prefeitura de Acopiara, consulta de contratos pelo CNPJ da gráfica",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?cnpj=59268240000114&orderlist=D"
       }
     ],
     "materia": {
@@ -1098,7 +1245,13 @@
         "Ao setor de compras e à unidade que organizou a sessão cabem perguntas delimitadas. Quais requisições identificam a solenidade de 14 de dezembro? Houve ordem de buffet para esse dia? Se houve, quais itens foram pedidos, qual foi o local de entrega, qual documento atesta a quantidade e qual nota os faturou? A NF 687 refere-se a qual data de serviço? Uma resposta acompanhada da ordem e do atesto esclareceria a pista de R$ 2.365 com muito mais precisão que uma declaração genérica sobre os serviços prestados em dezembro.",
         "À administração do prédio e à comunicação interessa perguntar quais recursos próprios foram utilizados e quais serviços extraordinários foram autorizados. O som empregado era da Câmara, alugado ou composto pelos dois? Quem foi designado para operar e transmitir? A edição da postagem do dia 17 foi feita pela equipe interna ou entregue por prestador? Para as homenagens, quais atos autorizam cada modalidade de distinção e de que estoque ou contratação vieram os objetos entregues? As informações podem ser acompanhadas de relação por item, sem exposição de dados pessoais de convidados ou homenageados.",
         "À contabilidade cabe indicar empenho, liquidação, pagamento ou saldo a pagar para as entregas identificadas pela unidade organizadora. Se a resposta for que nenhuma contratação foi aberta exclusivamente para o evento, ainda importa esclarecer eventual consumo de contratos gerais. Se a Câmara informar que a estrutura foi integralmente interna, o leitor poderá verificar a afirmação pelas requisições, escalas e saídas de material. A existência de um compromisso com o buffet, de equipamento no patrimônio ou de um contrato de livros nunca substitui essa conciliação.",
-        "Por enquanto, a resposta à pergunta do título continua aberta. O registro oficial confirma a solenidade, identifica as homenagens e permite localizar o anúncio dos livros. O portal financeiro confirma os lançamentos consultados até 9 de dezembro. Os contratos confirmam condições de fornecimento para finalidades distintas. Nenhuma dessas provas, isoladamente ou somada às outras pelo valor de capa, demonstra quanto custou o dia 14. O documento que mudaria a conclusão é uma relação de entregas com vínculo demonstrado à sessão e seus respectivos valores, com indicação separada do que foi realizado com recursos já disponíveis."
+        "Por enquanto, a resposta à pergunta do título continua aberta. O registro oficial confirma a solenidade, identifica as homenagens e permite localizar o anúncio dos livros. O portal financeiro confirma os lançamentos consultados até 9 de dezembro. Os contratos confirmam condições de fornecimento para finalidades distintas. Nenhuma dessas provas, isoladamente ou somada às outras pelo valor de capa, demonstra quanto custou o dia 14. O documento que mudaria a conclusão é uma relação de entregas com vínculo demonstrado à sessão e seus respectivos valores, com indicação separada do que foi realizado com recursos já disponíveis.",
+        "A tabela discrimina valores que têm documento e indica para qual objeto ele serve. Não há total comprovável de 14 de dezembro. A coluna de vínculo registra se uma licitação ou um lançamento pode ser atribuído à sessão; um valor que aparece na mesma quinzena não vira parcela do evento. ‘Indeterminado’ não significa que a solenidade custou zero.",
+        "O único pagamento de buffet destacado nesta apuração é de R$ 2.365, de 9 de dezembro, com referência à nota fiscal 687, ligado à dispensa do contrato geral da Y.M.L. Serviços. Ele não se soma aos R$ 16.354 do contrato como uma segunda contratação. Para atribuir a despesa ao dia 14, seria necessário identificar a requisição e a entrega efetivamente atestada. O portal consultado não esclarece isso.",
+        "O contrato de sonorização é de aquisição de equipamento para a Câmara, e o de livros é de produção de volumes. Nem mesmo a apresentação dos exemplares e a presença de equipamento de som na sessão individualizam um custo de operação. Cerimonial, música, recepção, decoração e cobertura audiovisual precisam de ordem, escala, documento fiscal ou outro registro que vincule o gasto àquela data.",
+        "Três empresas aparecem nos contratos examinados a partir da cerimônia, cada uma por um objeto diferente. Y.M.L. Serviços foi contratada para buffet sob demanda; R.N.L. Costa para equipamentos de sonorização da Câmara; E. T. de Medeiros para os livros. A tabela identifica representantes com fonte primária e não classifica as três como prestadoras da noite de 14 de dezembro. Até aqui não foi identificado fornecedor inequivocamente contratado para executar a solenidade inteira ou serviço avulso nela.",
+        "Os contratos assinados da Y.M.L. e da E. T. identificam Yzallon Martins Lopes e Emanuel Torres de Medeiros como representantes. Raimundo Nonato Lourenço Costa aparece representando a R.N.L. em ato oficial estadual de 2022. Os espelhos públicos do CNPJ indicam os mesmos três nomes como sócios-administradores, desde dezembro de 2024, setembro de 2025 e fevereiro de 2025, respectivamente. A apuração apresenta essa qualificação como informação dos espelhos indicados, não como certidão oficial atualizada da composição societária completa.",
+        "A pesquisa no portal da Prefeitura de Acopiara usou o CNPJ de cada uma, sem restringir o exercício, no cadastro do Poder Executivo que indicava atualização geral em 18 de dezembro. As três consultas não retornaram contratos. É resultado daquele portal, não certidão de inexistência de contrato. As buscas públicas pelos nomes também não identificaram vínculo funcional inequívoco com a Prefeitura de Acopiara. Um nome parecido não basta para atribuir cargo, emprego ou conflito de interesses."
       ]
     },
     "recortes": [
@@ -1108,6 +1261,80 @@
         "url": "https://www.instagram.com/reel/DhD-CmDyj-J/",
         "legenda": "Capa da publicação da Câmara de Acopiara em 17 de dezembro. A postagem reúne homenagens da sessão de 14 de dezembro. A imagem não identifica fornecedores nem destinatários de livros.",
         "apos": 45
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/encadernados-solenidade-14dez.webp",
+        "legenda": "Duas pilhas de encadernados aparecem à esquerda, numa mesa distinta das placas e comendas. A imagem não permite ler os títulos nas capas ou identificar quem recebeu cada volume.",
+        "doc": "Câmara Municipal de Acopiara / @camaradeacopiara. Foto 1 do carrossel de 20/12, solenidade de 14/12.",
+        "url": "https://www.instagram.com/camaradeacopiara/p/DhK5J_NIPce/",
+        "apos": 46
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "O que entra e o que não entra na conta de 14 de dezembro",
+        "linhas": [
+          [
+            "Objeto",
+            "Valor no registro",
+            "Vínculo com a solenidade"
+          ],
+          [
+            "Solenidade de 14/12 — total apurável",
+            "Indeterminado",
+            "Não foi localizado demonstrativo que discrimine entregas e valores da sessão."
+          ],
+          [
+            "Buffet Y.M.L., contrato geral sob demanda",
+            "R$ 16.354 contratados",
+            "Vigente no dia 14; o contrato não comprova consumo naquele dia."
+          ],
+          [
+            "Buffet Y.M.L., NF 687 referenciada no portal",
+            "R$ 2.365 pagos em 09/12",
+            "Pagamento demonstrado; evento atendido não identificado. Não somar ao valor do contrato."
+          ],
+          [
+            "Equipamentos de som, R.N.L. Costa",
+            "R$ 55.500 contratados",
+            "Compra de equipamento da Câmara; não é preço do som da solenidade."
+          ],
+          [
+            "Livros, E. T. de Medeiros",
+            "R$ 20.602,44 contratados",
+            "Produção dos 36 volumes. Apresentados na sessão; contrato separado."
+          ],
+          [
+            "Cerimonial, música, recepção, honrarias e audiovisual",
+            "Sem valores individualizados verificados",
+            "A gravação mostra atividades e entregas; não indica contratação, cachê, preço ou fornecedor de cada uma."
+          ]
+        ]
+      },
+      {
+        "titulo": "Empresas dos contratos consultados, por objeto",
+        "linhas": [
+          [
+            "Empresa e CNPJ",
+            "O que o documento comprova",
+            "Busca na Prefeitura de Acopiara"
+          ],
+          [
+            "Y.M.L. Serviços Ltda. — 41.766.364/0001-64",
+            "Yzallon Martins Lopes, representante no contrato de buffet e sócio-administrador no espelho do CNPJ (base de novembro de 2026). Não se provou prestação no dia 14.",
+            "Consulta por CNPJ não retornou contratos no cadastro do Executivo."
+          ],
+          [
+            "R.N.L. Costa — 16.880.883/0001-01",
+            "Raimundo Nonato Lourenço Costa, representante em ato estadual de 2022 e sócio-administrador no espelho do CNPJ de novembro de 2026. O contrato local é de equipamento.",
+            "Consulta por CNPJ não retornou contratos no cadastro do Executivo."
+          ],
+          [
+            "E. T. de Medeiros Ltda. — 59.268.240/0001-14",
+            "Emanuel Torres de Medeiros, representante no contrato da gráfica e sócio-administrador no espelho do CNPJ consultado. O objeto é produzir livros.",
+            "Consulta por CNPJ não retornou contratos no cadastro do Executivo."
+          ]
+        ]
       }
     ]
   },
