@@ -605,6 +605,12 @@
           "titulo": "Quem recebeu os livros, segundo os registros disponíveis",
           "de": 80,
           "ate": 82
+        },
+        {
+          "id": "habilitacao-fornecedora-livros",
+          "titulo": "Qualificação técnica: o que a Câmara exigiu e o que está publicado",
+          "de": 83,
+          "ate": 85
         }
       ]
     },
@@ -684,6 +690,22 @@
       {
         "t": "Prefeitura de Acopiara, consulta de contratos pelo CNPJ da gráfica",
         "u": "https://www.acopiara.ce.gov.br/contratos.php?cnpj=59268240000114&orderlist=D"
+      },
+      {
+        "t": "PNCP: Aviso da Dispensa 11.25.2026-20, p. 9, item 5.1.4",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/20/arquivos/1#page=9"
+      },
+      {
+        "t": "PNCP: Projeto básico, p. 8, item 8.1",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/20/arquivos/2#page=8"
+      },
+      {
+        "t": "PNCP: lista pública de anexos da dispensa dos livros",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/20/arquivos"
+      },
+      {
+        "t": "BrasilAPI: espelho público das atividades cadastradas da E. T. de Medeiros",
+        "u": "https://brasilapi.com.br/api/cnpj/v1/59268240000114"
       }
     ],
     "materia": {
@@ -771,7 +793,10 @@
         "Separar título, quantidade, preço e subtotal é necessário também na distribuição. A Câmara comprou 36 volumes, não 36 exemplares da Lei Orgânica. Uma pessoa que recebeu os dois títulos corresponde a dois volumes e um destinatário. Uma escola que recebeu a Lei Orgânica eletronicamente pode ter sido atendida sem retirar nenhum dos 18 livros físicos. Os recibos de envio é que permitiriam fechar ambas as contas.",
         "No vídeo da sessão de 14 de dezembro, aos 18min33, o cerimonial chama a secretária e o cerimonialista para a entrega da Lei Orgânica e do Regimento. Aos 23min19, a fala menciona vereadores e população sem informar nomes. Por volta de 1h09min05s, o pronunciamento afirma que cada vereador e vereadora recebeu cópia impressa de ambos. Essa é uma declaração coletiva registrada pela Câmara. Não é um termo de entrega assinado nem indica o destino das outras cópias.",
         "O Reel oficial das homenagens, publicado em 17 de dezembro, mostra material encadernado passando em mãos a Dênis Bastos, identificado pela placa na bancada, por volta de 1min04s. Os títulos das capas não ficam legíveis nesse trecho. As fotografias do carrossel oficial de 20 de dezembro mostram pilhas de material encadernado numa mesa separada das comendas. A proximidade das imagens com o anúncio orienta a busca, mas não permite dizer quais títulos cada pessoa levou.",
-        "Até o fechamento desta atualização, não foi encontrada lista que associe cada exemplar impresso a uma pessoa, escola ou entidade. Quem foi homenageado com comenda ou título de cidadão não deve ser contado como recebedor de livro só por aparecer no mesmo vídeo. Para saber a distribuição por título, a Câmara pode divulgar uma relação com data, quantidade, destino e suporte, distinguindo entrega física de remessa eletrônica e sem expor dados pessoais desnecessários."
+        "Até o fechamento desta atualização, não foi encontrada lista que associe cada exemplar impresso a uma pessoa, escola ou entidade. Quem foi homenageado com comenda ou título de cidadão não deve ser contado como recebedor de livro só por aparecer no mesmo vídeo. Para saber a distribuição por título, a Câmara pode divulgar uma relação com data, quantidade, destino e suporte, distinguindo entrega física de remessa eletrônica e sem expor dados pessoais desnecessários.",
+        "O aviso da Dispensa 11.25.2026-20 exigiu atestado de capacidade técnica para bens ou serviços compatíveis com o objeto (item 5.1.4). O projeto básico também vedou a subcontratação do objeto (item 8.1). A contratação não era só para revender livros prontos: a E. T. de Medeiros Ltda. assumiu a preparação gráfica, a diagramação, a impressão, o acabamento e o fornecimento dos 36 volumes.",
+        "No espelho público do CNPJ consultado, a atividade principal da empresa é comércio varejista de carnes. Entre as 18 atividades secundárias listadas na consulta, aparece comércio de artigos de papelaria, mas não foi identificada atividade de impressão ou encadernação. O código cadastral, por si só, não resolve se a empresa tinha capacidade para executar o contrato. O atestado exigido no aviso é a peça que permitiria conferir que experiência anterior foi apresentada.",
+        "O aviso, o projeto básico e a minuta estão acessíveis nos portais oficiais consultados. Não foi localizado, entre os anexos públicos do processo no PNCP e no portal da Câmara, o atestado da vencedora. Isso não significa que o documento não tenha sido apresentado no processo. Também não foi localizado registro que permita identificar quem executou a impressão na prática. Não há base, nesses anexos, para concluir que houve subcontratação ou habilitação irregular."
       ]
     },
     "perguntas": [],

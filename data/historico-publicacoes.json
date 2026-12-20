@@ -2359,8 +2359,8 @@
     },
     "noticia/livros-camara-acopiara-572-reais-exemplar": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T13:59:08-03:00",
-      "contentHash": "d0bb523098843400ae7a7d7b06450ab658de3586973a6ce0736bcc98a58ca111",
+      "updatedAt": "2026-12-20T14:40:50-03:00",
+      "contentHash": "ddd398ff4a6c37727879d8a9cbd4aed6aac7fbe42c0b92fbebeceaddcbffb618",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2380,6 +2380,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Discriminamos o valor unitário e os dois subtotais. Conferimos o carrossel institucional, o Reel e a fala sobre as entregas sem confundir as comendas com os livros."
+          }
+        },
+        {
+          "at": "2026-12-20T14:40:50-03:00",
+          "description": "Qualificação técnica exigida da fornecedora e anexos públicos conferidos.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Incluímos a exigência de atestado técnico, a vedação de subcontratação e o resultado da consulta aos anexos públicos. O atestado não foi localizado nesses anexos; isso não comprova irregularidade."
           }
         }
       ]
