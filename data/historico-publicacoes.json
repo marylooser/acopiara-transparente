@@ -2310,6 +2310,61 @@
           }
         }
       ]
+    },
+    "caso/reforma-lei-organica-regimento-acopiara": {
+      "registeredAt": "2026-12-20T00:53:10-03:00",
+      "updatedAt": "2026-12-20T00:53:10-03:00",
+      "contentHash": "ca1d7da47d75aa26c910e153116bc3a84c81e3ad5223aaf2aea46c821b05032b",
+      "events": [
+        {
+          "at": "2026-12-20T00:53:10-03:00",
+          "description": "Primeira publicação."
+        }
+      ]
+    },
+    "noticia/cpi-acopiara-cinco-nove-assinaturas": {
+      "registeredAt": "2026-12-20T00:53:10-03:00",
+      "updatedAt": "2026-12-20T00:53:10-03:00",
+      "contentHash": "698db17e37a3d422c3ee5ec8a36e95124c4dbc951528684a35d573df946ba551",
+      "events": [
+        {
+          "at": "2026-12-20T00:53:10-03:00",
+          "description": "Primeira publicação."
+        }
+      ]
+    },
+    "noticia/livros-camara-acopiara-572-reais-exemplar": {
+      "registeredAt": "2026-12-20T00:53:10-03:00",
+      "updatedAt": "2026-12-20T00:53:10-03:00",
+      "contentHash": "791bd73381324ea0b4e9c42202071826a34ca49d623e751f121804c3c1536fc8",
+      "events": [
+        {
+          "at": "2026-12-20T00:53:10-03:00",
+          "description": "Primeira publicação."
+        }
+      ]
+    },
+    "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
+      "registeredAt": "2026-12-20T00:53:10-03:00",
+      "updatedAt": "2026-12-20T00:53:10-03:00",
+      "contentHash": "7ca4e1dbc4b82c4b06807a9ff8e88ffd1e87432f753573ce355ecf64bbe17ecf",
+      "events": [
+        {
+          "at": "2026-12-20T00:53:10-03:00",
+          "description": "Primeira publicação."
+        }
+      ]
+    },
+    "noticia/reforma-acopiara-lei-organica-regimento-o-que-mudou": {
+      "registeredAt": "2026-12-20T00:53:10-03:00",
+      "updatedAt": "2026-12-20T00:53:10-03:00",
+      "contentHash": "50d0e93e1ba71cfaba90dc20b028dfc1041fb287aa28d29c63c0cb7be9854f6a",
+      "events": [
+        {
+          "at": "2026-12-20T00:53:10-03:00",
+          "description": "Primeira publicação."
+        }
+      ]
     }
   }
 }

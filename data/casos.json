@@ -1,5 +1,198 @@
 [
   {
+    "id": "reforma-lei-organica-regimento-acopiara",
+    "secao": "Câmara",
+    "area": "Transparência e controle",
+    "secretaria": "Câmara Municipal de Acopiara",
+    "cena": "Câmara Municipal",
+    "periodo": {
+      "inicio": "2026-03-17",
+      "fim": "2026-12-20"
+    },
+    "titulo": "O que a Câmara de Acopiara mudou nas regras de fiscalização e o que ficou sem resposta",
+    "subtitulo": "O dossiê cruza três audiências públicas, a votação e as normas promulgadas. A principal mudança é uma exigência de nove assinaturas para CPI, apesar de a Lei Orgânica dizer cinco.",
+    "resumo": "A reforma incorporou algumas propostas públicas, mas deixou outras sem correspondência específica. O Regimento dificultou o início de CPIs e reduziu tempo de defesa e número de testemunhas em cassação. A votação da Lei Orgânica tem registros divergentes.",
+    "status": "indício a apurar",
+    "pessoas": [
+      {
+        "nome": "Maria Simone Felix Gurgel Vieira",
+        "papel": "presidente da Câmara indicada no ato de promulgação de 28/09/2026"
+      },
+      {
+        "nome": "Jonathas Pinho Cavalcante",
+        "papel": "creditado no Diário Oficial como assessor jurídico da Lei Orgânica e técnico do Regimento; isso não comprova autoria de artigo específico"
+      }
+    ],
+    "o_que_aconteceu": [
+      "Em três audiências, moradores e representantes sugeriram mudanças para problemas concretos. Este dossiê compara o que disseram com o que entrou na Lei Orgânica. Proposta não localizada não significa rejeição deliberada: para isso seriam necessários o histórico das emendas, as atas e a deliberação.",
+      "17 de março: representantes rurais pediram fundo ou auxílio de deslocamento para dirigentes de associações. O mecanismo específico não foi localizado. A primeira audiência está dividida em duas gravações, não se trata de quatro audiências.",
+      "14 de abril: a proteção a crianças neuroatípicas e a prioridade dos acompanhantes aparecem nos arts. 3º, IV, e 204. Em sessão ordinária distinta no mesmo dia, surgiu a cobrança das famílias do Riacho Escuro sobre transporte escolar. O art. 177 dá preferência a alunos da zona rural; a norma não comprova a retomada da rota.",
+      "6 de maio: a Casa da Mulher pediu garantia de continuidade e equipe qualificada. O art. 2º, XIII, acolhe o enfrentamento à violência em termos gerais, mas a previsão específica da unidade e da equipe não foi localizada. Pedidos sobre proteção social e benefícios eventuais têm correspondência nos arts. 193, 195 e 196. Também foi sugerida consulta pelas redes, ainda sem comprovação de execução.",
+      "CPI: o art. 79 do novo Regimento pede dois terços, nove vereadores. O art. 3º, XIII, e a Lei Orgânica mantêm um terço, cinco. Essa divergência é material: com 13 cadeiras, cinco que não assinem podem impedir a abertura sob a regra mais alta.",
+      "Cassação: em processos de prefeito, os arts. 226 e 230 do novo Regimento preveem seis testemunhas e uma hora de defesa oral. O art. 5º, III e V, do Decreto-Lei 201/1967 prevê até dez testemunhas e duas horas. O efeito concreto é reduzir a prova e o tempo de fala de quem está se defendendo. Isso não demonstra que o limite já tenha sido aplicado em um caso.",
+      "Votação: o resultado eletrônico publicado para o segundo turno registra dois votos favoráveis, dois contrários, oito abstenções e uma ausência, com resultado rejeitado. Na transmissão, após problema no painel, há votação simbólica e anúncio de aprovação. Dez votos mencionados depois eram de outra matéria. Falta a ata assinada com a contagem e a versão votada. Os registros divergentes não bastam para declarar a norma nula.",
+      "Assessores: a Resolução 005/2026 prevê R$ 3.300 a partir de janeiro de 2027. A ficha legislativa registra onze votos. Ainda não foi localizada lei específica fixando o valor. Isso importa porque o art. 37, X, da Constituição exige lei específica; a conclusão pode mudar se aparecer lei publicada ou anexo pertinente.",
+      "Os R$ 286 mil identificados em pagamentos à sociedade de advocacia remuneram a assessoria geral em 22 pagamentos de R$ 13 mil, não uma encomenda individualizada dos textos. A contratação específica dos livros é distinta: R$ 20.602,44. Contrato não comprova pagamento, e a cerimônia de entrega não comprova recebimento integral."
+    ],
+    "datas": [
+      {
+        "data": "2026-03-17",
+        "evento": "Primeira audiência pública"
+      },
+      {
+        "data": "2026-04-14",
+        "evento": "Segunda audiência e, separadamente, sessão ordinária"
+      },
+      {
+        "data": "2026-05-06",
+        "evento": "Terceira audiência pública"
+      },
+      {
+        "data": "2026-09-29",
+        "evento": "Textos publicados no Diário Oficial"
+      },
+      {
+        "data": "2026-12-14",
+        "evento": "Solenidade com entrega de exemplares"
+      }
+    ],
+    "fontes": [
+      {
+        "tipo": "Norma",
+        "titulo": "Regimento de 2012, art. 62",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/2/regimento_interno__2012.cmacopiara.pdf#page=18"
+      },
+      {
+        "tipo": "Norma",
+        "titulo": "Diário Oficial, art. 79, p. 33",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+      },
+      {
+        "tipo": "Norma",
+        "titulo": "Diário Oficial, art. 3º, XIII, p. 24",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=24"
+      },
+      {
+        "tipo": "Norma",
+        "titulo": "Lei Orgânica vigente, arts. 14 e 31",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Março, proposta de deslocamento, 37 min",
+        "url": "https://www.youtube.com/watch?v=5cVEjX-wPco&t=2220"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Abril, abertura da audiência, 3 min",
+        "url": "https://www.youtube.com/watch?v=uqos0enmVqg&t=180"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Abril, transporte escolar na sessão ordinária, 25 min",
+        "url": "https://www.youtube.com/watch?v=j1LQjnlr0Yg&t=1500"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Maio, Casa da Mulher, 44 min",
+        "url": "https://www.youtube.com/watch?v=xlYVZN143lg&t=2640"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Maio, assistência social, 1h58",
+        "url": "https://www.youtube.com/watch?v=xlYVZN143lg&t=7080"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Maio, proposta de consulta pública, 2h35",
+        "url": "https://www.youtube.com/watch?v=xlYVZN143lg&t=9300"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Resultado eletrônico do segundo turno, PDF",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/293/resultados/pdf/?tipo=ordem&id=1406"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Transmissão da votação, 25 min 30 s",
+        "url": "https://www.youtube.com/watch?v=GK4T2Erka1k&t=1530"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Decreto-Lei 201/1967",
+        "url": "https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-201-27-fevereiro-1967-376049-normaatualizada-pe.html"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Remuneração dos assessores, Resolução 005/2026",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/D810D5C4"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Assessoria jurídica geral, contratação",
+        "url": "https://pncp.gov.br/app/editais/06748321000155/2025/1"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Assessoria, pagamento de novembro",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?tab=pagamentos&exercicio=2026&mes=11&credor=JONATHAS"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Contrato dos livros",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Solenidade, anúncio da entrega, 1h09",
+        "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=4140"
+      }
+    ],
+    "relacionados": [],
+    "o_que_falta_explicar": [
+      "Ata assinada, contagem e versões colocadas em votação nos dois turnos.",
+      "Histórico de emendas e parecer do art. 79, fundamentação e orientação da Mesa.",
+      "Encaminhamentos e decisões documentadas para as propostas de cada audiência.",
+      "Lei de remuneração dos assessores, se existir, e a sua publicação oficial."
+    ],
+    "numeros": [
+      {
+        "rotulo": "Audiências públicas verificadas",
+        "valor": "3"
+      },
+      {
+        "rotulo": "Assinaturas para CPI pela Lei Orgânica",
+        "valor": "5"
+      },
+      {
+        "rotulo": "Assinaturas exigidas no art. 79",
+        "valor": "9"
+      }
+    ],
+    "materia": {
+      "intro": "O que mudou na Lei Orgânica e no Regimento da Câmara de Acopiara e o que isso significa na prática? O ponto de maior impacto é a divergência sobre quem pode começar uma investigação, mas a reforma também exige conferir o procedimento de votação, os direitos de defesa e o destino das sugestões feitas pelos moradores.",
+      "problema": "Artigos contraditórios sobre CPI e divergência entre resultado eletrônico e anúncio de aprovação. As duas questões exigem provas diferentes.",
+      "consequencias": "A exigência de nove assinaturas tem potencial para barrar investigações mesmo com apoio de um terço. A redução de garantias em cassação pode prejudicar a produção de prova e a defesa.",
+      "leitura_editorial": "Investigar primeiro o que afeta a fiscalização, a defesa e os serviços públicos; inconsistências menores não equivalem a prejuízo demonstrado."
+    },
+    "recortes": [
+      {
+        "img": "/img/recortes/reforma-camara-2026/regimento-novo.png",
+        "legenda": "O art. 79 exige dois terços para criar CPI.",
+        "doc": "Diário Oficial nº 4062, p. 33",
+        "apos": 4,
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/segundo-turno.png",
+        "legenda": "O resultado publicado registra rejeição; a gravação traz anúncio de aprovação.",
+        "doc": "Resultado do segundo turno, Câmara Municipal",
+        "apos": 6,
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/293/resultados/pdf/?tipo=ordem&id=1406"
+      }
+    ]
+  },
+  {
     "id": "messias-pinheiro-retorno-folha",
     "secao": "Prefeitura",
     "area": "Pessoal e folha",

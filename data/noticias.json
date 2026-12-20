@@ -1,5 +1,564 @@
 [
   {
+    "id": "cpi-acopiara-cinco-nove-assinaturas",
+    "data": "2026-12-20",
+    "titulo": "Novo Regimento eleva de cinco para nove as assinaturas para abrir CPI em Acopiara",
+    "subtitulo": "A Lei Orgânica mantém um terço. No Regimento, um artigo exige dois terços e outro repete a regra antiga. O aumento, se aplicado, tira da minoria a capacidade de iniciar uma investigação.",
+    "veiculo": "Diário Oficial, STF, STJ e assembleias legislativas",
+    "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara Municipal",
+      "CPI",
+      "Lei Orgânica",
+      "Fiscalização"
+    ],
+    "fato": "Com 13 vereadores, o Regimento anterior exigia cinco assinaturas para requerer uma CPI. O art. 79 do novo Regimento exige nove. A Lei Orgânica e outro artigo do próprio Regimento novo ainda fixam um terço.",
+    "numeros": [
+      {
+        "n": "5",
+        "t": "assinaturas pela Lei Orgânica"
+      },
+      {
+        "n": "9",
+        "t": "assinaturas pelo art. 79 do novo Regimento"
+      },
+      {
+        "n": "13",
+        "t": "cadeiras na Câmara"
+      }
+    ],
+    "casos": [
+      "reforma-lei-organica-regimento-acopiara"
+    ],
+    "formato_editorial": "reportagem-explicativa",
+    "estrutura_editorial": {
+      "rotulo": "Reportagem explicativa",
+      "grupos": [
+        {
+          "id": "mudanca",
+          "titulo": "O que mudou",
+          "de": 0,
+          "ate": 1,
+          "quadros": [
+            0
+          ]
+        },
+        {
+          "id": "efeitos",
+          "titulo": "Quem perde o poder de investigar",
+          "de": 2,
+          "ate": 3
+        },
+        {
+          "id": "jurisprudencia",
+          "titulo": "A regra vale também para municípios?",
+          "de": 4,
+          "ate": 6
+        },
+        {
+          "id": "estados",
+          "titulo": "O que dizem o Ceará e outros estados",
+          "de": 7,
+          "ate": 8
+        },
+        {
+          "id": "cobranca",
+          "titulo": "Por que a Câmara colocou dois terços?",
+          "de": 9,
+          "ate": 10
+        }
+      ]
+    },
+    "quadros_dados": [
+      {
+        "titulo": "A mesma Câmara, duas regras",
+        "linhas": [
+          [
+            "Norma",
+            "Fração",
+            "Em 13 cadeiras"
+          ],
+          [
+            "Regimento anterior, art. 62",
+            "1/3",
+            "5"
+          ],
+          [
+            "Lei Orgânica vigente, arts. 14, VIII, e 31, § 3º",
+            "1/3",
+            "5"
+          ],
+          [
+            "Regimento novo, art. 3º, XIII",
+            "1/3",
+            "5"
+          ],
+          [
+            "Regimento novo, art. 79",
+            "2/3",
+            "9"
+          ]
+        ]
+      }
+    ],
+    "documentos": [
+      {
+        "t": "Regimento de 2012, art. 62",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/2/regimento_interno__2012.cmacopiara.pdf#page=18"
+      },
+      {
+        "t": "Diário Oficial, art. 79, p. 33",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+      },
+      {
+        "t": "Diário Oficial, art. 3º, XIII, p. 24",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=24"
+      },
+      {
+        "t": "Lei Orgânica vigente, arts. 14 e 31",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+      },
+      {
+        "t": "Constituição Federal, art. 58, § 3º",
+        "u": "https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=58&abrirBase=CF"
+      },
+      {
+        "t": "STF, ADI 3.619/SP, inteiro teor",
+        "u": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=ADI&numero=3619"
+      },
+      {
+        "t": "STJ, RMS 23.618/AM, Informativo 379",
+        "u": "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0379#page=6"
+      },
+      {
+        "t": "Ceará, EC 133/2025, p. 1",
+        "u": "https://doalece.al.ce.gov.br/storage_doalece/edicoes/dnPVo5W3AZ5wJyucprPwVQIlC1V4Rzw1SuSFjSq8/dnPVo5W3AZ5wJyucprPwVQIlC1V4Rzw1SuSFjSq8.pdf#page=1"
+      },
+      {
+        "t": "São Paulo, Constituição Estadual, art. 13, § 2º",
+        "u": "https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html"
+      },
+      {
+        "t": "Minas Gerais, Constituição Estadual, art. 60, § 3º",
+        "u": "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/"
+      },
+      {
+        "t": "Dossiê da reforma de Acopiara",
+        "u": "https://acopiaratransparente.com.br/caso/reforma-lei-organica-regimento-acopiara/"
+      }
+    ],
+    "perguntas": [
+      "Qual versão do projeto introduziu dois terços no art. 79?",
+      "Quem propôs a exigência e qual parecer técnico justificou a divergência?",
+      "Que regra a Mesa aplicará a um requerimento válido assinado por cinco vereadores?"
+    ],
+    "materia": {
+      "intro": "Cinco vereadores podiam requerer a abertura de uma Comissão Parlamentar de Inquérito (CPI) em Acopiara. Com o art. 79 do novo Regimento Interno, seriam necessários nove. A mudança cria uma barreira para a fiscalização e bate de frente com a nova Lei Orgânica, que conserva a exigência de um terço.",
+      "fatos_editoriais": [
+        "O Regimento de 2012, no art. 62, exigia o apoio de pelo menos um terço dos vereadores. O Diário Oficial de 29 de setembro de 2026 publicou o novo Regimento com a exigência de dois terços no art. 79. Na Câmara de 13 cadeiras, a conta passa de cinco para nove assinaturas.",
+        "A divergência está nas próprias normas da Câmara. A Lei Orgânica conserva um terço nos arts. 14, VIII, e 31, § 3º. O art. 3º, XIII, do novo Regimento também prevê um terço. O problema não termina no art. 79: o artigo seguinte manda verificar os requisitos desse dispositivo no procedimento de criação.",
+        "CPI é uma investigação parlamentar sobre um fato específico por prazo determinado. Pode pedir documentos e colher depoimentos. Não condena ninguém nem cassa mandatos. Ao fim, o relatório pode ser encaminhado aos órgãos responsáveis pelas providências.",
+        "Se cinco vereadores quiserem investigar, o modelo de um terço permite que eles requeiram a CPI sem depender da maioria. Sob a regra de nove, essas mesmas cinco pessoas podem impedir a investigação apenas deixando de assinar, porque sobram oito. É essa a consequência prática da troca.",
+        "O art. 58, § 3º, da Constituição Federal exige três elementos: pedido assinado por um terço da Casa, fato determinado e prazo certo. Na ADI 3.619/SP, o STF considerou esse modelo de observância obrigatória nas assembleias estaduais. Derrubou dispositivos que transferiam ao plenário o poder de aprovar ou barrar a abertura.",
+        "No RMS 23.618/AM, o Superior Tribunal de Justiça aplicou a mesma proteção diretamente a uma Câmara Municipal. O tribunal reconheceu que, cumpridos os requisitos constitucionais, a minoria de um terço pode requerer a CPI sem aprovação do plenário. A autonomia para escrever um regimento não autoriza aumentar o número de assinaturas de modo a esvaziar esse direito.",
+        "Esses julgados sustentam a contestação do art. 79, que já diverge da Lei Orgânica local. Não são decisões sobre Acopiara. Não foi localizada recusa a um pedido de CPI baseada no artigo, nem ordem judicial suspendendo a sua aplicação.",
+        "A Constituição do Ceará passou de um quarto a um terço em novembro de 2025. A Emenda Constitucional 133 declarou o propósito de alinhar o texto estadual à Constituição Federal. Não se trata de o STF ter anulado o quórum antigo: a mudança veio pela emenda.",
+        "As constituições de São Paulo (art. 13, § 2º) e Minas Gerais (art. 60, § 3º) também adotam um terço. A coincidência entre textos ajuda a ilustrar o modelo; o fundamento da obrigatoriedade vem da Constituição e da jurisprudência, não da simples frequência da regra.",
+        "A Câmara precisa mostrar em qual versão da proposta apareceram os dois terços, quem propôs a mudança, se houve justificativa jurídica e que regra a Mesa pretende aplicar. Não foi localizada justificativa pública para a divergência.",
+        "Também não há base para afirmar que o artigo foi escrito para impedir uma CPI específica. O efeito possível é verificável no próprio número: pedir aos vereadores que fiscalizem sem dar a uma minoria os meios para começar torna a fiscalização dependente de quem já controla a maioria."
+      ]
+    },
+    "recortes": [
+      {
+        "img": "/img/recortes/reforma-camara-2026/regimento-antigo.png",
+        "legenda": "O art. 62 do Regimento anterior exigia um terço.",
+        "doc": "Resolução 1/2012, p. 18",
+        "apos": 0,
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/2/regimento_interno__2012.cmacopiara.pdf#page=18"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/regimento-novo.png",
+        "legenda": "O art. 79 exige dois terços para criar CPI.",
+        "doc": "Diário Oficial nº 4062, p. 33",
+        "apos": 1,
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+      }
+    ]
+  },
+  {
+    "id": "livros-camara-acopiara-572-reais-exemplar",
+    "data": "2026-12-20",
+    "titulo": "Câmara de Acopiara contrata 36 livros da reforma a R$ 572,29 por exemplar",
+    "subtitulo": "Contrato de R$ 20.602,44 reúne diagramação, impressão e acabamento. A Câmara anunciou a entrega em solenidade, mas os registros consultados não mostram a destinação de cada cópia nem o pagamento à gráfica.",
+    "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
+    "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara Municipal",
+      "Contratos",
+      "Transparência"
+    ],
+    "fato": "Contrato de R$ 20.602,44 reúne diagramação, impressão e acabamento. A Câmara anunciou a entrega em solenidade, mas os registros consultados não mostram a destinação de cada cópia nem o pagamento à gráfica.",
+    "numeros": [
+      {
+        "n": "R$ 572,29",
+        "t": "por exemplar"
+      },
+      {
+        "n": "36",
+        "t": "exemplares contratados"
+      },
+      {
+        "n": "R$ 20.602,44",
+        "t": "valor do contrato"
+      }
+    ],
+    "casos": [
+      "reforma-lei-organica-regimento-acopiara"
+    ],
+    "formato_editorial": "reportagem-explicativa",
+    "estrutura_editorial": {
+      "rotulo": "Reportagem investigativa",
+      "grupos": [
+        {
+          "id": "bloco-1",
+          "titulo": "Quanto custa cada exemplar",
+          "de": 0,
+          "ate": 1
+        },
+        {
+          "id": "bloco-2",
+          "titulo": "Para quem foram os exemplares?",
+          "de": 2,
+          "ate": 3
+        },
+        {
+          "id": "bloco-3",
+          "titulo": "Para onde deveria ir o dinheiro?",
+          "de": 4,
+          "ate": 5
+        }
+      ]
+    },
+    "documentos": [
+      {
+        "t": "Contrato 202612070001, PDF",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
+      },
+      {
+        "t": "Dispensa e projeto da contratação",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/26d01899-ab54-4c3d-9fec-d3b9378835f1/detalhe/"
+      },
+      {
+        "t": "PNCP, contrato publicado",
+        "u": "https://pncp.gov.br/app/contratos/06748321000155/2026/20"
+      },
+      {
+        "t": "Anúncio oficial da entrega, 18 min 33 s",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=1113"
+      },
+      {
+        "t": "Destinatários anunciados, 23 min 19 s",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=1399"
+      },
+      {
+        "t": "Imagens da sessão no Instagram da Câmara",
+        "u": "https://www.instagram.com/reel/DhD-CmDyj-J/"
+      },
+      {
+        "t": "Pagamentos de dezembro da Câmara",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?tab=pagamentos&exercicio=2026&mes=12"
+      },
+      {
+        "t": "Quanto custou a sessão?",
+        "u": "https://acopiaratransparente.com.br/noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro/"
+      }
+    ],
+    "materia": {
+      "intro": "Contrato de R$ 20.602,44 reúne diagramação, impressão e acabamento. A Câmara anunciou a entrega em solenidade, mas os registros consultados não mostram a destinação de cada cópia nem o pagamento à gráfica.",
+      "fatos_editoriais": [
+        "Em 7 de dezembro de 2026, a Câmara de Acopiara contratou a E. T. de Medeiros Ltda. para produzir dois volumes da reforma legislativa. São 18 cópias da Lei Orgânica e 18 do Regimento Interno. Cada exemplar consta por R$ 572,29: R$ 10.301,22 por título e R$ 1.144,58 pelo par.",
+        "Os R$ 572,29 são o preço unitário do pacote, não o custo isolado da impressão. O contrato inclui preparação gráfica, diagramação, impressão, encadernação e acabamento. Sem orçamento detalhado por etapa e cotações comparáveis, não se pode afirmar que apenas a impressão custou esse valor, nem concluir sobrepreço.",
+        "No registro oficial da solenidade de 14 de dezembro, o cerimonial anuncia a entrega e cita vereadores e população. O perfil institucional da Câmara publicou imagens da cerimônia, que também incluiu títulos e comendas. A aparição de uma pessoa nas imagens, ou mesmo o recebimento de uma homenagem, não demonstra que ela recebeu um livro.",
+        "Não foi localizada relação nominal da entrega, termo de recebimento das 36 unidades ou registro de pagamento à contratada no recorte consultado. Para identificar quantas cópias ficaram com a Câmara, quais foram para vereadores e onde o cidadão pode consultar as demais, são necessários inventário, lista de distribuição ou ata de entrega.",
+        "O dinheiro é do orçamento da Câmara, não uma verba de escola ou posto de saúde que a Câmara pudesse transferir por decisão simples. A pergunta é se a despesa do Legislativo foi proporcional ao acesso que entrega: os textos já estavam no Diário Oficial e podiam ser republicados digitalmente, com busca, acessibilidade e download. A Câmara poderia justificar uma tiragem enxuta com exemplares de consulta pública e demonstrar por que esse acabamento e esse valor eram necessários.",
+        "A contratação deve ser separada do custo da solenidade e da assessoria jurídica geral. O contrato comprova compromisso de R$ 20.602,44. Nota fiscal, liquidação e pagamento respondem perguntas diferentes e não foram substituídos por foto da entrega."
+      ]
+    },
+    "perguntas": [
+      "Onde estão os 36 exemplares e quem recebeu cada unidade?",
+      "Qual a justificativa da tiragem, do acabamento e do valor unitário?",
+      "Onde estão as cotações comparáveis, a nota fiscal, o aceite e o comprovante de pagamento?"
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/reforma-camara-2026/contrato-livros.png",
+        "legenda": "Página inicial com as partes e o objeto contratual.",
+        "doc": "Contrato 202612070001",
+        "apos": 0,
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
+      }
+    ]
+  },
+  {
+    "id": "quanto-custou-solenidade-camara-acopiara-14-dezembro",
+    "data": "2026-12-20",
+    "titulo": "Quanto custou a solenidade de 14 de dezembro da Câmara de Acopiara?",
+    "subtitulo": "A cerimônia reuniu homenagens e a entrega das novas normas. A Câmara publicou vídeo e imagens, mas a consulta aos registros disponíveis não permite fechar o custo do evento.",
+    "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
+    "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara Municipal",
+      "Solenidade",
+      "Transparência"
+    ],
+    "fato": "A cerimônia reuniu homenagens e a entrega das novas normas. A Câmara publicou vídeo e imagens, mas a consulta aos registros disponíveis não permite fechar o custo do evento.",
+    "numeros": [],
+    "casos": [
+      "reforma-lei-organica-regimento-acopiara"
+    ],
+    "formato_editorial": "reportagem-explicativa",
+    "estrutura_editorial": {
+      "rotulo": "Reportagem investigativa",
+      "grupos": [
+        {
+          "id": "bloco-1",
+          "titulo": "O que ocorreu no dia 14",
+          "de": 0,
+          "ate": 0
+        },
+        {
+          "id": "bloco-2",
+          "titulo": "O que o portal permite conferir",
+          "de": 1,
+          "ate": 2
+        },
+        {
+          "id": "bloco-3",
+          "titulo": "Que documentos fecham a conta?",
+          "de": 3,
+          "ate": 4
+        }
+      ]
+    },
+    "documentos": [
+      {
+        "t": "Sessão solene, íntegra",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w"
+      },
+      {
+        "t": "Instagram institucional da Câmara",
+        "u": "https://www.instagram.com/reel/DhD-CmDyj-J/"
+      },
+      {
+        "t": "Transparência, pagamentos de dezembro",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?tab=pagamentos&exercicio=2026&mes=12"
+      },
+      {
+        "t": "Contrato de produção dos livros, objeto distinto",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
+      },
+      {
+        "t": "Quanto custaram os livros?",
+        "u": "https://acopiaratransparente.com.br/noticia/livros-camara-acopiara-572-reais-exemplar/"
+      }
+    ],
+    "materia": {
+      "intro": "A cerimônia reuniu homenagens e a entrega das novas normas. A Câmara publicou vídeo e imagens, mas a consulta aos registros disponíveis não permite fechar o custo do evento.",
+      "fatos_editoriais": [
+        "A sessão solene de 14 de dezembro de 2026 reuniu entrega de títulos de Cidadão Acopiarense, comendas e apresentação da nova Lei Orgânica e do Regimento Interno. A íntegra está no canal oficial da Câmara e partes aparecem no Instagram institucional.",
+        "A consulta ao portal da Câmara separou empenhos, liquidações e pagamentos de dezembro. Os registros visíveis não permitem vincular valores específicos à solenidade. A carga consultada marcava 16/12 e os pagamentos mais recentes exibidos iam até 09/12. Nenhum total da solenidade está comprovado por esse recorte; isso não significa que o evento não custou nada.",
+        "O contrato de R$ 20.602,44 é de produção dos livros. A entrega durante a cerimônia não transforma esse valor em custo do evento. Para apurar a conta, é preciso separar o que foi produzido para a reforma dos serviços contratados especificamente para a sessão.",
+        "Para fechar a conta, a Câmara precisa indicar, por fornecedor e objeto, o que foi contratado ou aproveitado de contratos contínuos: cerimonial, decoração, sonorização, foto e vídeo, alimentação, peças de homenagem e eventual estrutura externa. São categorias a verificar, não despesas já demonstradas. Empenho, nota fiscal, atesto e pagamento são os documentos que permitem atribuir cada valor ao dia 14.",
+        "Para onde deveria ir o dinheiro? Qualquer custo comprovado deve corresponder a uma entrega prevista no orçamento da Câmara. Se houve uso de equipe ou estrutura próprias, a Câmara pode esclarecer o que foi feito internamente e o que gerou despesa adicional. Divulgar a cerimônia sem indicar a conta não permite ao morador avaliar o custo-benefício."
+      ]
+    }
+  },
+  {
+    "id": "reforma-acopiara-lei-organica-regimento-o-que-mudou",
+    "data": "2026-12-20",
+    "titulo": "Reforma de Acopiara restringe investigação e defesa enquanto a votação da Lei Orgânica deixa dúvida",
+    "subtitulo": "As mudanças mais relevantes atingem CPIs e processos de cassação. O resultado eletrônico do segundo turno e o anúncio em vídeo divergem; três audiências ajudam a entender o que entrou no texto e o que ficou sem resposta.",
+    "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
+    "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara Municipal",
+      "Lei Orgânica",
+      "Regimento"
+    ],
+    "fato": "As mudanças mais relevantes atingem CPIs e processos de cassação. O resultado eletrônico do segundo turno e o anúncio em vídeo divergem; três audiências ajudam a entender o que entrou no texto e o que ficou sem resposta.",
+    "numeros": [
+      {
+        "n": "3",
+        "t": "audiências públicas"
+      },
+      {
+        "n": "5 → 9",
+        "t": "assinaturas para pedir CPI"
+      },
+      {
+        "n": "2h → 1h",
+        "t": "defesa oral em cassação: decreto federal e regra nova"
+      }
+    ],
+    "casos": [
+      "reforma-lei-organica-regimento-acopiara"
+    ],
+    "formato_editorial": "reportagem-explicativa",
+    "estrutura_editorial": {
+      "rotulo": "Reportagem investigativa",
+      "grupos": [
+        {
+          "id": "bloco-1",
+          "titulo": "O que cada norma faz",
+          "de": 0,
+          "ate": 0
+        },
+        {
+          "id": "bloco-2",
+          "titulo": "As mudanças de maior impacto",
+          "de": 1,
+          "ate": 2
+        },
+        {
+          "id": "bloco-3",
+          "titulo": "O que falta para esclarecer a votação",
+          "de": 3,
+          "ate": 3
+        },
+        {
+          "id": "bloco-4",
+          "titulo": "O que veio da população",
+          "de": 4,
+          "ate": 4
+        },
+        {
+          "id": "bloco-5",
+          "titulo": "Remuneração e gastos são questões separadas",
+          "de": 5,
+          "ate": 6
+        }
+      ]
+    },
+    "documentos": [
+      {
+        "t": "Regimento de 2012, art. 62",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/2/regimento_interno__2012.cmacopiara.pdf#page=18"
+      },
+      {
+        "t": "Diário Oficial, art. 79, p. 33",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+      },
+      {
+        "t": "Diário Oficial, art. 3º, XIII, p. 24",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=24"
+      },
+      {
+        "t": "Lei Orgânica vigente, arts. 14 e 31",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+      },
+      {
+        "t": "Março, proposta de deslocamento, 37 min",
+        "u": "https://www.youtube.com/watch?v=5cVEjX-wPco&t=2220"
+      },
+      {
+        "t": "Abril, abertura da audiência, 3 min",
+        "u": "https://www.youtube.com/watch?v=uqos0enmVqg&t=180"
+      },
+      {
+        "t": "Abril, transporte escolar na sessão ordinária, 25 min",
+        "u": "https://www.youtube.com/watch?v=j1LQjnlr0Yg&t=1500"
+      },
+      {
+        "t": "Maio, Casa da Mulher, 44 min",
+        "u": "https://www.youtube.com/watch?v=xlYVZN143lg&t=2640"
+      },
+      {
+        "t": "Maio, assistência social, 1h58",
+        "u": "https://www.youtube.com/watch?v=xlYVZN143lg&t=7080"
+      },
+      {
+        "t": "Maio, proposta de consulta pública, 2h35",
+        "u": "https://www.youtube.com/watch?v=xlYVZN143lg&t=9300"
+      },
+      {
+        "t": "Resultado eletrônico do segundo turno, PDF",
+        "u": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/293/resultados/pdf/?tipo=ordem&id=1406"
+      },
+      {
+        "t": "Transmissão da votação, 25 min 30 s",
+        "u": "https://www.youtube.com/watch?v=GK4T2Erka1k&t=1530"
+      },
+      {
+        "t": "Decreto-Lei 201/1967",
+        "u": "https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-201-27-fevereiro-1967-376049-normaatualizada-pe.html"
+      },
+      {
+        "t": "Remuneração dos assessores, Resolução 005/2026",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/D810D5C4"
+      },
+      {
+        "t": "Assessoria jurídica geral, contratação",
+        "u": "https://pncp.gov.br/app/editais/06748321000155/2025/1"
+      },
+      {
+        "t": "Assessoria, pagamento de novembro",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?tab=pagamentos&exercicio=2026&mes=11&credor=JONATHAS"
+      },
+      {
+        "t": "Contrato dos livros",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
+      },
+      {
+        "t": "Solenidade, anúncio da entrega, 1h09",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=4140"
+      },
+      {
+        "t": "Reportagem sobre o quórum da CPI",
+        "u": "https://acopiaratransparente.com.br/noticia/cpi-acopiara-cinco-nove-assinaturas/"
+      },
+      {
+        "t": "Contrato dos livros e distribuição",
+        "u": "https://acopiaratransparente.com.br/noticia/livros-camara-acopiara-572-reais-exemplar/"
+      },
+      {
+        "t": "Apuração da solenidade",
+        "u": "https://acopiaratransparente.com.br/noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro/"
+      }
+    ],
+    "materia": {
+      "intro": "As mudanças mais relevantes atingem CPIs e processos de cassação. O resultado eletrônico do segundo turno e o anúncio em vídeo divergem; três audiências ajudam a entender o que entrou no texto e o que ficou sem resposta.",
+      "fatos_editoriais": [
+        "Lei Orgânica e Regimento não são a mesma coisa. A primeira organiza os poderes e define regras centrais do município. O segundo disciplina o funcionamento da Câmara e deve respeitar a Lei Orgânica e as normas superiores. Confundir os dois esconde onde está cada problema.",
+        "O principal efeito da reforma é sobre a fiscalização. O antigo Regimento exigia um terço para pedir uma CPI; o art. 79 do novo exige dois terços. Em Acopiara, isso eleva a conta de cinco para nove. A própria Lei Orgânica e outro artigo do Regimento mantêm cinco. A reportagem específica compara Acopiara com o Ceará e explica o que os tribunais já decidiram.",
+        "Em cassação de prefeito, o novo Regimento prevê seis testemunhas e uma hora de defesa oral. O Decreto-Lei 201/1967 prevê até dez e duas horas. Reduzir o tempo ou as testemunhas pode impedir que uma defesa apresente prova e explique questões centrais em um processo que pode acabar com a perda do mandato. Não há confirmação de que o limite já tenha sido aplicado.",
+        "Na votação da Lei Orgânica, o relatório oficial do segundo turno registra rejeição: dois votos favoráveis, dois contrários, oito abstenções e uma ausência. A gravação registra problema no painel e, depois de votação simbólica, anúncio de aprovação. Os dez votos mencionados mais adiante foram de outra matéria. O que resolve a divergência é a ata assinada com a contagem válida e o texto votado em cada turno, não escolher o registro mais conveniente.",
+        "Das audiências saíram pedidos concretos. A proteção às crianças neuroatípicas e a prioridade para acompanhantes têm correspondência no texto. A garantia de continuidade e equipe da Casa da Mulher não foi localizada na forma pedida, embora haja previsão geral de enfrentamento à violência. Também não se achou a previsão específica de apoio ao deslocamento de dirigentes de associações rurais. Não foram localizadas decisões individuais que provem rejeição intencional.",
+        "Outra questão, distinta da validade da Lei Orgânica, é a remuneração dos assessores. A Resolução 005/2026 prevê R$ 3.300 a partir de janeiro de 2027, e a busca não encontrou lei específica que fixe o valor. É necessário identificar a lei, se houver. Problemas de acabamento textual que não alteram direitos, gastos ou fiscalização não têm o mesmo peso dessas mudanças.",
+        "Os créditos oficiais identificam assessoria técnica ou jurídica, mas não demonstram o custo isolado de redigir a Lei Orgânica ou o Regimento. Os R$ 286 mil identificados remuneram a assessoria jurídica geral. A contratação dos livros e a conta da solenidade são pautas separadas, para não misturar valores nem somar despesas duas vezes."
+      ]
+    },
+    "recortes": [
+      {
+        "img": "/img/recortes/reforma-camara-2026/regimento-novo.png",
+        "legenda": "O art. 79 exige dois terços para criar CPI.",
+        "doc": "Diário Oficial nº 4062, p. 33",
+        "apos": 1,
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/segundo-turno.png",
+        "legenda": "O resultado publicado registra rejeição; a gravação traz anúncio de aprovação.",
+        "doc": "Resultado do segundo turno, Câmara Municipal",
+        "apos": 3,
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/293/resultados/pdf/?tipo=ordem&id=1406"
+      }
+    ]
+  },
+  {
     "id": "servidores-efetivos-folha-acopiara-2025-2026",
     "data": "2026-12-14",
     "titulo": "Servidores efetivos voltam à folha da gestão Vilmar após até 9 anos e 5 meses sem registro, mas faltam documentos para esclarecer a legalidade dos vínculos",
