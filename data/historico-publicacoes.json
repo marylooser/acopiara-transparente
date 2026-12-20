@@ -2313,12 +2313,20 @@
     },
     "caso/reforma-lei-organica-regimento-acopiara": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T00:53:10-03:00",
-      "contentHash": "ca1d7da47d75aa26c910e153116bc3a84c81e3ad5223aaf2aea46c821b05032b",
+      "updatedAt": "2026-12-20T13:52:26-03:00",
+      "contentHash": "d51e54bb66f058f975f226003073210c9403ffb5530765a657e54a12bbb1dc67",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
           "description": "Primeira publicação."
+        },
+        {
+          "at": "2026-12-20T13:52:26-03:00",
+          "description": "Ampliação do dossiê documental da reforma.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Acrescentamos cronologia, capítulos de conferência, cotejo das regras, recortes e registros das despesas, da votação e das audiências."
+          }
         }
       ]
     },

@@ -9,9 +9,9 @@
       "inicio": "2026-03-17",
       "fim": "2026-12-20"
     },
-    "titulo": "O que a Câmara de Acopiara mudou nas regras de fiscalização e o que ficou sem resposta",
-    "subtitulo": "O dossiê cruza três audiências públicas, a votação e as normas promulgadas. A principal mudança é uma exigência de nove assinaturas para CPI, apesar de a Lei Orgânica dizer cinco.",
-    "resumo": "A reforma incorporou algumas propostas públicas, mas deixou outras sem correspondência específica. O Regimento dificultou o início de CPIs e reduziu tempo de defesa e número de testemunhas em cassação. A votação da Lei Orgânica tem registros divergentes.",
+    "titulo": "Dossiê da reforma de Acopiara: da audiência às regras que a Câmara publicou",
+    "subtitulo": "Propostas dos moradores, votação, CPI, defesa e despesas, com o documento que sustenta cada achado.",
+    "resumo": "A reforma da Lei Orgânica e do Regimento de Acopiara deixou dois quóruns para a mesma CPI e registros divergentes do segundo turno. O dossiê reconstrói a tramitação, cruza os dispositivos e separa as despesas que puderam ser verificadas.",
     "status": "indício a apurar",
     "pessoas": [
       {
@@ -21,39 +21,184 @@
       {
         "nome": "Jonathas Pinho Cavalcante",
         "papel": "creditado no Diário Oficial como assessor jurídico da Lei Orgânica e técnico do Regimento; isso não comprova autoria de artigo específico"
+      },
+      {
+        "nome": "Sheila Regina Albuquerque Diniz",
+        "papel": "presidência da comissão especial, segundo os créditos oficiais"
+      },
+      {
+        "nome": "Denis Rodrigues Bastos",
+        "papel": "relatoria da comissão especial, segundo os créditos oficiais"
       }
     ],
     "o_que_aconteceu": [
-      "Em três audiências, moradores e representantes sugeriram mudanças para problemas concretos. Este dossiê compara o que disseram com o que entrou na Lei Orgânica. Proposta não localizada não significa rejeição deliberada: para isso seriam necessários o histórico das emendas, as atas e a deliberação.",
-      "17 de março: representantes rurais pediram fundo ou auxílio de deslocamento para dirigentes de associações. O mecanismo específico não foi localizado. A primeira audiência está dividida em duas gravações, não se trata de quatro audiências.",
-      "14 de abril: a proteção a crianças neuroatípicas e a prioridade dos acompanhantes aparecem nos arts. 3º, IV, e 204. Em sessão ordinária distinta no mesmo dia, surgiu a cobrança das famílias do Riacho Escuro sobre transporte escolar. O art. 177 dá preferência a alunos da zona rural; a norma não comprova a retomada da rota.",
-      "6 de maio: a Casa da Mulher pediu garantia de continuidade e equipe qualificada. O art. 2º, XIII, acolhe o enfrentamento à violência em termos gerais, mas a previsão específica da unidade e da equipe não foi localizada. Pedidos sobre proteção social e benefícios eventuais têm correspondência nos arts. 193, 195 e 196. Também foi sugerida consulta pelas redes, ainda sem comprovação de execução.",
-      "CPI: o art. 79 do novo Regimento pede dois terços, nove vereadores. O art. 3º, XIII, e a Lei Orgânica mantêm um terço, cinco. Essa divergência é material: com 13 cadeiras, cinco que não assinem podem impedir a abertura sob a regra mais alta.",
-      "Cassação: em processos de prefeito, os arts. 226 e 230 do novo Regimento preveem seis testemunhas e uma hora de defesa oral. O art. 5º, III e V, do Decreto-Lei 201/1967 prevê até dez testemunhas e duas horas. O efeito concreto é reduzir a prova e o tempo de fala de quem está se defendendo. Isso não demonstra que o limite já tenha sido aplicado em um caso.",
-      "Votação: o resultado eletrônico publicado para o segundo turno registra dois votos favoráveis, dois contrários, oito abstenções e uma ausência, com resultado rejeitado. Na transmissão, após problema no painel, há votação simbólica e anúncio de aprovação. Dez votos mencionados depois eram de outra matéria. Falta a ata assinada com a contagem e a versão votada. Os registros divergentes não bastam para declarar a norma nula.",
-      "Assessores: a Resolução 005/2026 prevê R$ 3.300 a partir de janeiro de 2027. A ficha legislativa registra onze votos. Ainda não foi localizada lei específica fixando o valor. Isso importa porque o art. 37, X, da Constituição exige lei específica; a conclusão pode mudar se aparecer lei publicada ou anexo pertinente.",
-      "Os R$ 286 mil identificados em pagamentos à sociedade de advocacia remuneram a assessoria geral em 22 pagamentos de R$ 13 mil, não uma encomenda individualizada dos textos. A contratação específica dos livros é distinta: R$ 20.602,44. Contrato não comprova pagamento, e a cerimônia de entrega não comprova recebimento integral."
+      "a) O que este dossiê consegue verificar",
+      "A investigação começou com uma pergunta simples: o que mudou quando a Câmara de Acopiara publicou dois textos novos em setembro de 2026? Responder exigiu separar documentos que apareceram juntos no Diário Oficial e, depois, na apresentação de exemplares impressos. A Lei Orgânica organiza o Município. O Regimento organiza a Câmara. O texto final de cada um mostra o que foi publicado; não mostra, por si, quem sugeriu cada trecho, como a sugestão passou pela comissão ou quantos votos recebeu.",
+      "O eixo deste dossiê é reconstruir essa cadeia. Para cada ponto, o leitor encontrará a peça que sustenta a afirmação, a consequência que ela permite apontar e o documento que falta para ir além. Os achados mais relevantes são diferentes entre si: duas frações impressas para criar a mesma CPI; limites de defesa no Regimento inferiores aos do parâmetro federal de cassação; dois registros públicos que não se conciliam de imediato sobre a votação da Lei Orgânica. Nenhum deles ganha explicação adequada com um adjetivo só.",
+      "Usamos três qualificações de prova. Um fato documental é o que pode ser reproduzido mediante consulta a ato, relatório, registro audiovisual ou lançamento identificado. Um contraste é uma conclusão obtida ao ler duas peças juntas, como a comparação entre frações ou entre tempos de defesa. Uma questão aberta é o que fica sem resposta mesmo depois desse cotejo. Essa classificação não serve para suavizar um achado severo. Serve para apontar com precisão o que a Câmara precisaria mostrar para refutá-lo ou esclarecer sua origem.",
+      "Há também trabalhos separados sobre o quórum das CPIs, o contrato dos livros, a solenidade e a leitura geral das normas. Aqui os resultados entram como evidência de uma linha do tempo comum. O dossiê não soma despesas de naturezas distintas, não repete integralmente as quatro reportagens e não usa o que se apurou sobre compras para presumir o desfecho de uma votação. Seu objeto é a consistência do processo: como se discutiu, quem ficou identificado, o que se publicou, o que se aplicou e o que ainda não se pode verificar.",
+      "a) Qual documento vale para qual pergunta",
+      "No art. 29 da Constituição Federal, o município tem Lei Orgânica aprovada em dois turnos, com intervalo mínimo de dez dias e dois terços dos votos da Câmara. A condição existe para a aprovação do texto superior do município, que é promulgado pela Câmara nos termos constitucionais. Assim, duas coisas devem resultar da tramitação: qual versão seguiu a cada turno e qual contagem válida foi alcançada. A data da publicação é um terceiro marco, não substituto dos primeiros.",
+      "A competência para elaborar o Regimento aparece no art. 14, XIII, da Lei Orgânica de Acopiara. Regras de expediente, organização da Mesa, ingresso de requerimentos e trabalho das comissões são exemplos do que esse documento disciplina. O art. 236 do Regimento publicado prevê projeto de resolução e aprovação por maioria absoluta para alterá-lo. Trata-se do rito indicado para as mudanças regimentais que passam a ser feitas sob o novo texto. Não se pode aplicar retroativamente um procedimento de setembro a um ato de data anterior só porque hoje é mais fácil encontrá-lo.",
+      "Outros instrumentos respondem a outras perguntas. A ata permite verificar o que ocorreu numa sessão; o Diário Oficial comprova a redação que recebeu publicidade; o cadastro de despesas registra etapas executadas após o procedimento de compra; o vídeo mostra ações e falas observáveis, não certifica sozinho despesa ou presença de cada vereador num momento fora das imagens. É útil consultar todos. É enganoso usar um para responder à pergunta que só o outro teria condições de esclarecer.",
+      "O mesmo cuidado vale para números. Com 13 cadeiras, nove votos são o mínimo constitucional para aprovar a Lei Orgânica. O mesmo número aparece no novo art. 79 do Regimento para pedir CPI, mas se refere a um ato muito diferente. Cinco assinaturas são um terço atingido do total, não aprovação final de relatório nem decisão de cassação. São sete votos para a maioria absoluta em uma Câmara de 13 cadeiras. O dossiê associa cada conta à norma e à etapa, para que uma coincidência aritmética não esconda uma mudança jurídica.",
+      "a) Março: localizar a proposta inteira, não apenas a frase mais forte",
+      "A primeira audiência sobre a Lei Orgânica aconteceu em 17 de março e foi registrada em duas gravações. O registro em dois arquivos não representa dois encontros. Na segunda parte, em torno de 37 minutos, foi levantada a dificuldade de deslocamento de pessoas que representam associações rurais. A fala trata de uma barreira material à participação: nem sempre quem deveria levar uma demanda da comunidade tem transporte ou meios de custear idas a reuniões e atividades.",
+      "O texto final inclui referências à participação e à atuação de entidades, mas a apuração não localizou a previsão específica do fundo ou auxílio de deslocamento nos termos apresentados. Uma regra genérica sobre associações não garante transporte. A diferença pode ser verificada perguntando quem seria o destinatário, qual órgão avaliaria o pedido, qual atividade autorizaria a ajuda e se haveria instrumento próprio para registrar os gastos. A minuta e a resposta da comissão podem revelar que a proposta assumiu outra forma ou foi remetida a legislação separada.",
+      "Também não é uma demanda que se resolva contando passagens ou divulgando nomes de lideranças. O primeiro passo é descobrir se houve resposta normativa. Se a comissão entendeu que a previsão criaria despesa ou exigiria iniciativa de outro poder, deveria existir justificativa identificável. Se uma norma anterior ou um convênio já atendia à necessidade, indicar seu número e alcance resolveria parte da dúvida. Se não houve encaminhamento, o acervo poderia explicitar essa situação sem atribuir ao proponente o dever de adivinhar o motivo.",
+      "O ponto de controle é uma trilha que começa na fala e termina numa decisão rastreável. No dia da audiência, o que se documenta é a demanda. Na publicação de setembro, o que se examina é o resultado normativo. Entre os dois, falta identificar o documento que diz o que se fez com ela. A ausência de um artigo idêntico não prova rejeição deliberada. A ausência de devolutiva verificável, por outro lado, é uma questão de transparência que pode ser cobrada independentemente do mérito do pedido.",
+      "a) Abril: dois atos no mesmo dia, duas formas de prestar contas",
+      "Em 14 de abril, a abertura de uma gravação identifica a segunda audiência. Os debates sobre crianças neuroatípicas e prioridade para quem as acompanha têm correspondência nos arts. 3º, IV, e 204 da Lei Orgânica publicada. O art. 204 é especialmente verificável: a prioridade abrange, além dos grupos que enumera, seus acompanhantes. A comparação aqui não depende de atribuir a redação final a quem usou o microfone; o que se pode documentar é a convergência entre o assunto debatido e o dispositivo final.",
+      "A efetividade dessa garantia depende de como os serviços recebem as pessoas. Uma unidade pode ter sinalização de preferência e ainda não orientar a fila em relação ao acompanhante. Outra pode ter instrução clara e funcionar sem que a mudança seja visível na fachada. Os documentos úteis são orientações de atendimento, identificação da unidade responsável, critérios de comprovação quando cabíveis e canal de reclamação. Um relato individual pode apontar problema de execução, mas não substitui a análise de como a norma deve ser aplicada.",
+      "Na sessão ordinária da mesma data, em uma gravação distinta, foi tratada a demanda do Riacho Escuro relacionada ao transporte escolar. A data de calendário coincide com a da audiência; a natureza do ato, não. O art. 177 da Lei Orgânica prioriza alunos do meio rural no transporte escolar. Ele não traça itinerários, não lista veículos e não registra retomada de uma rota em determinado dia. Para a família, horários, pontos de embarque e a efetiva prestação importam mais que o simples aparecimento da palavra “transporte” no texto.",
+      "A documentação que permitiria acompanhar a rota é diferente da usada para interpretar a Lei Orgânica. São mapas de itinerário, dados operacionais por localidade, ordens de execução, comunicação com a escola e registro de atendimento, preservados os dados pessoais de alunos. A norma afirma uma obrigação geral; um documento da Secretaria pode mostrar o alcance concreto. Confundir esses níveis levaria tanto à celebração prematura de uma rota quanto à afirmação precipitada de que o Município abandonou a comunidade.",
+      "a) Maio: continuidade, equipe e participação são cobranças verificáveis",
+      "Na terceira audiência, em 6 de maio, a intervenção localizada em torno de 44 minutos menciona a Casa da Mulher, sua continuidade e a equipe para atendimento. O texto final da Lei Orgânica contempla o enfrentamento à violência em termos gerais no art. 2º, XIII. A previsão específica da Casa e da equipe, na forma pedida, não foi localizada no documento promulgado. Reconhecer uma finalidade é relevante; dar permanência institucional a uma unidade específica é uma decisão diferente.",
+      "Uma confirmação exigiria consulta separada aos atos de criação e funcionamento da unidade, lotações, previsão orçamentária e eventual convênio. A apuração da reforma não permite dizer que a Casa deixou de existir ou que não tem equipe. Também não permite apresentar a garantia geral como se ela tivesse incorporado exatamente a proposta. O dossiê preserva as duas distinções para não confundir ausência de cláusula numa lei com ausência de atendimento no Município.",
+      "Por volta de 1h58, o debate alcança a assistência social. Os arts. 193, 195 e 196 tratam de proteção, participação e responsabilidades na provisão de serviços e benefícios. O controle concreto depende de critérios, atos do Conselho, regulação e execução orçamentária. Provar que um benefício está previsto não prova que foi concedido nem que qualquer família específica deveria tê-lo recebido. Para comparar necessidades e política, a Câmara e a Prefeitura podem divulgar critérios e totais agrupados sem expor informações sensíveis de quem procurou ajuda.",
+      "Na parte final, perto de 2h35, surgiu a proposta de colher manifestação da população pelas redes. Uma publicação avisando que houve audiência não equivale a abrir uma consulta, e uma plataforma de consulta não equivale a responder às contribuições. O produto mais útil seria uma tabela de encaminhamentos com três datas: recebimento, análise e conclusão. Nela, seria possível distinguir propostas incorporadas integralmente, parcialmente aproveitadas, enviadas para outra norma ou não seguidas, com a justificativa disponível.",
+      "a) Junho a setembro: o trecho em que faltam versões intermediárias",
+      "Os vídeos registram o que foi dito nas audiências, e o Diário Oficial dá acesso às normas promulgadas. Esses são pontos relativamente claros da cadeia. Entre eles, falta organizar publicamente minutas datadas, relatórios da comissão, emendas e versões consolidadas. Sem esses documentos, uma linha do tempo que diga apenas “houve audiência, houve votação, houve publicação” não explica como determinada frase entrou ou saiu do texto. Para o art. 79, é justamente nessa etapa que a prova de autoria precisaria aparecer.",
+      "Um histórico útil deve indicar a origem e o destino dos textos sem transformar toda minuta em norma. Um arquivo distribuído antes da audiência apresenta propostas. Um parecer identifica o que uma comissão recomendou. Uma emenda formal delimita a alteração proposta e, quando há justificativa, explica o motivo. Uma redação final preparada para promulgação identifica o resultado depois das deliberações. As versões cumprem funções diferentes e podem ser contrastadas parágrafo por parágrafo, com a data e a proposição correspondentes.",
+      "Essa rastreabilidade mudaria a explicação de várias omissões. Se uma proposta rural aparece num relatório como inviável por depender de projeto de iniciativa reservada, a análise passa a ser a qualidade daquele encaminhamento. Se aparece numa minuta e sai após votação identificada, a discussão é outra. Se há a fala na audiência, mas não há registro intermediário disponível, não se preenche o espaço por inferência. O que falta é exatamente o documento que permitiria fazer a distinção.",
+      "A transparência desse intervalo interessa também a quem trabalhou na reforma. Com as versões, é possível separar texto-base apontado em pesquisa, sugestões da assessoria, emendas dos vereadores, ajustes incorporados por comissão e redação promulgada. Sem elas, o debate público tende a misturar crédito técnico e autoria, ou a tratar o nome da pessoa que publicou o arquivo como sinônimo de responsabilidade pelo texto inteiro. A Câmara dispõe de registros institucionais que podem desfazer essa confusão.",
+      "a) 15 de setembro: ler o boletim como documento, não como palavra final",
+      "O recorte da 24ª sessão ordinária, de 15 de setembro, identifica a Proposta de Emenda à Lei Orgânica nº 2/2026 e a Comissão de Justiça e Redação como autora da proposição cadastrada. O cabeçalho diz que a Presidência da votação foi de Simone Felix e apresenta o voto eletrônico como nominal. Na linha de resultado constam dois “sim”, dois “não”, oito abstenções e uma ausência, com a indicação de proposição rejeitada. Esse é o conteúdo do relatório, não uma conclusão da reportagem sobre a votação válida.",
+      "O documento identifica os votos eletrônicos contrários de Charles Moreira e Robério Leite e os favoráveis de Ricardo Costa e Sheila. Dênis Bastos aparece como ausente. A publicação dessas posições tem utilidade precisamente por se tratar do boletim de determinada proposição e de um momento identificável do processo. Não se deve transportar os nomes para a votação simbólica posterior. Na gravação dessa segunda passagem, o fato observável é a proclamação, não uma lista nominal substitutiva.",
+      "O campo “quórum” do relatório mostra oito. A apuração não identificou no documento público o significado técnico que o sistema atribuiu ao campo para aquela configuração, e ele não altera a norma constitucional. O art. 29 exige dois terços dos membros da Câmara. Com 13 cadeiras, são nove votos favoráveis em cada turno. Ter 12 posições computadas no painel e um vereador ausente diz quem está representado no registro, não quanto faltaria automaticamente para aprovar uma votação que tenha sido refeita.",
+      "Uma forma de reduzir o erro na leitura é manter juntas três chaves: sessão, número da proposição e turno. No vídeo, procure quando a Presidência trata especificamente da Lei Orgânica; no relatório, confira se o cabeçalho corresponde ao mesmo item; no processo, veja se existe um boletim posterior que declare a substituição do anterior. A conferência dos nomes só é significativa enquanto essas três chaves permanecem juntas. Qualquer recorte que as apague impede que outra pessoa refaça a apuração.",
+      "a) O vídeo da votação simbólica prova a proclamação; a contagem pede outra fonte",
+      "A gravação no trecho de 25min30 registra o problema no painel. Segue-se procedimento simbólico e anúncio de aprovação. Isso cria uma divergência objetiva com o boletim que exibe rejeição. Não permite pressupor que o sistema nunca falha, nem que todo anúncio resolve um placar ausente. A gravação pode demonstrar que algo aconteceu de forma diferente da saída eletrônica; a contagem efetiva depende de elementos que identifiquem a manifestação dos parlamentares naquele item.",
+      "O número de dez votos mencionado depois não resolve o segundo turno porque pertence a outra matéria. Uma reconstrução responsável acompanha a transição da pauta: a Presidência anuncia o item, conduz a manifestação, proclama e passa a outro assunto. Uma edição com números de sessões diferentes ou mesmo com matérias diferentes da mesma sessão pode parecer convincente e ainda assim atribuir a um texto votos dados a outro. É por isso que as minutagens são referências a sequências, não citações soltas.",
+      "A ata aprovada e assinada tem potencial para esclarecer o incidente, especialmente se indicar o procedimento adotado, a contagem final e a identificação inequívoca da votação. Se a ata for sucinta, devem ser procurados o boletim válido, os registros de apuração e eventual correção do sistema. Se houver mais de um arquivo de resultados, interessa conhecer a ordem em que se tornaram públicos e qual foi incorporado à tramitação. A gravação é indispensável para compreender o episódio, mas não autoriza dispensar a prova que falta.",
+      "Há também a questão do primeiro turno e do intervalo mínimo de dez dias. O requisito constitucional precisa ser conferido com as datas, textos e resultados de ambos os turnos. O erro no painel do dia 15 não diz nada, sozinho, sobre o que foi votado no primeiro turno. Um ato de promulgação duas semanas depois também não prova qual foi o intervalo entre as deliberações. Não é necessário afirmar que toda a Lei Orgânica é inválida para cobrar os registros que demonstrariam a sua aprovação.",
+      "a) 28 e 29 de setembro: promulgar, publicar e consolidar não são o mesmo ato",
+      "Os textos oficiais identificam 28 de setembro como a data de promulgação e 29 como a edição em que vieram a público. O Ato de Promulgação, Vigência e Eficácia 002/2026 introduz a Resolução 003/2026 do Regimento. A Lei Orgânica aparece no mesmo Diário, com dispositivo final de entrada em vigor e ato transitório. A publicação permite que todos comparem o que a Câmara apresentou como terminado. A proximidade das páginas oferece a prova mais simples da divergência entre as frações para a CPI.",
+      "Uma versão disponibilizada num serviço de legislação pode ser consolidada depois. Consolidar significa reunir em um texto a norma e as alterações posteriores válidas, não reescrever o que antes foi publicado sem indicar a mudança. O art. 236, § 2º, do Regimento de Acopiara determina trabalho de consolidação no fim da sessão legislativa. Em novembro, pelo menos o art. 16 foi alterado formalmente. É possível verificar se a versão consultada incorpora aquele ato e conserva um caminho para a redação original de setembro.",
+      "O problema ganha dimensão física quando as normas são impressas. Um exemplar comprado em dezembro pode conter a versão de setembro, a versão com a alteração de novembro ou uma edição identificada de outra forma; o que veio na nota de impressão não substitui o texto exato fornecido à gráfica. Se houve diferença de versão, a prova está no arquivo enviado como original, na prova gráfica e no exemplar efetivamente recebido. Não se pode deduzir do anúncio de entrega que as cópias estavam consolidadas.",
+      "O Município poderia manter uma página de versões com indicação clara da data de referência. Ali estariam o Diário da promulgação, a resolução posterior, o texto consolidado e as correções publicadas. A pessoa que conferiu uma regra em setembro saberia se ela ainda vale; a escola que recebeu um volume teria uma fonte para atualizar a consulta; e o pesquisador não precisaria inferir mudanças só pela posição do PDF no portal. A organização do acervo é parte da reforma, não uma providência administrativa à margem dela.",
+      "a) O cotejo da CPI começa em quatro páginas e termina no protocolo",
+      "O art. 14, VIII, e o art. 31, § 3º, da Lei Orgânica registram um terço. O art. 3º, XIII, do Regimento repete a fração, mas o art. 79 pede dois terços. O art. 80 vincula a nomeação da comissão ao exame dos requisitos do artigo anterior. O quadro do dossiê lista peça, dispositivo e efeito. Retirar apenas a página 33 da edição esconderia a direção dada pela Lei Orgânica; ler só a página 24 esconderia a barreira encontrada na regra de instalação.",
+      "Com cinco assinaturas válidas, um pedido pode atingir o mínimo da Lei Orgânica. Do grupo de cinco ao de oito, todos são barrados na leitura literal do art. 79. O limite de nove entrega a um grupo de cinco vereadores que não adiram a capacidade de impedir que os demais alcancem o novo patamar. Não se trata de medir intenção de quem votou na reforma; trata-se de uma consequência aritmética verificável. Ela explica a relevância de uma palavra numa resolução que poderia parecer apenas de rotina interna.",
+      "A prova de aplicação, se existir, está fora da edição do Diário. É preciso localizar o requerimento, sua data, a indicação de fato e prazo, o número de assinaturas e o despacho. Tudo o que se pode afirmar antes é que existe uma divergência capaz de decidir a tramitação. Um pedido rejeitado por falta de particularização do fato não prova que houve aplicação do limite de nove. E um caso deferido com nove ou mais assinaturas não resolveria sozinho qual regra seria adotada se um grupo de cinco protocolasse.",
+      "O Supremo protegeu a instalação de CPIs da vontade majoritária no caso da Assembleia de São Paulo; o STJ tratou da prerrogativa da minoria a partir de uma Câmara Municipal no RMS 23.618/AM. Nenhum deles examinou o novo art. 79 de Acopiara. Servem para avaliar a consistência da barreira como matéria jurídica. O fato local mais simples é que a regra superior do próprio Município garante um terço. O dossiê cruza as duas ordens de evidência sem apresentar precedentes como decisão já proferida sobre Acopiara.",
+      "a) O Regimento repete o erro que dois textos já tinham",
+      "A leitura lado a lado de Deputado Irapuan Pinheiro, Piquet Carneiro e Acopiara mostra correspondência na ordem dos artigos sobre a CPI, na posição do juízo de admissibilidade e em trechos incomuns. Nos arts. 79 dos três atos aparece “O requerimento de trata o caput”. É uma construção defeituosa repetida no mesmo lugar. Em um cotejo de versões, um lapso desses é mais informativo que uma expressão jurídica corrente. Não substitui a cadeia de minutas, mas indica que vale procurar uma matriz ou um material compartilhado.",
+      "A informação de maior impacto está no que não coincidiu. Os dois regimentos de 2024 usam um terço. Acopiara manteve vestígios da redação e fixou dois terços no caput, sem ajustar a Lei Orgânica nem o art. 3º de seu Regimento. Se havia uma razão para se afastar do padrão com que o trecho se parece, ela deveria estar no parecer ou na emenda. Se foi uma alteração sem justificativa ou um erro de consolidação, os registros intermediários também poderiam demonstrar quando e como apareceu.",
+      "O cruzamento de créditos é igualmente preciso. Jonathas Pinho Cavalcante aparece como assessor jurídico da revisão da Lei Orgânica em Acopiara e assessor técnico do Regimento; em Piquet é identificado na assessoria ao grupo de trabalho; no documento de Deputado Irapuan Pinheiro, o crédito com seu nome refere-se à revisão e proposta de reforma da Lei Orgânica. As qualificações não são intercambiáveis. O material não autoriza atribuir ao assessor a autoria do art. 79, copiar um texto diretamente ou usar ferramenta de inteligência artificial.",
+      "O erro de redação é pequeno por si. O mérito da reportagem não está em encontrar uma falha de português numa norma longa. A relevância é mostrar que mesmo um trecho muito semelhante a uma base anterior precisava ser revisto no ponto que regula quem pode fiscalizar. A Câmara, a comissão e a equipe técnica podem esclarecer se houve comparação dos artigos, quem recebeu a versão final e qual razão foi apontada para a fração maior. Se não apresentarem essa documentação, fica sem resposta a pergunta essencial sobre a qualidade da revisão, não uma condenação sobre quem a fez.",
+      "a) O que não conta como erro de outro município",
+      "A verificação procurou nomes de municípios vizinhos e dos diplomas comparados. Nomes como Deputado Irapuan Pinheiro, Iguatu, Quixelô e Catarina em cláusula de limites da Lei Orgânica não são rastro de enxerto inadequado. A fronteira de um município é descrita com nomes de outros municípios. Para classificar um topônimo como erro, seria necessário que aparecesse como autoridade, destinatário ou referência de uma disposição que deveria dizer respeito a Acopiara, sem justificativa territorial ou institucional.",
+      "Outro cuidado é separar as matérias dentro do mesmo Diário. A edição reúne atos de muitas cidades. O fato de a busca localizar “Piquet” em páginas posteriores não prova que o nome entrou na Lei Orgânica ou no Regimento de Acopiara. Uma verificação reproduzível começa no cabeçalho do ato, segue a numeração de seus artigos e para onde a publicação de Acopiara termina. Um resultado de busca de texto isolado tem valor de pista, não de recorte para acusação.",
+      "Tampouco se deve usar um estilo parecido como prova da ferramenta que escreveu a norma. Para dizer que uma IA foi utilizada seriam pertinentes declaração, registro de ferramenta, documento de contratação ou evidência equivalente, com contexto. A semelhança com textos municipais já publicados admite explicações muito mais diretas, inclusive reaproveitamento de modelo ou origem comum. Nessa matéria, a pergunta é se o resultado preservou as garantias e as remissões corretas, independentemente da ferramenta empregada.",
+      "A apuração não confirmou, nos pontos comparados, um nome indevido de outro município no texto de Acopiara. O que confirmou foi a repetição incomum de redação, o lapso e a diferença material de quórum. Divulgar também o que a procura não demonstrou protege o leitor contra ruído. Permite concentrar a cobrança na evidência verificável em vez de trocar um problema de fiscalização por um achado aparente de revisão linguística.",
+      "a) Cassação: o que deve ser comparado em cada fase",
+      "Ao contrário da CPI, que produz uma investigação, a comissão processante conduz um procedimento que pode culminar na perda do mandato. O art. 226 do Regimento publicado trata de vereadores. O art. 230 trata de prefeito e vice. Os dispositivos permitem montar uma tabela com as etapas relevantes: recebimento da denúncia, constituição da comissão, prazo de defesa, instrução, razões finais, sustentação, votações e expedição do ato. O número exigido em uma etapa não migra automaticamente para outra.",
+      "O Decreto-Lei 201/1967 estabelece no art. 5º, III, até dez testemunhas, e no inciso V, até duas horas de defesa oral na sessão de julgamento. Nos arts. 226 e 230 de Acopiara localizam-se seis testemunhas e uma hora de sustentação. Também há redução do tempo de manifestação de cada vereador em comparação com os 15 minutos do parâmetro federal. Essa última diferença diz respeito à deliberação do plenário; a primeira se refere à seleção de prova, e a segunda à defesa oral. Cada uma ganha sentido pela sua função no rito.",
+      "Não se deve escrever que o antigo Regimento local continha dez testemunhas e duas horas sem identificar a sua redação específica em cada hipótese. O confronto comprovado neste dossiê é entre o texto publicado em 2026 e o Decreto-Lei federal. Uma busca no acervo municipal anterior pode ampliar a comparação histórica, mas não é condição para reconhecer a diferença entre os parâmetros que hoje estão à disposição do cidadão. O leitor consegue reproduzir o contraste pelas páginas 46 e 47 e pelo texto federal atualizado.",
+      "Os arts. 227 e 230 locais também mostram que há critérios de recebimento, instrução e votação. Enunciar o que permaneceu, como o mínimo de dois terços para a perda do mandato na decisão final, impede que a crítica atinja a etapa errada. Não há informação de processo concreto em que algum prejudicado tenha sido obrigado a dispensar quatro testemunhas ou encerrar uma defesa na primeira hora. Há regras expressas que merecem análise antes de serem aplicadas, sobretudo quando a consequência possível é a retirada de um mandato eleito.",
+      "a) A Lei Orgânica aponta a legislação federal; o Regimento deve explicar o limite diferente",
+      "O art. 14, XXI, da nova Lei Orgânica atribui à Câmara o julgamento de infração político-administrativa nos termos da legislação federal. O parágrafo único do art. 21 também indica que o rito de vereadores no Regimento deve observar publicidade, contraditório e ampla defesa. Esses dispositivos não fixam, eles mesmos, o número exato de testemunhas. Mas reforçam por que a comparação com a lei federal não é recurso retórico importado de fora do projeto. A própria Lei Orgânica chama a atenção para esse parâmetro.",
+      "A Súmula Vinculante 46 reserva à União a definição dos crimes de responsabilidade e as regras de processo e julgamento. No Decreto-Lei, o art. 5º é o rito para prefeito, e o art. 7º, § 1º, alcança vereadores no que couber. As duas referências precisam ser lidas juntas e com atenção à hipótese concreta. Não se trata de ignorar a organização interna da Câmara, nem de tratar a cláusula de adaptação como autorização geral para reduzir as oportunidades de defesa previstas na lei nacional.",
+      "A comparação com outros regimentos auxilia a pesquisa da redação, mas não muda a hierarquia. Piquet Carneiro tem dispositivos de cassação nas páginas 87 a 91; em Deputado Irapuan Pinheiro a estrutura aparece nos arts. 230 e 234. Há semelhanças na organização dos ritos. Isso não prova que a diferença em Acopiara já tenha sido examinada pelo Supremo nesses atos nem que um limite inferior seja legítimo por também aparecer em outra Câmara. A pergunta jurídica começa pelas regras de maior hierarquia.",
+      "Há um caminho de conferência que não exige aguardar uma crise política. Peça a versão da comissão que confrontou as duas leis, identifique a razão de cada prazo ou limite específico e compare com a redação submetida à votação. Se o ajuste foi pensado para poupar tempo da sessão, ainda seria preciso explicar como preservaria a defesa que a legislação federal assegura. Se a intenção era reproduzir o rito, a tabela revela o que ficou fora da reprodução. Nos dois casos, a explicação mais útil é documental.",
+      "a) Créditos não são folha de ponto nem assinatura de cada artigo",
+      "A publicação oficial permite relacionar pessoas a funções determinadas. Maria Simone Félix Gurgel Vieira aparece à frente da Mesa que promulgou os atos. Sheila Regina Albuquerque Diniz e Denis Rodrigues Bastos estão identificados na condução da comissão e na relatoria. Jonathas Pinho Cavalcante é creditado na página 22 como assessor jurídico na reforma da Lei Orgânica e na página 49 como assessor técnico na reforma do Regimento. O dossiê nomeia cada função porque é o que o Diário permite apurar, sem transformar a lista em imputação indiscriminada.",
+      "A quem assessorou tecnicamente cabe a pergunta sobre o cotejo entre textos, o exame de compatibilidade e os documentos de revisão. À comissão cabe perguntar quais pareceres foram produzidos, que propostas acolheu e quais versões encaminhou. À Mesa e à Presidência cabe identificar o texto promulgado, o registro de votação e a interpretação que orientará eventual protocolo de CPI. Pode haver responsabilidades acumuladas em etapas diferentes. É o ato assinado ou o registro funcional, e não um rótulo, que permite identificar a intervenção de cada pessoa.",
+      "A relação financeira comprovada no recorte é um pagamento de R$ 13 mil, de 26 de novembro, à sociedade de advocacia de Jonathas, no âmbito da assessoria jurídica geral. O lançamento não é uma discriminação do custo da reforma, nem comprova quem escreveu o art. 79, nem mede salário pessoal. Para publicar um agregado de vários pagamentos, seria preciso preservar identificador, credor, competência, data e vínculo contratual de cada linha e excluir duplicações. Para dizer quanto custou a reforma em separado, ainda se precisaria de um documento que individualizasse aquele objeto.",
+      "Com uma equipe técnica remunerada e um ciclo de audiências, a cobrança sobre a qualidade é maior, não menor. Espera-se que uma comissão avalie as sugestões e que a revisão compare números decisivos com os artigos aos quais se referem. Foi possível encontrar o lapso compartilhado em três publicações; era igualmente possível comparar a fração da mesma CPI em quatro páginas do Diário de Acopiara. É essa falha de consistência demonstrada que sustenta a crítica, ainda que a autoria da alteração permaneça sem prova.",
+      "a) 10 de novembro: duas resoluções, objetos bem diferentes",
+      "A Resolução 004, datada de 10 de novembro e publicada no dia 12, alterou o calendário da eleição da Mesa. Acrescentou ao art. 16 a possibilidade de antecipação excepcional, por requerimento da Presidência e aprovação em plenário, a partir de 1º de outubro do segundo ano da legislatura. A resolução identifica o dispositivo que mudou. Não explica nem modifica a fração do art. 79. Colocar os atos na linha do tempo permite mostrar que a Câmara voltou ao Regimento para um tema específico sem retomar a divergência da CPI naquele ato.",
+      "A Resolução 005, da mesma data, fixa em R$ 3.300 o vencimento-base dos cargos comissionados de assessor parlamentar, com efeitos financeiros a partir de 1º de janeiro de 2027. O ato diz manter quantitativo, lotação, requisitos, atribuições e forma de provimento. Logo, não é possível apresentar a resolução como prova de criação de um número novo de cargos nem como folha de pagamento já executada. Para calcular impacto financeiro, é necessário conhecer ocupação efetiva, vencimento anterior, encargos e execução.",
+      "A dúvida normativa é distinta da estimativa. O art. 37, X, da Constituição reserva a fixação ou alteração remuneratória à lei específica. A publicação que foi localizada é uma resolução. Se existir uma lei específica vinculada, a informação que fecha o confronto é o seu número, dispositivo e data de publicação. A ausência dela no acervo examinado não é prova de inexistência nem autorização para escrever que ocorreu pagamento ilegal. É uma pergunta delimitada sobre o instrumento que sustentará a execução.",
+      "Na comparação entre prioridades, a cronologia orienta a crítica. Em novembro a Mesa teve uma providência sobre a própria eleição e outra sobre vencimentos. Não se localizou na mesma sequência um ato que eliminasse o desacordo de quórum da CPI. Esse contraste é suficiente para perguntar por que o ponto de fiscalização ficou sem a mesma clareza formal. Não é prova de que se pretendia refrear fiscalização, nem de acordo entre os vereadores que votaram as resoluções.",
+      "a) A função dos assessores e o controle do trabalho fora da Câmara",
+      "O art. 232 institui a assessoria de gabinete voltada ao apoio técnico, legislativo e administrativo e veda destinação pessoal, privada, partidária ou eleitoral. O art. 233 acolhe cargos previstos em resoluções identificadas e atribui ao vereador que pediu a nomeação o controle sobre as tarefas. Falar em assessoria jurídica da instituição e em assessor parlamentar de gabinete como se fossem o mesmo cargo confundiria vínculos, remuneração e linha de cobrança. As duas figuras só se aproximam porque ambas aparecem no funcionamento da Câmara.",
+      "O art. 239 admite trabalho externo ou remoto e prevê regulamentação específica das condições em até 12 meses da promulgação. Autorizar trabalho fora da sede não equivale a afirmar que ele é fictício. A função pode incluir acompanhamento institucional junto às comunidades. O risco de pouca rastreabilidade aumenta se as entregas não tiverem descrição, prazos e responsável por validar. Uma fiscalização útil procura regras de controle e evidências da atividade funcional, sem publicar dados pessoais ou exigir presença física para tarefa que possa ser exercida externamente.",
+      "Há três testes que podem ser refeitos futuramente. O primeiro é encontrar o ato de regulamentação, se houver, e verificar a sua data e alcance. O segundo é comparar seu método de registro com as responsabilidades do vereador previstas no art. 233. O terceiro é distinguir documentos de designação e de remuneração dos documentos que atestam uma entrega. Ter sido nomeado não prova que tarefa específica foi executada; ter realizado tarefa fora do prédio não é automaticamente desvio.",
+      "A questão documental fica mais concreta na virada do exercício. Quando os efeitos financeiros da Resolução 005 começarem, a Câmara poderá demonstrar quais posições estavam ocupadas, que norma sustenta o valor, como a despesa foi contabilizada e de que maneira suas entregas são controladas. O dossiê não publica projeção sem essas bases. Mantém no mesmo capítulo dois pontos que o cidadão pode fiscalizar sem misturar: o fundamento de uma rubrica e a comprovação de uma atividade.",
+      "a) Dezembro: o Código de Ética dá um novo critério, não uma condenação retroativa",
+      "O art. 237 do Regimento determina a aprovação de um Código de Ética e Disciplina Parlamentar em até seis meses. Em 8 de outubro, a Câmara firmou o contrato 202610080001 no valor de R$ 55.900 com Renato Novais Sociedade Individual de Advocacia, para elaboração e formalização do código. Em 3 de dezembro foi publicada a Resolução 006/2026, que invoca expressamente o art. 237. O vínculo entre a regra regimental, o objeto contratado e o ato publicado é verificável. Não é, por si, certificação da execução financeira.",
+      "A resolução cria Conselho Permanente com cinco membros titulares e dois suplentes a serem indicados pela Mesa. Prevê que munícipe eleitor qualificado possa apresentar representação identificada e indica os primeiros passos de admissibilidade. Um conselho criado em norma não está necessariamente composto no dia da publicação. Para saber se a via funciona, a informação útil é o ato de indicação, o contato institucional de protocolo e a maneira de acompanhar o andamento em conformidade com a lei.",
+      "O art. 2º inclui preservação dos direitos da minoria e qualidade da atividade normativa e fiscalizatória. A existência do código permite contrastar os compromissos declarados com o conflito de setembro. Não permite usar a contradição regimental como representação pronta contra um vereador ou como conclusão de que o advogado contratado para o código era responsável pela Lei Orgânica. As peças tratam de fluxos e objetos distintos e têm pessoas e datas diferentes.",
+      "Para verificar o contrato, interessam termo de recebimento, eventual produto entregue, atesto, liquidação e pagamento. Para verificar o conselho, interessam nomeações e funcionamento. Para corrigir o quórum, interessam parecer, decisão interpretativa ou alteração do Regimento. Uma sequência organizada distingue as três providências. O custo do código não oferece resposta para o custo da assessoria geral ou dos livros, nem a publicação do código resolve a divergência da regra de CPI.",
+      "a) 7 de dezembro: o livro é uma despesa; a circulação da lei é outra pergunta",
+      "O contrato 202612070001, assinado em 7 de dezembro, separa 18 exemplares da Lei Orgânica e 18 do Regimento. A gráfica assumiu fornecimento por R$ 20.602,44 no total, ou R$ 572,29 por volume, incluindo preparo, diagramação, impressão, encadernação e acabamento. O preço unitário não é o valor de uma fotocópia nem mede o trabalho de assessoria da reforma. Nenhum desses documentos comprova por si o pagamento integral ou permite afirmar sobrepreço sem comparar objetos equivalentes.",
+      "A obrigação de acesso está no art. 2º das disposições transitórias da Lei Orgânica. O dispositivo prevê disponibilização eletrônica e remessa de cópias gratuitas às escolas municipais e entidades da sociedade civil pelos Poderes municipais. Não determina que cada remessa seja de livro de luxo nem exige que o destinatário receba também o Regimento. Dizer que os 36 exemplares se destinavam todos às escolas seria trocar a quantidade de dois títulos diferentes por uma relação de destinatários que os documentos consultados não fornecem.",
+      "A reportagem dos livros encontrou 30 registros estaduais distintos sob o filtro municipal de Acopiara e 18 registros no diretório municipal de unidades educacionais. São universos com critérios diferentes. A coincidência de tiragem com o número do diretório não prova planejamento de distribuição. Se cada registro estadual correspondesse a uma escola em atividade que devesse receber um impresso, e se fosse usado apenas aquele lote, faltariam 12 exemplares da Lei Orgânica. Essas hipóteses não foram comprovadas: pode ter havido remessa eletrônica, outra tiragem ou outro cadastro. Por isso o dossiê não transforma a diferença aritmética em escolas comprovadamente desatendidas.",
+      "Há dois fluxos a documentar. A gráfica deve entregar os volumes à Câmara conforme sua ordem de fornecimento; os Poderes devem remeter a Lei Orgânica aos destinatários previstos. É possível que uma entrega contratual esteja atestada e ainda falte registro de remessa à escola. Também é possível enviar uma versão pesquisável antes de os livros chegarem. Para saber o alcance público da edição, seria útil um registro de distribuição por órgão, escola ou entidade, com a versão enviada, a data e a forma de envio.",
+      "a) 14 de dezembro: a festa mostra o que ocorreu no palco, não o que saiu do caixa",
+      "A sessão solene de 14 de dezembro está registrada em vídeo pela Câmara. Aos 18min33, o cerimonial anuncia a entrega da Lei Orgânica e do Regimento, e aos 23min19 faz referência geral aos vereadores e à população. A mesma sessão apresenta títulos e comendas. Uma pessoa que aparece recebendo uma homenagem não pode ser automaticamente registrada como destinatária dos livros. As imagens documentam o evento, mas o controle de estoque e os recibos documentariam outra coisa.",
+      "O caso do buffet ilustra a diferença entre um contrato disponível e um fornecimento demonstrado. A Câmara tinha o contrato nº 202609090001, de R$ 16.354, para serviço sob demanda. Não era mensalidade fixa nem encomenda exclusiva daquela solenidade. A liquidação de R$ 2.365 em 7 de dezembro e o pagamento de mesmo valor de 9 de dezembro, cujo histórico menciona a NF 687, são anteriores ao evento. Os registros relacionam o valor à dispensa do buffet, não identificam a sessão do dia 14 como destinatária.",
+      "O sistema financeiro municipal, consultado em 20 de dezembro, devolveu 36 lançamentos e registrava até 9 de dezembro. Esse recorte não cobre um lançamento posterior que eventualmente venha a ser divulgado. Equipamento de som adquirido para uso geral também não vira despesa integral de uma noite só porque um microfone foi usado. É possível que a sessão tenha utilizado estrutura e servidores da Casa; para medir gasto adicional, interessam ordens, atestos e a descrição do produto entregue para aquela data.",
+      "Daí a utilidade de não somar a publicação dos textos, o contrato dos livros, o buffet geral, o som e a assessoria como se todos compusessem a conta de 14 de dezembro. Cada cifra tem objeto, data e estágio. Um dossiê sobre transparência precisa respeitar os recortes que cobra do poder público. Para o total da solenidade, a apuração permanece aberta. Para o contrato de livros e o anúncio que o relacionou à sessão, as fontes estão identificadas nas reportagens específicas.",
+      "a) Quadro de verificação: o que resolve cada dúvida",
+      "Para a votação, uma resposta útil identifica os dois turnos, liga a versão apreciada aos registros oficiais e esclarece por que o painel e a proclamação do segundo turno apontam resultados diferentes. A documentação mínima reúne ata assinada, boletim válido, presença e tramitação da proposta. Se o sistema eletrônico deixou um registro que foi considerado inválido, a Câmara pode divulgar o que o substituiu e quando essa decisão foi registrada. Um vídeo demonstrando apenas a proclamação ou uma página exibindo só o painel não respondem à questão juntos se a contagem continuar sem identificação.",
+      "Para a CPI, são necessárias duas respostas que não se confundem: qual foi a origem dos dois terços e qual regra será aplicada a um pedido regular com cinco assinaturas. Versões e emendas ajudam na primeira; parecer, interpretação formal, eventual retificação ou projeto de alteração ajudam na segunda. A publicação de uma correção deve indicar seu alcance e aparecer na versão oficial consolidada. A Câmara pode esclarecer o caso sem precisar esperar que o próximo protocolo faça surgir uma disputa judicial.",
+      "Para a cassação, o ponto de partida é apresentar a análise de compatibilidade dos arts. 226 e 230 com o Decreto-Lei 201 e a legislação constitucional. Para a remuneração, é indicar a lei específica compatível com a resolução ou esclarecer por que ainda não foi identificada. Para o trabalho de gabinete, interessam regras e prestação de contas funcionais. Esses temas podem aparecer no mesmo dossiê porque nasceram de escolhas da Câmara, mas requerem respostas de setores diferentes e documentos com finalidades distintas.",
+      "As respostas às propostas das audiências e à distribuição dos livros, por fim, podem ser compiladas em registro separado de política pública. No primeiro, cada proposta deveria ter destino, motivação e referência de norma ou de programa quando houver. No segundo, cada remessa pode ser registrada por instituição, meio de envio e versão. Esses registros são mais eficientes para o público do que uma pilha de PDFs sem índice, e permitem preservar dados pessoais sem fazer desaparecer a informação de interesse coletivo.",
+      "a) O balanço que os documentos sustentam hoje",
+      "É possível reconhecer garantias que aparecem na nova Lei Orgânica e cobrar o que falta para colocá-las em prática. A prioridade para acompanhantes e o acesso a versões públicas das normas são pontos verificáveis do texto. A inexistência de uma previsão expressa para o transporte de dirigentes ou a equipe da Casa da Mulher, nos termos pedidos, não decide sozinha se o Executivo oferece uma solução por outra via. A transparência que falta é o registro de como o Legislativo respondeu a essas contribuições.",
+      "Quanto à Câmara, o descompasso mais importante permanece comprovado nas páginas do Diário Oficial: nove assinaturas na regra de instalação e cinco na Lei Orgânica e em outro artigo do Regimento. É investigável quem propôs a alteração e por que ela permaneceu publicada. Não se comprovou que Jonathas Pinho Cavalcante a tenha escrito, que uma CPI tenha sido recusada por aquele motivo, ou que qualquer pessoa tenha deliberadamente manipulado a publicação. A cobrança se dirige ao processo de revisão, que pode ser documentado.",
+      "Sobre a votação, a reportagem não escolhe entre o boletim e o vídeo como se um pudesse apagar o outro. O resultado eletrônico divulgado, o anúncio de aprovação e o ato de promulgação são fatos documentais que convivem no acervo. O que os reconciliaria é a contagem válida junto das versões efetivamente deliberadas. Se aparecerem atas, termos de retificação ou pareceres, devem ser vinculados a este dossiê com data e indicação de qual conclusão alteram. Material novo não precisa substituir silenciosamente o que estava disponível.",
+      "O cidadão não precisa resolver de imediato todas as controvérsias para cobrar o básico. Deve ser possível ler a lei vigente em arquivo acessível, saber quantos votos a aprovaram, reconhecer qual artigo vale para requerer uma investigação e reconstruir a destinação de dinheiro público com documentos individualizados. Quando essas respostas não cabem numa única versão do Regimento ou numa única página de despesas, o papel do dossiê é orientar a procura. O papel da Câmara é publicar uma trilha que qualquer pessoa possa conferir."
     ],
     "datas": [
       {
         "data": "2026-03-17",
-        "evento": "Primeira audiência pública"
+        "evento": "Primeira audiência sobre a Lei Orgânica, em duas gravações"
       },
       {
         "data": "2026-04-14",
-        "evento": "Segunda audiência e, separadamente, sessão ordinária"
+        "evento": "Segunda audiência e sessão ordinária distinta, no mesmo dia"
       },
       {
         "data": "2026-05-06",
         "evento": "Terceira audiência pública"
       },
       {
+        "data": "2026-09-15",
+        "evento": "Segundo turno: boletim eletrônico de rejeição e anúncio de aprovação após votação simbólica"
+      },
+      {
+        "data": "2026-09-28",
+        "evento": "Atos de promulgação da Lei Orgânica e do novo Regimento"
+      },
+      {
         "data": "2026-09-29",
-        "evento": "Textos publicados no Diário Oficial"
+        "evento": "Publicação das duas normas, com frações concorrentes para as CPIs"
+      },
+      {
+        "data": "2026-10-08",
+        "evento": "Contrato específico de elaboração e formalização do Código de Ética"
+      },
+      {
+        "data": "2026-11-10",
+        "evento": "Resoluções da eleição da Mesa e do vencimento-base dos assessores"
+      },
+      {
+        "data": "2026-11-26",
+        "evento": "Pagamento identificado da assessoria jurídica geral"
+      },
+      {
+        "data": "2026-12-03",
+        "evento": "Publicação do Código de Ética"
+      },
+      {
+        "data": "2026-12-07",
+        "evento": "Contrato para produzir os 36 livros"
+      },
+      {
+        "data": "2026-12-09",
+        "evento": "Última data do recorte de despesas consultado"
       },
       {
         "data": "2026-12-14",
-        "evento": "Solenidade com entrega de exemplares"
+        "evento": "Solenidade e anúncio da entrega dos livros"
+      },
+      {
+        "data": "2026-12-20",
+        "evento": "Conferência do recorte de despesas e publicação da série ampliada"
       }
     ],
     "fontes": [
@@ -146,14 +291,216 @@
         "tipo": "Vídeo oficial",
         "titulo": "Solenidade, anúncio da entrega, 1h09",
         "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=4140"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Diário Oficial, p. 4",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=4"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Diário Oficial, p. 6",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=6"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Lei Orgânica anterior, p. 17",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/1/lei_organica__2012.cmacopiara.pdf#page=17"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Constituição Federal, art. 58, § 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm#art58"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "STF, ADI 3.619/SP",
+        "url": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=ADI&numero=3619"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "STJ, Informativo 379, pp. 5–6",
+        "url": "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0379#page=5"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "EC 133/2025, p. 1",
+        "url": "https://doalece.al.ce.gov.br/storage_doalece/edicoes/dnPVo5W3AZ5wJyucprPwVQIlC1V4Rzw1SuSFjSq8/dnPVo5W3AZ5wJyucprPwVQIlC1V4Rzw1SuSFjSq8.pdf#page=1"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "CE/SP, art. 13, § 2º",
+        "url": "https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "17 de março",
+        "url": "https://www.youtube.com/watch?v=fZM1XPJtjJk&t=480"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "6 de maio",
+        "url": "https://www.youtube.com/watch?v=xlYVZN143lg&t=90"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Resolução 004/2026, art. 1º",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/2F6AD585"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Diário Oficial, p. 22",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=22"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Diário Oficial, p. 49",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=49"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Lei 12.016/2009, arts. 1º, 7º e 23",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Constituição de Minas Gerais, art. 60, § 3º",
+        "url": "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Deputado Irapuan Pinheiro, Resolução 1/2024, art. 79 e créditos finais",
+        "url": "https://legislacao.camarairapuanpinheiro.ce.gov.br/ta/850/text"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Piquet Carneiro, Regimento de 2024, art. 79, p. 40",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2024/637/novo_regimento_interno_da_camara_municipal_de_piquet__sQFFauE.pdf#page=40"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Piquet Carneiro, assessoria ao grupo de trabalho, p. 4",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2024/637/novo_regimento_interno_da_camara_municipal_de_piquet__sQFFauE.pdf#page=4"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Acopiara, RI, art. 88 (prorrogação), p. 34",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=34"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Acopiara, RI, art. 236 (reforma do Regimento), p. 48",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=48"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Constituição do Ceará, art. 56, texto da ALCE",
+        "url": "https://www.al.ce.gov.br/download-file/404590#page=49"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "STJ, inteiro teor do RMS 23.618/AM",
+        "url": "https://scon.stj.jus.br/SCON/jurisprudencia/toc.jsp?O=JT&livre=%28%28ROMS+INPATH%28CLAS%29+OR+RMS+INPATH%28CLAP%29%29+AND+23618+INPATH%28NUM%29%29+OR+%28%28%22RMS+23618%22+AND+%22DATA%3A11%2F12%2F2008%22%29+INPATH%28SUCE%29%29)"
+      },
+      {
+        "tipo": "Vídeo oficial",
+        "titulo": "Acopiara, material audiovisual da primeira audiência, continuação",
+        "url": "https://www.youtube.com/watch?v=5cVEjX-wPco"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Acopiara, Código de Ética, Resolução 006/2026",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/3A48B4E6"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Acopiara, contrato de elaboração do Código de Ética",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/87/resumo/"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Constituição Federal, art. 29, Lei Orgânica",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm#art29"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Reportagem sobre o quórum da CPI",
+        "url": "https://acopiaratransparente.com.br/noticia/cpi-acopiara-cinco-nove-assinaturas/"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Contrato dos livros e distribuição",
+        "url": "https://acopiaratransparente.com.br/noticia/livros-camara-acopiara-572-reais-exemplar/"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Apuração da solenidade",
+        "url": "https://acopiaratransparente.com.br/noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro/"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Constituição Federal, arts. 29 e 37, X",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Regimento publicado, cassação de vereador, art. 226, p. 46",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=46"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Regimento publicado, perda de mandato de prefeito e vice, art. 230, p. 47",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=47"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "STF, Súmula Vinculante 46 e jurisprudência correlata",
+        "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=2368"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Piquet Carneiro, Regimento de 2024, rito de cassação, pp. 87–91",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2024/637/novo_regimento_interno_da_camara_municipal_de_piquet__sQFFauE.pdf#page=87"
+      },
+      {
+        "tipo": "Documento",
+        "titulo": "Regimento publicado, Tribuna Cidadã, arts. 113 a 117, p. 35",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=35"
+      },
+      {
+        "tipo": "Documento oficial",
+        "titulo": "Solenidade, vídeo completo",
+        "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w"
+      },
+      {
+        "tipo": "Documento oficial",
+        "titulo": "Buffet institucional, contrato nº 202609090001",
+        "url": "https://pncp.gov.br/app/contratos/06748321000155/2026/12"
+      },
+      {
+        "tipo": "Documento oficial",
+        "titulo": "Despesa da Câmara em dezembro, exportação oficial",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?format=json&versao=2&exercicio=2026&mes=12"
+      },
+      {
+        "tipo": "Documento oficial",
+        "titulo": "Cadastro de escolas credenciadas, Conselho Estadual de Educação",
+        "url": "https://cap.cee.ce.gov.br/relatorios/portal/educacao-basica/credenciadas/"
+      },
+      {
+        "tipo": "Documento oficial",
+        "titulo": "Diretório municipal de unidades da educação",
+        "url": "https://www.acopiara.ce.gov.br/unidadeeducacao.php"
       }
     ],
     "relacionados": [],
     "o_que_falta_explicar": [
-      "Ata assinada, contagem e versões colocadas em votação nos dois turnos.",
-      "Histórico de emendas e parecer do art. 79, fundamentação e orientação da Mesa.",
-      "Encaminhamentos e decisões documentadas para as propostas de cada audiência.",
-      "Lei de remuneração dos assessores, se existir, e a sua publicação oficial."
+      "Atas assinadas, versões votadas e contagem válida em ambos os turnos da Lei Orgânica.",
+      "Histórico da inclusão de dois terços no art. 79 e posição formal da Presidência sobre um pedido com cinco assinaturas.",
+      "Parecer que confrontou os ritos de cassação com o Decreto-Lei 201/1967.",
+      "Resposta documentada às propostas das três audiências.",
+      "Lei específica da remuneração, se publicada, e orientação do trabalho externo ou remoto.",
+      "Nomeação do Conselho de Ética, ordem e atesto do buffet, e remessas da Lei Orgânica com comprovação."
     ],
     "numeros": [
       {
@@ -170,25 +517,521 @@
       }
     ],
     "materia": {
-      "intro": "O que mudou na Lei Orgânica e no Regimento da Câmara de Acopiara e o que isso significa na prática? O ponto de maior impacto é a divergência sobre quem pode começar uma investigação, mas a reforma também exige conferir o procedimento de votação, os direitos de defesa e o destino das sugestões feitas pelos moradores.",
-      "problema": "Artigos contraditórios sobre CPI e divergência entre resultado eletrônico e anúncio de aprovação. As duas questões exigem provas diferentes.",
-      "consequencias": "A exigência de nove assinaturas tem potencial para barrar investigações mesmo com apoio de um terço. A redução de garantias em cassação pode prejudicar a produção de prova e a defesa.",
-      "leitura_editorial": "Investigar primeiro o que afeta a fiscalização, a defesa e os serviços públicos; inconsistências menores não equivalem a prejuízo demonstrado."
+      "intro": "Este dossiê reúne os documentos que permitem reconstituir a reforma de setembro, das audiências às resoluções e contratações posteriores. O objetivo é distinguir o texto publicado, a trilha da votação e os atos que dependem de prova própria.",
+      "problema": "A Lei Orgânica e o Regimento divergem na instalação de CPIs. O registro eletrônico do segundo turno não se reconcilia automaticamente com o anúncio em plenário. Cada problema exige documento e providência próprios.",
+      "leitura_dos_registros": "A investigação cruza atos promulgados, vídeos, registros do processo legislativo e dados financeiros. Links, recortes e pontos de prova estão junto de cada assunto e no índice de documentos.",
+      "responsabilidade": "Os créditos registram funções institucionais, não autoria de cada dispositivo. A data e a assinatura de um ato permitem delimitar quem participou de cada etapa.",
+      "direitos": [
+        {
+          "t": "Fiscalização",
+          "d": "A Lei Orgânica garante o pedido de CPI por um terço dos vereadores. O art. 79 do Regimento exige dois terços."
+        },
+        {
+          "t": "Contraditório e ampla defesa",
+          "d": "O Regimento prevê seis testemunhas e uma hora de defesa oral em cassação. O Decreto-Lei federal prevê até dez e duas horas."
+        },
+        {
+          "t": "Participação e informação",
+          "d": "As audiências identificam propostas. A Câmara ainda pode divulgar o destino de cada uma e a distribuição pública da Lei Orgânica."
+        }
+      ],
+      "consequencias": "O efeito já demonstrado é a possibilidade de respostas diferentes ao mesmo requerimento de CPI. A aplicação concreta da barreira e a validade da contagem do segundo turno não foram estabelecidas. Não há conclusão de autoria individual da mudança nem de invalidação das normas.",
+      "tomadas": [
+        "Publicação das novas normas no Diário Oficial.",
+        "Mudança posterior do calendário da Mesa e publicação do Código de Ética."
+      ],
+      "cabiveis": [
+        "Dar publicidade à ata assinada, aos registros dos dois turnos e à versão promulgada.",
+        "Harmonizar o quórum da CPI e conferir os pontos do rito de cassação com a legislação federal.",
+        "Publicar a lista de encaminhamentos das audiências e comprovar remessas, ordens de serviço e atestos."
+      ],
+      "leitura_editorial": {
+        "titulo": "A reforma precisa de uma trilha pública que o morador consiga seguir",
+        "paragrafos": [
+          "A contradição de quórum não está escondida em interpretação remota: está nas páginas da mesma edição do Diário. A Câmara pode corrigi-la sem esperar a primeira disputa sobre um pedido de CPI.",
+          "Onde falta prova, não cabe ocupar o espaço com acusações. Cabe identificar o documento que resolveria a dúvida, indicar quem pode torná-lo público e atualizar o dossiê quando ele aparecer."
+        ]
+      }
     },
     "recortes": [
       {
-        "img": "/img/recortes/reforma-camara-2026/regimento-novo.png",
-        "legenda": "O art. 79 exige dois terços para criar CPI.",
-        "doc": "Diário Oficial nº 4062, p. 33",
-        "apos": 4,
-        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+        "img": "/img/recortes/reforma-camara-2026/segundo-turno.png",
+        "legenda": "Resultado eletrônico registrado para o segundo turno em 15/09. Não é placar da votação simbólica posterior.",
+        "doc": "Sistema legislativo da Câmara, emenda nº 2/2026",
+        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/293/resultados/pdf/?tipo=ordem&id=1406",
+        "apos": 33
       },
       {
-        "img": "/img/recortes/reforma-camara-2026/segundo-turno.png",
-        "legenda": "O resultado publicado registra rejeição; a gravação traz anúncio de aprovação.",
-        "doc": "Resultado do segundo turno, Câmara Municipal",
-        "apos": 6,
-        "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/293/resultados/pdf/?tipo=ordem&id=1406"
+        "img": "/img/recortes/cpi-revisao/diario-p4.png",
+        "legenda": "Lei Orgânica, art. 14, VIII: um terço.",
+        "doc": "Diário Oficial nº 4062, p. 4",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=4",
+        "apos": 46
+      },
+      {
+        "img": "/img/recortes/cpi-revisao/diario-p6.png",
+        "legenda": "Lei Orgânica, art. 31, § 3º: um terço.",
+        "doc": "Diário Oficial nº 4062, p. 6",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=6",
+        "apos": 47
+      },
+      {
+        "img": "/img/recortes/cpi-revisao/diario-p24.png",
+        "legenda": "O Regimento começa com um terço no art. 3º, XIII.",
+        "doc": "Diário Oficial nº 4062, p. 24",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=24",
+        "apos": 48
+      },
+      {
+        "img": "/img/recortes/cpi-revisao/diario-p33.png",
+        "legenda": "Art. 79: o novo Regimento exige dois terços e mantém o lapso também encontrado em outros dois municípios.",
+        "doc": "Diário Oficial nº 4062, p. 33",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33",
+        "apos": 51
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/acabamento.png",
+        "legenda": "As condições de acabamento mostram que R$ 572,29 por volume não é só tinta e papel.",
+        "doc": "Projeto básico da dispensa da Câmara de Acopiara, p. 1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/20/arquivos/2#page=1",
+        "apos": 91
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/reel-solenidade.webp",
+        "legenda": "Recorte da postagem de 17/12 sobre as homenagens do dia 14; não identifica a destinação dos livros.",
+        "doc": "Instagram institucional da Câmara",
+        "url": "https://www.instagram.com/reel/DhD-CmDyj-J/",
+        "apos": 96
+      }
+    ],
+    "estrutura_editorial": {
+      "rotulo": "Dossiê documental",
+      "grupos": [
+        {
+          "id": "dossie-1",
+          "titulo": "O que este dossiê consegue verificar",
+          "de": 0,
+          "ate": 4
+        },
+        {
+          "id": "dossie-2",
+          "titulo": "Qual documento vale para qual pergunta",
+          "de": 5,
+          "ate": 9,
+          "quadros": [
+            0
+          ]
+        },
+        {
+          "id": "dossie-3",
+          "titulo": "Março: localizar a proposta inteira, não apenas a frase mais forte",
+          "de": 10,
+          "ate": 14
+        },
+        {
+          "id": "dossie-4",
+          "titulo": "Abril: dois atos no mesmo dia, duas formas de prestar contas",
+          "de": 15,
+          "ate": 19
+        },
+        {
+          "id": "dossie-5",
+          "titulo": "Maio: continuidade, equipe e participação são cobranças verificáveis",
+          "de": 20,
+          "ate": 24,
+          "quadros": [
+            1
+          ]
+        },
+        {
+          "id": "dossie-6",
+          "titulo": "Junho a setembro: o trecho em que faltam versões intermediárias",
+          "de": 25,
+          "ate": 29
+        },
+        {
+          "id": "dossie-7",
+          "titulo": "15 de setembro: ler o boletim como documento, não como palavra final",
+          "de": 30,
+          "ate": 34,
+          "quadros": [
+            2
+          ]
+        },
+        {
+          "id": "dossie-8",
+          "titulo": "O vídeo da votação simbólica prova a proclamação; a contagem pede outra fonte",
+          "de": 35,
+          "ate": 39
+        },
+        {
+          "id": "dossie-9",
+          "titulo": "28 e 29 de setembro: promulgar, publicar e consolidar não são o mesmo ato",
+          "de": 40,
+          "ate": 44
+        },
+        {
+          "id": "dossie-10",
+          "titulo": "O cotejo da CPI começa em quatro páginas e termina no protocolo",
+          "de": 45,
+          "ate": 49
+        },
+        {
+          "id": "dossie-11",
+          "titulo": "O Regimento repete o erro que dois textos já tinham",
+          "de": 50,
+          "ate": 54,
+          "quadros": [
+            3
+          ]
+        },
+        {
+          "id": "dossie-12",
+          "titulo": "O que não conta como erro de outro município",
+          "de": 55,
+          "ate": 59
+        },
+        {
+          "id": "dossie-13",
+          "titulo": "Cassação: o que deve ser comparado em cada fase",
+          "de": 60,
+          "ate": 64,
+          "quadros": [
+            4
+          ]
+        },
+        {
+          "id": "dossie-14",
+          "titulo": "A Lei Orgânica aponta a legislação federal; o Regimento deve explicar o limite diferente",
+          "de": 65,
+          "ate": 69
+        },
+        {
+          "id": "dossie-15",
+          "titulo": "Créditos não são folha de ponto nem assinatura de cada artigo",
+          "de": 70,
+          "ate": 74
+        },
+        {
+          "id": "dossie-16",
+          "titulo": "10 de novembro: duas resoluções, objetos bem diferentes",
+          "de": 75,
+          "ate": 79
+        },
+        {
+          "id": "dossie-17",
+          "titulo": "A função dos assessores e o controle do trabalho fora da Câmara",
+          "de": 80,
+          "ate": 84
+        },
+        {
+          "id": "dossie-18",
+          "titulo": "Dezembro: o Código de Ética dá um novo critério, não uma condenação retroativa",
+          "de": 85,
+          "ate": 89
+        },
+        {
+          "id": "dossie-19",
+          "titulo": "7 de dezembro: o livro é uma despesa; a circulação da lei é outra pergunta",
+          "de": 90,
+          "ate": 94,
+          "quadros": [
+            6
+          ]
+        },
+        {
+          "id": "dossie-20",
+          "titulo": "14 de dezembro: a festa mostra o que ocorreu no palco, não o que saiu do caixa",
+          "de": 95,
+          "ate": 99,
+          "quadros": [
+            5
+          ]
+        },
+        {
+          "id": "dossie-21",
+          "titulo": "Quadro de verificação: o que resolve cada dúvida",
+          "de": 100,
+          "ate": 104
+        },
+        {
+          "id": "dossie-22",
+          "titulo": "O balanço que os documentos sustentam hoje",
+          "de": 105,
+          "ate": 109
+        }
+      ]
+    },
+    "quadros_dados": [
+      {
+        "titulo": "Quatro números, quatro funções",
+        "linhas": [
+          [
+            "Finalidade",
+            "Fonte",
+            "Número em 13 cadeiras"
+          ],
+          [
+            "Aprovar a Lei Orgânica",
+            "CF, art. 29, em cada um dos dois turnos",
+            "9 votos favoráveis"
+          ],
+          [
+            "Alterar o Regimento vigente",
+            "RI, art. 236, § 1º",
+            "7 votos favoráveis"
+          ],
+          [
+            "Pedir CPI",
+            "LO, arts. 14 e 31, e RI, art. 3º",
+            "5 assinaturas"
+          ],
+          [
+            "Pedir CPI (leitura literal da regra em conflito)",
+            "RI, arts. 79 e 80",
+            "9 assinaturas"
+          ]
+        ]
+      },
+      {
+        "titulo": "Das audiências ao texto publicado",
+        "linhas": [
+          [
+            "Data e proposta",
+            "Correspondência no texto final",
+            "O documento que ainda falta"
+          ],
+          [
+            "17/03: transporte de dirigentes de associações rurais",
+            "Não localizada na forma proposta",
+            "Parecer ou encaminhamento específico"
+          ],
+          [
+            "14/04: neuroatípicos e acompanhantes",
+            "Prioridade nos arts. 3º, IV, e 204",
+            "Orientação de atendimento e comprovação da execução"
+          ],
+          [
+            "14/04: Riacho Escuro, sessão ordinária distinta",
+            "Art. 177 trata de transporte rural, não individualiza o itinerário",
+            "Rota, horários, veículos e registro de execução"
+          ],
+          [
+            "06/05: continuidade e equipe da Casa da Mulher",
+            "Enfrentamento à violência no art. 2º, XIII; previsão específica não localizada",
+            "Atos e execução orçamentária do serviço"
+          ],
+          [
+            "06/05: assistência e participação",
+            "Arts. 193, 195 e 196; devolutiva da consulta por redes não demonstrada",
+            "Critérios, programa e resposta às propostas"
+          ]
+        ]
+      },
+      {
+        "titulo": "O que cada registro mostra sobre 15 de setembro",
+        "linhas": [
+          [
+            "Registro",
+            "O que consta",
+            "O que não se pode inferir"
+          ],
+          [
+            "Relatório nominal da emenda nº 2/2026",
+            "2 sim, 2 não, 8 abstenções e 1 ausência; rejeição",
+            "Que o lançamento seguiu válido após a falha narrada"
+          ],
+          [
+            "Vídeo oficial",
+            "Problema de painel, votação simbólica e anúncio de aprovação",
+            "Contagem nominal conclusiva de nove ou mais votos"
+          ],
+          [
+            "Ato de promulgação em 28/09",
+            "A Câmara publicou a Lei Orgânica como promulgada",
+            "Inteiro teor da ata e contagem válida do segundo turno"
+          ]
+        ]
+      },
+      {
+        "titulo": "O mesmo trecho nos três Regimentos, com uma fração diferente",
+        "linhas": [
+          [
+            "Município",
+            "Fração no art. 79",
+            "Trecho repetido"
+          ],
+          [
+            "Deputado Irapuan Pinheiro, 2024",
+            "Um terço",
+            "O requerimento de trata o caput"
+          ],
+          [
+            "Piquet Carneiro, 2024",
+            "Um terço",
+            "O requerimento de trata o caput"
+          ],
+          [
+            "Acopiara, 2026",
+            "Dois terços",
+            "O requerimento de trata o caput"
+          ]
+        ]
+      },
+      {
+        "titulo": "Testemunhas e sustentação oral",
+        "linhas": [
+          [
+            "Etapa",
+            "Decreto-Lei 201, art. 5º",
+            "Arts. 226 e 230 do Regimento de Acopiara"
+          ],
+          [
+            "Defesa prévia: arrolar testemunhas",
+            "Até dez",
+            "Até seis"
+          ],
+          [
+            "Sessão de julgamento: defesa oral",
+            "Até duas horas",
+            "Até uma hora"
+          ],
+          [
+            "Manifestação de cada vereador",
+            "Até 15 minutos",
+            "Até 10 minutos"
+          ],
+          [
+            "Perda de mandato em votação final",
+            "Dois terços dos membros por infração",
+            "Também dois terços; diferente do quórum da CPI"
+          ]
+        ]
+      },
+      {
+        "titulo": "Despesas e contratos não se somam só porque aparecem na mesma história",
+        "linhas": [
+          [
+            "Objeto",
+            "Montante documentado",
+            "O que ele não mede"
+          ],
+          [
+            "Assessoria jurídica geral",
+            "Pagamento nº 26110002 de R$ 13 mil, em novembro",
+            "Preço isolado da reforma"
+          ],
+          [
+            "Elaboração e formalização do Código de Ética",
+            "Contrato de R$ 55.900",
+            "Pagamento integral ou autoria de regras da Lei Orgânica"
+          ],
+          [
+            "Preparação e fornecimento dos livros",
+            "Contrato de R$ 20.602,44",
+            "Pagamento, custo da festa ou distribuição a todos os destinatários"
+          ],
+          [
+            "Buffet geral da Câmara",
+            "Contrato de R$ 16.354; pagamento de R$ 2.365 antes do dia 14",
+            "Valor consumido pela solenidade"
+          ]
+        ]
+      },
+      {
+        "titulo": "Quanto foi contratado para cada livro",
+        "linhas": [
+          [
+            "Título",
+            "Quantidade",
+            "Valor por exemplar",
+            "Subtotal contratado"
+          ],
+          [
+            "Lei Orgânica",
+            "18",
+            "R$ 572,29",
+            "R$ 10.301,22"
+          ],
+          [
+            "Regimento Interno",
+            "18",
+            "R$ 572,29",
+            "R$ 10.301,22"
+          ],
+          [
+            "Total",
+            "36",
+            "—",
+            "R$ 20.602,44"
+          ]
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "video": "5cVEjX-wPco",
+        "inicio": 2220,
+        "tempo": "37min",
+        "titulo": "Primeira audiência: deslocamento de representantes rurais",
+        "data": "17/03/2026",
+        "apos": 11
+      },
+      {
+        "video": "uqos0enmVqg",
+        "inicio": 180,
+        "tempo": "3min",
+        "titulo": "Abertura da segunda audiência da Lei Orgânica",
+        "data": "14/04/2026",
+        "apos": 16
+      },
+      {
+        "video": "j1LQjnlr0Yg",
+        "inicio": 1500,
+        "tempo": "25min",
+        "titulo": "Na sessão ordinária, a demanda de transporte no Riacho Escuro",
+        "data": "14/04/2026",
+        "apos": 18
+      },
+      {
+        "video": "xlYVZN143lg",
+        "inicio": 2640,
+        "tempo": "44min",
+        "titulo": "Casa da Mulher: continuidade e equipe",
+        "data": "06/05/2026",
+        "apos": 21
+      },
+      {
+        "video": "xlYVZN143lg",
+        "inicio": 7080,
+        "tempo": "1h58",
+        "titulo": "Terceira audiência: discussão de assistência social",
+        "data": "06/05/2026",
+        "apos": 23
+      },
+      {
+        "video": "xlYVZN143lg",
+        "inicio": 9300,
+        "tempo": "2h35",
+        "titulo": "Proposta de acolher contribuições também pelas redes",
+        "data": "06/05/2026",
+        "apos": 24
+      },
+      {
+        "video": "GK4T2Erka1k",
+        "inicio": 1530,
+        "tempo": "25min30",
+        "titulo": "A votação após o problema no painel e o anúncio da Presidência",
+        "data": "15/09/2026",
+        "apos": 36
+      },
+      {
+        "video": "gc3P4Ssxn6w",
+        "inicio": 1113,
+        "tempo": "18min33",
+        "titulo": "Solenidade: anúncio da entrega dos exemplares",
+        "data": "14/12/2026",
+        "apos": 96
       }
     ]
   },

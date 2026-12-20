@@ -664,6 +664,7 @@
     const pratica = c.na_pratica?.length ? `<h2>Na prática</h2><div class="pratica">${c.na_pratica.map(p => { const h = /^([\d.]+)h$/.exec(p.n); const v = h ? +h[1] : 0;
       return `<div class="pr"><b>${esc(p.n.replace('.', ','))}</b><span class="pt">${esc(p.t)}</span>${h ? `<div class="dia" title="O dia tem 24 horas"><i style="width:${Math.min(100, v / 24 * 100)}%"></i>${v > 24 ? `<em style="width:${Math.min(60, (v - 24) / 24 * 100)}%"></em>` : ''}<small>0h</small><small style="right:0">24h</small></div>` : ''}<p>${esc(p.d)}</p></div>`; }).join('')}</div>` : '';
     const m = c.materia || {}, H3 = h => h.replace(/<h2([ >])/g, '<h3$1').replace(/<\/h2>/g, '</h3>');
+    const dossieTematico = c.estrutura_editorial ? noticiaTematica({ ...c, url: c.fontes?.find(f => f.tipo === 'Norma' && f.titulo.startsWith('Lei Orgânica vigente'))?.url || c.fontes?.[0]?.url || '', numeros: [], materia: { intro: m.leitura_dos_registros || m.intro, fatos_editoriais: c.o_que_aconteceu || [] } }) : '';
     const fatos = H3(`${pratica}${fatosComRecortes(c, c.o_que_aconteceu || [])}
         ${(c.tabelas || []).map(t => `<div style="margin:var(--s3) 0">${tabela(t)}</div>`).join('')}
         ${sessaoBloco(c.sessao)}${registrosCamara(c.registros_camara)}${precedenteBloco(c.precedente)}
@@ -678,7 +679,7 @@
         ${entendaRegra(c)}
         ${destinoRecursos(m)}
         ${secao(3, 'Quem está envolvido', envolvidos)}
-        ${secao(4, 'Os fatos', (m.leitura_dos_registros ? `<p>${esc(m.leitura_dos_registros)}</p>` : '') + reviewNotes(c) + fatos)}
+        ${secao(4, 'Os fatos', dossieTematico ? dossieTematico + (c.datas?.length ? `<h3>Linha do tempo do caso</h3><div class="tl">${c.datas.map(d => `<div class="ev"><time>${fmtData(d.data)}</time><span>${esc(d.evento)}</span></div>`).join('')}</div>` : '') : (m.leitura_dos_registros ? `<p>${esc(m.leitura_dos_registros)}</p>` : '') + reviewNotes(c) + fatos)}
         ${secao(5, 'Os direitos atingidos', direitosBloco(m.direitos))}
         ${secao(6, 'O que isso causa à população', `${impactoEditorial(c, 'populacao')}${paragraphs(c.por_que_importa).flatMap(chunk).map(p => `<p>${esc(p)}</p>`).join('')}`)}
         ${secao(7, 'O que isso causa ao patrimônio público', `${impactoEditorial(c, 'patrimonio')}${c.valor ? `<p>Valor envolvido: <span class="mk">${brl(c.valor)}</span>${c.valor_rotulo ? ' (' + esc(c.valor_rotulo) + ')' : ''}.</p>` : ''}`)}
