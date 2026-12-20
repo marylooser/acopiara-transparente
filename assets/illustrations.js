@@ -367,6 +367,15 @@ window.EDITORIAL_IMAGES = {
       "sha256": "e1377c439c222d757260204861ba193f2a878065b9d4f4bc23137f57c09f5f30",
       "nightSrc": "img/editorial/night/caso-so-no-papel.webp",
       "nightSha256": "ccaa399fb17b71c0befb227826fc8ec2d1780c88a26db6ec3068fe4131035617"
+    },
+    "reforma-lei-organica-regimento-acopiara": {
+      "src": "img/editorial/reforma/dossie-reforma-claro.webp",
+      "width": 1250,
+      "height": 625,
+      "alt": "Ilustração editorial sobre o dossiê da reforma das regras municipais de Acopiara.",
+      "sha256": "47b8322606be9406624d11ba14e4f1f82711beaf3328a7c3c8938a4b524980cd",
+      "nightSrc": "img/editorial/reforma/dossie-reforma-escuro.webp",
+      "nightSha256": "f79993f69beb2acde342cb77055cf3b57556e4370407e9887d8f8c4881abc361"
     }
   },
   "noticias": {
@@ -592,6 +601,33 @@ window.EDITORIAL_IMAGES = {
       "sha256": "743031d8716591ac30b0bae9e64e61d249402c1a674f477f80943dfb89aedd5d",
       "nightSrc": "img/editorial/night/noticia-servidores-efetivos-folha-acopiara-2025-2026.webp",
       "nightSha256": "6933b63fce4dcedeaf81249c9c894f3face514f85fa43d5fcb50f96fc43fcc96"
+    },
+    "livros-camara-acopiara-572-reais-exemplar": {
+      "src": "img/editorial/livros/livros-camara-claro.webp",
+      "width": 1250,
+      "height": 625,
+      "alt": "Ilustração editorial dos volumes da Lei Orgânica e do Regimento Interno.",
+      "sha256": "52d9cd0b0c714876dc38d9761750522d10fa27b9071b3c4f8cf8e7bac640ef3b",
+      "nightSrc": "img/editorial/livros/livros-camara-escuro.webp",
+      "nightSha256": "e82f69a8d0c0c9e002865c93236849085f6c5ca28db71207daea9242d8014726"
+    },
+    "quanto-custou-solenidade-camara-acopiara-14-dezembro": {
+      "src": "img/editorial/solenidade/solenidade-camara-claro.webp",
+      "width": 1250,
+      "height": 625,
+      "alt": "Ilustração editorial sobre a solenidade da Câmara de Acopiara.",
+      "sha256": "81dc359952925348409925895fa7bc0706c820f355ffb6d1d7ad1cb910677419",
+      "nightSrc": "img/editorial/solenidade/solenidade-camara-escuro.webp",
+      "nightSha256": "a6a84888a4e411caf237011c797c3a7cb9fc2015f09745ca4b6dccffd358ad13"
+    },
+    "reforma-acopiara-lei-organica-regimento-o-que-mudou": {
+      "src": "img/editorial/reforma/lei-organica-regimento-claro.webp",
+      "width": 1250,
+      "height": 625,
+      "alt": "Ilustração editorial sobre as mudanças na Lei Orgânica e no Regimento Interno.",
+      "sha256": "b974bcf29b7925ab1859b491fa242b0d709be0d95836b27737cc00f9bc6945a4",
+      "nightSrc": "img/editorial/reforma/lei-organica-regimento-escuro.webp",
+      "nightSha256": "2f0e228827628487fdf8c9086f4e3c62ac84c2da537cf4cc1b11100d7d13fed3"
     }
   },
   "categories": {
