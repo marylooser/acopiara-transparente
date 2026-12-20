@@ -2,9 +2,9 @@
   {
     "id": "cpi-acopiara-cinco-nove-assinaturas",
     "data": "2026-12-20",
-    "titulo": "Lei Orgânica de Acopiara exige cinco assinaturas para abrir CPI. Na mesma edição, o Regimento pede nove",
-    "subtitulo": "O próprio Regimento aceita cinco assinaturas no art. 3º e exige nove no art. 79. Em uma Câmara de 13 vereadores, cinco poderiam bloquear a abertura de uma CPI mesmo se os outros oito assinassem.",
-    "veiculo": "Diário Oficial, STF, STJ e assembleias legislativas",
+    "titulo": "Regimento de Acopiara exige nove assinaturas para abrir CPI. Lei Orgânica exige cinco",
+    "subtitulo": "Dois regimentos cearenses mais antigos trazem até o mesmo erro de redação, mas mantêm um terço. Em Acopiara, pelo art. 79, cinco vereadores poderiam barrar o pedido mesmo se os outros oito assinassem.",
+    "veiculo": "Diário Oficial, regimentos municipais, STF, STJ e assembleias",
     "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33",
     "cena": "Câmara Municipal",
     "tags": [
@@ -13,7 +13,7 @@
       "Lei Orgânica",
       "Fiscalização"
     ],
-    "fato": "Na página 24 do Diário Oficial de 29 de setembro, a Câmara de Acopiara diz que um terço dos vereadores pode requerer uma comissão de inquérito. Nove páginas adiante, quando o texto ensina como constituir a comissão, a exigência passa a dois terços. Os dois trechos fazem parte da mesma resolução, promulgada pela mesma Mesa.",
+    "fato": "Na edição de 29 de setembro do Diário Oficial, Acopiara publicou cinco assinaturas na Lei Orgânica e nove no artigo do Regimento que orienta a abertura da CPI. O trecho repete até um erro de redação de dois regimentos anteriores; o número mais alto, porém, não aparece neles.",
     "numeros": [
       {
         "n": "5",
@@ -33,71 +33,203 @@
     ],
     "formato_editorial": "reportagem-explicativa",
     "estrutura_editorial": {
-      "rotulo": "Reportagem explicativa",
+      "rotulo": "Reportagem investigativa",
       "grupos": [
         {
-          "id": "diario",
-          "titulo": "Duas contas para o mesmo pedido",
+          "id": "cap-1",
+          "titulo": "Na mesma resolução, dois números para a mesma CPI",
           "de": 0,
-          "ate": 0
+          "ate": 3,
+          "quadros": [
+            0
+          ]
         },
         {
-          "id": "parte-2",
-          "titulo": "Onde a exigência muda",
-          "de": 1,
-          "ate": 1
+          "id": "cap-2",
+          "titulo": "Quatro assinaturas extras, cinco vereadores capazes de barrar o pedido",
+          "de": 4,
+          "ate": 7,
+          "quadros": [
+            1
+          ]
         },
         {
-          "id": "parte-3",
-          "titulo": "O que cinco vereadores podem pedir",
-          "de": 2,
-          "ate": 4
-        },
-        {
-          "id": "parte-4",
-          "titulo": "A garantia que vinha de antes",
-          "de": 5,
-          "ate": 5
-        },
-        {
-          "id": "parte-5",
-          "titulo": "Até onde vai a autonomia da Câmara",
-          "de": 6,
-          "ate": 7
-        },
-        {
-          "id": "parte-6",
-          "titulo": "O que os tribunais efetivamente decidiram",
+          "id": "cap-3",
+          "titulo": "O lapso viajou; a fração mudou",
           "de": 8,
-          "ate": 10
+          "ate": 12,
+          "quadros": [
+            2
+          ]
         },
         {
-          "id": "parte-7",
-          "titulo": "Três audiências, uma alteração posterior e a pergunta que ficou",
-          "de": 11,
-          "ate": 12
-        },
-        {
-          "id": "parte-8",
-          "titulo": "Quem assinou e o que o dinheiro comprova",
+          "id": "cap-4",
+          "titulo": "Por que não foi uma simples atualização da regra antiga",
           "de": 13,
-          "ate": 14
-        },
-        {
-          "id": "parte-9",
-          "titulo": "Se o pedido chegar amanhã",
-          "de": 15,
           "ate": 16
         },
         {
-          "id": "parte-10",
-          "titulo": "O que a Câmara pode esclarecer",
+          "id": "cap-5",
+          "titulo": "O filtro admissível: fato, prazo e competência",
           "de": 17,
-          "ate": 18
+          "ate": 20
+        },
+        {
+          "id": "cap-6",
+          "titulo": "Os poderes que a diferença de quórum deixa sem uso",
+          "de": 21,
+          "ate": 24
+        },
+        {
+          "id": "cap-7",
+          "titulo": "A ordem entre a Constituição, a Lei Orgânica e o Regimento",
+          "de": 25,
+          "ate": 28
+        },
+        {
+          "id": "cap-8",
+          "titulo": "O Supremo julgou um veto de plenário; não julgou Acopiara",
+          "de": 29,
+          "ate": 32
+        },
+        {
+          "id": "cap-9",
+          "titulo": "O precedente que trata diretamente de uma Câmara Municipal",
+          "de": 33,
+          "ate": 36
+        },
+        {
+          "id": "cap-10",
+          "titulo": "No Ceará, a comparação tem data e sentido",
+          "de": 37,
+          "ate": 40
+        },
+        {
+          "id": "cap-11",
+          "titulo": "O que os créditos identificam, e o que não identificam",
+          "de": 41,
+          "ate": 44
+        },
+        {
+          "id": "cap-12",
+          "titulo": "O pagamento comprova assessoria geral, não o preço de uma frase",
+          "de": 45,
+          "ate": 48
+        },
+        {
+          "id": "cap-13",
+          "titulo": "As audiências explicam parte do processo, não a origem dos dois terços",
+          "de": 49,
+          "ate": 52
+        },
+        {
+          "id": "cap-14",
+          "titulo": "Em novembro, a Câmara voltou ao Regimento para tratar da eleição da Mesa",
+          "de": 53,
+          "ate": 56
+        },
+        {
+          "id": "cap-15",
+          "titulo": "Se um pedido com cinco assinaturas chegar à Presidência",
+          "de": 57,
+          "ate": 60
+        },
+        {
+          "id": "cap-16",
+          "titulo": "Como testar a qualidade da correção, sem apagar o histórico",
+          "de": 61,
+          "ate": 64
+        },
+        {
+          "id": "cap-17",
+          "titulo": "As perguntas que a Câmara precisa responder",
+          "de": 65,
+          "ate": 68
         }
       ]
     },
-    "quadros_dados": [],
+    "quadros_dados": [
+      {
+        "titulo": "Onde estão os dois quóruns",
+        "linhas": [
+          [
+            "Documento",
+            "Dispositivo",
+            "Mínimo em 13"
+          ],
+          [
+            "Lei Orgânica de 2026",
+            "Arts. 14, VIII, e 31, § 3º: um terço",
+            "5"
+          ],
+          [
+            "Regimento de 2026",
+            "Art. 3º, XIII: um terço",
+            "5"
+          ],
+          [
+            "Regimento de 2026",
+            "Arts. 79 e 80: dois terços no dispositivo a aplicar",
+            "9"
+          ],
+          [
+            "Normas anteriores de Acopiara",
+            "Art. 24 da Lei Orgânica e art. 62 do Regimento: um terço",
+            "5, para a composição atual"
+          ]
+        ]
+      },
+      {
+        "titulo": "O que acontece com um pedido regular",
+        "linhas": [
+          [
+            "Signatários",
+            "Leitura de um terço",
+            "Leitura de dois terços"
+          ],
+          [
+            "Até 4",
+            "Não atinge o mínimo",
+            "Não atinge o mínimo"
+          ],
+          [
+            "De 5 a 8",
+            "Atinge o mínimo",
+            "Não atinge o mínimo"
+          ],
+          [
+            "A partir de 9",
+            "Atinge o mínimo",
+            "Atinge o mínimo"
+          ]
+        ]
+      },
+      {
+        "titulo": "O mesmo lapso em três Regimentos, mas dois quóruns",
+        "linhas": [
+          [
+            "Município, norma",
+            "Art. 79: fração no caput",
+            "Trecho do parágrafo único"
+          ],
+          [
+            "Deputado Irapuan Pinheiro, Res. 1/2024",
+            "Um terço",
+            "O requerimento de trata o caput"
+          ],
+          [
+            "Piquet Carneiro, Res. 01/2024, p. 40",
+            "Um terço",
+            "O requerimento de trata o caput"
+          ],
+          [
+            "Acopiara, Res. 003/2026, p. 33",
+            "Dois terços",
+            "O requerimento de trata o caput"
+          ]
+        ]
+      }
+    ],
     "documentos": [
       {
         "t": "Diário Oficial, p. 4",
@@ -182,31 +314,125 @@
       {
         "t": "Constituição de Minas Gerais, art. 60, § 3º",
         "u": "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/"
+      },
+      {
+        "t": "Deputado Irapuan Pinheiro, Resolução 1/2024, art. 79 e créditos finais",
+        "u": "https://legislacao.camarairapuanpinheiro.ce.gov.br/ta/850/text"
+      },
+      {
+        "t": "Piquet Carneiro, Regimento de 2024, art. 79, p. 40",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2024/637/novo_regimento_interno_da_camara_municipal_de_piquet__sQFFauE.pdf#page=40"
+      },
+      {
+        "t": "Piquet Carneiro, assessoria ao grupo de trabalho, p. 4",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2024/637/novo_regimento_interno_da_camara_municipal_de_piquet__sQFFauE.pdf#page=4"
+      },
+      {
+        "t": "Acopiara, RI, art. 88 (prorrogação), p. 33",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+      },
+      {
+        "t": "Acopiara, RI, art. 236 (reforma do Regimento), p. 48",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=48"
+      },
+      {
+        "t": "Constituição do Ceará, art. 56, texto da ALCE",
+        "u": "https://www.al.ce.gov.br/download-file/404590#page=49"
+      },
+      {
+        "t": "STJ, inteiro teor do RMS 23.618/AM",
+        "u": "https://scon.stj.jus.br/SCON/jurisprudencia/toc.jsp?O=JT&livre=%28%28ROMS+INPATH%28CLAS%29+OR+RMS+INPATH%28CLAP%29%29+AND+23618+INPATH%28NUM%29%29+OR+%28%28%22RMS+23618%22+AND+%22DATA%3A11%2F12%2F2008%22%29+INPATH%28SUCE%29%29)"
+      },
+      {
+        "t": "Acopiara, material audiovisual da primeira audiência, continuação",
+        "u": "https://www.youtube.com/watch?v=5cVEjX-wPco"
+      },
+      {
+        "t": "Acopiara, Código de Ética, Resolução 006/2026",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3A48B4E6"
+      },
+      {
+        "t": "Acopiara, contrato de elaboração do Código de Ética",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/87/resumo/"
+      },
+      {
+        "t": "Constituição Federal, art. 29, Lei Orgânica",
+        "u": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm#art29"
       }
     ],
     "perguntas": [],
     "materia": {
-      "intro": "Na página 24 do Diário Oficial de 29 de setembro, a Câmara de Acopiara diz que um terço dos vereadores pode requerer uma comissão de inquérito. Nove páginas adiante, quando o texto ensina como constituir a comissão, a exigência passa a dois terços. Os dois trechos fazem parte da mesma resolução, promulgada pela mesma Mesa.",
+      "intro": "Na edição de 29 de setembro do Diário Oficial, Acopiara publicou cinco assinaturas na Lei Orgânica e nove no artigo do Regimento que orienta a abertura da CPI. O trecho repete até um erro de redação de dois regimentos anteriores; o número mais alto, porém, não aparece neles.",
       "fatos_editoriais": [
-        "A nova Lei Orgânica resolve a conta duas vezes. O art. 14, VIII, exige um terço para a Câmara criar a comissão. O art. 31, § 3º, repete a fração ao tratar das CPIs. Com 13 integrantes, o primeiro número inteiro que alcança um terço é cinco. Para atingir dois terços, são necessários nove.",
-        "O art. 3º, XIII, do novo Regimento acompanha a Lei Orgânica. O art. 79 muda a fração. E o art. 80 torna a divergência operacional: a Presidência deve examinar os requisitos “estabelecidos no artigo anterior” antes de nomear a comissão. É nessa passagem do pedido à instalação que uma exigência de quatro assinaturas extras pode decidir se os documentos serão investigados.",
-        "Um exemplo mostra o efeito. Cinco vereadores assinam um requerimento para apurar se um serviço municipal determinado foi entregue nas condições do contrato. Delimitam o fato, o prazo e a competência do município. Pela Lei Orgânica, atingiram o quórum. Pela leitura literal dos arts. 79 e 80 do Regimento, a Presidência poderia exigir mais quatro nomes. Mesmo se outros três vereadores assinassem, oito ainda seriam insuficientes.",
-        "Uma CPI é um instrumento de fiscalização do Legislativo. Os arts. 84 e 85 do Regimento preveem vistorias, levantamentos e diligências. A comissão pode confrontar o contrato com o recebimento, requisitar documentos e colher depoimentos. Seu relatório pode fundamentar providências do Ministério Público e de outros órgãos. Condenação criminal depende da Justiça. Cassação de mandato tem rito próprio, com acusação e defesa.",
-        "Um vereador pode apoiar a investigação e, depois de examinar as provas, concluir que o ato foi regular. Exigir nove assinaturas já na entrada dá a cinco parlamentares o poder prático de barrar o exame do fato apenas deixando de assinar. Até o corte desta apuração, não foi localizado requerimento concreto de CPI recusado em Acopiara por esse fundamento.",
-        "Na edição anterior da Lei Orgânica, o art. 24 já assegurava a criação a pedido de um terço. No Regimento anterior, o art. 62 também admitia requerimento com essa fração. O contraste decisivo está nos textos de setembro: a nova Lei Orgânica conservou essa garantia enquanto o novo Regimento passou a dizer duas coisas diferentes.",
-        "Cabe à Câmara definir o funcionamento de uma CPI e verificar se o requerimento identifica fato determinado, prazo e matéria de competência municipal. A Lei Orgânica tem hierarquia superior ao Regimento. Disciplinar o sorteio dos membros, como faz o art. 80, organiza a investigação. Elevar o quórum exigido pela norma superior muda quem pode iniciá-la.",
-        "Há uma leitura que preserva o restante do procedimento: aplicar o terço previsto na Lei Orgânica e no art. 3º do próprio Regimento, verificando os demais requisitos do art. 79. A expressão “dois terços”, contudo, continua impressa no dispositivo ao qual a Presidência é remetida. A correção expressa elimina a disputa antes que um requerimento dependa dela.",
-        "O art. 58, § 3º, da Constituição Federal prevê CPI por requerimento de um terço, para apurar fato determinado, por prazo certo. Na ADI 3.619/SP, julgada em 1º de agosto de 2006, o STF derrubou dispositivos do Regimento da Assembleia paulista que submetiam o requerimento a discussão e votação. Entendeu que o modelo vincula as assembleias estaduais. O julgamento não teve por objeto o município de Acopiara.",
-        "O precedente municipal é o RMS 23.618/AM. Vereadores buscavam investigar a aplicação de recursos que constavam no balanço de uma prefeitura. Em 2 de dezembro de 2008, a Primeira Turma do STJ deu provimento ao recurso. Entendeu que, satisfeitos os requisitos, submeter a instalação à aprovação da maioria retiraria da minoria a prerrogativa de fiscalizar. É a ligação jurídica mais direta com o problema de Acopiara.",
-        "No Ceará, o art. 56 da Constituição estadual admitia um quarto dos deputados. A Emenda Constitucional 133/2025 passou a exigir um terço. Em São Paulo, o art. 13, § 2º, também prevê um terço para a Assembleia. Em Acopiara, a garantia já consta da própria Lei Orgânica. A Constituição de Minas Gerais também prevê um terço para a Assembleia no art. 60, § 3º.",
-        "A revisão da Lei Orgânica passou por audiências em 17 de março, 14 de abril e 6 de maio. Em março há duas gravações do mesmo encontro. Na abertura de abril, a reunião é identificada como a segunda. Em maio, a abertura fala em última audiência. Os registros trazem pedidos sobre associações rurais, educação, inclusão e assistência social. Eles documentam participação pública. Falta a versão em que o quórum de nove foi introduzido e falta o parecer que explique a divergência. Seria indevido atribuir a troca a um participante dessas audiências.",
-        "A Câmara voltou a alterar o Regimento em 10 de novembro. A Resolução 004/2026 acrescentou um parágrafo ao art. 16 para permitir a antecipação excepcional da eleição da Mesa, a partir de 1º de outubro do segundo ano da legislatura, mediante requerimento da Presidência aprovado pelo plenário. O ato mudou o calendário da eleição e deixou intacta a redação do art. 79. Seu objeto não permite inferir por que o quórum da CPI permaneceu no texto.",
-        "O Diário Oficial identifica Maria Simone Félix Gurgel Vieira na Presidência da Câmara, Sheila Regina Albuquerque Diniz na presidência da comissão especial e Denis Rodrigues Bastos na relatoria. Jonathas Pinho Cavalcante aparece como assessor jurídico da reforma da Lei Orgânica e assessor técnico da reforma do Regimento. A Mesa promulgou os atos. O crédito de assessoria não identifica o autor do art. 79.",
-        "O portal da Câmara registra pagamento de R$ 13 mil em 26 de novembro à Jonathas Pinho Sociedade Individual de Advocacia, nº 26110002. O contrato tem por objeto a assessoria jurídica geral. Esse pagamento não individualiza o custo de elaboração das normas.",
-        "A Câmara pode corrigir o art. 79 pelo rito do art. 236 do Regimento. Se a Presidência negar um requerimento regular exclusivamente por falta de nove assinaturas, os vereadores atingidos podem avaliar mandado de segurança para impugnar a negativa concreta. O requerimento, o protocolo e o despacho permitem demonstrar o fundamento da recusa e a data da ciência.",
-        "A divergência publicada já justifica cobrar correção. Para afirmar obstrução em um caso concreto, seria preciso identificar o pedido e o despacho que a praticou. O fato comprovado hoje é mais preciso: Acopiara garante cinco assinaturas na sua norma superior e imprime nove justamente no procedimento que a Presidência é chamada a aplicar.",
-        "Em qual minuta surgiu a expressão “dois terços” do art. 79? Quem apresentou a redação ou a emenda, e em que data? Qual parecer comparou esse número com os arts. 14 e 31 da Lei Orgânica e com o art. 3º do próprio Regimento? A redação submetida a voto era idêntica à publicada?",
-        "Qual quórum a Presidência aplicaria hoje a um pedido regular com cinco assinaturas? Há interpretação formal, retificação ou projeto de correção? Algum pedido já recebeu despacho sobre esse tema? As respostas podem ser acompanhadas dos protocolos, versões e decisões, preservando os dados pessoais desnecessários."
+        "A Câmara de Acopiara tem 13 cadeiras. Se cinco vereadores quiserem abrir uma comissão parlamentar de inquérito, a Lei Orgânica do Município e o art. 3º do novo Regimento Interno dizem que o número basta para o requisito das assinaturas. Já o art. 79 do mesmo Regimento pede nove. Os dois números não pertencem a versões de épocas diferentes: estão na edição de 29 de setembro de 2026 do Diário Oficial dos Municípios. A divergência importa antes de qualquer testemunha ser ouvida. Ela pode definir se a comissão chega a existir.",
+        "O leitor encontra o primeiro terço na página 4, no art. 14, VIII, da Lei Orgânica, ao conferir as competências da Câmara. Na página 6, o art. 31, § 3º, volta a usar a mesma fração ao tratar das comissões parlamentares de inquérito. Já no texto da Resolução 003/2026, na página 24, o art. 3º, XIII, volta a prever um terço. Na página 33, o caput do art. 79 manda contar dois. O ponto de partida da apuração são essas quatro páginas, não uma interpretação de fala em plenário.",
+        "O art. 80 faz a contradição sair do papel. Ele atribui à Presidência o exame dos requisitos do artigo anterior antes de nomear os componentes da CPI. O mecanismo não pergunta apenas se o protocolo tem a descrição do fato e o prazo. Ele remete ao próprio art. 79, exatamente onde foi publicado o número mais alto. Uma disposição no capítulo de funcionamento pode ter a última palavra na prática administrativa, mesmo quando outra norma, superior, tem a primeira palavra no direito.",
+        "Há uma diferença importante entre dizer que o texto dificulta a abertura e dizer que uma investigação foi de fato impedida. O primeiro ponto se demonstra confrontando as páginas e calculando as assinaturas. Para o segundo, a prova seria um requerimento específico e o despacho que aplicou o limite de nove. A apuração não encontrou essa negativa. A Câmara não precisa esperar que ela ocorra para explicar qual dispositivo aplicaria ou pôr os textos em acordo.",
+        "Um terço de 13 é quatro e um terço. Quatro assinaturas ficam abaixo do mínimo, e cinco o atingem. Dois terços de 13 são oito e dois terços. Oito ficam abaixo do segundo mínimo, e nove o atingem. Não se arredonda a fração para o inteiro mais próximo: quando a norma exige pelo menos aquela proporção, conta-se o primeiro inteiro que a alcança. Por isso o intervalo em disputa é de cinco a oito assinaturas, não apenas um cenário com cinco.",
+        "O efeito do art. 79 não se limita a uma oposição pequena. Sete vereadores já são maioria do total de cadeiras, mas não bastariam na leitura literal dos dois terços. Oito também não. Cinco vereadores que não assinem são suficientes para impedir que os outros alcancem nove, ainda que todos os demais queiram a investigação. O cálculo descreve o poder prático de não aderir a um pedido; não identifica cinco pessoas nem afirma que algum grupo já combinou agir dessa forma.",
+        "Veja um exemplo hipotético. Se surgirem divergências entre o que um contrato municipal promete entregar e o que os fiscais registraram no atesto, seis vereadores podem propor a investigação de um lote, delimitando o período e os documentos envolvidos. Pelo critério de um terço, faltaria examinar fato, prazo e competência, não colher assinaturas adicionais. Pelo art. 79, a falta de três nomes acabaria com a discussão antes de abrir a comissão. Quem assinou para descobrir o que houve não precisa ter posição formada sobre o resultado.",
+        "É por isso que voto para investigar não se confunde com voto de condenação. A assinatura autoriza que se faça uma pergunta institucional com instrumentos de fiscalização. O relatório virá depois, com provas e conclusões que podem inclusive afastar a suspeita. Usar a quantidade de apoios exigida na saída para decidir se a investigação começa seria inverter a ordem dos atos. A proteção da minoria tem utilidade precisamente enquanto o caso ainda não foi esclarecido.",
+        "O art. 79 não é parecido apenas com a Constituição ou com a redação comum de outras leis. O cotejo mais revelador está nos Regimentos de Deputado Irapuan Pinheiro e de Piquet Carneiro, ambos de 2024. Nos três municípios, a regra de constituição da comissão ocupa o art. 79; o exame pela Presidência vem no art. 80. O capítulo é organizado com peças na mesma sequência, incluindo o modo de selecionar integrantes, o registro dos atos e os instrumentos de investigação. É uma correspondência mais extensa que a simples escolha de uma fração.",
+        "O indício mais fácil de conferir está logo abaixo do caput. Em Deputado Irapuan Pinheiro, Piquet Carneiro e Acopiara lê-se a mesma construção defeituosa: “O requerimento de trata o caput”. É possível ler um terço numa legislação e encontrá-lo em outra sem que nenhum texto tenha servido de modelo: a exigência aparece na Constituição. Já a coincidência de numeração, ordem, conteúdo e de um lapso gramatical sem função normativa torna forte a hipótese de reaproveitamento de uma base de redação.",
+        "A comparação, porém, revela uma diferença decisiva. Em Deputado Irapuan Pinheiro, a Resolução nº 1 de 14 de março de 2024 mantém pelo menos um terço dos vereadores. O Regimento de Piquet Carneiro, na página 40, também usa um terço. Acopiara preserva o lapso e boa parte do desenho do procedimento, mas passa a exigir dois terços no caput. Não foi essa fração que apareceu nos dois textos anteriores examinados. O quadro deste capítulo permite conferir, sem depender da palavra da reportagem.",
+        "Usar um texto de referência não é por si só problema. Câmaras lidam com instituições semelhantes e podem aproveitar soluções já testadas. O trabalho que justifica uma revisão é saber o que cabe no Município, por que mudar determinado requisito e como a mudança conversa com o restante das suas normas. Aqui, a versão publicada deixou passar um sinal pequeno de falta de revisão e uma inconsistência grande de fiscalização. O lapso de linguagem não derruba uma CPI; a diferença entre um terço e dois terços pode barrá-la. É essa a ordem de importância.",
+        "O cotejo não identifica quem abriu primeiro um arquivo, qual documento serviu de matriz ou quando se escreveu “dois terços”. As duas regras de 2024 podem remontar a fonte comum. Para demonstrar cópia direta ou autoria da alteração seriam necessárias minutas datadas, emendas, controle de versões ou outro registro que esclarecesse a sequência. O que já se pode verificar é suficiente para cobrar explicação: o trecho de Acopiara se parece de maneira incomum com dois regimentos já públicos e mudou justamente a barreira que aqueles dois não elevaram.",
+        "A Lei Orgânica anterior de Acopiara já admitia a criação a pedido de um terço, no art. 24. O Regimento anterior também, no art. 62. A paginação do acervo municipal leva a essas regras nas páginas 17 e 18, respectivamente. Na legislação antiga, o leitor encontrava o mesmo número ao consultar o documento superior e o roteiro de funcionamento da Câmara. Não precisava escolher um artigo para proteger a minoria e outro para saber como o pedido seria recebido.",
+        "Em 2026, a Lei Orgânica deixou o terço em dois pontos; o novo Regimento preservou o terço na lista de competências e introduziu os dois terços no capítulo do procedimento. Portanto, não é correto dizer que a reforma da Lei Orgânica aumentou o quórum em todo o ordenamento municipal. A elevação está localizada. Ela aparece no art. 79 do novo Regimento, e se torna relevante pela remissão do art. 80. A distinção importa para localizar tanto o erro quanto a possibilidade de corrigi-lo.",
+        "O art. 88 acrescenta outro teste de leitura. Ele admite que um terço dos membros da Câmara protocole pedido fundamentado de prorrogação antes do fim do prazo. Prorrogar não é o mesmo que instaurar, e a regra de prorrogação não resolve por si o conflito da entrada. Mas o contraste é útil: a mesma seção reserva aos dois terços a primeira porta e volta a usar um terço numa fase posterior. Uma revisão do capítulo inteiro deve perguntar se essa diferença foi deliberada, em que termos e por qual fundamento.",
+        "Também é necessário distinguir o Regimento inteiro da resolução que o alterou depois. Em novembro houve uma intervenção pontual sobre outro tema. Nem a mudança de calendário então aprovada nem o simples fato de existir uma versão posterior do portal provam retificação do art. 79. Para afastar a divergência documentada seria preciso localizar o texto de uma correção formal, com seu próprio ato e data, ou identificar a fonte que estabeleceu interpretação aplicável antes de eventual correção. Nada disso pode ser suprido por uma declaração sem documento.",
+        "Uma CPI não é uma autorização para investigar a prefeitura inteira sem limite. O art. 58, § 3º, da Constituição vincula a abertura a um fato determinado e a prazo certo, além das assinaturas necessárias. O Regimento de Acopiara também situa a apuração na competência municipal. Num pedido sobre despesa pública, por exemplo, o contrato em questão, o período e a dúvida concreta ajudam a delimitar quais fatos e documentos a comissão procuraria. Um enunciado genérico sobre tudo que houve em uma gestão não cumpre essa mesma função.",
+        "No art. 79, o texto vai além da fração e indica o que deve constar do requerimento. Define a faixa de integrantes e fixa limite de 90 dias para o prazo inicialmente indicado, além de prever a indicação de testemunhas quando for o caso. São elementos diferentes. Reconhecer um terço como número suficiente não significa dispensar qualquer delimitação do objeto, ignorar competência ou admitir funcionamento sem prazo. O problema jurídico da fração não torna inútil o formulário inteiro.",
+        "Há ainda uma separação entre admissibilidade e mérito. No primeiro momento, a Presidência verifica se o pedido tem as condições previstas; no segundo, a comissão investiga se os fatos se confirmam e qual providência cabe. Exigir que os autores provem de saída a irregularidade que pretendem investigar esvaziaria esse trabalho; permitir uma comissão sem objeto acabaria no extremo oposto. A regra de ingresso precisa ser clara para rejeitar pedidos ineptos sem dar à maioria um poder de veto disfarçado.",
+        "É possível manter os controles substantivos e remover a barreira incompatível com a Lei Orgânica. Basta imaginar o mesmo requerimento avaliado em duas colunas: em uma, assinaturas, fato, prazo e competência; na outra, resultado posterior da investigação. Confundir essas colunas faz parecer necessário escolher entre dificultar todo pedido ou admitir qualquer um. Nada nas quatro páginas confrontadas exige essa escolha.",
+        "O efeito sobre quem mora no município começa com os documentos. Os arts. 84 e 85 do Regimento tratam de diligências, vistorias, exibição de documentos e depoimentos. Uma comissão que apure serviço municipal delimitado pode confrontar edital, ordem de execução, relatório de fiscalização e atesto, examinar o local e ouvir quem certificou a entrega. Isso não garante que a suspeita se confirme. Garante um método para verificar um fato sobre o qual prestação de contas, gravação de sessão ou nota pública podem ser incompletas.",
+        "Protocolar um pedido de acesso à informação também é uma forma de controle, mas procura registros existentes e não substitui todas as prerrogativas de investigação da Câmara. Um protocolo administrativo, uma audiência pública, um procedimento de tribunal de contas e uma CPI cumprem funções diferentes. O morador que encontrou uma inconsistência num contrato não depende da CPI para apontá-la. Ele perde, porém, uma via institucional útil se a Câmara impõe um limiar que seus próprios textos superiores não autorizam.",
+        "A atividade de coleta tem limites. A Constituição não torna uma comissão um tribunal criminal. Um relatório pode indicar o que foi confirmado e encaminhar conclusões às autoridades competentes; não condena ninguém nem retira automaticamente um mandato. A cassação tem procedimento próprio, e o Regimento reserva dispositivos diferentes às comissões processantes. Misturar os ritos faz a abertura da CPI parecer uma punição que ela não é e prejudica a compreensão do debate sobre a minoria.",
+        "Os controles continuam depois da abertura. A comissão é colegiada, documenta seus atos, trabalha com prazo e precisa avaliar as provas antes de concluir. É possível discordar de uma conclusão, apontar excesso em uma diligência ou cobrar providências previstas em lei. A disputa de hoje vem antes desses mecanismos: o que cinco, seis, sete ou oito vereadores podem fazer para que haja algo a examinar? Sem uma resposta uniforme, a Câmara põe a ambiguidade exatamente no início do processo.",
+        "A Constituição determina, no art. 29, que o município se rege por Lei Orgânica aprovada em dois turnos, com intervalo mínimo de dez dias e aprovação por dois terços da Câmara, observados os princípios constitucionais. Essa fração pertence à aprovação da Lei Orgânica, e não à abertura de CPI. Em Acopiara, a Lei Orgânica prevê a competência da Câmara para editar seu Regimento e fixa a cláusula específica de um terço para investigar. Uma mesma expressão matemática pode cumprir funções totalmente distintas em procedimentos diferentes.",
+        "A autonomia regimental é necessária. As regras internas regulam quem recebe documentos, como se nomeiam os membros e como se registram os depoimentos. Alterar a rotina de protocolo ou adaptar a organização de reuniões pode ser uma escolha genuinamente local. Criar uma exigência superior à da Lei Orgânica não é apenas organização. Muda quem tem capacidade de acionar uma competência que o texto de maior hierarquia delimitou expressamente. O local da mudança e a igualdade do objeto são centrais para a análise.",
+        "Um argumento possível é que a regra mais específica do art. 79 deveria reger o requerimento por ser o capítulo próprio das CPIs. A especialidade pode ajudar quando duas disposições de mesma hierarquia encontram meios de conviver. Aqui, ela não faz um artigo de resolução prevalecer sobre dois dispositivos da Lei Orgânica que tratam da mesma comissão. Tampouco explica por que a norma superior teria garantido cinco assinaturas para a Câmara usar nove no único caminho de instalação.",
+        "A interpretação que preserva a máxima compatibilidade é aplicar o terço da Lei Orgânica, reforçado pelo art. 3º do Regimento, e manter os demais passos válidos dos arts. 79 e 80. É uma leitura jurídica defensável, não anúncio de que a Presidência já a adotou. Uma posição formal e publicada poderia orientar o protocolo enquanto se avalia a alteração textual. A correção expressa tem vantagem adicional: ninguém precisaria interpretar uma remissão contraditória para descobrir se seu requerimento pode andar.",
+        "O caso de São Paulo oferece um teste de finalidade. Na ADI 3.619, julgada em 1º de agosto de 2006, o Supremo Tribunal Federal examinou normas da Assembleia Legislativa que mandavam submeter a constituição de CPI à discussão e à votação do plenário. O caminho tinha duas portas: obter as assinaturas de um terço e conseguir uma deliberação majoritária. A maioria do Supremo derrubou os dispositivos impugnados e tratou os requisitos constitucionais como vinculantes para as assembleias estaduais.",
+        "Os dois desenhos não são idênticos. O art. 79 de Acopiara não acrescenta nominalmente uma votação do plenário ao requerimento; exige de saída a adesão de dois terços dos membros. A consequência que permite comparar é a mesma: atingir um terço não basta e a criação pode depender de mais adesões que as exigidas pela Constituição. Em São Paulo, a segunda barreira aparecia na votação. Em Acopiara, ela foi colocada na contagem inicial.",
+        "A base constitucional não é que toda minoria tenha direito a abrir CPI só por querer. É que a fração qualificada pela Constituição conserva a possibilidade de investigar mesmo quando o bloco majoritário não concorda, desde que outros requisitos estejam satisfeitos. Se o resultado dependesse da maioria autorizar que seus atos ou os do Executivo fossem examinados, parte da função fiscalizadora ficaria entregue justamente ao grupo que a garantia serve para não tornar indispensável.",
+        "A decisão vale como fundamento para examinar o novo texto de Acopiara, não como notícia de que o Supremo invalidou o art. 79. O que a corte efetivamente julgou foram dispositivos paulistas. Para aplicar o raciocínio ao Município, importa observar precedentes municipais e a sua própria Lei Orgânica. É essa passagem do princípio geral ao caso local que permite uma crítica forte sem transformar uma análise jurídica em sentença já dada.",
+        "O Superior Tribunal de Justiça examinou um conflito municipal no RMS 23.618/AM. A Primeira Turma, sob relatoria do ministro Teori Albino Zavascki, julgou o recurso em 2 de dezembro de 2008 e publicou o acórdão em 11 de dezembro. Vereadores buscavam a investigação da aplicação de recursos que constavam do balanço da prefeitura. O ato questionado impedia que a comissão fosse instalada sem aprovação do plenário.",
+        "O STJ reconheceu que o modelo de instauração não pode perder, no plano municipal, a sua característica de direito da minoria. Assinaturas suficientes, fato determinado e temporariedade delimitam a prerrogativa. Uma exigência adicional de aprovação pela maioria acabaria transferindo a outro grupo a decisão sobre exercer ou não a fiscalização. É importante ler o inteiro teor a partir da situação concreta, e não atribuir ao STJ uma decisão abstrata a respeito de qualquer regra de qualquer município.",
+        "Esse precedente torna mais forte a contestação a Acopiara do que uma comparação feita apenas com o Congresso. Há uma Câmara Municipal, um pedido de investigação e uma trava além dos requisitos constitucionais. A diferença permanece: o processo amazonense tratava de submissão ao plenário; aqui se discute uma fração maior dentro do próprio Regimento. A jurisprudência sustenta a proteção do terço. O texto local permite demonstrar, adicionalmente, uma contradição com a Lei Orgânica publicada pela própria Câmara.",
+        "A pergunta editorial, portanto, não é se um vereador pode conseguir que algum tribunal obrigue sempre a instalação de qualquer CPI. É se a Presidência poderia negar exclusivamente pelo número de assinaturas um pedido que alcançou o terço, indicou fato determinado e prazo certo e trata de competência municipal. Os precedentes e os arts. 14 e 31 da Lei Orgânica dão razões concretas para responder que a exigência adicional é vulnerável. Não há, nesta apuração, um despacho de Acopiara submetido a julgamento nesses termos.",
+        "A Constituição cearense oferece um caso local de revisão de fração. Antes da Emenda Constitucional nº 133, de 5 de novembro de 2025, o art. 56 previa requerimento de pelo menos um quarto dos deputados. A emenda passou a exigir um terço, tal como o art. 58, § 3º, da Constituição Federal. A edição oficial da Assembleia registra tanto a redação atual quanto a origem da mudança. O parâmetro comparativo já estava disponível quando o Regimento de Acopiara foi publicado em setembro de 2026.",
+        "Os sentidos das mudanças são diferentes. No Ceará, a Assembleia saiu de um quarto para o terço do modelo federal. Em Acopiara, o art. 79 saiu da referência histórica de um terço e a elevou para dois terços, sem que a Lei Orgânica municipal acompanhasse a mudança. É impreciso argumentar que qualquer aumento é proibido só porque é aumento. Para saber se há incompatibilidade, pergunte de onde se saiu e a qual regra se chegou. A emenda estadual converge com a Constituição; o art. 79 local se afasta dela.",
+        "São Paulo também prevê um terço no art. 13, § 2º, da Constituição estadual, e Minas Gerais o faz no art. 60, § 3º. São exemplos verificáveis de coincidência entre textos estaduais e a regra federal. Não são levantamento de todas as unidades da federação. Seu valor aqui é ilustrar o funcionamento de um mesmo arranjo, com fato e tempo definidos, em instituições distintas. Para a obrigação de respeitar o modelo, o que pesa é a Constituição lida com os precedentes, não uma votação imaginária entre estados.",
+        "Também não seria exato tomar a emenda cearense como se ela alterasse diretamente a legislação de cada Câmara Municipal. A emenda mexeu no artigo que disciplina a Assembleia Legislativa. Acopiara tem norma própria e jurisprudência pertinente às câmaras. O contexto estadual oferece uma referência de adequação e um contraste verificável, não elimina a necessidade de a Câmara local revisar os seus próprios dispositivos.",
+        "No Diário Oficial de Acopiara, Jonathas Pinho Cavalcante aparece na página 22 como assessor jurídico da revisão da Lei Orgânica e na página 49 na assessoria técnica da reforma do Regimento. Os créditos permitem citá-lo pelo nome e dizer qual foi a função registrada em cada trabalho. A publicação identifica também Maria Simone Félix Gurgel Vieira na Presidência da Câmara, Sheila Regina Albuquerque Diniz na presidência da comissão especial e Denis Rodrigues Bastos na relatoria. São responsabilidades institucionais diferentes.",
+        "A comparação municipal traz um dado que seria errado resumir sem qualificar. Na página 4 do Regimento de Piquet Carneiro, Jonathas é creditado na assessoria ao grupo de trabalho. No material de Deputado Irapuan Pinheiro, o nome aparece nos créditos do Regimento associado à revisão da Lei Orgânica. Isso não autoriza afirmar que ele redigiu pessoalmente os arts. 79 das três cidades. Permite perguntar se a revisão em Acopiara examinou o capítulo em que a estrutura aparece reaproveitada e a fração se distancia dos demais textos.",
+        "Crédito técnico não substitui minuta com emendas identificadas. O nome da Mesa na promulgação tampouco indica qual integrante sugeriu cada frase. Para identificar autoria de uma alteração, o documento útil é a proposta ou emenda que a introduziu, acompanhada do parecer e da versão submetida a voto. Para verificar responsabilidade pela checagem final, interessa saber quem recebeu as versões consolidadas e que controles aplicou. Essas perguntas podem ser dirigidas à assessoria, à comissão e à Mesa segundo as suas funções, sem atribuir a nenhuma delas uma ação ainda não provada.",
+        "A crítica, com isso, não fica menor. A Câmara publicou dois critérios de abertura com assessoria técnica identificada, comissão instituída e tempo de debate. O que um revisor precisava perceber não era um efeito escondido em uma página rara de jurisprudência. Era a diferença entre os números que o próprio Legislativo imprimiu para o mesmo requerimento. A pergunta é quem confrontou as redações e que justificativa, se alguma, há para ter mantido as duas.",
+        "O Portal da Transparência registra pagamento nº 26110002 em 26 de novembro, no valor de R$ 13 mil, à Jonathas Pinho Sociedade Individual de Advocacia. O procedimento de contratação está no Portal Nacional de Contratações Públicas. O objeto é de assessoria jurídica geral. Assim, o pagamento é prova de que havia assessoria remunerada, mas não identifica uma nota discriminando quanto custou escrever a Lei Orgânica, o Regimento ou qualquer artigo em particular.",
+        "A conta que seria necessária para afirmar quanto a Câmara pagou exclusivamente pela reforma exige documentos diferentes. É preciso apresentar instrumento de contratação com esse objeto, uma composição discriminada da remuneração ou ordem específica que permita isolar o serviço. O fato de uma pessoa constar entre os créditos e sua sociedade receber pagamentos da Câmara não transforma o contrato inteiro em custo de uma única entrega. Também não se pode tratar o pagamento à pessoa jurídica como informação sobre quanto ela repassou a qualquer pessoa.",
+        "Na direção inversa, o caráter geral do contrato não afasta a obrigação institucional de revisar bem os textos. O que justifica a cobrança é a diferença entre o resultado demonstrado e a revisão que se espera quando a Casa reaproveita material jurídico. Uma entrega pode exigir cotejo de versões e checagem de remissões sem possuir rubrica financeira individual. A falta de preço destacado impede a manchete sobre quanto se pagou especificamente para copiar um regimento; não impede cobrar por que uma revisão com apoio remunerado devolveu cinco e nove como resposta ao mesmo pedido.",
+        "A distinção também afasta uma confusão de objeto. O contrato da gráfica para fazer os livros remunera diagramação, impressão e acabamento e não demonstra autoria da regra. O do Código de Ética remunera a elaboração e formalização de outro documento, assinado com fornecedor distinto. Nenhum deve ser somado à assessoria geral para dar um suposto preço único à revisão do art. 79. Quando contratos diferentes aparecem numa mesma sequência política, o leitor ganha informação ao saber o objeto de cada um, não ao receber uma soma que os documentos não sustentam.",
+        "A revisão da Lei Orgânica passou por audiências em 17 de março, 14 de abril e 6 de maio. A primeira teve gravação dividida em dois vídeos; as aberturas das seguintes ajudam a identificar a sequência de encontros. Os registros trazem assuntos como transporte ligado a associações rurais, prioridade de atendimento e pautas de assistência social. Eles mostram que houve discussão pública de problemas do município. Não mostram por si que os participantes examinaram cada artigo do Regimento ou aprovaram a fração de dois terços.",
+        "Para verificar se uma sugestão alterou um texto, o material audiovisual é apenas o primeiro passo. Ele mostra o que foi dito, por quem, em que contexto e em que ordem. A etapa documental compara a minuta disponível no dia, as contribuições registradas e o texto levado a votação. Uma alteração pode vir de emenda posterior, ter sido incorporada ainda em comissão ou existir numa minuta anterior àquela manifestação. Nenhuma dessas trajetórias pode ser assumida só porque as datas cabem no calendário.",
+        "O que faltaria encontrar, no caso da CPI, é a primeira redação local que usa dois terços; o parecer que comparou esse dispositivo com o terço já presente na Lei Orgânica; e a versão de cada texto que os vereadores se dispuseram a aprovar. Se o art. 79 já viesse assim desde a primeira minuta, a questão seria por que a incompatibilidade sobreviveu às etapas de revisão. Se mudou durante a tramitação, a emenda e o registro da sessão podem demonstrar quem fez a alteração e em que termos. Se a divergência apareceu apenas na publicação, o problema e a correção seriam de outra natureza.",
+        "Também não se deve usar outra polêmica sobre a votação da Lei Orgânica para tapar o buraco documental do art. 79. As duas normas têm processos diferentes, ainda que a reorganização tenha ocorrido no mesmo ciclo. Um placar relativo a uma proposição não certifica votos em outra. A reportagem registra a fração do ato publicado. Para atribuir responsabilidade pela alteração, vai precisar do histórico do ato que efetivamente contém a expressão divergente.",
+        "Em 10 de novembro, a Resolução 004/2026 alterou o art. 16 do Regimento para admitir antecipação excepcional da eleição da Mesa. O parágrafo permite fazê-lo a partir de 1º de outubro do segundo ano da legislatura, mediante requerimento da Presidência aprovado pelo plenário. É um exemplo documentado de que a Câmara voltou ao texto depois da promulgação original e escolheu tratar do calendário da sua direção.",
+        "O contraste com o art. 79 é objetivo. O ato posterior mexe no momento da eleição e não corrige a fração da CPI. É possível registrar que, naquela resolução, andou a mudança relativa à Mesa e não a harmonização do capítulo de fiscalização. Isso não significa dizer que ambas estavam na mesma pauta, que chegou a existir requerimento de correção ou que o calendário foi escolhido para impedir uma investigação. Alteração de prioridades observável e intenção não demonstrada merecem tratamentos diferentes.",
+        "A utilidade desse caso para o leitor está em mostrar que há um caminho de mudança normativa, e que o Regimento não ficou intocável depois de setembro. Uma resolução localizada pode atualizar um dispositivo sem reabrir tudo o que já foi discutido. Mas precisa deixar rastro: ato publicado, artigo alterado, versão atualizada e justificativa correspondente. A Câmara pode usar o mesmo nível de precisão para explicar por que o número da fiscalização não foi revisto no ato de novembro e se há providência específica prevista.",
+        "Se o Legislativo disser que o capítulo da CPI nunca foi prioridade daquele procedimento, a frase ainda não responde qual regra se aplica ou quando será corrigida. Se disser que o texto já foi harmonizado em outro ato, basta apontar esse ato e sua redação. Se disser que a inconsistência não produz efeito por prevalecer a Lei Orgânica, vale tornar pública essa interpretação sem deixar exigência literal contraditória no roteiro disponível ao cidadão. São respostas verificáveis, mais úteis que qualquer conjectura sobre uma disputa pela Mesa.",
+        "O primeiro documento deve ser o inteiro teor do pedido recebido, com data e identificação do protocolo. Se ele delimitar fato, prazo, matéria de competência do Município e tiver pelo menos cinco assinaturas válidas, a questão das frações estará posta. Uma resposta escrita deve separar cada requisito examinado. Até um despacho que rejeite por outro fundamento pode ser legítimo ou questionável por suas próprias razões; não servirá, sem mais, para provar que o número de nove foi utilizado.",
+        "Se a Presidência aplicar o terço e instalar a comissão, esse ato já esclarecerá como a Casa resolveu um caso concreto. Não apagará automaticamente a frase conflitante da resolução. Se exigir nove assinaturas, o despacho e suas razões serão a primeira prova de aplicação do art. 79 nos termos que esta reportagem discute. Se pedir complementação por falta de prazo ou por objeto indeterminado, a questão será diferente, e o fundamento precisa ser reproduzido com exatidão antes de se atribuir efeito à fração.",
+        "Os precedentes citados nasceram de conflitos com objeto delimitado. Uma eventual impugnação também dependeria do pedido, do ato da autoridade e das condições jurídicas correspondentes. Mandado de segurança tem regras próprias, inclusive quanto à prova documental e ao prazo, e não substitui a revisão editorial ou a correção da norma. A reportagem não trata uma análise em tese como autorização para protocolar uma medida ou como garantia de que seria concedida.",
+        "A própria Câmara pode agir antes de haver litígio. O art. 236 permite iniciativa de comissão nomeada, da Mesa ou de qualquer vereador e exige aprovação por maioria absoluta, que equivale a sete das 13 cadeiras. A proposta pode identificar a redação atual, a redação pretendida e o confronto com a Lei Orgânica. A comissão competente pode verificar as remissões, o efeito sobre pedidos já em tramitação e a divulgação do texto consolidado. Corrigir sem explicar o que mudou resolveria parte do risco jurídico, mas perderia a oportunidade de tornar o processo verificável para quem acompanha o Legislativo.",
+        "Uma errata é instrumento para acertar o que saiu errado em relação ao ato efetivamente aprovado. Se a versão votada já exigia dois terços, o problema não se resolve apresentando silenciosamente um arquivo com um terço como se sempre tivesse sido assim. A diferença entre erro de publicação e mudança da norma depende da versão autêntica, da ata e do texto promulgado. Essa conferência deve vir antes de escolher entre retificação, emenda ao Regimento ou explicação de como a Câmara interpretou o conflito.",
+        "Um teste documental curto teria evitado o problema sem precisar reescrever o Regimento inteiro. Coloque num quadro toda menção a CPI na Lei Orgânica, toda referência a assinaturas no Regimento, e marque em cada linha se ela trata de instauração, prorrogação, deliberação interna ou encaminhamento de conclusão. Confira também as remissões. O art. 80 deixaria de ser lido sozinho: sua referência apontaria precisamente para o ponto em que a incompatibilidade ganha efeito prático.",
+        "O mesmo roteiro ajuda a fiscalizar uma correção que venha a público. Compare a publicação oficial com o PDF disponível no site e verifique se as quatro páginas originalmente conflituosas continuam abertas no acervo histórico. Procure se houve atualização na versão consolidada e na cópia oferecida ao cidadão. Os livros impressos podem preservar um momento da legislação, mas é a versão oficial corrigida e identificada que permitirá saber qual norma a Câmara orienta aplicar.",
+        "A qualidade normativa não se mede contando quantos artigos ficaram mais bonitos. Mede-se, neste caso, verificando se o requerimento com o mesmo número de assinaturas recebe a mesma resposta independentemente de qual página foi aberta primeiro. Uma errata claramente motivada, uma resolução de reforma acompanhada de versão consolidada ou uma interpretação formal publicada são caminhos que podem ser conferidos. Uma troca de PDF sem identificação só acrescentaria outra divergência ao arquivo.",
+        "A primeira é de redação: em qual versão apareceu o limite de dois terços do art. 79? Quanto a versão votada e à versão promulgada, quais documentos permitem demonstrar que são idênticas? A pergunta ganha força porque o trecho acompanha a estrutura de dois regimentos anteriores, inclusive num lapso, mas muda a fração que eles mantiveram em um terço. Saber o que serviu de modelo auxilia a distinguir um aproveitamento com adaptação deliberada de um erro que ninguém detectou.",
+        "A segunda é de revisão: que parecer cotejou os arts. 14 e 31 da Lei Orgânica com os arts. 3º, 79 e 80 do Regimento? O que a assessoria técnica, a comissão e a Mesa registraram sobre esse conflito? Se o assunto não foi examinado, a conclusão editorial é que faltou uma checagem básica de coerência, não que o pagamento geral prove a autoria de uma redação específica. Se o assunto foi examinado, o parecer é a oportunidade de conhecer o fundamento adotado, e de compará-lo com os precedentes.",
+        "A terceira é de aplicação: qual seria a decisão da Presidência diante de um requerimento regular com cinco assinaturas? A Casa pode esclarecer a prática com parecer, retificação, orientação, projeto ou decisão identificável. Se já houve requerimento ou despacho, o conjunto relevante é pedido, protocolo e decisão, não só um relato posterior. Sem esses registros não há como dizer que o conflito já foi usado contra uma investigação, nem há razão para deixar a dúvida como se fosse inevitável.",
+        "A Câmara pode responder às três perguntas com a mesma transparência que se exige de quem pede uma CPI: identificar o fato, juntar os registros e circunscrever a discussão. Até aqui, a documentação já basta para constatar o seguinte: o Município mantém cinco assinaturas na Lei Orgânica e em um artigo do Regimento, mas imprime nove onde orienta a Presidência a examinar o pedido. Quem tem o dever de fiscalizar não deveria depender de descobrir qual das duas páginas valerá no dia em que resolver fazê-lo."
       ]
     },
     "recortes": [
@@ -215,7 +441,7 @@
         "legenda": "Art. 3º, XIII · um terço",
         "doc": "Diário Oficial dos Municípios nº 4062, 29/09/2026, p. 24",
         "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=24",
-        "apos": 1
+        "apos": 0
       },
       {
         "img": "/img/recortes/cpi-revisao/diario-p33.png",
@@ -229,14 +455,14 @@
         "legenda": "Lei Orgânica · art. 14, VIII",
         "doc": "Diário Oficial dos Municípios nº 4062, 29/09/2026, p. 4",
         "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=4",
-        "apos": 0
+        "apos": 1
       },
       {
         "img": "/img/recortes/cpi-revisao/diario-p6.png",
         "legenda": "Lei Orgânica · art. 31, § 3º",
         "doc": "Diário Oficial dos Municípios nº 4062, 29/09/2026, p. 6",
         "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=6",
-        "apos": 0
+        "apos": 1
       }
     ]
   },

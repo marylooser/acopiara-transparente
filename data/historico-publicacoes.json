@@ -2324,8 +2324,8 @@
     },
     "noticia/cpi-acopiara-cinco-nove-assinaturas": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T11:38:54-03:00",
-      "contentHash": "f167fc80fce7ece4948cb8a8145c9c7b5346c9dd9c53652c5a54692ceee0c245",
+      "updatedAt": "2026-12-20T13:36:18-03:00",
+      "contentHash": "e3864de7d8787e510ca7210bcc298d592c40a5f961ee8d8a916809b575127b11",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2337,6 +2337,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Confrontamos os quatro trechos do Diário, o procedimento do art. 80, os precedentes estadual e municipal e o objeto da Resolução 004/2026."
+          }
+        },
+        {
+          "at": "2026-12-20T13:36:18-03:00",
+          "description": "Ampliação investigativa da reportagem da CPI.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Acrescentamos o cotejo dos três regimentos, os créditos da assessoria e a explicação de como quatro assinaturas a mais afetam a fiscalização."
           }
         }
       ]
