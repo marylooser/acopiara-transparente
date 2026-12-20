@@ -2,8 +2,8 @@
   {
     "id": "cpi-acopiara-cinco-nove-assinaturas",
     "data": "2026-12-20",
-    "titulo": "Novo Regimento eleva de cinco para nove as assinaturas para abrir CPI em Acopiara",
-    "subtitulo": "A Lei Orgânica mantém um terço. No Regimento, um artigo exige dois terços e outro repete a regra antiga. O aumento, se aplicado, tira da minoria a capacidade de iniciar uma investigação.",
+    "titulo": "Lei Orgânica de Acopiara exige cinco assinaturas para abrir CPI. Na mesma edição, o Regimento pede nove",
+    "subtitulo": "O próprio Regimento aceita cinco assinaturas no art. 3º e exige nove no art. 79. Em uma Câmara de 13 vereadores, cinco poderiam bloquear a abertura de uma CPI mesmo se os outros oito assinassem.",
     "veiculo": "Diário Oficial, STF, STJ e assembleias legislativas",
     "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33",
     "cena": "Câmara Municipal",
@@ -13,7 +13,7 @@
       "Lei Orgânica",
       "Fiscalização"
     ],
-    "fato": "Com 13 vereadores, o Regimento anterior exigia cinco assinaturas para requerer uma CPI. O art. 79 do novo Regimento exige nove. A Lei Orgânica e outro artigo do próprio Regimento novo ainda fixam um terço.",
+    "fato": "Na página 24 do Diário Oficial de 29 de setembro, a Câmara de Acopiara diz que um terço dos vereadores pode requerer uma comissão de inquérito. Nove páginas adiante, quando o texto ensina como constituir a comissão, a exigência passa a dois terços. Os dois trechos fazem parte da mesma resolução, promulgada pela mesma Mesa.",
     "numeros": [
       {
         "n": "5",
@@ -36,153 +36,207 @@
       "rotulo": "Reportagem explicativa",
       "grupos": [
         {
-          "id": "mudanca",
-          "titulo": "O que mudou",
+          "id": "diario",
+          "titulo": "Duas contas para o mesmo pedido",
           "de": 0,
-          "ate": 1,
-          "quadros": [
-            0
-          ]
+          "ate": 0
         },
         {
-          "id": "efeitos",
-          "titulo": "Quem perde o poder de investigar",
+          "id": "parte-2",
+          "titulo": "Onde a exigência muda",
+          "de": 1,
+          "ate": 1
+        },
+        {
+          "id": "parte-3",
+          "titulo": "O que cinco vereadores podem pedir",
           "de": 2,
-          "ate": 3
+          "ate": 4
         },
         {
-          "id": "jurisprudencia",
-          "titulo": "A regra vale também para municípios?",
-          "de": 4,
-          "ate": 6
+          "id": "parte-4",
+          "titulo": "A garantia que vinha de antes",
+          "de": 5,
+          "ate": 5
         },
         {
-          "id": "estados",
-          "titulo": "O que dizem o Ceará e outros estados",
-          "de": 7,
-          "ate": 8
+          "id": "parte-5",
+          "titulo": "Até onde vai a autonomia da Câmara",
+          "de": 6,
+          "ate": 7
         },
         {
-          "id": "cobranca",
-          "titulo": "Por que a Câmara colocou dois terços?",
-          "de": 9,
+          "id": "parte-6",
+          "titulo": "O que os tribunais efetivamente decidiram",
+          "de": 8,
           "ate": 10
+        },
+        {
+          "id": "parte-7",
+          "titulo": "Três audiências, uma alteração posterior e a pergunta que ficou",
+          "de": 11,
+          "ate": 12
+        },
+        {
+          "id": "parte-8",
+          "titulo": "Quem assinou e o que o dinheiro comprova",
+          "de": 13,
+          "ate": 14
+        },
+        {
+          "id": "parte-9",
+          "titulo": "Se o pedido chegar amanhã",
+          "de": 15,
+          "ate": 16
+        },
+        {
+          "id": "parte-10",
+          "titulo": "O que a Câmara pode esclarecer",
+          "de": 17,
+          "ate": 18
         }
       ]
     },
-    "quadros_dados": [
-      {
-        "titulo": "A mesma Câmara, duas regras",
-        "linhas": [
-          [
-            "Norma",
-            "Fração",
-            "Em 13 cadeiras"
-          ],
-          [
-            "Regimento anterior, art. 62",
-            "1/3",
-            "5"
-          ],
-          [
-            "Lei Orgânica vigente, arts. 14, VIII, e 31, § 3º",
-            "1/3",
-            "5"
-          ],
-          [
-            "Regimento novo, art. 3º, XIII",
-            "1/3",
-            "5"
-          ],
-          [
-            "Regimento novo, art. 79",
-            "2/3",
-            "9"
-          ]
-        ]
-      }
-    ],
+    "quadros_dados": [],
     "documentos": [
       {
-        "t": "Regimento de 2012, art. 62",
-        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/2/regimento_interno__2012.cmacopiara.pdf#page=18"
+        "t": "Diário Oficial, p. 4",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=4"
       },
       {
-        "t": "Diário Oficial, art. 79, p. 33",
-        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+        "t": "Diário Oficial, p. 6",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=6"
       },
       {
-        "t": "Diário Oficial, art. 3º, XIII, p. 24",
+        "t": "Diário Oficial, p. 24",
         "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=24"
       },
       {
-        "t": "Lei Orgânica vigente, arts. 14 e 31",
-        "u": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+        "t": "Diário Oficial, p. 33",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+      },
+      {
+        "t": "Lei Orgânica anterior, p. 17",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/1/lei_organica__2012.cmacopiara.pdf#page=17"
+      },
+      {
+        "t": "Regimento anterior, p. 18",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/2/regimento_interno__2012.cmacopiara.pdf#page=18"
       },
       {
         "t": "Constituição Federal, art. 58, § 3º",
-        "u": "https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=58&abrirBase=CF"
+        "u": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm#art58"
       },
       {
-        "t": "STF, ADI 3.619/SP, inteiro teor",
+        "t": "STF, ADI 3.619/SP",
         "u": "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=ADI&numero=3619"
       },
       {
-        "t": "STJ, RMS 23.618/AM, Informativo 379",
-        "u": "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0379#page=6"
+        "t": "STJ, Informativo 379, pp. 5–6",
+        "u": "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0379#page=5"
       },
       {
-        "t": "Ceará, EC 133/2025, p. 1",
+        "t": "EC 133/2025, p. 1",
         "u": "https://doalece.al.ce.gov.br/storage_doalece/edicoes/dnPVo5W3AZ5wJyucprPwVQIlC1V4Rzw1SuSFjSq8/dnPVo5W3AZ5wJyucprPwVQIlC1V4Rzw1SuSFjSq8.pdf#page=1"
       },
       {
-        "t": "São Paulo, Constituição Estadual, art. 13, § 2º",
+        "t": "CE/SP, art. 13, § 2º",
         "u": "https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html"
       },
       {
-        "t": "Minas Gerais, Constituição Estadual, art. 60, § 3º",
-        "u": "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/"
+        "t": "17 de março",
+        "u": "https://www.youtube.com/watch?v=fZM1XPJtjJk&t=480"
       },
       {
-        "t": "Dossiê da reforma de Acopiara",
-        "u": "https://acopiaratransparente.com.br/caso/reforma-lei-organica-regimento-acopiara/"
+        "t": "14 de abril",
+        "u": "https://www.youtube.com/watch?v=uqos0enmVqg&t=180"
+      },
+      {
+        "t": "6 de maio",
+        "u": "https://www.youtube.com/watch?v=xlYVZN143lg&t=90"
+      },
+      {
+        "t": "Resolução 004/2026, art. 1º",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/2F6AD585"
+      },
+      {
+        "t": "Diário Oficial, p. 22",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=22"
+      },
+      {
+        "t": "Diário Oficial, p. 49",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=49"
+      },
+      {
+        "t": "Contrato geral, PNCP",
+        "u": "https://pncp.gov.br/app/editais/06748321000155/2025/1"
+      },
+      {
+        "t": "Pagamento de novembro",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?tab=pagamentos&exercicio=2026&mes=11&credor=JONATHAS"
+      },
+      {
+        "t": "Lei 12.016/2009, arts. 1º, 7º e 23",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm"
+      },
+      {
+        "t": "Constituição de Minas Gerais, art. 60, § 3º",
+        "u": "https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/"
       }
     ],
-    "perguntas": [
-      "Qual versão do projeto introduziu dois terços no art. 79?",
-      "Quem propôs a exigência e qual parecer técnico justificou a divergência?",
-      "Que regra a Mesa aplicará a um requerimento válido assinado por cinco vereadores?"
-    ],
+    "perguntas": [],
     "materia": {
-      "intro": "Cinco vereadores podiam requerer a abertura de uma Comissão Parlamentar de Inquérito (CPI) em Acopiara. Com o art. 79 do novo Regimento Interno, seriam necessários nove. A mudança cria uma barreira para a fiscalização e bate de frente com a nova Lei Orgânica, que conserva a exigência de um terço.",
+      "intro": "Na página 24 do Diário Oficial de 29 de setembro, a Câmara de Acopiara diz que um terço dos vereadores pode requerer uma comissão de inquérito. Nove páginas adiante, quando o texto ensina como constituir a comissão, a exigência passa a dois terços. Os dois trechos fazem parte da mesma resolução, promulgada pela mesma Mesa.",
       "fatos_editoriais": [
-        "O Regimento de 2012, no art. 62, exigia o apoio de pelo menos um terço dos vereadores. O Diário Oficial de 29 de setembro de 2026 publicou o novo Regimento com a exigência de dois terços no art. 79. Na Câmara de 13 cadeiras, a conta passa de cinco para nove assinaturas.",
-        "A divergência está nas próprias normas da Câmara. A Lei Orgânica conserva um terço nos arts. 14, VIII, e 31, § 3º. O art. 3º, XIII, do novo Regimento também prevê um terço. O problema não termina no art. 79: o artigo seguinte manda verificar os requisitos desse dispositivo no procedimento de criação.",
-        "CPI é uma investigação parlamentar sobre um fato específico por prazo determinado. Pode pedir documentos e colher depoimentos. Não condena ninguém nem cassa mandatos. Ao fim, o relatório pode ser encaminhado aos órgãos responsáveis pelas providências.",
-        "Se cinco vereadores quiserem investigar, o modelo de um terço permite que eles requeiram a CPI sem depender da maioria. Sob a regra de nove, essas mesmas cinco pessoas podem impedir a investigação apenas deixando de assinar, porque sobram oito. É essa a consequência prática da troca.",
-        "O art. 58, § 3º, da Constituição Federal exige três elementos: pedido assinado por um terço da Casa, fato determinado e prazo certo. Na ADI 3.619/SP, o STF considerou esse modelo de observância obrigatória nas assembleias estaduais. Derrubou dispositivos que transferiam ao plenário o poder de aprovar ou barrar a abertura.",
-        "No RMS 23.618/AM, o Superior Tribunal de Justiça aplicou a mesma proteção diretamente a uma Câmara Municipal. O tribunal reconheceu que, cumpridos os requisitos constitucionais, a minoria de um terço pode requerer a CPI sem aprovação do plenário. A autonomia para escrever um regimento não autoriza aumentar o número de assinaturas de modo a esvaziar esse direito.",
-        "Esses julgados sustentam a contestação do art. 79, que já diverge da Lei Orgânica local. Não são decisões sobre Acopiara. Não foi localizada recusa a um pedido de CPI baseada no artigo, nem ordem judicial suspendendo a sua aplicação.",
-        "A Constituição do Ceará passou de um quarto a um terço em novembro de 2025. A Emenda Constitucional 133 declarou o propósito de alinhar o texto estadual à Constituição Federal. Não se trata de o STF ter anulado o quórum antigo: a mudança veio pela emenda.",
-        "As constituições de São Paulo (art. 13, § 2º) e Minas Gerais (art. 60, § 3º) também adotam um terço. A coincidência entre textos ajuda a ilustrar o modelo; o fundamento da obrigatoriedade vem da Constituição e da jurisprudência, não da simples frequência da regra.",
-        "A Câmara precisa mostrar em qual versão da proposta apareceram os dois terços, quem propôs a mudança, se houve justificativa jurídica e que regra a Mesa pretende aplicar. Não foi localizada justificativa pública para a divergência.",
-        "Também não há base para afirmar que o artigo foi escrito para impedir uma CPI específica. O efeito possível é verificável no próprio número: pedir aos vereadores que fiscalizem sem dar a uma minoria os meios para começar torna a fiscalização dependente de quem já controla a maioria."
+        "A nova Lei Orgânica resolve a conta duas vezes. O art. 14, VIII, exige um terço para a Câmara criar a comissão. O art. 31, § 3º, repete a fração ao tratar das CPIs. Com 13 integrantes, o primeiro número inteiro que alcança um terço é cinco. Para atingir dois terços, são necessários nove.",
+        "O art. 3º, XIII, do novo Regimento acompanha a Lei Orgânica. O art. 79 muda a fração. E o art. 80 torna a divergência operacional: a Presidência deve examinar os requisitos “estabelecidos no artigo anterior” antes de nomear a comissão. É nessa passagem do pedido à instalação que uma exigência de quatro assinaturas extras pode decidir se os documentos serão investigados.",
+        "Um exemplo mostra o efeito. Cinco vereadores assinam um requerimento para apurar se um serviço municipal determinado foi entregue nas condições do contrato. Delimitam o fato, o prazo e a competência do município. Pela Lei Orgânica, atingiram o quórum. Pela leitura literal dos arts. 79 e 80 do Regimento, a Presidência poderia exigir mais quatro nomes. Mesmo se outros três vereadores assinassem, oito ainda seriam insuficientes.",
+        "Uma CPI é um instrumento de fiscalização do Legislativo. Os arts. 84 e 85 do Regimento preveem vistorias, levantamentos e diligências. A comissão pode confrontar o contrato com o recebimento, requisitar documentos e colher depoimentos. Seu relatório pode fundamentar providências do Ministério Público e de outros órgãos. Condenação criminal depende da Justiça. Cassação de mandato tem rito próprio, com acusação e defesa.",
+        "Um vereador pode apoiar a investigação e, depois de examinar as provas, concluir que o ato foi regular. Exigir nove assinaturas já na entrada dá a cinco parlamentares o poder prático de barrar o exame do fato apenas deixando de assinar. Até o corte desta apuração, não foi localizado requerimento concreto de CPI recusado em Acopiara por esse fundamento.",
+        "Na edição anterior da Lei Orgânica, o art. 24 já assegurava a criação a pedido de um terço. No Regimento anterior, o art. 62 também admitia requerimento com essa fração. O contraste decisivo está nos textos de setembro: a nova Lei Orgânica conservou essa garantia enquanto o novo Regimento passou a dizer duas coisas diferentes.",
+        "Cabe à Câmara definir o funcionamento de uma CPI e verificar se o requerimento identifica fato determinado, prazo e matéria de competência municipal. A Lei Orgânica tem hierarquia superior ao Regimento. Disciplinar o sorteio dos membros, como faz o art. 80, organiza a investigação. Elevar o quórum exigido pela norma superior muda quem pode iniciá-la.",
+        "Há uma leitura que preserva o restante do procedimento: aplicar o terço previsto na Lei Orgânica e no art. 3º do próprio Regimento, verificando os demais requisitos do art. 79. A expressão “dois terços”, contudo, continua impressa no dispositivo ao qual a Presidência é remetida. A correção expressa elimina a disputa antes que um requerimento dependa dela.",
+        "O art. 58, § 3º, da Constituição Federal prevê CPI por requerimento de um terço, para apurar fato determinado, por prazo certo. Na ADI 3.619/SP, julgada em 1º de agosto de 2006, o STF derrubou dispositivos do Regimento da Assembleia paulista que submetiam o requerimento a discussão e votação. Entendeu que o modelo vincula as assembleias estaduais. O julgamento não teve por objeto o município de Acopiara.",
+        "O precedente municipal é o RMS 23.618/AM. Vereadores buscavam investigar a aplicação de recursos que constavam no balanço de uma prefeitura. Em 2 de dezembro de 2008, a Primeira Turma do STJ deu provimento ao recurso. Entendeu que, satisfeitos os requisitos, submeter a instalação à aprovação da maioria retiraria da minoria a prerrogativa de fiscalizar. É a ligação jurídica mais direta com o problema de Acopiara.",
+        "No Ceará, o art. 56 da Constituição estadual admitia um quarto dos deputados. A Emenda Constitucional 133/2025 passou a exigir um terço. Em São Paulo, o art. 13, § 2º, também prevê um terço para a Assembleia. Em Acopiara, a garantia já consta da própria Lei Orgânica. A Constituição de Minas Gerais também prevê um terço para a Assembleia no art. 60, § 3º.",
+        "A revisão da Lei Orgânica passou por audiências em 17 de março, 14 de abril e 6 de maio. Em março há duas gravações do mesmo encontro. Na abertura de abril, a reunião é identificada como a segunda. Em maio, a abertura fala em última audiência. Os registros trazem pedidos sobre associações rurais, educação, inclusão e assistência social. Eles documentam participação pública. Falta a versão em que o quórum de nove foi introduzido e falta o parecer que explique a divergência. Seria indevido atribuir a troca a um participante dessas audiências.",
+        "A Câmara voltou a alterar o Regimento em 10 de novembro. A Resolução 004/2026 acrescentou um parágrafo ao art. 16 para permitir a antecipação excepcional da eleição da Mesa, a partir de 1º de outubro do segundo ano da legislatura, mediante requerimento da Presidência aprovado pelo plenário. O ato mudou o calendário da eleição e deixou intacta a redação do art. 79. Seu objeto não permite inferir por que o quórum da CPI permaneceu no texto.",
+        "O Diário Oficial identifica Maria Simone Félix Gurgel Vieira na Presidência da Câmara, Sheila Regina Albuquerque Diniz na presidência da comissão especial e Denis Rodrigues Bastos na relatoria. Jonathas Pinho Cavalcante aparece como assessor jurídico da reforma da Lei Orgânica e assessor técnico da reforma do Regimento. A Mesa promulgou os atos. O crédito de assessoria não identifica o autor do art. 79.",
+        "O portal da Câmara registra pagamento de R$ 13 mil em 26 de novembro à Jonathas Pinho Sociedade Individual de Advocacia, nº 26110002. O contrato tem por objeto a assessoria jurídica geral. Esse pagamento não individualiza o custo de elaboração das normas.",
+        "A Câmara pode corrigir o art. 79 pelo rito do art. 236 do Regimento. Se a Presidência negar um requerimento regular exclusivamente por falta de nove assinaturas, os vereadores atingidos podem avaliar mandado de segurança para impugnar a negativa concreta. O requerimento, o protocolo e o despacho permitem demonstrar o fundamento da recusa e a data da ciência.",
+        "A divergência publicada já justifica cobrar correção. Para afirmar obstrução em um caso concreto, seria preciso identificar o pedido e o despacho que a praticou. O fato comprovado hoje é mais preciso: Acopiara garante cinco assinaturas na sua norma superior e imprime nove justamente no procedimento que a Presidência é chamada a aplicar.",
+        "Em qual minuta surgiu a expressão “dois terços” do art. 79? Quem apresentou a redação ou a emenda, e em que data? Qual parecer comparou esse número com os arts. 14 e 31 da Lei Orgânica e com o art. 3º do próprio Regimento? A redação submetida a voto era idêntica à publicada?",
+        "Qual quórum a Presidência aplicaria hoje a um pedido regular com cinco assinaturas? Há interpretação formal, retificação ou projeto de correção? Algum pedido já recebeu despacho sobre esse tema? As respostas podem ser acompanhadas dos protocolos, versões e decisões, preservando os dados pessoais desnecessários."
       ]
     },
     "recortes": [
       {
-        "img": "/img/recortes/reforma-camara-2026/regimento-antigo.png",
-        "legenda": "O art. 62 do Regimento anterior exigia um terço.",
-        "doc": "Resolução 1/2012, p. 18",
-        "apos": 0,
-        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/normajuridica/2012/2/regimento_interno__2012.cmacopiara.pdf#page=18"
+        "img": "/img/recortes/cpi-revisao/diario-p24.png",
+        "legenda": "Art. 3º, XIII · um terço",
+        "doc": "Diário Oficial dos Municípios nº 4062, 29/09/2026, p. 24",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=24",
+        "apos": 1
       },
       {
-        "img": "/img/recortes/reforma-camara-2026/regimento-novo.png",
-        "legenda": "O art. 79 exige dois terços para criar CPI.",
-        "doc": "Diário Oficial nº 4062, p. 33",
-        "apos": 1,
-        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33"
+        "img": "/img/recortes/cpi-revisao/diario-p33.png",
+        "legenda": "Art. 79 · dois terços",
+        "doc": "Diário Oficial dos Municípios nº 4062, 29/09/2026, p. 33",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33",
+        "apos": 1
+      },
+      {
+        "img": "/img/recortes/cpi-revisao/diario-p4.png",
+        "legenda": "Lei Orgânica · art. 14, VIII",
+        "doc": "Diário Oficial dos Municípios nº 4062, 29/09/2026, p. 4",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=4",
+        "apos": 0
+      },
+      {
+        "img": "/img/recortes/cpi-revisao/diario-p6.png",
+        "legenda": "Lei Orgânica · art. 31, § 3º",
+        "doc": "Diário Oficial dos Municípios nº 4062, 29/09/2026, p. 6",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=6",
+        "apos": 0
       }
     ]
   },

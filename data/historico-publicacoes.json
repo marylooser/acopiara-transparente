@@ -2324,12 +2324,20 @@
     },
     "noticia/cpi-acopiara-cinco-nove-assinaturas": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T00:53:10-03:00",
-      "contentHash": "698db17e37a3d422c3ee5ec8a36e95124c4dbc951528684a35d573df946ba551",
+      "updatedAt": "2026-12-20T11:38:54-03:00",
+      "contentHash": "f167fc80fce7ece4948cb8a8145c9c7b5346c9dd9c53652c5a54692ceee0c245",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
           "description": "Primeira publicação."
+        },
+        {
+          "at": "2026-12-20T11:38:54-03:00",
+          "description": "Revisão documental da reportagem sobre CPIs.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Confrontamos os quatro trechos do Diário, o procedimento do art. 80, os precedentes estadual e municipal e o objeto da Resolução 004/2026."
+          }
         }
       ]
     },

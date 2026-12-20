@@ -551,3 +551,5 @@ tr.mais{display:none}.tscroll.aberta tr.mais{display:table-row}
 .materia-tematica .guia-quadro h3{font-size:20px;margin-bottom:var(--s2)}
 .materia-tematica .guia-limites{font-size:14px;color:var(--muted);border-left:2px solid var(--line);padding-left:var(--s2);margin:var(--s3) 0}
 @media(max-width:640px){.materia-tematica .guia-sumario{padding:var(--s2)}.materia-tematica .guia-sumario ol{grid-template-columns:1fr;gap:2px}.materia-tematica .guia-incisos{padding-left:2.8rem}.materia-tematica .guia-capitulo{margin-bottom:var(--s4)}}
+
+.cpi-conceito img{width:100%;height:auto}.cpi-conceito .cpi-escuro,[data-theme="dark"] .cpi-conceito .cpi-claro{display:none}[data-theme="dark"] .cpi-conceito .cpi-escuro{display:block}
