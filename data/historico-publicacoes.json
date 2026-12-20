@@ -2394,8 +2394,8 @@
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T14:17:05-03:00",
-      "contentHash": "a287f22f61ac3cb72eeaf51e9595adf1005bd1457aa8a5446817d612701b7ded",
+      "updatedAt": "2026-12-20T18:34:00-03:00",
+      "contentHash": "fbeb54da0aa09ada7c93f1f0a6698b57baa6cc06efd5ed5875635e1141443056",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2423,6 +2423,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "A discriminação agora explicita a soma condicional e o que os anexos públicos da dispensa demonstram. O custo total da solenidade permanece indeterminado."
+          }
+        },
+        {
+          "at": "2026-12-20T18:34:00-03:00",
+          "description": "Planilha e registros visuais no corpo da matéria.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Levamos a planilha para o início da reportagem, discriminamos os dois títulos, destacamos a soma condicional e mostramos os registros do Instagram e da contratação dentro do texto."
           }
         }
       ]

@@ -891,121 +891,127 @@
       "rotulo": "Reportagem investigativa",
       "grupos": [
         {
-          "id": "cap-1",
-          "titulo": "Três horas de imagens, uma pergunta em aberto",
+          "id": "planilha-estimativa-gastos",
+          "titulo": "Planilha da estimativa: o que está documentado e o que falta confirmar",
           "de": 0,
-          "ate": 3,
+          "ate": 2,
           "quadros": [
             0
           ]
         },
         {
+          "id": "cap-1",
+          "titulo": "Três horas de imagens, uma pergunta em aberto",
+          "de": 3,
+          "ate": 6
+        },
+        {
           "id": "cap-2",
           "titulo": "As datas que impedem uma soma apressada",
-          "de": 4,
-          "ate": 7
+          "de": 7,
+          "ate": 10
         },
         {
           "id": "cap-3",
           "titulo": "O que está dentro das 36 linhas",
-          "de": 8,
-          "ate": 12
+          "de": 11,
+          "ate": 15
         },
         {
           "id": "cap-4",
           "titulo": "A pista mais forte tem número de nota, mas não tem data de evento",
-          "de": 13,
-          "ate": 16
+          "de": 16,
+          "ate": 19
         },
         {
           "id": "cap-5",
           "titulo": "O contrato de R$ 16.354 compra capacidade de atendimento",
-          "de": 17,
-          "ate": 20
+          "de": 20,
+          "ate": 23
         },
         {
           "id": "cap-6",
           "titulo": "Uma bandeja, um cento e um litro não são a mesma medida",
-          "de": 21,
-          "ate": 24
+          "de": 24,
+          "ate": 27
         },
         {
           "id": "cap-7",
           "titulo": "Do pedido da cozinha ao atesto",
-          "de": 25,
-          "ate": 28
+          "de": 28,
+          "ate": 31
         },
         {
           "id": "cap-8",
           "titulo": "A inauguração tinha contrato próprio, e o objeto dizia para qual cerimônia",
-          "de": 29,
-          "ate": 32
+          "de": 32,
+          "ate": 35
         },
         {
           "id": "cap-9",
           "titulo": "O som que se ouve e o equipamento que permanece na Câmara",
-          "de": 33,
-          "ate": 36
+          "de": 36,
+          "ate": 39
         },
         {
           "id": "cap-10",
           "titulo": "Cerimonial, música e recepção: quem pôs a sessão de pé?",
-          "de": 37,
-          "ate": 40
+          "de": 40,
+          "ate": 43
         },
         {
           "id": "cap-11",
           "titulo": "Decoração, molduras e comendas: a prova precisa identificar o objeto",
-          "de": 41,
-          "ate": 44
+          "de": 44,
+          "ate": 47
         },
         {
           "id": "cap-12",
           "titulo": "A imagem que chegou ao público em 17 de dezembro",
-          "de": 45,
-          "ate": 48
+          "de": 48,
+          "ate": 51
         },
         {
           "id": "cap-13",
           "titulo": "Livros no palco, contrato fora da conta",
-          "de": 49,
-          "ate": 52
+          "de": 52,
+          "ate": 55
         },
         {
           "id": "cap-14",
           "titulo": "Pessoal e instalações: o que pode ter sido reaproveitado",
-          "de": 53,
-          "ate": 56
+          "de": 56,
+          "ate": 59
         },
         {
           "id": "cap-15",
           "titulo": "Uma conta que começa pela unidade certa",
-          "de": 57,
-          "ate": 60
+          "de": 60,
+          "ate": 63
         },
         {
           "id": "cap-16",
           "titulo": "Como reconstruir o protocolo sem inventar um rateio",
-          "de": 61,
-          "ate": 65
+          "de": 64,
+          "ate": 68
         },
         {
           "id": "cap-17",
           "titulo": "As respostas que permitiriam publicar um total",
-          "de": 66,
-          "ate": 69
+          "de": 69,
+          "ate": 72
         },
         {
           "id": "quadro-despesas-14",
           "titulo": "O que é possível somar na conta de 14 de dezembro",
-          "de": 70,
-          "ate": 72
+          "de": 73,
+          "ate": 75
         },
         {
           "id": "fornecedores-documentados",
           "titulo": "Quem aparece nos contratos e o que se sabe dos vínculos",
-          "de": 73,
-          "ate": 75,
+          "de": 76,
+          "ate": 78,
           "quadros": [
             1
           ]
@@ -1203,8 +1209,11 @@
       }
     ],
     "materia": {
-      "intro": "Ainda não é possível calcular o custo da solenidade. A última despesa lançada no recorte consultado é de 9 de dezembro. O valor do buffet está documentado, mas a referência à nota no portal não identifica o evento atendido.",
+      "intro": "R$ 20.602,44 em livros contratados, R$ 2.365 pagos por buffet que o portal não vincula à sessão e uma soma condicional de R$ 22.967,44. Esse cenário não é o custo da solenidade. A planilha abaixo separa as parcelas.",
       "fatos_editoriais": [
+        "A conta mais direta que os documentos permitem é a dos livros apresentados na sessão: foram contratados 18 exemplares da Lei Orgânica e 18 do Regimento, todos a R$ 572,29. São R$ 10.301,22 por título, ou R$ 20.602,44 no contrato da gráfica. O quadro separa esse valor contratado de um pagamento efetivamente localizado.",
+        "O portal registra R$ 2.365 pagos por buffet em 9 de dezembro, cinco dias antes da solenidade. A linha cita a NF 687, mas não identifica a data ou o evento atendido. Só se ficar demonstrado que todo esse buffet correspondeu à sessão é que a soma dos dois registros chega a R$ 22.967,44. Se apenas parte da nota estiver vinculada, a soma será outra.",
+        "Não entram nessa soma o contrato geral do buffet, a compra de som nem os gastos sem valor individualizado. Também não é correto chamar o cenário de total pago: o pagamento dos livros não foi localizado no conjunto consultado. O custo integral da cerimônia continua indeterminado.",
         "A Câmara Municipal de Acopiara transmitiu em 14 de dezembro a entrega de comendas, títulos de cidadão e exemplares das duas normas que acabara de reformar. O público pode acompanhar a abertura, ouvir os hinos e localizar as homenagens. Na prestação de contas há um caminho bem menos direto. A pesquisa por despesas de dezembro devolve pagamentos de buffet, material e outras atividades da Casa. O que não aparece nos registros examinados é a ligação entre uma entrega identificada e o valor correspondente àquela noite.",
         "Quanto custou a sessão? Ainda não é possível calcular. Essa resposta tem duas razões independentes. A última data de lançamento encontrada na exportação municipal é 9 de dezembro, cinco dias antes da solenidade. E mesmo uma despesa registrada depois do evento, se descrita apenas como serviço do mês, não resolveria a questão. É preciso saber o que foi solicitado para o dia 14, o que a Câmara recebeu, o que já estava à disposição da Casa e quanto custou o fornecimento efetivamente associado à sessão.",
         "Aos quatro minutos da transmissão, o cerimonial anuncia as comendas e os títulos. Aos 13 minutos, a presidência declara aberta a sessão solene. Aos 18min33, o anúncio passa para a entrega da Lei Orgânica e do Regimento Interno. Esses três momentos fixam o objeto da apuração. A edição dos livros tem contrato próprio. As honrarias podem ter sido produzidas em outro momento. A operação da sessão pode combinar trabalho de servidores com algum fornecimento externo. Será necessário identificar cada atividade antes de lhe atribuir um preço.",
@@ -1250,7 +1259,7 @@
         "Para saber quanto custaram as homenagens seria preciso começar pelos atos de concessão e pela quantidade de peças requisitadas. Ato que concede uma distinção prova a decisão da Câmara. O custo material depende de saber se houve placa, medalha, estojo, certificado ou outro suporte, se foi confeccionado para aquela sessão e qual foi a unidade de fornecimento. Se peças sem personalização já estivessem em estoque, uma despesa recente poderia abranger apenas gravação ou impressão. Não há documento examinado que permita escolher uma dessas hipóteses para todo o conjunto.",
         "A triagem dos contratos de 2026 encontrou um objeto que ilustra o risco da associação visual. O contrato 202604160001 trata de restauração de fotografias e confecção de ampliações de 30 por 40 centímetros, com molduras. Foi assinado em abril. “Moldura” é palavra que também poderia aparecer em uma requisição de homenagem, mas o objeto cadastrado tem finalidade própria. A reportagem não atribuiu ao dia 14 o valor desse contrato. Para vincular uma peça específica seria preciso identificá-la no pedido, no acervo da Casa e no documento de saída ou instalação.",
         "Com a decoração ocorre algo semelhante. Flores, mobiliário, elementos da ambientação e material de sinalização podem ser adquiridos, alugados, cedidos ou reaproveitados. A publicação institucional ajuda a situar a cerimônia, mas não discrimina propriedade, preço ou condição de uso. A prestação de contas poderia indicar em quais categorias houve aquisição nova, quais itens foram retirados do estoque e quais já compunham o plenário. Enquanto isso não estiver documentado, os objetos visíveis permanecem pistas sobre a execução do ato, e não parcelas financeiras confirmadas.",
-        "O registro da sessão e o reel institucional oferecem produtos diferentes. A transmissão permite situar um anúncio em um minuto determinado e acompanhar a sequência dos atos. A postagem do dia 17 reúne imagens das homenagens e apresenta um recorte posterior da ocasião. A imagem de capa reproduzida nesta reportagem recebe crédito da Câmara e é identificada pela data da publicação. Não se atribui ao quadro fixo o horário de uma fala que pertence a outro registro.",
+        "O registro da sessão e o reel institucional oferecem produtos diferentes. A transmissão permite situar um anúncio em um minuto determinado e acompanhar a sequência dos atos. A postagem do dia 17 reúne imagens das homenagens e apresenta um recorte posterior da ocasião. A capa do Reel reproduzida nesta reportagem recebe crédito da Câmara e é identificada pela data da publicação. Não se atribui ao quadro fixo o horário de uma fala que pertence a outro registro.",
         "Há trabalho de comunicação em produzir uma gravação, e há outro trabalho possível na seleção e edição de imagens para redes. Um mesmo contrato pode abranger os dois, um deles ou nenhum, se a produção estiver a cargo da equipe da Casa. Para apurar a despesa específica, o primeiro passo seria identificar a titularidade do equipamento e a responsabilidade pela operação. Depois viriam a ordem de cobertura, a descrição dos produtos entregues e a forma de remuneração. O fato de o vídeo estar disponível gratuitamente ao público não informa quanto custou produzi-lo.",
         "O contrato de abril, da inauguração, previa cobertura audiovisual. O seu objeto e as datas afastam o uso automático desse pacote para explicar a postagem de dezembro. A consulta aos registros de despesa do mês também não forneceu nota com histórico inequívoco de captação, edição ou transmissão da solenidade. Isso deixa aberta inclusive a possibilidade de serviço mensal, cuja fatura descreva várias atividades. A prova adequada, nesse caso, poderia estar no relatório de entregas que acompanha a fatura.",
         "Para quem lê, uma prestação de contas separaria transmissão ao vivo, armazenamento, edição de material posterior e eventual impulsionamento, indicando apenas o que de fato ocorreu. Se o canal institucional foi usado sem contratação adicional, essa informação pode ser documentada sem se arbitrar um preço por visualização. Quantidade de acessos, participação do público e finalidade institucional podem servir à avaliação do alcance da comunicação. Nenhum desses indicadores substitui o documento necessário para demonstrar desembolso.",
@@ -1289,54 +1298,83 @@
         "doc": "Instagram institucional da Câmara",
         "url": "https://www.instagram.com/reel/DhD-CmDyj-J/",
         "legenda": "Capa da publicação da Câmara de Acopiara em 17 de dezembro. A postagem reúne homenagens da sessão de 14 de dezembro. A imagem não identifica fornecedores nem destinatários de livros.",
-        "apos": 45
+        "apos": 3
       },
       {
         "img": "/img/recortes/reforma-camara-2026/encadernados-solenidade-14dez.webp",
         "legenda": "Duas pilhas de encadernados aparecem à esquerda, numa mesa distinta das placas e comendas. A imagem não permite ler os títulos nas capas ou identificar quem recebeu cada volume.",
         "doc": "Câmara Municipal de Acopiara / @camaradeacopiara. Foto 1 do carrossel de 20/12, solenidade de 14/12.",
         "url": "https://www.instagram.com/camaradeacopiara/p/DhK5J_NIPce/",
-        "apos": 46
+        "apos": 5
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/contrato-livros.png?v=2",
+        "legenda": "Cláusula do objeto: 18 volumes da Lei Orgânica e 18 do Regimento Interno.",
+        "doc": "Contrato 202612070001",
+        "apos": 52,
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/acabamento.png",
+        "apos": 53,
+        "legenda": "Recorte da página 1 do projeto básico da Câmara de Acopiara: a especificação descreve o acabamento editorial de luxo.",
+        "doc": "Câmara de Acopiara",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/26d01899-ab54-4c3d-9fec-d3b9378835f1/detalhe/"
       }
     ],
     "quadros_dados": [
       {
-        "titulo": "O que entra e o que não entra na conta de 14 de dezembro",
+        "titulo": "Valores que entram na estimativa e valores que ficam de fora",
         "linhas": [
           [
-            "Objeto",
-            "Valor no registro",
-            "Vínculo com a solenidade"
+            "Despesa ou registro",
+            "Valor",
+            "O que a fonte permite afirmar"
           ],
           [
-            "Solenidade de 14/12 — total apurável",
+            "Lei Orgânica: 18 × R$ 572,29",
+            "R$ 10.301,22",
+            "Parcela contratada da impressão."
+          ],
+          [
+            "Regimento Interno: 18 × R$ 572,29",
+            "R$ 10.301,22",
+            "Parcela contratada da impressão."
+          ],
+          [
+            "Subtotal dos livros (36 volumes)",
+            "R$ 20.602,44",
+            "Contratado. Os livros foram apresentados na sessão; a impressão é um contrato próprio."
+          ],
+          [
+            "Buffet: pagamento com referência à NF 687",
+            "R$ 2.365,00",
+            "Pago em 09/12. Evento atendido não identificado."
+          ],
+          [
+            "Cenário parcial: livros + buffet",
+            "R$ 22.967,44",
+            "Só se o pagamento inteiro do buffet corresponder à sessão. Não é total da solenidade nem total pago."
+          ],
+          [
+            "Buffet: contrato geral sob demanda",
+            "R$ 16.354,00",
+            "Fora da soma: contrato para vários eventos, não custo daquela noite."
+          ],
+          [
+            "Equipamentos de som da Câmara",
+            "R$ 55.500,00",
+            "Fora da soma: aquisição para uso da Câmara, não o preço da operação na sessão."
+          ],
+          [
+            "Cerimonial, decoração, honrarias, música e audiovisual",
+            "Não individualizado",
+            "Fora da soma por falta de valores com vínculo demonstrado."
+          ],
+          [
+            "Custo total de 14/12",
             "Indeterminado",
-            "Não foi localizado demonstrativo que discrimine entregas e valores da sessão."
-          ],
-          [
-            "Buffet Y.M.L., contrato geral sob demanda",
-            "R$ 16.354 contratados",
-            "Vigente no dia 14; o contrato não comprova consumo naquele dia."
-          ],
-          [
-            "Buffet Y.M.L., NF 687 referenciada no portal",
-            "R$ 2.365 pagos em 09/12",
-            "Pagamento demonstrado; evento atendido não identificado. Não somar ao valor do contrato."
-          ],
-          [
-            "Equipamentos de som, R.N.L. Costa",
-            "R$ 55.500 contratados",
-            "Compra de equipamento da Câmara; não é preço do som da solenidade."
-          ],
-          [
-            "Livros, E. T. de Medeiros",
-            "R$ 20.602,44 contratados",
-            "Produção dos 36 volumes. Apresentados na sessão; contrato separado."
-          ],
-          [
-            "Cerimonial, música, recepção, honrarias e audiovisual",
-            "Sem valores individualizados verificados",
-            "A gravação mostra atividades e entregas; não indica contratação, cachê, preço ou fornecedor de cada uma."
+            "Falta comprovar o vínculo e o valor das despesas específicas. Indeterminado não significa zero."
           ]
         ]
       },
