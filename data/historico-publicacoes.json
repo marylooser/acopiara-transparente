@@ -2394,8 +2394,8 @@
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T18:34:00-03:00",
-      "contentHash": "fbeb54da0aa09ada7c93f1f0a6698b57baa6cc06efd5ed5875635e1141443056",
+      "updatedAt": "2026-12-20T18:40:00-03:00",
+      "contentHash": "68b6f870f62f175311c60fa991fcc0fe7f929bb0716229c2cdeee922b70d329b",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2431,6 +2431,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Levamos a planilha para o início da reportagem, discriminamos os dois títulos, destacamos a soma condicional e mostramos os registros do Instagram e da contratação dentro do texto."
+          }
+        },
+        {
+          "at": "2026-12-20T18:40:00-03:00",
+          "description": "Planilhas item a item e comprovantes visuais da solenidade.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Discriminamos os seis itens do buffet, os 17 do som e os dois títulos impressos. Incluímos recortes dos contratos, do projeto de inauguração e uma transcrição visual do pagamento que menciona a NF 687. O custo de 14 de dezembro continua indeterminado."
           }
         }
       ]

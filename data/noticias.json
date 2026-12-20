@@ -933,7 +933,10 @@
           "id": "cap-6",
           "titulo": "Uma bandeja, um cento e um litro não são a mesma medida",
           "de": 24,
-          "ate": 27
+          "ate": 27,
+          "quadros": [
+            2
+          ]
         },
         {
           "id": "cap-7",
@@ -951,7 +954,10 @@
           "id": "cap-9",
           "titulo": "O som que se ouve e o equipamento que permanece na Câmara",
           "de": 36,
-          "ate": 39
+          "ate": 39,
+          "quadros": [
+            3
+          ]
         },
         {
           "id": "cap-10",
@@ -975,7 +981,10 @@
           "id": "cap-13",
           "titulo": "Livros no palco, contrato fora da conta",
           "de": 52,
-          "ate": 55
+          "ate": 55,
+          "quadros": [
+            4
+          ]
         },
         {
           "id": "cap-14",
@@ -1206,6 +1215,22 @@
       {
         "t": "PNCP: Dispensa 09.01.2026-12, documentos e itens do contrato de buffet",
         "u": "https://pncp.gov.br/app/editais/06748321000155/2026/11"
+      },
+      {
+        "t": "Extrato oficial do buffet",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/12/arquivos/1"
+      },
+      {
+        "t": "Extrato oficial da sonorização",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/17/arquivos/1"
+      },
+      {
+        "t": "Contrato assinado do som e discriminação dos 17 itens",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/17/arquivos/2"
+      },
+      {
+        "t": "Contrato assinado dos livros, tabela da p. 2",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/20/arquivos/2#page=2"
       }
     ],
     "materia": {
@@ -1248,10 +1273,10 @@
         "A justificativa da Câmara para o pacote integrado ajuda a entender o que deveria ser comparado. A página 1 do projeto da inauguração menciona coordenação, padronização, controle da execução e prevenção de fragmentação das contratações. Naquele caso havia um responsável por um conjunto delimitado de entregas. Para dezembro, os documentos consultados não permitem descrever estrutura equivalente. Poderia haver arranjo interno, partes de serviços continuados ou ordens específicas. O fato de os dois eventos terem microfone, público e locução não torna equivalentes seus custos.",
         "O contrato da inauguração serve, portanto, como exemplo documental e não como preço de referência da segunda cerimônia. Uma comparação séria exigiria identificar duração de montagem, local, itens cedidos pela Casa, número de profissionais externos, equipamentos instalados, serviços de recepção e produtos audiovisuais entregues. Sem esses dados, seria impossível dizer que em dezembro cabia gastar os mesmos R$ 38 mil, uma fração desse valor ou qualquer outro montante. A comparação que já se sustenta é de transparência: em abril, o objeto público permite identificar a destinação sem reconstruções indiretas.",
         "A compra de outubro tem outra finalidade. O contrato 202610140002, com R.N.L Costa, registra R$ 55.500 para equipamentos e materiais de sonorização destinados às necessidades da Câmara. O projeto básico da compra 16/2026 é suficientemente específico para distinguir uma instalação de uma locação de equipamentos para a sessão do dia 14. Nas três primeiras páginas aparecem itens de instalação fixa e componentes que podem ser movimentados conforme a necessidade do plenário.",
-        "Na lista estão quatro pares de alto-falantes de teto, cabo, amplificador, quatro caixas acústicas, mesa de som e suportes. Na página 3, o item 17 prevê instalação, configuração, integração e testes. O preço que remunera essas entregas não é diária de operador de som. Mesmo que um desses equipamentos tenha reproduzido o microfone de um vereador, a compra criou uma capacidade de uso que se estende a outras sessões. Contabilizar R$ 55.500 na noite de 14 de dezembro atribuiria ao evento um patrimônio de uso continuado.",
+        "Além das duas mesas de som, caixas, microfone e acessórios, o contrato assinado discrimina R$ 12.900 para instalação, configuração, integração e testes, com treinamento de servidores ou responsáveis indicados pela Câmara. Os outros 16 itens somam R$ 42.600. São parcelas dos mesmos R$ 55.500 do sistema: não são compra mais diária de operação, e não identificam despesa da solenidade de 14 de dezembro.",
         "A distinção vale também em sentido inverso. Equipamento próprio não dispensa necessariamente instalação provisória, operação, manutenção ou locação complementar. Pode ser que a Câmara tenha usado exclusivamente a estrutura já instalada; pode haver uma demanda extraordinária. Para separar as hipóteses, interessa verificar o recebimento do sistema, o local de instalação, o inventário dos bens e, para o dia específico, escala de operação ou ordem para serviço adicional. O contrato de outubro prova o objeto adquirido, não a identidade de cada aparelho utilizado na transmissão.",
         "Aos 14 minutos do vídeo há menção ao grupo musical; perto de 18 minutos, o cerimonial agradece pela execução dos hinos. Por volta de 1h19, a locução pede que seja acionada uma trilha em um computador. Esses registros documentam tarefas de sonorização efetivamente demandadas no recinto. A fala não permite dizer se o computador foi alugado, se o operador era servidor ou se a música implicou cachê. Um depoimento captado pelo sistema de som confirma que o sistema funcionou naquele trecho; é um recibo inadequado para qualquer uma dessas despesas.",
-        "A transmissão permite identificar a organização do ato. A abertura convoca a presidência, as pessoas são chamadas em momentos determinados e a locução coordena a entrega das distinções. No anúncio dos livros, a fala faz referência à secretária da Casa e ao cerimonialista. Isso documenta funções exercidas. Contratação de empresa especializada, designação de servidores e colaboração institucional podem produzir na tela uma cerimônia parecida. Cada hipótese, no entanto, deixaria uma documentação diferente.",
+        "A transmissão permite identificar a organização do ato. A abertura convoca a presidência, as pessoas são chamadas em momentos determinados e a locução coordena a entrega das distinções. No anúncio dos livros, a fala faz referência à secretária da Casa e ao cerimonialista. Isso documenta funções exercidas. Contratação de empresa especializada, designação de servidores e colaboração institucional podem produzir na tela uma cerimônia parecida. Cada hipótese, no entanto, deixaria uma documentação diferente. Neste bloco e no quadro da abertura, custos sem identificação pública ficaram como indeterminados, não como zero.",
         "Se houve empresa contratada, interessam escopo, ordem, equipe prevista e produto atestado. A nota pode dizer “serviços de cerimonial” e ainda ser insuficiente se não indicar dia e local ou a ordem correspondente. Se a execução ficou a cargo de servidores, interessam designação, escala e eventual remuneração extraordinária. O nome anunciado no microfone não demonstra vínculo empregatício, cachê, diária nem horas extras. A notícia não atribui remuneração a nenhuma das pessoas que aparecem no palco.",
         "Para a música há uma pergunta adicional. O agradecimento pela execução dos hinos identifica participação artística, mas não a origem do grupo ou o modo como a participação foi organizada. Uma apresentação pode ser feita por equipe municipal, convite sem cobrança, parceria com outra instituição ou contratação remunerada. Para demonstrar qual foi o caso, bastaria indicar convite ou requisição e, se aplicável, o termo de contratação e o registro da despesa. Inferir cachê pelo número de músicos ou estimar um valor médio local só criaria precisão aparente.",
         "A recepção também merece ser descrita por tarefas. Convidar homenageados, organizar a sequência de entradas, orientar o público e distribuir objetos são atividades que podem ser planejadas dias antes. Uma escala apenas da noite pode deixar de fora preparação interna; um contrato mensal de apoio pode incluir preparação sem fixar preço separado por evento. Se o valor não foi discriminado, o registro público pode explicar isso expressamente. Não é necessário transformar cada tarefa feita por um agente público em um gasto adicional fictício para reconhecer que ela demandou trabalho.",
@@ -1308,11 +1333,53 @@
         "apos": 5
       },
       {
-        "img": "/img/recortes/reforma-camara-2026/contrato-livros.png?v=2",
-        "legenda": "Cláusula do objeto: 18 volumes da Lei Orgânica e 18 do Regimento Interno.",
-        "doc": "Contrato 202612070001",
+        "img": "/img/recortes/reforma-camara-2026/solenidade-pagamento-nf687.webp",
+        "apos": 16,
+        "doc": "Exportação de pagamentos, Câmara Municipal",
+        "legenda": "Transcrição visual do lançamento 09120002: R$ 2.365 pagos em 9/12 e referência à NF 687. É a linha do portal, não a nota fiscal na íntegra; não identifica o evento atendido.",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&mes=12&export_parts=1&format=json&tab=pagamentos"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/solenidade-extrato-buffet.webp",
+        "apos": 20,
+        "doc": "PNCP, extrato do contrato 202609090001",
+        "legenda": "O extrato identifica R$ 16.354 para buffet conforme demanda da Câmara, não para uma sessão específica.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/12/arquivos/1"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/solenidade-buffet-p1.webp",
+        "apos": 24,
+        "doc": "PNCP, projeto básico da dispensa 09.01.2026-12, p. 1",
+        "legenda": "O projeto básico lista as seis unidades de compra e as quantidades globais. Não é o cardápio da solenidade.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/11/arquivos/2"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/solenidade-inauguracao-objeto.webp",
+        "apos": 32,
+        "doc": "PNCP, projeto básico da inauguração, p. 1",
+        "legenda": "O objeto identifica a inauguração da sede como outro evento. Seus R$ 38 mil não pertencem à conta de dezembro.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/4/arquivos/2"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/solenidade-extrato-som.webp",
+        "apos": 36,
+        "doc": "PNCP, extrato do contrato 202610140002",
+        "legenda": "O extrato registra R$ 55.500 para o sistema de som da Câmara, não para a operação na sessão.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/17/arquivos/1"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/solenidade-som-assinado-recorte-p3.webp",
+        "apos": 37,
+        "doc": "PNCP, contrato 202610140002, p. 3",
+        "legenda": "O item 17, de R$ 12.900, é instalação, configuração, integração e testes. Já integra os R$ 55.500.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/17/arquivos/2#page=3"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/solenidade-livros-tabela-valores.webp",
         "apos": 52,
-        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
+        "doc": "PNCP, contrato 202612070001, p. 2",
+        "legenda": "Recorte do contrato assinado: 18 exemplares por título, R$ 572,29 por volume e R$ 20.602,44 no total.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/20/arquivos/2#page=2"
       },
       {
         "img": "/img/recortes/reforma-camara-2026/acabamento.png",
@@ -1367,9 +1434,29 @@
             "Fora da soma: aquisição para uso da Câmara, não o preço da operação na sessão."
           ],
           [
-            "Cerimonial, decoração, honrarias, música e audiovisual",
+            "Inauguração da sede em abril",
+            "R$ 38.000,00",
+            "Fora da soma: outro evento, identificado no objeto do contrato."
+          ],
+          [
+            "Material de expediente: NF 7708",
+            "R$ 2.056,70 pagos",
+            "Fora da soma: material para atividades gerais. Nenhum vínculo com certificados da sessão demonstrado."
+          ],
+          [
+            "Cerimonial e recepção",
             "Não individualizado",
-            "Fora da soma por falta de valores com vínculo demonstrado."
+            "Não foi encontrado valor atribuído ao dia 14."
+          ],
+          [
+            "Decoração, honrarias e certificados",
+            "Não individualizado",
+            "As imagens mostram objetos e atividades; não demonstram os respectivos preços."
+          ],
+          [
+            "Música, operação de som e audiovisual",
+            "Não individualizado",
+            "A gravação confirma as atividades, não cachê, diária de operador ou custo de transmissão."
           ],
           [
             "Custo total de 14/12",
@@ -1400,6 +1487,207 @@
             "E. T. de Medeiros Ltda. — 59.268.240/0001-14",
             "Emanuel Torres de Medeiros, representante no contrato da gráfica e sócio-administrador no espelho do CNPJ consultado. O objeto é produzir livros.",
             "Consulta por CNPJ não retornou contratos no cadastro do Executivo."
+          ]
+        ]
+      },
+      {
+        "titulo": "Buffet: o que foi contratado para atender vários eventos",
+        "linhas": [
+          [
+            "Item",
+            "Quantidade",
+            "Valor unitário",
+            "Subtotal"
+          ],
+          [
+            "Torta de frango",
+            "60 unid.",
+            "R$ 56,60",
+            "R$ 3.396,00"
+          ],
+          [
+            "Salgados",
+            "70 centos",
+            "R$ 62,60",
+            "R$ 4.382,00"
+          ],
+          [
+            "Bolo comum",
+            "70 unid.",
+            "R$ 34,00",
+            "R$ 2.380,00"
+          ],
+          [
+            "Bolo de aniversário",
+            "20 unid.",
+            "R$ 135,00",
+            "R$ 2.700,00"
+          ],
+          [
+            "Refrigerante de 2 L",
+            "100 unid.",
+            "R$ 13,00",
+            "R$ 1.300,00"
+          ],
+          [
+            "Suco de fruta",
+            "120 litros",
+            "R$ 18,30",
+            "R$ 2.196,00"
+          ],
+          [
+            "Total contratado",
+            "—",
+            "—",
+            "R$ 16.354,00"
+          ]
+        ]
+      },
+      {
+        "titulo": "Som: os 17 itens do contrato da R.N.L. Costa",
+        "linhas": [
+          [
+            "Item",
+            "Quantidade",
+            "Valor unitário",
+            "Subtotal"
+          ],
+          [
+            "Alto-falantes de teto",
+            "4 pares",
+            "R$ 790,00",
+            "R$ 3.160,00"
+          ],
+          [
+            "Cabo bicolor",
+            "200 unid.",
+            "R$ 8,00",
+            "R$ 1.600,00"
+          ],
+          [
+            "Amplificador",
+            "1 unid.",
+            "R$ 2.900,00",
+            "R$ 2.900,00"
+          ],
+          [
+            "Caixa acústica",
+            "4 unid.",
+            "R$ 3.900,00",
+            "R$ 15.600,00"
+          ],
+          [
+            "Mesa de som digital",
+            "1 unid.",
+            "R$ 8.900,00",
+            "R$ 8.900,00"
+          ],
+          [
+            "Suporte para caixa vertical",
+            "4 unid.",
+            "R$ 295,00",
+            "R$ 1.180,00"
+          ],
+          [
+            "Tripé para caixa",
+            "2 unid.",
+            "R$ 230,00",
+            "R$ 460,00"
+          ],
+          [
+            "Microfone com fio",
+            "1 unid.",
+            "R$ 250,00",
+            "R$ 250,00"
+          ],
+          [
+            "Mesa de som de 6 canais",
+            "1 unid.",
+            "R$ 1.980,00",
+            "R$ 1.980,00"
+          ],
+          [
+            "Retorno sem fio duplo",
+            "1 unid.",
+            "R$ 1.980,00",
+            "R$ 1.980,00"
+          ],
+          [
+            "Régua de tomadas",
+            "1 unid.",
+            "R$ 690,00",
+            "R$ 690,00"
+          ],
+          [
+            "Cabo de microfone",
+            "100 unid.",
+            "R$ 8,50",
+            "R$ 850,00"
+          ],
+          [
+            "Plug XLR fêmea",
+            "24 unid.",
+            "R$ 20,00",
+            "R$ 480,00"
+          ],
+          [
+            "Plug XLR macho",
+            "24 unid.",
+            "R$ 20,00",
+            "R$ 480,00"
+          ],
+          [
+            "Plug RCA",
+            "2 unid.",
+            "R$ 20,00",
+            "R$ 40,00"
+          ],
+          [
+            "Case rack",
+            "1 unid.",
+            "R$ 2.050,00",
+            "R$ 2.050,00"
+          ],
+          [
+            "Instalação, configuração, integração e testes",
+            "1 serviço",
+            "R$ 12.900,00",
+            "R$ 12.900,00"
+          ],
+          [
+            "Total contratado",
+            "—",
+            "—",
+            "R$ 55.500,00"
+          ]
+        ]
+      },
+      {
+        "titulo": "Livros: tiragem, preço por exemplar e subtotal por título",
+        "linhas": [
+          [
+            "Item",
+            "Quantidade",
+            "Valor unitário",
+            "Subtotal"
+          ],
+          [
+            "Lei Orgânica",
+            "18 exemplares",
+            "R$ 572,29",
+            "R$ 10.301,22"
+          ],
+          [
+            "Regimento Interno",
+            "18 exemplares",
+            "R$ 572,29",
+            "R$ 10.301,22"
+          ],
+          [
+            "Total contratado",
+            "—",
+            "—",
+            "R$ 20.602,44"
           ]
         ]
       }
