@@ -370,6 +370,13 @@ window.EDITORIAL_IMAGES = {
     }
   },
   "noticias": {
+    "cpi-acopiara-cinco-nove-assinaturas": {
+      "src": "img/editorial/cpi/quorum-cpi-claro.webp",
+      "width": 1250,
+      "height": 625,
+      "alt": "Ilustração editorial sobre a divergência no número de assinaturas para abrir uma CPI",
+      "nightSrc": "img/editorial/cpi/quorum-cpi-escuro.webp"
+    },
     "repasses-estradas-vicinais-2026": {
       "src": "img/editorial/noticia-repasses-estradas-vicinais-2026.webp",
       "width": 1774,
