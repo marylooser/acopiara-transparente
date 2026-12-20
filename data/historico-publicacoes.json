@@ -2343,12 +2343,20 @@
     },
     "noticia/livros-camara-acopiara-572-reais-exemplar": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T00:53:10-03:00",
-      "contentHash": "791bd73381324ea0b4e9c42202071826a34ca49d623e751f121804c3c1536fc8",
+      "updatedAt": "2026-12-20T12:43:00-03:00",
+      "contentHash": "cfbc8c38414363224d3dfe2fa7cb749191a36875e5bebab6b5532755450a20ba",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
           "description": "Primeira publicação."
+        },
+        {
+          "at": "2026-12-20T12:43:00-03:00",
+          "description": "Revisão documental da compra dos livros.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Ampliamos a reportagem com o aviso da dispensa, as condições de recebimento, o cadastro estadual de escolas e o alcance da consulta aos pagamentos."
+          }
         }
       ]
     },

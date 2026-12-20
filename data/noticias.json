@@ -243,8 +243,8 @@
   {
     "id": "livros-camara-acopiara-572-reais-exemplar",
     "data": "2026-12-20",
-    "titulo": "Câmara de Acopiara contrata 36 livros da reforma a R$ 572,29 por exemplar",
-    "subtitulo": "Contrato de R$ 20.602,44 reúne diagramação, impressão e acabamento. A Câmara anunciou a entrega em solenidade, mas os registros consultados não mostram a destinação de cada cópia nem o pagamento à gráfica.",
+    "titulo": "Câmara contratou 36 livros a R$ 572,29 cada. Como verificar a remessa da Lei Orgânica?",
+    "subtitulo": "O contrato inclui preparação gráfica e encadernação artesanal. A Lei Orgânica prevê remessa gratuita a escolas municipais e entidades da sociedade civil.",
     "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
     "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf",
     "cena": "Câmara Municipal",
@@ -253,7 +253,7 @@
       "Contratos",
       "Transparência"
     ],
-    "fato": "Contrato de R$ 20.602,44 reúne diagramação, impressão e acabamento. A Câmara anunciou a entrega em solenidade, mas os registros consultados não mostram a destinação de cada cópia nem o pagamento à gráfica.",
+    "fato": "A Câmara de Acopiara contratou a E. T. de Medeiros Ltda. por R$ 20.602,44 para produzir 18 exemplares da Lei Orgânica e 18 do Regimento Interno. O contrato informa o preço de levar os dois textos ao papel. Os registros de envio permitiriam verificar como a distribuição ocorreu.",
     "numeros": [
       {
         "n": "R$ 572,29",
@@ -276,22 +276,94 @@
       "rotulo": "Reportagem investigativa",
       "grupos": [
         {
-          "id": "bloco-1",
-          "titulo": "Quanto custa cada exemplar",
+          "id": "cap-1",
+          "titulo": "Do Diário Oficial à encomenda",
           "de": 0,
-          "ate": 1
+          "ate": 4
         },
         {
-          "id": "bloco-2",
-          "titulo": "Para quem foram os exemplares?",
-          "de": 2,
-          "ate": 3
+          "id": "cap-2",
+          "titulo": "Dois títulos comprados em um lote",
+          "de": 5,
+          "ate": 9
         },
         {
-          "id": "bloco-3",
-          "titulo": "Para onde deveria ir o dinheiro?",
-          "de": 4,
-          "ate": 5
+          "id": "cap-3",
+          "titulo": "O acabamento que a Câmara especificou",
+          "de": 10,
+          "ate": 13
+        },
+        {
+          "id": "cap-4",
+          "titulo": "A formação do preço de referência",
+          "de": 14,
+          "ate": 19
+        },
+        {
+          "id": "cap-5",
+          "titulo": "Quando o menor preço pode ser recusado",
+          "de": 20,
+          "ate": 23
+        },
+        {
+          "id": "cap-6",
+          "titulo": "O documento que comprova capacidade não é um orçamento",
+          "de": 24,
+          "ate": 27
+        },
+        {
+          "id": "cap-7",
+          "titulo": "Quanto custaria atender à mesma necessidade?",
+          "de": 28,
+          "ate": 34
+        },
+        {
+          "id": "cap-8",
+          "titulo": "O que os dois Poderes devem distribuir",
+          "de": 35,
+          "ate": 37
+        },
+        {
+          "id": "cap-9",
+          "titulo": "O que a lista do Conselho de Educação permite contar",
+          "de": 38,
+          "ate": 50
+        },
+        {
+          "id": "cap-10",
+          "titulo": "Dois dias a partir de qual documento?",
+          "de": 51,
+          "ate": 55
+        },
+        {
+          "id": "cap-11",
+          "titulo": "Quem fiscaliza a edição e o que deve registrar",
+          "de": 56,
+          "ate": 60
+        },
+        {
+          "id": "cap-12",
+          "titulo": "Quem podia executar e como se apuraria uma substituição",
+          "de": 61,
+          "ate": 63
+        },
+        {
+          "id": "cap-13",
+          "titulo": "O anúncio na cerimônia de dezembro",
+          "de": 64,
+          "ate": 67
+        },
+        {
+          "id": "cap-14",
+          "titulo": "Quando entraria em cena uma compensação por atraso",
+          "de": 68,
+          "ate": 71
+        },
+        {
+          "id": "cap-15",
+          "titulo": "Até onde vai a consulta aos pagamentos",
+          "de": 72,
+          "ate": 76
         }
       ]
     },
@@ -313,7 +385,7 @@
         "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=1113"
       },
       {
-        "t": "Destinatários anunciados, 23 min 19 s",
+        "t": "Referência geral na sessão, 23min19",
         "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=1399"
       },
       {
@@ -327,24 +399,115 @@
       {
         "t": "Quanto custou a sessão?",
         "u": "https://acopiaratransparente.com.br/noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro/"
+      },
+      {
+        "t": "Disposições transitórias, art. 2º",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=22"
+      },
+      {
+        "t": "Aviso de contratação direta",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/20/arquivos/1"
+      },
+      {
+        "t": "Projeto básico, itens 1 a 11",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/20/arquivos/2"
+      },
+      {
+        "t": "CEE, escolas credenciadas",
+        "u": "https://cap.cee.ce.gov.br/relatorios/portal/educacao-basica/credenciadas/"
+      },
+      {
+        "t": "Inep, Catálogo de Escolas",
+        "u": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/inep-data/catalogo-de-escolas"
+      },
+      {
+        "t": "Prefeitura, diretório de unidades da educação",
+        "u": "https://www.acopiara.ce.gov.br/unidadeeducacao.php"
       }
     ],
     "materia": {
-      "intro": "Contrato de R$ 20.602,44 reúne diagramação, impressão e acabamento. A Câmara anunciou a entrega em solenidade, mas os registros consultados não mostram a destinação de cada cópia nem o pagamento à gráfica.",
+      "intro": "A Câmara de Acopiara contratou a E. T. de Medeiros Ltda. por R$ 20.602,44 para produzir 18 exemplares da Lei Orgânica e 18 do Regimento Interno. O contrato informa o preço de levar os dois textos ao papel. Os registros de envio permitiriam verificar como a distribuição ocorreu.",
       "fatos_editoriais": [
-        "Em 7 de dezembro de 2026, a Câmara de Acopiara contratou a E. T. de Medeiros Ltda. para produzir dois volumes da reforma legislativa. São 18 cópias da Lei Orgânica e 18 do Regimento Interno. Cada exemplar consta por R$ 572,29: R$ 10.301,22 por título e R$ 1.144,58 pelo par.",
-        "Os R$ 572,29 são o preço unitário do pacote, não o custo isolado da impressão. O contrato inclui preparação gráfica, diagramação, impressão, encadernação e acabamento. Sem orçamento detalhado por etapa e cotações comparáveis, não se pode afirmar que apenas a impressão custou esse valor, nem concluir sobrepreço.",
-        "No registro oficial da solenidade de 14 de dezembro, o cerimonial anuncia a entrega e cita vereadores e população. O perfil institucional da Câmara publicou imagens da cerimônia, que também incluiu títulos e comendas. A aparição de uma pessoa nas imagens, ou mesmo o recebimento de uma homenagem, não demonstra que ela recebeu um livro.",
-        "Não foi localizada relação nominal da entrega, termo de recebimento das 36 unidades ou registro de pagamento à contratada no recorte consultado. Para identificar quantas cópias ficaram com a Câmara, quais foram para vereadores e onde o cidadão pode consultar as demais, são necessários inventário, lista de distribuição ou ata de entrega.",
-        "O dinheiro é do orçamento da Câmara, não uma verba de escola ou posto de saúde que a Câmara pudesse transferir por decisão simples. A pergunta é se a despesa do Legislativo foi proporcional ao acesso que entrega: os textos já estavam no Diário Oficial e podiam ser republicados digitalmente, com busca, acessibilidade e download. A Câmara poderia justificar uma tiragem enxuta com exemplares de consulta pública e demonstrar por que esse acabamento e esse valor eram necessários.",
-        "A contratação deve ser separada do custo da solenidade e da assessoria jurídica geral. O contrato comprova compromisso de R$ 20.602,44. Nota fiscal, liquidação e pagamento respondem perguntas diferentes e não foram substituídos por foto da entrega."
+        "O contrato 202612070001, de 7 de dezembro, decorre da dispensa eletrônica 11.25.2026-20. Cada título responde por R$ 10.301,22. O preço unitário inclui preparação gráfica, diagramação, impressão, encadernação, acabamento e fornecimento. A encomenda trata de normas já promulgadas em setembro.",
+        "A promulgação foi em 28 de setembro e a publicação em 29 de setembro. A norma já podia ser consultada antes da escolha da gráfica. Quem procura o custo da redação da lei encontrará aqui um contrato com objeto diferente: transformar dois textos existentes em livros para manuseio e consulta. O preço da edição não mede o trabalho da comissão legislativa.",
+        "O aviso indica julgamento das propostas em 4 de dezembro, às 8h30. O catálogo do PNCP registra a inclusão do aviso e de seus dois anexos nessa mesma data, às 10h31. O horário de inclusão no portal federal não informa quando o aviso ficou disponível na plataforma local. Para reconstituir o prazo de participação seriam necessários os registros de abertura e encerramento do recebimento de propostas.",
+        "A assinatura ocorreu em 7 de dezembro. No dia 14, a cerimônia entrou no registro audiovisual da Câmara. O PNCP registra a publicação do contrato em 16 de dezembro, com vigência de 7 a 31 daquele mês. Em 20 de dezembro foi consultada a despesa municipal. Cada data responde a uma pergunta diferente: a divulgação federal do contrato, por exemplo, não determina quando a gráfica entregou os livros.",
+        "Há dois identificadores federais úteis para o leitor que refaz a consulta. O da compra termina em 1-000020/2026 e reúne o aviso, as especificações e a minuta. O do contrato termina em 2-000020/2026 e identifica a empresa que assumiu a obrigação. Ambos começam com o CNPJ da Câmara, 06748321000155. Procurar o resultado da seleção apenas na página do contrato deixa de fora as regras vistas pelos proponentes. Tomar a minuta anexada à compra como se fosse o instrumento assinado produz o erro inverso: atribui valor definitivo a campos que ainda poderiam estar em branco.",
+        "O aviso abre o processo administrativo 00001.20261117/0001-48. Adota menor preço por lote e descreve a modalidade eletrônica como “sem disputa”. A unidade em que os fornecedores concorrem é o lote inteiro. A tabela, entretanto, conserva dois itens. Isso permite ao fiscal conferir separadamente os exemplares da Lei Orgânica e os do Regimento mesmo que haja apenas um fornecedor.",
+        "No item da Lei Orgânica, 18 unidades a R$ 572,29 totalizam R$ 10.301,22. O Regimento tem a mesma quantidade e subtotal. Um conjunto com os dois títulos custa R$ 1.144,58. A compra inteira contém 18 conjuntos possíveis. O contrato define quantidades de volumes; montar pares e destiná-los às mesmas pessoas seria uma decisão de distribuição que precisa de registro próprio.",
+        "O extrato identifica a dotação de gerenciamento e manutenção das atividades gerais do Legislativo e o elemento 33903000, material de consumo. A classificação permite procurar a despesa no orçamento da Câmara. Não identifica escola, biblioteca ou gabinete que tenha recebido um exemplar. Também não transforma o preço dos livros no custo de uma solenidade.",
+        "O fundamento indicado no projeto básico é a dispensa por valor do art. 75, II, da Lei 14.133. A Câmara invoca o custo administrativo de realizar uma licitação e registra, no item 4.1, limite de R$ 65.492,11 para a hipótese que utiliza. O valor do lote está abaixo do limite citado. Essa comparação responde à justificativa apresentada para a modalidade. Não demonstra que R$ 572,29 era o melhor preço para cada livro. A modalidade escolhida e a vantagem econômica do objeto são verificações diferentes, e a pesquisa de mercado continua sendo relevante mesmo quando a dispensa por valor é cabível.",
+        "A cláusula 1.2 do instrumento assinado vincula o contrato ao aviso e à proposta vencedora independentemente de transcrição. A cláusula 1.3 repete os dois títulos e respectivos preços. O item 3.2 acrescenta um detalhe relevante para comparações: o preço cobre frete, seguro, taxa de administração e demais despesas ordinárias diretas e indiretas. Uma cotação para retirada no balcão, ainda que ofereça a mesma encadernação, não reproduz o objeto econômico do contrato. O termo não individualiza quanto do preço corresponde ao transporte. A previsão também não identifica o destino final dos exemplares após o recebimento pela Câmara.",
+        "O projeto básico especifica encadernação artesanal e “acabamento editorial de luxo”. A Câmara justifica a escolha pelo manuseio, conservação e divulgação. O valor homologado coincide com a estimativa até o centavo. Quais propostas para a mesma tiragem, capa e preparação sustentaram esse preço? A apuração não identificou contratação suficientemente semelhante para afirmar sobrepreço.",
+        "A primeira página do projeto básico põe lado a lado duas escolhas. Na tabela, os dois itens exigem preparação gráfica, diagramação, impressão e encadernação artesanal de padrão superior, com “acabamento editorial de luxo”. No item 1.3, a Administração declara que o objeto não se enquadra como bem de luxo segundo regulamento interno. Uma expressão descreve o acabamento solicitado à gráfica; a outra registra uma classificação administrativa. Para avaliar essa classificação seria preciso conhecer os critérios do regulamento e a motivação aplicada ao caso.",
+        "O contraponto está no item 3.1. A Câmara fala em conservação, melhores condições de consulta e manuseio, padronização das consultas e acesso de vereadores, servidores e demais interessados. Livros consultados repetidamente podem justificar encadernação resistente. Para avaliar a escolha específica, interessa saber quais exemplares ficariam em consulta permanente, quanto uso se previa e que alternativas atingiriam a durabilidade pretendida.",
+        "Para quem recebe o material, a questão é como transformar os adjetivos da tabela em critérios de aceitação. A fiscalização pode contar os volumes e conferir o título sem recorrer a uma avaliação estética. Já um julgamento sobre resistência, qualidade de abertura ou fidelidade de reprodução depende da especificação completa, da proposta aceita e, se houver, da prova aprovada. Um defeito de impressão pode inutilizar uma página normativa mesmo que a capa esteja íntegra. A conferência mais importante para quem lê inclui a sequência dos artigos, a integridade das disposições transitórias e a identificação da edição. Uma fotografia de capa não verifica nenhum desses pontos.",
+        "O setor de compras declara no item 2.1 ter considerado os detalhes do objeto e compilado os valores em relatório anexo ao processo. O valor indicado para orientar a aceitação das propostas é R$ 20.602,44. O registro do contrato traz exatamente o mesmo total como valor inicial, global e acumulado. Esses três campos descrevem o mesmo compromisso; somá-los triplicaria artificialmente a despesa.",
+        "O aviso prevê exame da proposta classificada em primeiro lugar e admite contraproposta se o preço superar a estimativa. Também prevê exame das propostas subsequentes em caso de desclassificação. A existência dessas regras no aviso não revela quantas empresas efetivamente concorreram, quais foram consultadas na pesquisa ou se houve negociação. Uma empresa consultada para formar o orçamento pode nem ter enviado proposta.",
+        "O relatório de preços deve permitir refazer a conta. Quais valores foram coletados, em que datas, sob quais especificações e com qual tratamento para preços discrepantes? A ata da sessão e a proposta vencedora resolveriam uma segunda questão: quais valores chegaram ao julgamento? Só com essas duas séries é possível explicar por que a estimativa e o resultado coincidiram.",
+        "Há mais informação sobre o preço na seção 3 do aviso. O fornecedor deveria cadastrar descrição e valor no sistema eletrônico. O item 3.3 torna vinculantes as especificações da proposta, em especial o preço. O 3.4 inclui nos valores os custos operacionais e os encargos trabalhistas, previdenciários, tributários e comerciais. Recalcular o preço da gráfica a partir de papel e horas de impressão, deixando essas parcelas de fora, produziria comparação entre grandezas diferentes. E somar encargos ao preço cheio como se fossem adicionais também distorceria o total.",
+        "O julgamento tinha uma segunda condição além da ordem de preço. Pelo item 4.1, o agente deveria verificar se o primeiro colocado oferecia objeto adequado e preço compatível. Pelo item 4.2.3, eventual negociação teria o resultado registrado na ata. A proposta deveria permanecer válida por ao menos 60 dias, conforme o item 4.4. O prazo não é o de fabricação dos exemplares. A sequência verificável é orçamento administrativo, proposta cadastrada, exame de conformidade, eventual negociação documentada e resultado. Não se reconstrói essa sequência apenas olhando o último valor da tela.",
+        "A cláusula sexta do contrato estabelece preços fixos por um ano contado da data do orçamento estimado e prevê IGP-M para obrigações iniciadas e concluídas depois da anualidade. A vigência inicial registrada vai até 31 de dezembro de 2026. Assim, a cláusula de reajuste não fornece um segundo preço para a tiragem encomendada em dezembro. Seria necessário demonstrar a incidência das condições previstas antes de incluir qualquer diferença. Tampouco se deve confundir reajuste de preço com compensação por atraso no pagamento: os fatos geradores, os índices e os períodos de cálculo são distintos.",
+        "Para uma compra julgada pelo menor preço, o aviso dedica espaço considerável à hipótese de uma oferta barata demais. O item 4.6 pede que a proposta seja suficiente para cobrir insumos, salários e encargos. Prevê uma exceção para materiais ou instalações próprios sobre cuja remuneração o fornecedor decida abrir mão. Uma gráfica que já dispõe de equipamento pode, portanto, ter estrutura de custos diferente da de outra que precise contratar capacidade adicional. Essa diferença só pode ser qualificada examinando o que as empresas ofereceram.",
+        "O item 4.7 permite diligência para esclarecer se o preço é executável. Imagine que uma concorrente tivesse oferecido o mesmo acabamento e o mesmo prazo por valor menor. Antes de usar essa cifra como prova de que a Câmara pagou caro, seria preciso confirmar que a proposta abrangia os dois títulos e que permaneceu válida depois da análise técnica. Na direção oposta, a simples desclassificação de uma oferta mais barata também não a tornaria imprestável como elemento de apuração. A justificativa registrada explicaria qual condição ela deixou de cumprir.",
+        "O aviso oferece uma maneira de distinguir falha de preenchimento e mudança da oferta. Pelo item 4.8, o fornecedor poderia ajustar a planilha sem aumentar o preço, desde que a correção não alterasse a substância da proposta. O próprio aviso dá o exemplo de indicação inadequada de regime tributário. Se houver planilhas com datas diferentes, as duas versões interessam ao leitor. A primeira mostra quanto a empresa se dispôs a cobrar ao entrar no processo; a segunda, o que precisou explicar para manter a oferta.",
+        "A unidade requisitante também podia ser ouvida. O item 4.9 admite manifestação escrita do setor ou de área especializada para avaliar o cumprimento das especificações. Um parecer comparando amostras ou explicando diferenças de acabamento, se produzido, ajudaria a esclarecer a escolha. Sem ele, não se pode atribuir ao agente uma avaliação estética específica. O resultado publicado identifica a empresa e o preço. Para explicar por que uma oferta foi aceita e outra eventualmente afastada, são necessárias as razões de julgamento e a ordem de classificação.",
+        "No item 5.1.4, o aviso exige atestados de pessoa jurídica pública ou privada que comprovem aptidão compatível em características, quantidades e prazos. A exigência vai além da possibilidade abstrata de imprimir livros. O fornecedor teria de demonstrar experiência compatível com o que estava sendo encomendado. Atestados assim podem ajudar a entender se havia capacidade para preparar, encadernar e entregar uma edição curta no prazo anunciado.",
+        "Um trabalho anterior descrito em atestado não se converte automaticamente em cotação de mercado. O documento pode comprovar que uma gráfica entregou determinada tiragem e não trazer preço algum. Mesmo que traga valor, o cliente anterior pode ter fornecido a arte pronta, aceitado prazo maior ou retirado os volumes no estabelecimento. Essas diferenças interferem diretamente na conta. Uma reportagem que usasse esse número precisaria identificar o que cada contratante comprou antes de dividir os totais pelas tiragens.",
+        "Há outras provas de habilitação no aviso, entre elas a certidão negativa de falência e as de regularidade fiscal e trabalhista. Elas tratam de condições do fornecedor. Para o cidadão, a consequência prática é que um processo volumoso pode reunir muitas certidões sem conter uma única explicação sobre por que se escolheram 18 exemplares de cada título. Localizar os documentos pelo assunto evita atribuir às certidões uma função que elas não têm.",
+        "Por isso, três pedidos de informação produzem respostas diferentes. O atestado técnico mostra que serviço anterior foi aceito como compatível. O relatório da pesquisa informa quais preços ajudaram a formar a estimativa. A proposta final revela as condições às quais a contratada se obrigou. É possível oferecer os três ao escrutínio público com ocultação de dados pessoais desnecessários. A publicação isolada da identificação empresarial, por sua vez, não explica a margem comercial nem o desempenho da empresa nesta entrega.",
+        "A tiragem é pequena e inclui trabalho anterior à impressão. Preparar os arquivos e diagramar os dois títulos demanda trabalho ainda que a quantidade de cópias seja reduzida. Dividir o preço contratado pelo número de páginas e comparar o resultado com o preço de uma fotocópia ignoraria essa etapa. Também seria inadequado usar o preço unitário de uma edição de milhares de exemplares para calcular quanto custariam 18.",
+        "Uma comparação auditável pediria a fornecedores preços para os mesmos arquivos, formato, quantidade de páginas, papel, capa, encadernação, prova, transporte e prazo. Primeiro se manteriam constantes os 18 exemplares de cada título. Depois se alteraria um requisito de cada vez, como a capa ou a tiragem. Isso permitiria estimar o custo incremental do acabamento sem atribuir a ele toda a despesa.",
+        "Há pelo menos três finalidades a distinguir. Um exemplar de consulta permanente pode exigir resistência. Uma cópia de circulação em escola pode privilegiar legibilidade e facilidade de reposição. Uma edição eletrônica pesquisável pode alcançar leitores distantes e facilitar a atualização após emendas. Qual combinação atende melhor à finalidade declarada? Sem propostas equivalentes e uma estimativa do público, não há valor demonstrado de economia ou de sobrepreço.",
+        "Na tiragem curta, há custos que se repetem por exemplar e tarefas feitas uma vez por título. Revisar a paginação da Lei Orgânica não elimina a necessidade de paginar o Regimento. Preparar uma prova de cada um dos dois arquivos pode custar o mesmo trabalho quer se imprimam 18, quer se imprimam mais unidades de cada. Papel, encadernação e acabamento, por sua vez, acompanham a quantidade produzida. Sem uma planilha do fornecedor não há base para separar esses componentes em reais. Também não se pode calcular sua margem de lucro subtraindo do preço contratado uma estimativa informal do custo do papel.",
+        "No modelo digital, permaneceriam a conferência do texto e o controle de versão. Seria possível exigir arquivo pesquisável, títulos navegáveis, ordem de leitura correta e verificação de acessibilidade. Tanto a disponibilização eletrônica quanto a remessa aos destinatários continuariam exigindo execução documentada. Em contrapartida, um arquivo digital não atenderia à obrigação da gráfica de fornecer os volumes já contratados. Avaliar essa alternativa no planejamento é diferente de aceitá-la como substituição durante o recebimento.",
+        "Na edição simples de circulação, permaneceriam a legibilidade, a integridade do texto e a possibilidade de manuseio. Poderia mudar o tipo de encadernação. O orçamento precisaria incluir embalagem e transporte até o ponto definido: levar uma caixa ao almoxarifado tem custo diferente de distribuir exemplares em localidades rurais. Para comparação retrospectiva, a cotação deveria informar local e data de entrega e especificar quem faria a distribuição. Reduzir o padrão por iniciativa do fornecedor seria incompatível com a obrigação assumida no lote.",
+        "Para poucos volumes de consulta permanente, a justificativa de durabilidade ganha peso. O número de pontos de consulta, a frequência esperada e a possibilidade de substituição de páginas após emendas ajudariam a decidir quantos volumes mereceriam acabamento mais resistente. Uma proposta de edição mista teria de discriminar o preço dos exemplares duráveis, o dos simples e o dos serviços comuns. A Câmara poderia assim mostrar se uma especificação única para todos os exemplares trouxe economia de escala ou incorporou custo que apenas parte dos usuários exigia.",
+        "O art. 2º atribui ao Executivo e ao Legislativo a disponibilização eletrônica da Lei Orgânica e a remessa de cópia gratuita às escolas municipais e às entidades da sociedade civil. O dispositivo não especifica o suporte da remessa nem exige encadernação de luxo. A obrigação se refere à Lei Orgânica.",
+        "Disponibilizar um arquivo permite que o interessado o procure. Remeter pressupõe um ato dirigido ao destinatário. A publicação em um portal pode ser verificada pela existência, acessibilidade e versão do arquivo. A remessa pode ser documentada por protocolo, registro de envio eletrônico ou termo de entrega física. Os comprovantes relevantes dependem do meio escolhido. A norma não exige que o cidadão apresente fotos de cada escola com um livro para verificar seu cumprimento.",
+        "Também importa identificar quem realizou cada tarefa. Uma lista mantida pela Educação pode orientar o Executivo; a Câmara pode registrar os exemplares sob sua guarda e informar a quem os encaminhou. Havendo distribuição coordenada, um documento conjunto pode mostrar a cobertura sem contar o mesmo envio duas vezes. As entidades da sociedade civil formam outro grupo de destinatários, que uma relação de escolas jamais esgotará.",
+        "Na relação pública de escolas credenciadas do Conselho Estadual de Educação, a reportagem filtrou município ACOPIARA e dependência administrativa MUNICIPAL - POLO. O resultado é de 30 registros com 30 nomes distintos, linhas 1754 a 1783, todos na área da Crede 16, Iguatu. Nenhum apresentava data de validade anterior à consulta de 20 de dezembro de 2026. O campo indica a validade do parecer de credenciamento. Não certifica matrícula, funcionamento naquele dia ou recebimento de livros.",
+        "Há exemplos em localidades rurais identificadas pelo próprio cadastro. A EEF Castro Alves aparece no Sítio Solidão; a EEF Joaquim Amaro da Silva, no Sítio São João; a EEF José Paulino de Araújo, no Sítio Tipis. Uma distribuição para escolas rurais pode recorrer a remessa física, envio eletrônico ou ambos. O endereço cadastral não informa se houve entrega, se a escola tem conexão adequada ou qual formato seus professores preferem.",
+        "Se as 30 instituições estivessem em atividade, se cada uma devesse receber um volume impresso e se este lote fosse a única fonte de exemplares, seriam necessários 12 volumes da Lei Orgânica além dos 18 contratados. Os outros 18 volumes são do Regimento. O art. 2º não impõe aquelas três condições. A diferença aritmética de 12 não corresponde a 12 escolas desatendidas. Sem conhecer os envios eletrônicos, as outras tiragens e os destinatários efetivos, não há percentual de cobertura a calcular.",
+        "O CEE registra credenciamento. O Catálogo de Escolas do Inep permite examinar a rede por ano de referência e situação de funcionamento. A página de acesso ao catálogo foi localizada; não foi obtida nesta versão uma extração nominal com códigos e situação para conciliar todas as linhas. A contagem publicada é exclusivamente a do CEE. Um cadastro municipal de destinatários e os protocolos de remessa continuariam necessários mesmo depois dessa conciliação.",
+        "Para reproduzir a conferência, abra a relação de credenciadas, selecione Acopiara e conserve as linhas cuja dependência é exatamente MUNICIPAL - POLO. Compare o campo Instituição antes de eliminar eventuais duplicatas. Por exemplo, a EEF Doutor João Uchoa Albuquerque e o CEJA Dr. João Uchôa de Albuquerque aparecem em linhas contíguas com denominações e pareceres distintos. Fundir as duas apenas por semelhança do nome reduziria artificialmente a lista. Os números à esquerda identificam linhas desta consulta e podem mudar se a tabela for reordenada.",
+        "Validade indicada até 31/12/2026 — 1765 JOÃO UCHOA ALBUQUERQUE, EEF DOUTOR (parecer 0546/2023); 1766 JOÃO UCHÔA DE ALBUQUERQUE, CEJA DR (parecer 0496/2025); 1771 LINDALVA PINHO DE MORAES EEF (parecer 0897/2024).",
+        "Validade indicada até 31/12/2027 — 1755 AGOSTINHO BEZERRA FILHO, EEF (parecer 0484/2025); 1762 HUGO DE GOUVEA SOARES, EEF DOUTOR (parecer 0890/2024); 1767 JOAQUIM AMARO DA SILVA, EEF (parecer 0484/2025); 1770 JOSE PAULINO DE ARAUJO, EEF (parecer 0484/2025); 1774 MANOEL QUARESMA DOS ANJOS,E E F (parecer 0484/2025); 1780 RICARDO PEREIRA, E E F (parecer 0484/2025); 1781 SEBASTIAO, EEF SAO (parecer 0442/2025).",
+        "Validade indicada até 31/12/2028 — 1754 ADONIAS UCHOA DE ALBUQUERQUE, E E F (parecer 0303/2025); 1757 CASTRO ALVES, EEF (parecer 0303/2025); 1758 CRISARES SAMPAIO COUTO, EEF PADRE (parecer 0303/2025); 1761 HERMINIO BARBOSA E SILVA, E E F (parecer 0304/2025); 1764 JOAO MORREIRA BARROS, EEF (parecer 0303/2025); 1773 MANOEL DA SILVA LEAL EEF (parecer 0303/2025); 1776 MIGUEL GALDINO DE OLIVEIRA,CDI (parecer 0304/2025); 1778 PEDRO JOSE DE QUEIROZ, EEF (parecer 0304/2025); 1779 RAIMUNDO MARIANO,E E F (parecer 0303/2025); 1782 SERAFIM DE SOUZA LIMA, EEF (parecer 0303/2025); 1783 SOLON GUEDES CAVALCANTE, EEF (parecer 0303/2025).",
+        "Validade indicada até 31/12/2029 — 1756 AMARO BEZERRA, EEF (parecer 0446/2026); 1772 MANOEL ARAUJO CRUZ, EEF (parecer 0446/2026).",
+        "Validade indicada até 31/12/2030 — 1759 ELODIA TAVARES DE SOUSA, EEF (parecer 0305/2025); 1760 FRANCISCO UCHÔA DE ALBUQUERQUE, EEF PROFESSOR (parecer 0305/2025); 1763 JOAO ANTONIO, E E F PADRE (parecer 0305/2025); 1768 JOSE ADONIAS GURGEL DE ALBUQUERQUE, EEF (parecer 0305/2025); 1769 JOSE ALVES DO NASCIMENTO, EEF (parecer 0305/2025); 1775 MANOEL RODRIGUES DE CARVALHO, EEF (parecer 0305/2025).",
+        "Validade indicada até 31/12/2031 — 1777 PEDRO GOMES DE ALMEIDA, EEF (parecer 0445/2026).",
+        "A busca por uma segunda fonte nominal encontrou um diretório da própria Prefeitura com 18 registros de unidades da educação. A EEF Joaquim Amaro da Silva aparece nele e no CEE, associada ao Sítio São João. O CDI Miguel Galdino de Oliveira também aparece nos dois. Já o diretório municipal traz o Centro de Educação Infantil Emídio José de Almeida Neto, nome ausente da seleção estadual MUNICIPAL - POLO. As duas listas têm critérios de inclusão diferentes. A coincidência entre os 18 registros municipais e os 18 livros de cada título não constitui evidência de que a tiragem foi calculada para essas unidades.",
+        "Na tentativa de consultar a situação no Censo Escolar, a página institucional do Inep abriu, mas o painel do Catálogo de Escolas devolveu erro 503. A consulta direta ao endereço de escolas da Crede 16 também não retornou a base. A conciliação continua aberta. Para reproduzi-la, selecione Ceará, Acopiara, dependência municipal, o ano mais recente disponível e a situação de funcionamento. Preserve código Inep, nome, localidade e ano de referência. Nos casos de nomes semelhantes, confronte endereço e etapa de ensino antes de declarar correspondência. Para um fechamento em dezembro, cabe ainda à Secretaria informar aberturas, encerramentos ou nucleações posteriores à data de referência do Censo.",
+        "O item 5.1 prevê entrega em remessa única, em dois dias contados do recebimento da ordem de compra. O marco é a ciência da ordem pela empresa. Não basta contar dois dias depois da assinatura do contrato. O item 5.2 prevê comunicação das razões com pelo menos 24 horas de antecedência quando a data não puder ser atendida, ressalvados caso fortuito e força maior.",
+        "O projeto distingue recebimento provisório e definitivo. O primeiro, em até cinco dias, permite verificar depois a conformidade dos bens com as especificações e a proposta. Material em desacordo pode ser rejeitado e deve ser substituído em três dias da notificação, às custas da contratada. O recebimento definitivo é previsto em dez dias do provisório, depois de conferir qualidade e quantidade e formalizar termo detalhado.",
+        "Há uma ressalva relevante no item 5.6.1: se a verificação não ocorrer no prazo, o projeto considera consumado o recebimento definitivo ao término dele. Por isso, a ausência de um termo no acervo consultado não resolve sozinha a situação contratual. A ordem de compra, sua data de ciência, o recebimento provisório e eventuais notificações permitem reconstruir a sequência. A entrega pela gráfica à Câmara e a remessa pelos Poderes às escolas são operações diferentes.",
+        "A sequência também protege a contratada. O item 5.2 prevê que a empresa comunique as razões de impossibilidade de entrega com pelo menos 24 horas de antecedência para análise de prorrogação, ressalvados os casos ali previstos. Um documento de prorrogação ou uma ordem recebida depois da assinatura altera a leitura do calendário. O campo de endereço do item 5.3 aparece com traços no anexo examinado; o local efetivamente indicado pode constar da ordem. Antes de atribuir atraso, é preciso identificar o local, a ciência da ordem, eventual alteração de prazo e a data do fornecimento.",
+        "O confronto com o contrato assinado esclarece por que os prazos do projeto importam mesmo depois da seleção. A cláusula oitava remete expressamente ao Anexo I para a entrega e o recebimento. A nona prevê fiscalização por comissão ou representante designado pela Câmara. Já a sétima dispensa garantia de execução. Essa dispensa significa que o contrato não exige a prestação de garantia financeira de execução. Ela não afasta a obrigação de substituir bens em desacordo, nem torna facultativo o recebimento conforme a proposta aceita.",
+        "O projeto atribui tarefas concretas ao lado comprador. Os itens 6.1.1 a 6.1.4 mandam nomear gestor e fiscais, encaminhar formalmente as demandas, receber o objeto em conformidade com a proposta aceita e exigir a correção das falhas detectadas. A Câmara aparece, assim, em dois momentos da produção: fornece uma demanda formal e, depois, avalia o que voltou da gráfica. Para verificar a fidelidade de uma edição legislativa é importante saber qual versão do texto seguiu com a demanda.",
+        "O item 6.1.9 prevê que a contratante disponibilize à equipe técnica os recursos necessários à execução. O 6.1.10 inclui assistência na indicação dos locais de execução. Esses dispositivos ganham importância porque o campo de endereço da entrega ficou sem preenchimento no item 5.3 do projeto consultado. Uma ordem de fornecimento com endereço e identificação da pessoa encarregada do recebimento resolveria a dúvida. A lacuna no anexo não autoriza concluir que o fornecedor trabalhou sem instrução.",
+        "Na outra ponta, os itens 7.1.14 e 7.1.16 mandam comunicar ocorrências que impeçam a execução e apresentar à fiscalização, quando exigidos, relatórios e documentos do serviço. Se houve dúvida sobre a versão do Regimento ou necessidade de refazer alguma folha, esses registros seriam lugares plausíveis para encontrá-la. Não há aqui constatação de erro na edição. O que o projeto permite identificar é quem tinha condições de registrar o problema, caso surgisse, e de responder pela providência adotada.",
+        "O item 10.4 especifica o conteúdo do registro de ocorrências: dia, mês e ano, funcionários eventualmente envolvidos e medidas de regularização. Para fins de divulgação bastam os atos funcionais pertinentes. O dado que permite acompanhar o dinheiro é a sequência entre a ocorrência, a solicitação de correção e o aceite do serviço. A publicação de nomes ou contatos de funcionários sem essa sequência acrescentaria exposição pessoal sem melhorar a verificação.",
+        "A fiscalização não elimina a responsabilidade da contratada. O projeto diz, nos itens 5.7 e 10.2, que o recebimento e o acompanhamento preservam a responsabilidade pela execução. Um exemplar com encadernação íntegra ao ser entregue pode, em tese, apresentar depois um problema que não aparecia na primeira inspeção. Para avaliar uma reclamação dessa natureza, a data em que foi feita, a condição do volume e a resposta da empresa seriam mais informativas que uma fotografia da mesa da solenidade.",
+        "O item 8.1 do projeto básico afasta a subcontratação do objeto. É uma escolha importante para a rastreabilidade desta edição: a empresa que apresentou proposta assumiu perante a Câmara a tarefa descrita no lote. O documento atribui à contratada, ainda, o fornecimento dos materiais necessários à sua equipe, no item 7.1.23. O fornecimento de papel ou de outro insumo à gráfica não identifica, por si, uma segunda executora do contrato.",
+        "Uma hipótese diferente aparece no item 9.1. A continuidade após fusão, cisão ou incorporação depende da manutenção dos requisitos de habilitação e das condições do contrato, da ausência de prejuízo à execução e de anuência expressa da Administração. Essa previsão trata de alteração da própria pessoa jurídica. Não é licença genérica para transferir o serviço a outra gráfica. A apuração não encontrou elemento que justifique atribuir a edição a uma empresa diferente da contratada.",
+        "Essa distinção também ajuda a interpretar créditos visuais. Uma marca em fotografia de uma homenagem pode identificar cerimonial, comunicação ou outro serviço. Para vincular um terceiro à fabricação dos livros seria necessário documento sobre a etapa que ele executou. Já para verificar o cumprimento do contrato, a primeira referência continua sendo a E. T. de Medeiros Ltda. A ela se podem dirigir perguntas sobre data da ordem, prova gráfica, quantidade produzida e recebimento pela Câmara, sem presumir terceirização.",
+        "Na transmissão da Câmara de 14 de dezembro, aos 18min33, o cerimonial anuncia a entrega. Aos 23min19 há uma referência geral aos vereadores e à população. O vídeo e a publicação das homenagens mostram o contexto da solenidade. Não permitem identificar quem recebeu cada livro ou confirmar a entrega dos 36 volumes.",
+        "O cerimonial apresenta uma entrega ao público em uma sessão que também distribui homenagens. Para identificar um destinatário individual seria preciso saber qual objeto estava sendo entregue naquele instante. Reconhecer uma pessoa na gravação não permite classificá-la como recebedora da Lei Orgânica, do Regimento ou de ambos. A imagem de capa publicada pela Câmara em 17 de dezembro contextualiza o evento; seu crédito acompanha o recorte.",
+        "Um controle de distribuição permitiria reconciliar os 18 exemplares de cada título: saldo inicial recebido, quantos saíram, para qual unidade e quantos permaneceram para consulta ou arquivo. A Câmara pode apresentar o resultado por órgão ou instituição, preservando dados pessoais. A solenidade tem utilidade como pista cronológica. A lista de homenageados não substitui o controle de saída dos livros.",
+        "O teste para um registro visual é concreto: qual afirmação continuaria defensável se a legenda fosse retirada? A locução aos 18min33 permite registrar o anúncio do cerimonial. Aos 23min19, o leitor pode conferir a amplitude da referência feita aos destinatários. A capa do vídeo das homenagens tem crédito institucional e ajuda a situar o evento, mas não funciona como imagem de cada página dos livros, lista de saída de estoque ou recibo. A data da postagem, 17 de dezembro, é posterior à sessão. Usá-la como data de entrega misturaria publicação da imagem com ocorrência do evento.",
+        "Há duas espécies de atraso possíveis no projeto, com consequências diferentes. Uma é a demora do fornecedor em entregar o objeto. Outra é a demora da Administração em pagar uma parcela exigível. O capítulo 12 trata das infrações e sanções da contratada. O item 11.11, por sua vez, estabelece compensação financeira para atraso de pagamento a que a empresa não tenha dado causa. Ler apenas a palavra “atraso” não resolve quem devia agir ou quando começou a correr o prazo.",
+        "No caso da entrega, o item 12.2.4 menciona multa de 5% sobre o valor do contrato ou da nota de empenho por descumprimento do prazo. O 12.2.5 contempla hipóteses de recusa e toma como referência a parte inadimplente; o 12.2.6 prevê percentual para inexecução total. Não é possível escolher a hipótese ou somar percentuais a partir da data de assinatura. Seriam necessários a ordem recebida, a descrição do descumprimento, as comunicações, a defesa e a decisão correspondente. A reportagem não identificou decisão que aplique multa à gráfica por esta aquisição.",
+        "No caso do pagamento, a fórmula do projeto combina valor da parcela, número de dias entre vencimento e pagamento e índice diário de 0,00016438, referido à taxa anual de 6%. Sem data da nota fiscal atestada e sem data de emissão da ordem bancária, faltam os dois marcos para a conta. Aplicar o índice desde a assinatura ou desde a solenidade criaria uma despesa moratória fictícia. Tampouco há base para acrescer compensação ao valor contratado na reportagem.",
+        "Os itens 11.5 a 11.9 trazem ainda uma ressalva que impede uma conclusão automática sobre bloqueio de pagamentos. A Câmara prevê consulta à situação cadastral antes de pagar, advertência escrita em caso de irregularidade e oportunidade de regularização ou defesa. O item 11.9 prevê pagamento pelo objeto efetivamente executado até que se decida sobre rescisão nas condições ali descritas. É outra razão para distinguir a fiscalização da regularidade da empresa e o reconhecimento de uma entrega efetiva. A existência dessas cláusulas não constitui notícia de que foram acionadas neste processo.",
+        "A exportação JSON consultada em 20 de dezembro trouxe 36 lançamentos: dois EMP, três EXT, 13 LIQ e 18 PAG. A última data era 9 de dezembro e nenhum lançamento do recorte foi atribuído à gráfica. O contrato comprova o valor assumido. O arquivo consultado não esclarece se houve pagamento posterior.",
+        "A consulta reflete os registros que estavam disponíveis no arquivo consultado. O último lançamento é anterior à solenidade e à publicação do contrato no PNCP. Seria especialmente arriscado usar esse recorte para descrever o movimento de toda a segunda quinzena de dezembro. Tampouco se devem somar linhas de empenho, liquidação e pagamento como se fossem compras diferentes.",
+        "O empenho reserva o crédito para a obrigação. Na liquidação, a Administração verifica o direito do credor com base nos documentos da entrega. O pagamento é a saída financeira. Neste projeto, o item 11 prevê ordem bancária em até 30 dias da apresentação da nota fiscal atestada e estabelece que erros documentais podem suspender a liquidação. A autoridade que ordena o pagamento e o fiscal que verifica os bens respondem a perguntas distintas.",
+        "A Câmara pode fechar a prestação de contas com a pesquisa de mercado, as propostas, os registros da sessão, a ordem de compra, o atesto e a identificação da ordem bancária, se emitida. A gráfica pode esclarecer a preparação dos arquivos e a data do fornecimento. A Educação e a Câmara podem indicar as versões disponibilizadas e os registros de remessa. O que se pode afirmar com segurança hoje é o compromisso assumido com dois títulos e 36 volumes. O alcance público da edição se mede pelo acesso que esses registros puderem demonstrar.",
+        "A cláusula 11.4 do projeto define como data do pagamento a emissão da ordem bancária. O item 11.3 prevê que erro na nota fiscal ou documentação que impeça a liquidação pode manter o pagamento suspenso até o saneamento. A investigação não identificou esse tipo de ocorrência no caso da gráfica. As cláusulas explicam por que não é possível presumir uma data somando 30 dias a 7 ou a 14 de dezembro. Para uma busca posterior, os melhores identificadores são o número do contrato, o CNPJ da empresa e o número da nota de empenho. Eles permitem distinguir esta edição de outra compra do mesmo credor, mesmo se a descrição bancária for abreviada."
       ]
     },
-    "perguntas": [
-      "Onde estão os 36 exemplares e quem recebeu cada unidade?",
-      "Qual a justificativa da tiragem, do acabamento e do valor unitário?",
-      "Onde estão as cotações comparáveis, a nota fiscal, o aceite e o comprovante de pagamento?"
-    ],
+    "perguntas": [],
     "recortes": [
       {
         "img": "/img/recortes/reforma-camara-2026/contrato-livros.png",
@@ -352,6 +515,20 @@
         "doc": "Contrato 202612070001",
         "apos": 0,
         "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/acabamento.png",
+        "apos": 10,
+        "legenda": "Recorte da página 1 do projeto básico da Câmara de Acopiara: a especificação descreve o acabamento editorial de luxo.",
+        "doc": "Câmara de Acopiara",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/26d01899-ab54-4c3d-9fec-d3b9378835f1/detalhe/"
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/reel-solenidade.webp",
+        "apos": 64,
+        "legenda": "Capa da publicação da Câmara de Acopiara em 17 de dezembro sobre as homenagens de 14 de dezembro.",
+        "doc": "Câmara de Acopiara",
+        "url": "https://www.instagram.com/reel/DhD-CmDyj-J/"
       }
     ]
   },
