@@ -536,7 +536,7 @@
     "id": "quanto-custou-solenidade-camara-acopiara-14-dezembro",
     "data": "2026-12-20",
     "titulo": "Quanto custou a solenidade de 14 de dezembro da Câmara de Acopiara?",
-    "subtitulo": "A cerimônia reuniu homenagens e a entrega das novas normas. A Câmara publicou vídeo e imagens, mas a consulta aos registros disponíveis não permite fechar o custo do evento.",
+    "subtitulo": "O portal registra R$ 2.365 de buffet antes da sessão. O que falta para saber quanto a Câmara gastou na noite das homenagens?",
     "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
     "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w",
     "cena": "Câmara Municipal",
@@ -545,7 +545,7 @@
       "Solenidade",
       "Transparência"
     ],
-    "fato": "A cerimônia reuniu homenagens e a entrega das novas normas. A Câmara publicou vídeo e imagens, mas a consulta aos registros disponíveis não permite fechar o custo do evento.",
+    "fato": "Ainda não é possível calcular o custo da solenidade. A última despesa lançada no recorte consultado é de 9 de dezembro. O valor do buffet está documentado, mas a referência à nota no portal não identifica o evento atendido.",
     "numeros": [],
     "casos": [
       "reforma-lei-organica-regimento-acopiara"
@@ -555,57 +555,335 @@
       "rotulo": "Reportagem investigativa",
       "grupos": [
         {
-          "id": "bloco-1",
-          "titulo": "O que ocorreu no dia 14",
+          "id": "cap-1",
+          "titulo": "Três horas de imagens, uma pergunta em aberto",
           "de": 0,
-          "ate": 0
+          "ate": 3
         },
         {
-          "id": "bloco-2",
-          "titulo": "O que o portal permite conferir",
-          "de": 1,
-          "ate": 2
+          "id": "cap-2",
+          "titulo": "As datas que impedem uma soma apressada",
+          "de": 4,
+          "ate": 7
         },
         {
-          "id": "bloco-3",
-          "titulo": "Que documentos fecham a conta?",
-          "de": 3,
-          "ate": 4
+          "id": "cap-3",
+          "titulo": "O que está dentro das 36 linhas",
+          "de": 8,
+          "ate": 12
+        },
+        {
+          "id": "cap-4",
+          "titulo": "A pista mais forte tem número de nota, mas não tem data de evento",
+          "de": 13,
+          "ate": 16
+        },
+        {
+          "id": "cap-5",
+          "titulo": "O contrato de R$ 16.354 compra capacidade de atendimento",
+          "de": 17,
+          "ate": 20
+        },
+        {
+          "id": "cap-6",
+          "titulo": "Uma bandeja, um cento e um litro não são a mesma medida",
+          "de": 21,
+          "ate": 24
+        },
+        {
+          "id": "cap-7",
+          "titulo": "Do pedido da cozinha ao atesto",
+          "de": 25,
+          "ate": 28
+        },
+        {
+          "id": "cap-8",
+          "titulo": "A inauguração tinha contrato próprio, e o objeto dizia para qual cerimônia",
+          "de": 29,
+          "ate": 32
+        },
+        {
+          "id": "cap-9",
+          "titulo": "O som que se ouve e o equipamento que permanece na Câmara",
+          "de": 33,
+          "ate": 36
+        },
+        {
+          "id": "cap-10",
+          "titulo": "Cerimonial, música e recepção: quem pôs a sessão de pé?",
+          "de": 37,
+          "ate": 40
+        },
+        {
+          "id": "cap-11",
+          "titulo": "Decoração, molduras e comendas: a prova precisa identificar o objeto",
+          "de": 41,
+          "ate": 44
+        },
+        {
+          "id": "cap-12",
+          "titulo": "A imagem que chegou ao público em 17 de dezembro",
+          "de": 45,
+          "ate": 48
+        },
+        {
+          "id": "cap-13",
+          "titulo": "Livros no palco, contrato fora da conta",
+          "de": 49,
+          "ate": 52
+        },
+        {
+          "id": "cap-14",
+          "titulo": "Pessoal e instalações: o que pode ter sido reaproveitado",
+          "de": 53,
+          "ate": 56
+        },
+        {
+          "id": "cap-15",
+          "titulo": "Uma conta que começa pela unidade certa",
+          "de": 57,
+          "ate": 60
+        },
+        {
+          "id": "cap-16",
+          "titulo": "Como reconstruir o protocolo sem inventar um rateio",
+          "de": 61,
+          "ate": 65
+        },
+        {
+          "id": "cap-17",
+          "titulo": "As respostas que permitiriam publicar um total",
+          "de": 66,
+          "ate": 69
         }
       ]
     },
     "documentos": [
       {
-        "t": "Sessão solene, íntegra",
-        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w"
+        "t": "Material de consumo, contrato 202604090001",
+        "u": "https://pncp.gov.br/app/contratos/06748321000155/2026/2"
       },
       {
-        "t": "Instagram institucional da Câmara",
+        "t": "NLX, inauguração, contrato 202604290001",
+        "u": "https://pncp.gov.br/app/contratos/06748321000155/2026/3"
+      },
+      {
+        "t": "Restauração de fotos e ampliações, contrato 202604160001",
+        "u": "https://pncp.gov.br/app/contratos/06748321000155/2026/4"
+      },
+      {
+        "t": "YML, buffet, contrato 202609090001",
+        "u": "https://pncp.gov.br/app/contratos/06748321000155/2026/12"
+      },
+      {
+        "t": "R.N.L Costa, sistema de som, contrato 202610140002",
+        "u": "https://pncp.gov.br/app/contratos/06748321000155/2026/17"
+      },
+      {
+        "t": "Inventário patrimonial, contrato 202611180001",
+        "u": "https://pncp.gov.br/app/contratos/06748321000155/2026/19"
+      },
+      {
+        "t": "Produção de livros, contrato 202612070001",
+        "u": "https://pncp.gov.br/app/contratos/06748321000155/2026/20"
+      },
+      {
+        "t": "Buffet: unidades e especificações, p. 1",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/11/arquivos/2#page=1"
+      },
+      {
+        "t": "Buffet: estimativa e justificativa, p. 2",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/11/arquivos/2#page=2"
+      },
+      {
+        "t": "Buffet: recebimento e demandas formais, p. 4",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/11/arquivos/2#page=4"
+      },
+      {
+        "t": "Inauguração: escopo e justificativa, p. 1",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/4/arquivos/2#page=1"
+      },
+      {
+        "t": "Som: equipamentos, pp. 1–2",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/16/arquivos/2#page=1"
+      },
+      {
+        "t": "Som: instalação e testes, item 17, p. 3",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/16/arquivos/2#page=3"
+      },
+      {
+        "t": "Buffet: resultado homologado do item 1",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/11/itens/1/resultados"
+      },
+      {
+        "t": "Buffet: resultado homologado do item 2",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/11/itens/2/resultados"
+      },
+      {
+        "t": "Buffet: resultado homologado do item 3",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/11/itens/3/resultados"
+      },
+      {
+        "t": "Buffet: resultado homologado do item 4",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/11/itens/4/resultados"
+      },
+      {
+        "t": "Buffet: resultado homologado do item 5",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/11/itens/5/resultados"
+      },
+      {
+        "t": "Buffet: resultado homologado do item 6",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/11/itens/6/resultados"
+      },
+      {
+        "t": "Buffet: quantidades, unidades e preços estimados",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/11/itens"
+      },
+      {
+        "t": "Exportação de despesas de dezembro, campos Data, Etapa, Número, Histórico e Valor",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&mes=12&export_parts=1&format=json"
+      },
+      {
+        "t": "Liquidações de dezembro, linha 202611950",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&mes=12&export_parts=1&format=json&tab=liquidacoes"
+      },
+      {
+        "t": "Pagamentos de dezembro, linha 09120002",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&mes=12&export_parts=1&format=json&tab=pagamentos"
+      },
+      {
+        "t": "Câmara, reel publicado em 17/12 sobre as homenagens do dia 14",
         "u": "https://www.instagram.com/reel/DhD-CmDyj-J/"
       },
       {
-        "t": "Transparência, pagamentos de dezembro",
-        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?tab=pagamentos&exercicio=2026&mes=12"
-      },
-      {
-        "t": "Contrato de produção dos livros, objeto distinto",
+        "t": "Contrato de livros, pp. 1–2",
         "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf"
       },
       {
-        "t": "Quanto custaram os livros?",
-        "u": "https://acopiaratransparente.com.br/noticia/livros-camara-acopiara-572-reais-exemplar/"
+        "t": "Câmara, transmissão de 14/12, 4min, apresentação das homenagens",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=240"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 13min, abertura",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=780"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 14min, anúncio musical",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=840"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 18min33, anúncio da entrega dos livros",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=1113"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 23min19, referência aos destinatários",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=1399"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 1h09, pronunciamento sobre os livros",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=4140"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 1h11, agradecimento a servidores",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=4260"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 1h18, início das entregas das comendas",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=4680"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 1h19, representante e comando de trilha",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=4740"
+      },
+      {
+        "t": "Câmara, transmissão de 14/12, 1h46, chamada para título",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=6360"
       }
     ],
     "materia": {
-      "intro": "A cerimônia reuniu homenagens e a entrega das novas normas. A Câmara publicou vídeo e imagens, mas a consulta aos registros disponíveis não permite fechar o custo do evento.",
+      "intro": "Ainda não é possível calcular o custo da solenidade. A última despesa lançada no recorte consultado é de 9 de dezembro. O valor do buffet está documentado, mas a referência à nota no portal não identifica o evento atendido.",
       "fatos_editoriais": [
-        "A sessão solene de 14 de dezembro de 2026 reuniu entrega de títulos de Cidadão Acopiarense, comendas e apresentação da nova Lei Orgânica e do Regimento Interno. A íntegra está no canal oficial da Câmara e partes aparecem no Instagram institucional.",
-        "A consulta ao portal da Câmara separou empenhos, liquidações e pagamentos de dezembro. Os registros visíveis não permitem vincular valores específicos à solenidade. A carga consultada marcava 16/12 e os pagamentos mais recentes exibidos iam até 09/12. Nenhum total da solenidade está comprovado por esse recorte; isso não significa que o evento não custou nada.",
-        "O contrato de R$ 20.602,44 é de produção dos livros. A entrega durante a cerimônia não transforma esse valor em custo do evento. Para apurar a conta, é preciso separar o que foi produzido para a reforma dos serviços contratados especificamente para a sessão.",
-        "Para fechar a conta, a Câmara precisa indicar, por fornecedor e objeto, o que foi contratado ou aproveitado de contratos contínuos: cerimonial, decoração, sonorização, foto e vídeo, alimentação, peças de homenagem e eventual estrutura externa. São categorias a verificar, não despesas já demonstradas. Empenho, nota fiscal, atesto e pagamento são os documentos que permitem atribuir cada valor ao dia 14.",
-        "Para onde deveria ir o dinheiro? Qualquer custo comprovado deve corresponder a uma entrega prevista no orçamento da Câmara. Se houve uso de equipe ou estrutura próprias, a Câmara pode esclarecer o que foi feito internamente e o que gerou despesa adicional. Divulgar a cerimônia sem indicar a conta não permite ao morador avaliar o custo-benefício."
+        "A Câmara Municipal de Acopiara transmitiu em 14 de dezembro a entrega de comendas, títulos de cidadão e exemplares das duas normas que acabara de reformar. O público pode acompanhar a abertura, ouvir os hinos e localizar as homenagens. Na prestação de contas há um caminho bem menos direto. A pesquisa por despesas de dezembro devolve pagamentos de buffet, material e outras atividades da Casa. O que não aparece nos registros examinados é a ligação entre uma entrega identificada e o valor correspondente àquela noite.",
+        "Quanto custou a sessão? Ainda não é possível calcular. Essa resposta tem duas razões independentes. A última data de lançamento encontrada na exportação municipal é 9 de dezembro, cinco dias antes da solenidade. E mesmo uma despesa registrada depois do evento, se descrita apenas como serviço do mês, não resolveria a questão. É preciso saber o que foi solicitado para o dia 14, o que a Câmara recebeu, o que já estava à disposição da Casa e quanto custou o fornecimento efetivamente associado à sessão.",
+        "Aos quatro minutos da transmissão, o cerimonial anuncia as comendas e os títulos. Aos 13 minutos, a presidência declara aberta a sessão solene. Aos 18min33, o anúncio passa para a entrega da Lei Orgânica e do Regimento Interno. Esses três momentos fixam o objeto da apuração. A edição dos livros tem contrato próprio. As honrarias podem ter sido produzidas em outro momento. A operação da sessão pode combinar trabalho de servidores com algum fornecimento externo. Será necessário identificar cada atividade antes de lhe atribuir um preço.",
+        "Há interesse público tanto na realização de uma cerimônia de reconhecimento quanto na possibilidade de conhecer seu custo. A própria Câmara disponibilizou o registro que permite rever o que aconteceu. Uma prestação de contas de alcance semelhante permitiria ao leitor seguir uma segunda sequência: quem requisitou, com que finalidade, por qual instrumento, em que quantidade e com qual atesto. Sem essa ligação, qualquer total preciso seria mais categórico que os documentos que o sustentam.",
+        "A primeira pista setorial antecede dezembro em três meses. Em 9 de setembro foi assinado o contrato 202609090001 para buffet conforme a demanda da Câmara. O registro federal informa vigência até 7 de janeiro de 2027. O dia 14 está dentro desse período. Isso torna pertinente examinar as requisições do contrato, mas não permite concluir que houve buffet na sessão. Entre um serviço disponível e um serviço prestado há pelo menos uma decisão de pedir e uma entrega a demonstrar.",
+        "Em 14 de outubro, a Câmara assinou o contrato 202610140002 para equipamentos e materiais de sonorização. Em 7 de dezembro, assinou a compra dos 36 exemplares da Lei Orgânica e do Regimento. No mesmo dia 7 consta uma liquidação de R$ 2.365 relativa ao serviço de buffet; no dia 9 aparece um pagamento desse valor ao mesmo credor. O que aproxima essas duas últimas linhas entre si é mais forte que o que aproxima qualquer delas da sessão: fornecedor, objeto geral, valor e sequência financeira. Nenhuma traz o dia 14 como data de realização do serviço.",
+        "O ato público ocorreu no dia 14. A postagem institucional que reúne imagens das homenagens é do dia 17. Uma data serve para procurar ordens de execução, escalas, montagem e recebimento. A outra identifica a publicação de um produto de comunicação. Quem pesquisar apenas pagamentos do dia 17 pode perder uma produção feita antes, uma despesa faturada no fim do mês ou trabalho realizado internamente. Quem pesquisar apenas o dia 14 também pode perder uma encomenda de placas feita com antecedência.",
+        "A consulta de 20 de dezembro fornece a data em que se fez o exame, não a promessa de que todos os registros até o dia 20 estavam publicados. O arquivo deve ser lido pelo seu próprio conteúdo. A maior data encontrada nele era 9 de dezembro. Repetida a exportação filtrada, os pagamentos continuaram em 18 linhas, e a exportação conjunta voltou a mostrar 36 entradas. A diferença entre essas duas contagens decorre da seleção das etapas. Não surgiram, nessa nova leitura, lançamentos posteriores que alterassem a conclusão.",
+        "O portal de transparência da Câmara oferece abas e exportações. Para repetir o levantamento, procure as despesas do Legislativo, selecione exercício de 2026 e mês de dezembro, exporte o JSON e guarde a URL, os filtros e a data da consulta. No arquivo conjunto, conte o campo Etapa. A composição encontrada foi de dois empenhos, três registros identificados como EXT, 13 liquidações e 18 pagamentos. Confira separadamente o maior valor do campo Data. Abrir a aba de pagamentos e encontrar apenas 18 linhas é compatível com esse resultado.",
+        "Existe um teste simples para saber por que a lista não pode ser somada: o identificador 04120001 aparece mais de uma vez. Em uma linha é um empenho de R$ 2.056,70 para material de expediente. Em outra, é um pagamento de R$ 24.950 com referência a uma nota fiscal. O número isolado não identifica de maneira única uma operação em todas as etapas. É preciso conservar pelo menos etapa, unidade, data, credor e identificador. Para uma conciliação conclusiva, deve-se ainda procurar a referência cruzada ao empenho e à nota correspondentes.",
+        "O arquivo contém, entre outros objetos, tarifas de água e esgoto dos prédios do Legislativo, obrigações patronais e retenções de folha. A liquidação 202612102, em 9 de dezembro, registra R$ 287,48 de tarifas. O histórico descreve os prédios e o exercício financeiro. Mesmo admitindo que uma cerimônia utilize água, esse registro anterior não mede o consumo do encontro. O exemplo ajuda a perceber o problema de procurar a conta de uma noite em um arquivo que cobre toda a operação da instituição.",
+        "Entre as três entradas EXT aparecem históricos de retenção associados a folha. O valor que passa por um registro desse tipo não pode ser tratado como nova encomenda de serviço. A equipe não somou essas entradas aos pagamentos nem converteu a folha em custo do cerimonial. Se um trabalhador recebeu hora extraordinária especificamente pelo evento, haverá outra pergunta verificável: qual foi a autorização e onde estão as horas correspondentes? A descrição genérica de folha não oferece essa resposta.",
+        "A reprodução da consulta também deve preservar os resultados negativos com seu limite. É correto registrar que, entre essas 36 linhas, não se identificou lançamento inequívoco para a solenidade. Seria excessivo escrever que foram examinadas todas as notas emitidas em dezembro ou que a Câmara nada pagou após o dia 9. O portal pode receber novas cargas. Uma consulta posterior deve informar quais linhas surgiram e em qual etapa, sem substituir silenciosamente o recorte utilizado nesta edição.",
+        "A liquidação 202611950 é de 7 de dezembro e tem valor de R$ 2.365. O histórico reproduz o objeto geral do buffet: salgados, bolos, torta de frango, refrigerantes e sucos para eventos institucionais, conforme demanda. Na aba de pagamentos há o documento 09120002, de 9 de dezembro, também de R$ 2.365, em favor de Y.M.L. Serviços Ltda. O histórico desse pagamento menciona expressamente a NF 687 e a competência 12/2026.",
+        "O registro do pagamento tem uma segunda pista. O campo Processo Administrativo traz 09.01.2026-12, identificador que aparece como número do aviso de dispensa no projeto básico. Já na capa do projeto o processo administrativo tem outra forma, 00001.20260824/0001-61. A correspondência entre essas informações permite chegar ao procedimento de buffet mesmo quando os portais usam rótulos diferentes. Não se deve trocar o número da dispensa pelo número da liquidação, nem tratar uma referência à NF 687 como se fosse a íntegra da própria nota.",
+        "O que seria preciso para converter essa pista em valor atribuível ao dia 14? A chave é uma ordem que identifique data de realização, local, itens e quantidades, acompanhada do recebimento e da discriminação da nota. Se a NF 687 reunir entregas de vários dias, só a parcela documentalmente identificada poderia entrar. Se ela se referir integralmente a outro encontro, o pagamento deve ficar fora. Se for apresentada explicação para a cronologia anterior ao evento, será necessário verificar suas datas e o regime de execução, e não apenas aceitar que o encontro ocorreu no mesmo mês.",
+        "Também não há razão para transformar o registro anterior em acusação de pagamento antecipado. Para isso seria necessário demonstrar que a obrigação liquidada em 7 de dezembro era precisamente a do dia 14 e que o objeto ainda não havia sido executado. O arquivo não dá esse primeiro passo. A descrição “conforme demanda” é compatível com um fornecimento distinto já realizado. O vínculo mais seguro que se pode divulgar é com o serviço geral de buffet; a imputação à sessão permanece em aberto.",
+        "O PNCP identifica a contratação de YML Serviços pelo número de contrato 202609090001, sequencial 12 de 2026. O objeto abrange eventos institucionais da Câmara conforme demanda. Na página 2 do projeto básico, a Administração justifica o serviço pela necessidade de atender reuniões, solenidades, sessões especiais e outras atividades. A pluralidade é expressa. O documento explica por que havia um fornecedor para atender diversos encontros, e também por que o preço global não pode ser lançado na conta de um único deles.",
+        "O setor de compras fixou R$ 16.366,70 como referência para examinar propostas. O valor contratado foi R$ 16.354. A diferença nominal é de R$ 12,70 para o conjunto projetado. Essa comparação pertence à seleção do fornecedor. Ela não indica quanto a Câmara consumiu em dezembro, qual economia obteve no dia 14 ou quantos participantes receberam alimentos. Em particular, somar a estimativa à contratação registraria duas vezes a mesma previsão de fornecimento, uma antes e outra depois do julgamento.",
+        "A pesquisa oficial permite conferir a composição dos dois totais. A compra correspondente ao contrato de sequencial 12 é a de sequencial 11. No cadastro de itens e resultados do PNCP há seis posições. O preço homologado da torta é R$ 56,60 por unidade; o dos salgados, R$ 62,60 por cento; o do bolo comum, R$ 34 por unidade; o do bolo de aniversário, R$ 135; o do refrigerante, R$ 13 por unidade de dois litros; e o do suco, R$ 18,30 por litro. São referências contratuais verificáveis. Nenhuma informa, sozinha, o cardápio de 14 de dezembro.",
+        "Pela quantidade homologada, os subtotais são R$ 3.396 para tortas, R$ 4.382 para salgados, R$ 2.380 para bolos comuns, R$ 2.700 para bolos de aniversário, R$ 1.300 para refrigerantes e R$ 2.196 para suco. A soma reproduz os R$ 16.354, sem recorrer à foto de um evento ou presumir retirada total do lote. Essa conta oferece um controle para uma futura prestação de contas. Se forem apresentados itens e quantidades de uma ordem do dia 14, será possível recalculá-la com os preços aceitos para cada unidade.",
+        "A primeira página do projeto descreve 60 tortas de frango, 70 centos de salgados, 70 bolos comuns, 20 bolos de aniversário, 100 unidades de refrigerante de dois litros e 120 litros de suco. Há uma diferença importante entre 70 centos ao longo do contrato e 70 salgados em uma festa. Um único erro na coluna Unidade mudaria em cem vezes a quantidade de salgados atribuída. Um leitor deve conseguir verificar a unidade antes de analisar preço por convidado.",
+        "Os R$ 12,70 que separam estimativa e julgamento também podem ser localizados nos itens. A torta passou de R$ 56,67 estimados para R$ 56,60 homologados; nos 60 exemplares, a diferença é R$ 4,20. Os salgados passaram de R$ 62,67 para R$ 62,60 por cento; em 70 centos, a diferença é R$ 4,90. O suco caiu de R$ 18,33 para R$ 18,30 por litro; nos 120 litros, R$ 3,60. Os outros três valores unitários coincidem. As três diferenças recompõem R$ 12,70 e demonstram que a conciliação é do contrato inteiro.",
+        "Seria possível tentar descobrir a composição dos R$ 2.365 por tentativa, combinando os seis preços até chegar a um valor semelhante. Esse procedimento não identificaria uma entrega real. Uma nota pode abranger mais de uma requisição, e um valor total não contém data de consumo nem assinatura de recebimento. Ainda que uma combinação matemática fosse única sob determinadas premissas, faltaria demonstrar que as premissas correspondem à nota e ao evento. A ordem e os itens efetivamente faturados são documentos muito melhores para responder à pergunta.",
+        "O próprio descritivo mostra por que o número de pessoas não decorre da quantidade contratada. Uma torta é uma unidade, sem que a tabela da página 1 ali fixe um rendimento por participante. Os salgados são contados em centos, e o suco em litros. A quantidade de pessoas presentes tampouco se confunde com a de refeições solicitadas. Para discutir proporcionalidade, a Câmara poderia informar previsão de atendimento, quantidade efetivamente pedida e eventual ajuste. Não há base para estimar consumo a partir da lotação aparente do plenário.",
+        "O projeto do buffet estabelece quatro meses para execução, contados do recebimento da nota de empenho, do contrato ou de instrumento equivalente. Na página 4, o item 6.1.2 atribui à Câmara encaminhar formalmente as demandas. Esse detalhe faz diferença numa contratação que atende várias reuniões. O nome do evento pode não constar da publicação geral no PNCP, mas deve ser procurado justamente na demanda individual ou nos registros operacionais que a acompanham.",
+        "Pelo item 5.1.2, o projeto prevê recebimento provisório mediante termo circunstanciado em até dez dias úteis da prestação. O definitivo tem prazo de até 15 dias úteis da emissão do termo provisório, após observação ou vistoria. Há previsão de extensão para verificação de conformidade e de suspensão ou prorrogação quando necessário ajustar a prestação ou justificar divergência. São limites do procedimento de aceite. Não se pode retroceder automaticamente dez dias a partir de um pagamento e declarar encontrada a data em que a alimentação foi servida.",
+        "A Administração prevê rejeição total ou parcial do que estiver em desacordo com o projeto. Também prevê devolução da nota para correção quando houver irregularidade no preenchimento. Essas regras apontam para documentos de naturezas diferentes: anotação de entrega, termo de conformidade e documento fiscal. Uma foto de mesa preparada não substitui o termo; um termo referente a um fornecimento mensal pode precisar de ordens anexas para revelar o destino. O projeto não demonstra que alguma entrega foi rejeitada ou que uma nota precisou ser corrigida neste caso.",
+        "Há ainda uma razão prática para registrar o serviço quando ele acontece. Alimentos são consumidos ou perdem condições de uso. A verificação posterior depende de quem recebeu, quando e em qual quantidade. Se a investigação começasse pela pergunta “houve comida?”, chegaria a relatos difíceis de transformar em despesa. Para o fiscal, a pergunta é mais concreta: qual pedido sob sua responsabilidade foi atendido em qual local? Uma resposta com data, itens, quantidades e identificação funcional já permitiria separar a execução de cada evento sem divulgar informações de convidados.",
+        "Há no PNCP um bom exemplo de como identificar um evento em uma contratação sem precisar interpretar fotografias. O contrato 202604290001, da NLX Serviços Administrativos e Atividades Comerciais Ltda., especifica a cerimônia oficial de inauguração da nova sede. O projeto básico da compra 4/2026 inclui infraestrutura, logística, ambientação, equipamentos de som e iluminação, cerimonial, recepção, apoio técnico e cobertura audiovisual. O resultado era um serviço integrado para ocasião identificada pelo nome.",
+        "A estimativa dessa contratação foi de R$ 38.350 e o valor contratado foi R$ 38 mil. O registro traz assinatura em 29 de abril e fim de vigência em 29 de maio. Nem o objeto nem essa vigência identificam a entrega das comendas de dezembro. A reportagem não atribuiu a NLX a execução da sessão solene. A expressão “nova sede” em um pronunciamento de dezembro não transforma a fala em nova inauguração nem estende o prazo do ajuste firmado no primeiro semestre.",
+        "A justificativa da Câmara para o pacote integrado ajuda a entender o que deveria ser comparado. A página 1 do projeto da inauguração menciona coordenação, padronização, controle da execução e prevenção de fragmentação das contratações. Naquele caso havia um responsável por um conjunto delimitado de entregas. Para dezembro, os documentos consultados não permitem descrever estrutura equivalente. Poderia haver arranjo interno, partes de serviços continuados ou ordens específicas. O fato de os dois eventos terem microfone, público e locução não torna equivalentes seus custos.",
+        "O contrato da inauguração serve, portanto, como exemplo documental e não como preço de referência da segunda cerimônia. Uma comparação séria exigiria identificar duração de montagem, local, itens cedidos pela Casa, número de profissionais externos, equipamentos instalados, serviços de recepção e produtos audiovisuais entregues. Sem esses dados, seria impossível dizer que em dezembro cabia gastar os mesmos R$ 38 mil, uma fração desse valor ou qualquer outro montante. A comparação que já se sustenta é de transparência: em abril, o objeto público permite identificar a destinação sem reconstruções indiretas.",
+        "A compra de outubro tem outra finalidade. O contrato 202610140002, com R.N.L Costa, registra R$ 55.500 para equipamentos e materiais de sonorização destinados às necessidades da Câmara. O projeto básico da compra 16/2026 é suficientemente específico para distinguir uma instalação de uma locação de equipamentos para a sessão do dia 14. Nas três primeiras páginas aparecem itens de instalação fixa e componentes que podem ser movimentados conforme a necessidade do plenário.",
+        "Na lista estão quatro pares de alto-falantes de teto, cabo, amplificador, quatro caixas acústicas, mesa de som e suportes. Na página 3, o item 17 prevê instalação, configuração, integração e testes. O preço que remunera essas entregas não é diária de operador de som. Mesmo que um desses equipamentos tenha reproduzido o microfone de um vereador, a compra criou uma capacidade de uso que se estende a outras sessões. Contabilizar R$ 55.500 na noite de 14 de dezembro atribuiria ao evento um patrimônio de uso continuado.",
+        "A distinção vale também em sentido inverso. Equipamento próprio não dispensa necessariamente instalação provisória, operação, manutenção ou locação complementar. Pode ser que a Câmara tenha usado exclusivamente a estrutura já instalada; pode haver uma demanda extraordinária. Para separar as hipóteses, interessa verificar o recebimento do sistema, o local de instalação, o inventário dos bens e, para o dia específico, escala de operação ou ordem para serviço adicional. O contrato de outubro prova o objeto adquirido, não a identidade de cada aparelho utilizado na transmissão.",
+        "Aos 14 minutos do vídeo há menção ao grupo musical; perto de 18 minutos, o cerimonial agradece pela execução dos hinos. Por volta de 1h19, a locução pede que seja acionada uma trilha em um computador. Esses registros documentam tarefas de sonorização efetivamente demandadas no recinto. A fala não permite dizer se o computador foi alugado, se o operador era servidor ou se a música implicou cachê. Um depoimento captado pelo sistema de som confirma que o sistema funcionou naquele trecho; é um recibo inadequado para qualquer uma dessas despesas.",
+        "A transmissão permite identificar a organização do ato. A abertura convoca a presidência, as pessoas são chamadas em momentos determinados e a locução coordena a entrega das distinções. No anúncio dos livros, a fala faz referência à secretária da Casa e ao cerimonialista. Isso documenta funções exercidas. Contratação de empresa especializada, designação de servidores e colaboração institucional podem produzir na tela uma cerimônia parecida. Cada hipótese, no entanto, deixaria uma documentação diferente.",
+        "Se houve empresa contratada, interessam escopo, ordem, equipe prevista e produto atestado. A nota pode dizer “serviços de cerimonial” e ainda ser insuficiente se não indicar dia e local ou a ordem correspondente. Se a execução ficou a cargo de servidores, interessam designação, escala e eventual remuneração extraordinária. O nome anunciado no microfone não demonstra vínculo empregatício, cachê, diária nem horas extras. A notícia não atribui remuneração a nenhuma das pessoas que aparecem no palco.",
+        "Para a música há uma pergunta adicional. O agradecimento pela execução dos hinos identifica participação artística, mas não a origem do grupo ou o modo como a participação foi organizada. Uma apresentação pode ser feita por equipe municipal, convite sem cobrança, parceria com outra instituição ou contratação remunerada. Para demonstrar qual foi o caso, bastaria indicar convite ou requisição e, se aplicável, o termo de contratação e o registro da despesa. Inferir cachê pelo número de músicos ou estimar um valor médio local só criaria precisão aparente.",
+        "A recepção também merece ser descrita por tarefas. Convidar homenageados, organizar a sequência de entradas, orientar o público e distribuir objetos são atividades que podem ser planejadas dias antes. Uma escala apenas da noite pode deixar de fora preparação interna; um contrato mensal de apoio pode incluir preparação sem fixar preço separado por evento. Se o valor não foi discriminado, o registro público pode explicar isso expressamente. Não é necessário transformar cada tarefa feita por um agente público em um gasto adicional fictício para reconhecer que ela demandou trabalho.",
+        "O trecho de 1h18 em diante ajuda a distinguir o que se entrega a quem. O cerimonial anuncia a comenda Nossa Senhora do Perpétuo Socorro e passa à comenda Celso de Oliveira Castro. A partir de 1h19, a fala também indica recebimentos por representantes. Em torno de 1h46, há chamada para entrega de título de cidadão. São momentos distintos do anúncio dos livros. Uma sequência de fotografias com objetos nas mãos não forma, por si, uma lista de exemplares entregues por título ou por pessoa.",
+        "Para saber quanto custaram as homenagens seria preciso começar pelos atos de concessão e pela quantidade de peças requisitadas. Ato que concede uma distinção prova a decisão da Câmara. O custo material depende de saber se houve placa, medalha, estojo, certificado ou outro suporte, se foi confeccionado para aquela sessão e qual foi a unidade de fornecimento. Se peças sem personalização já estivessem em estoque, uma despesa recente poderia abranger apenas gravação ou impressão. Não há documento examinado que permita escolher uma dessas hipóteses para todo o conjunto.",
+        "A triagem dos contratos de 2026 encontrou um objeto que ilustra o risco da associação visual. O contrato 202604160001 trata de restauração de fotografias e confecção de ampliações de 30 por 40 centímetros, com molduras. Foi assinado em abril. “Moldura” é palavra que também poderia aparecer em uma requisição de homenagem, mas o objeto cadastrado tem finalidade própria. A reportagem não atribuiu ao dia 14 o valor desse contrato. Para vincular uma peça específica seria preciso identificá-la no pedido, no acervo da Casa e no documento de saída ou instalação.",
+        "Com a decoração ocorre algo semelhante. Flores, mobiliário, elementos da ambientação e material de sinalização podem ser adquiridos, alugados, cedidos ou reaproveitados. A publicação institucional ajuda a situar a cerimônia, mas não discrimina propriedade, preço ou condição de uso. A prestação de contas poderia indicar em quais categorias houve aquisição nova, quais itens foram retirados do estoque e quais já compunham o plenário. Enquanto isso não estiver documentado, os objetos visíveis permanecem pistas sobre a execução do ato, e não parcelas financeiras confirmadas.",
+        "O registro da sessão e o reel institucional oferecem produtos diferentes. A transmissão permite situar um anúncio em um minuto determinado e acompanhar a sequência dos atos. A postagem do dia 17 reúne imagens das homenagens e apresenta um recorte posterior da ocasião. A imagem de capa reproduzida nesta reportagem recebe crédito da Câmara e é identificada pela data da publicação. Não se atribui ao quadro fixo o horário de uma fala que pertence a outro registro.",
+        "Há trabalho de comunicação em produzir uma gravação, e há outro trabalho possível na seleção e edição de imagens para redes. Um mesmo contrato pode abranger os dois, um deles ou nenhum, se a produção estiver a cargo da equipe da Casa. Para apurar a despesa específica, o primeiro passo seria identificar a titularidade do equipamento e a responsabilidade pela operação. Depois viriam a ordem de cobertura, a descrição dos produtos entregues e a forma de remuneração. O fato de o vídeo estar disponível gratuitamente ao público não informa quanto custou produzi-lo.",
+        "O contrato de abril, da inauguração, previa cobertura audiovisual. O seu objeto e as datas afastam o uso automático desse pacote para explicar a postagem de dezembro. A consulta aos registros de despesa do mês também não forneceu nota com histórico inequívoco de captação, edição ou transmissão da solenidade. Isso deixa aberta inclusive a possibilidade de serviço mensal, cuja fatura descreva várias atividades. A prova adequada, nesse caso, poderia estar no relatório de entregas que acompanha a fatura.",
+        "Para quem lê, uma prestação de contas separaria transmissão ao vivo, armazenamento, edição de material posterior e eventual impulsionamento, indicando apenas o que de fato ocorreu. Se o canal institucional foi usado sem contratação adicional, essa informação pode ser documentada sem se arbitrar um preço por visualização. Quantidade de acessos, participação do público e finalidade institucional podem servir à avaliação do alcance da comunicação. Nenhum desses indicadores substitui o documento necessário para demonstrar desembolso.",
+        "O contrato 202612070001 foi assinado uma semana antes da sessão. Ele prevê preparação gráfica, diagramação, impressão, acabamento e fornecimento de 18 exemplares da Lei Orgânica e 18 do Regimento Interno. O valor é R$ 20.602,44. O objeto identificado no instrumento é a produção de livros institucionais. Não é a organização da sessão de dezembro. A presença dos volumes no anúncio da solenidade explica por que o contrato aparece na pesquisa, mas não altera o que se remunerou.",
+        "O que o vídeo acrescenta é uma informação sobre o uso público dos exemplares. Aos 18min33 há o anúncio da entrega. Aos 23min19 a fala menciona vereadores e população em termos gerais. Por volta de 1h09, um pronunciamento afirma que vereadores e vereadoras receberam cópias impressas dos dois textos. São declarações observáveis no registro oficial. Elas não fornecem um termo de recebimento de 36 unidades pela Câmara, um mapa de distribuição individual ou a data de pagamento à gráfica.",
+        "Se a solenidade tiver exigido transporte específico dos livros, embalagem de apresentação ou montagem de mesa contratada à parte, isso será outra operação a identificar. Cobrar a mesma parcela duas vezes seria possível, por exemplo, se o frete já estivesse incluído numa compra e fosse novamente estimado como custo de entrega ao palco. A regra de atribuição é verificar o escopo e a ordem de cada serviço. Nenhuma dessas despesas adicionais foi presumida na reportagem.",
+        "Também não se pode deslocar para a conta da solenidade o mérito da opção editorial da Câmara por determinada tiragem ou acabamento. São perguntas legítimas sobre o contrato dos livros e o acesso à lei. Para a sessão, o que se procura é a despesa incremental de apresentar os documentos naquela ocasião. A reportagem específica dos livros mantém os dados de preço e de distribuição. Aqui, nenhum valor do contrato de impressão foi somado ao custo da cerimônia.",
+        "Aos 1h11, a presidência agradece aos servidores pelo trabalho cotidiano nos bastidores da instituição. A referência reconhece a equipe e oferece um motivo para procurar escalas internas. Não demonstra que todos os trabalhos da noite foram realizados por servidores nem permite dividir a folha mensal pelo número de eventos. Quando o trabalho ocorre dentro da jornada ordinária, a pergunta financeira imediata é se houve alguma despesa adicional, distinta do salário já devido.",
+        "Hora extra, adicional previsto em lei, diária e compensação de jornada não são a mesma coisa. Uma escala pode demonstrar quem trabalhou sem esclarecer qual regime foi aplicado. Um pagamento de folha pode identificar uma verba sem informar a sessão a que se refere. Para atribuir uma parcela à noite de 14 de dezembro, seria necessário conciliar a designação, a jornada, o fundamento e a rubrica. Informações de interesse público podem ser prestadas por função e por quantidade de horas, com proteção dos dados pessoais desnecessários.",
+        "A infraestrutura do prédio apresenta outra dificuldade. O inventário pode identificar equipamento de som, computadores e mobiliário. Um contrato de novembro, 202611180001, descreve justamente serviços de atualização, revisão e validação do inventário patrimonial da Câmara. Isso indica onde procurar registros de bens e sua localização, mas o custo da consultoria de inventário não é despesa da solenidade. Um registro patrimonial comprovando propriedade também não demonstra que determinado equipamento foi efetivamente usado naquela data.",
+        "Há diferença entre calcular custo adicional e calcular custo econômico de ocupação do espaço. Para o primeiro, entram fornecimentos específicos, remunerações extraordinárias comprovadas e outros gastos provocados pelo evento. Para o segundo, seria preciso estabelecer previamente critérios de alocação, documentar horas de uso e conhecer custos de operação. Dividir a aquisição de uma mesa de som pelo número estimado de sessões, sem vida útil ou registros de utilização, produziria um rateio sem base. A prestação de contas pode informar uso de estrutura própria em coluna separada e explicar se houve desembolso adicional identificado.",
+        "No catálogo de contratos da própria Câmara há aquisição de material de consumo, incluindo gêneros alimentícios, limpeza, higiene, copa e cozinha, contrato 202604090001. Isso não é o mesmo que o serviço de buffet sob demanda. Uma bebida retirada do estoque da copa pode ter origem em uma compra geral. Uma bebida fornecida pelo buffet deve aparecer na ordem do serviço. Somar a compra integral do material de copa e o contrato do buffet presumiria tanto a utilização total de ambos quanto sua destinação ao mesmo público.",
+        "A saída de estoque seria uma fonte mais adequada para apurar o primeiro tipo de consumo. O documento útil informa item, unidade, quantidade, setor solicitante e data. Para apuração de custo interno, pode existir valor contábil unitário; para apuração de desembolso exclusivo, pode não haver pagamento adicional naquele mês. Vassouras, produtos de limpeza ou copos adquiridos para uso da Câmara não entram automaticamente na conta de um ato que ocorreu em suas instalações. Uma requisição específica mudaria a análise, mas somente quanto ao que ela discrimina.",
+        "O exemplo do material de expediente no JSON ilustra o cuidado. Há empenho de R$ 2.056,70, liquidação 202611949 com o mesmo valor e pagamento 09120001 referente à NF 7708, também de R$ 2.056,70. Os dois primeiros descrevem material para as atividades da Câmara; o histórico do pagamento informa a competência. Não se pode concluir que esse dinheiro custeou certificados da sessão. Mesmo que futuramente se confirme que parte do material foi usada em certificados, a parcela pertinente seria a de itens efetivamente destinados, e não três vezes a importância identificada.",
+        "Uma boa prestação de contas deve permitir duas leituras sem embaralhá-las. A primeira mostra quem forneceu algo exclusivo para o ato e quanto o Legislativo recebeu, liquidou e pagou. A segunda mostra quais recursos já pertenciam à Casa e foram utilizados. Se inexistir medição confiável para atribuir valor a um recurso compartilhado, o registro pode descrevê-lo e informar a limitação. Essa solução é mais informativa para o cidadão do que lançar zero ou adotar uma estimativa sem origem conhecida.",
+        "O primeiro documento a pedir é a programação administrativa do evento, com a unidade responsável e as requisições vinculadas. Ele permite começar pela finalidade e seguir em direção aos credores. Começar apenas pelas notas de dezembro produz o problema inverso: surgem dezenas de obrigações da Câmara e é preciso adivinhar quais atenderam a uma única noite. O número da sessão, a data, o local e o assunto deveriam acompanhar a procura, mesmo quando o sistema financeiro não tem campo próprio para evento.",
+        "Para cada requisição, a coluna seguinte é a forma de execução. Houve contratação específica, consumo de um contrato sob demanda, retirada de estoque, trabalho ordinário de servidores ou cessão sem cobrança? Em seguida vêm o instrumento, a ordem, o responsável por solicitar e o documento de aceite. A organização pode ser tão simples quanto uma linha por entrega. O credor aparece quando há fornecimento externo. Um recurso interno deve conservar essa identificação, sem que se invente empresa ou nota para completar a tabela.",
+        "Na parte financeira, valores de etapas diferentes devem ficar em colunas paralelas. Aplique o método à pista concreta: referência ao contrato de buffet, liquidação 202611950, R$ 2.365, data de 7 de dezembro, pagamento 09120002, R$ 2.365, data de 9 de dezembro, NF 687. Na última coluna, situação do vínculo com o evento: não demonstrado. O valor que integra um total atribuído continua indeterminado enquanto não houver identificação da entrega. A linha é publicável como evidência da pesquisa e não como componente confirmado do custo.",
+        "Uma nota que reúna várias requisições exige um movimento adicional. Vincule cada ordem à quantidade aceita e ao preço do respectivo item. Confira se a soma das parcelas corresponde à nota sem duplicação. Caso a nota só informe uma mensalidade fixa, procure o relatório de entregas e a regra de cobrança. A existência de várias entregas no mês não autoriza repartir a mensalidade em fatias iguais. A parcela da sessão poderá permanecer sem valor individualizado mesmo que o serviço prestado seja plenamente demonstrado.",
+        "A mesma tabela deve registrar a data de referência e permitir atualização. Se surgir pagamento depois do fechamento, preserve o registro anterior e acrescente a fase nova à mesma entrega. Se um valor inicialmente associado à sessão se revelar de outro evento, explicite o motivo da exclusão. Assim o público pode acompanhar o que mudou sem confundir atualização com descoberta de dano. O resultado de uma verificação documental pode ser tanto a comprovação de uma despesa quanto a confirmação de que um contrato foi corretamente mantido fora da conta.",
+        "Ao setor de compras e à unidade que organizou a sessão cabem perguntas delimitadas. Quais requisições identificam a solenidade de 14 de dezembro? Houve ordem de buffet para esse dia? Se houve, quais itens foram pedidos, qual foi o local de entrega, qual documento atesta a quantidade e qual nota os faturou? A NF 687 refere-se a qual data de serviço? Uma resposta acompanhada da ordem e do atesto esclareceria a pista de R$ 2.365 com muito mais precisão que uma declaração genérica sobre os serviços prestados em dezembro.",
+        "À administração do prédio e à comunicação interessa perguntar quais recursos próprios foram utilizados e quais serviços extraordinários foram autorizados. O som empregado era da Câmara, alugado ou composto pelos dois? Quem foi designado para operar e transmitir? A edição da postagem do dia 17 foi feita pela equipe interna ou entregue por prestador? Para as homenagens, quais atos autorizam cada modalidade de distinção e de que estoque ou contratação vieram os objetos entregues? As informações podem ser acompanhadas de relação por item, sem exposição de dados pessoais de convidados ou homenageados.",
+        "À contabilidade cabe indicar empenho, liquidação, pagamento ou saldo a pagar para as entregas identificadas pela unidade organizadora. Se a resposta for que nenhuma contratação foi aberta exclusivamente para o evento, ainda importa esclarecer eventual consumo de contratos gerais. Se a Câmara informar que a estrutura foi integralmente interna, o leitor poderá verificar a afirmação pelas requisições, escalas e saídas de material. A existência de um compromisso com o buffet, de equipamento no patrimônio ou de um contrato de livros nunca substitui essa conciliação.",
+        "Por enquanto, a resposta à pergunta do título continua aberta. O registro oficial confirma a solenidade, identifica as homenagens e permite localizar o anúncio dos livros. O portal financeiro confirma os lançamentos consultados até 9 de dezembro. Os contratos confirmam condições de fornecimento para finalidades distintas. Nenhuma dessas provas, isoladamente ou somada às outras pelo valor de capa, demonstra quanto custou o dia 14. O documento que mudaria a conclusão é uma relação de entregas com vínculo demonstrado à sessão e seus respectivos valores, com indicação separada do que foi realizado com recursos já disponíveis."
       ]
-    }
+    },
+    "recortes": [
+      {
+        "img": "/img/recortes/reforma-camara-2026/reel-solenidade.webp",
+        "doc": "Instagram institucional da Câmara",
+        "url": "https://www.instagram.com/reel/DhD-CmDyj-J/",
+        "legenda": "Capa da publicação da Câmara de Acopiara em 17 de dezembro. A postagem reúne homenagens da sessão de 14 de dezembro. A imagem não identifica fornecedores nem destinatários de livros.",
+        "apos": 45
+      }
+    ]
   },
   {
     "id": "reforma-acopiara-lei-organica-regimento-o-que-mudou",

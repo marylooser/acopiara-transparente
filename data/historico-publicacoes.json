@@ -2362,12 +2362,20 @@
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T00:53:10-03:00",
-      "contentHash": "7ca4e1dbc4b82c4b06807a9ff8e88ffd1e87432f753573ce355ecf64bbe17ecf",
+      "updatedAt": "2026-12-20T13:18:36-03:00",
+      "contentHash": "99ee16b7fa579d848bbf16bae93f0b7a4d586ba53509bd667d32cfc8bcc6e4d0",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
           "description": "Primeira publicação."
+        },
+        {
+          "at": "2026-12-20T13:18:36-03:00",
+          "description": "Revisão documental da solenidade.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Conferimos a NF 687 mencionada no portal, a liquidação de 7/12, o pagamento de 9/12 e os seis preços do buffet. Os registros ainda não permitem atribuir um total à sessão de 14/12."
+          }
         }
       ]
     },
