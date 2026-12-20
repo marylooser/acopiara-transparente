@@ -2389,12 +2389,20 @@
     },
     "noticia/reforma-acopiara-lei-organica-regimento-o-que-mudou": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T00:53:10-03:00",
-      "contentHash": "50d0e93e1ba71cfaba90dc20b028dfc1041fb287aa28d29c63c0cb7be9854f6a",
+      "updatedAt": "2026-12-20T13:44:00-03:00",
+      "contentHash": "0d32cdd721550eff6d8842f19ae8da90399a7ae1bc0fad9c65137a6034b91b23",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
           "description": "Primeira publicação."
+        },
+        {
+          "at": "2026-12-20T13:44:00-03:00",
+          "description": "Ampliação da reportagem sobre a Lei Orgânica e o Regimento.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Comparamos votação, regras da CPI, cassação, audiências e efeitos administrativos com os documentos de origem."
+          }
         }
       ]
     }
