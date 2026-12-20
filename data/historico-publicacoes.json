@@ -2386,8 +2386,8 @@
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T13:59:08-03:00",
-      "contentHash": "32fd80f42b5a3ea00a0ca36a06643068f672cd0419b132bf6114461cba5db798",
+      "updatedAt": "2026-12-20T14:17:05-03:00",
+      "contentHash": "a287f22f61ac3cb72eeaf51e9595adf1005bd1457aa8a5446817d612701b7ded",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2407,6 +2407,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Separamos valores contratados, pagamento de buffet sem vínculo demonstrado com a sessão e total ainda indeterminado. Identificamos representantes, registros societários de consulta e buscas pelo CNPJ."
+          }
+        },
+        {
+          "at": "2026-12-20T14:17:05-03:00",
+          "description": "Soma condicional de livros e buffet e fonte oficial da dispensa.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "A discriminação agora explicita a soma condicional e o que os anexos públicos da dispensa demonstram. O custo total da solenidade permanece indeterminado."
           }
         }
       ]
