@@ -2394,8 +2394,8 @@
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T21:37:56-03:00",
-      "contentHash": "338262f03210f86c3c62537bfe68c69dbec4f53543aba5e9b82e6cae7dfe8aa1",
+      "updatedAt": "2026-12-20T21:44:34-03:00",
+      "contentHash": "4dd8fd607f52188782199a12bcc97e722767ffa0e6382181232a11bd6ac7ca71",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2447,6 +2447,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Consolidamos os gastos em uma única planilha com subtotal confirmado, subtotal a confirmar e total parcial estimado; apenas valores documentados. Os documentos e recortes foram preservados."
+          }
+        },
+        {
+          "at": "2026-12-20T21:44:34-03:00",
+          "description": "Consolidação do valor dos três contratos.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "A planilha distingue os R$ 92.456,44 em contratos examinados do custo específico da sessão, sem duplicar o pagamento do buffet."
           }
         }
       ]
