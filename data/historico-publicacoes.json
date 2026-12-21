@@ -2394,8 +2394,8 @@
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T21:52:21-03:00",
-      "contentHash": "96e240387fae76e0f4fb19d63e1406acef9e8902cac5baeb78093b1ce8e3ec77",
+      "updatedAt": "2026-12-20T21:57:15-03:00",
+      "contentHash": "f2ab189ac237f20e99bea0a46017d423459859e9e315099c008d91a04b9d46e5",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2463,6 +2463,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "O subtítulo diferencia a impressão, a soma dos contratos analisados e o pagamento anterior à sessão."
+          }
+        },
+        {
+          "at": "2026-12-20T21:57:15-03:00",
+          "description": "Identificação de fornecedores no subtítulo.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Identificamos no subtítulo os fornecedores dos livros, do buffet e do sistema de som."
           }
         }
       ]
