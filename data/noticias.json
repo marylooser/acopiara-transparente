@@ -892,7 +892,7 @@
       "grupos": [
         {
           "id": "planilha-estimativa-gastos",
-          "titulo": "Planilha da estimativa: o que está documentado e o que falta confirmar",
+          "titulo": "Quanto custou? Estimativa dos gastos",
           "de": 0,
           "ate": 2,
           "quadros": [
@@ -933,10 +933,7 @@
           "id": "cap-6",
           "titulo": "Uma bandeja, um cento e um litro não são a mesma medida",
           "de": 24,
-          "ate": 27,
-          "quadros": [
-            2
-          ]
+          "ate": 27
         },
         {
           "id": "cap-7",
@@ -954,10 +951,7 @@
           "id": "cap-9",
           "titulo": "O som que se ouve e o equipamento que permanece na Câmara",
           "de": 36,
-          "ate": 39,
-          "quadros": [
-            3
-          ]
+          "ate": 39
         },
         {
           "id": "cap-10",
@@ -981,10 +975,7 @@
           "id": "cap-13",
           "titulo": "Livros no palco, contrato fora da conta",
           "de": 52,
-          "ate": 55,
-          "quadros": [
-            4
-          ]
+          "ate": 55
         },
         {
           "id": "cap-14",
@@ -1234,11 +1225,11 @@
       }
     ],
     "materia": {
-      "intro": "R$ 20.602,44 em livros contratados, R$ 2.365 pagos por buffet que o portal não vincula à sessão e uma soma condicional de R$ 22.967,44. Esse cenário não é o custo da solenidade. A planilha abaixo separa as parcelas.",
+      "intro": "R$ 20.602,44 confirmados em contrato de impressão; R$ 2.365,00 pagos por buffet ainda sem vínculo comprovado com a sessão. Estimativa parcial: R$ 22.967,44, se confirmado esse buffet.",
       "fatos_editoriais": [
-        "A conta mais direta que os documentos permitem é a dos livros apresentados na sessão: foram contratados 18 exemplares da Lei Orgânica e 18 do Regimento, todos a R$ 572,29. São R$ 10.301,22 por título, ou R$ 20.602,44 no contrato da gráfica. O quadro separa esse valor contratado de um pagamento efetivamente localizado.",
-        "O portal registra R$ 2.365 pagos por buffet em 9 de dezembro, cinco dias antes da solenidade. A linha cita a NF 687, mas não identifica a data ou o evento atendido. Só se ficar demonstrado que todo esse buffet correspondeu à sessão é que a soma dos dois registros chega a R$ 22.967,44. Se apenas parte da nota estiver vinculada, a soma será outra.",
-        "Não entram nessa soma o contrato geral do buffet, a compra de som nem os gastos sem valor individualizado. Também não é correto chamar o cenário de total pago: o pagamento dos livros não foi localizado no conjunto consultado. O custo integral da cerimônia continua indeterminado.",
+        "Os 36 livros apresentados na sessão foram contratados por R$ 20.602,44: 18 exemplares da Lei Orgânica e 18 do Regimento Interno, cada um a R$ 572,29. Esse é o valor documentalmente confirmado da impressão, não um pagamento comprovado.",
+        "O buffet apresenta uma despesa de R$ 2.365,00, paga em 9 de dezembro (NF 687). O evento atendido não está identificado. Se o valor integral corresponder à sessão de 14 de dezembro, a estimativa parcial será de R$ 22.967,44.",
+        "O contrato geral de buffet (R$ 16.354) e o sistema de som da Câmara (R$ 55.500) não entram na soma: não são preços específicos da solenidade. Os demais gastos sem valor identificado permanecem a apurar. A estimativa não representa o total pago nem o custo integral da cerimônia.",
         "A Câmara Municipal de Acopiara transmitiu em 14 de dezembro a entrega de comendas, títulos de cidadão e exemplares das duas normas que acabara de reformar. O público pode acompanhar a abertura, ouvir os hinos e localizar as homenagens. Na prestação de contas há um caminho bem menos direto. A pesquisa por despesas de dezembro devolve pagamentos de buffet, material e outras atividades da Casa. O que não aparece nos registros examinados é a ligação entre uma entrega identificada e o valor correspondente àquela noite.",
         "Quanto custou a sessão? Ainda não é possível calcular. Essa resposta tem duas razões independentes. A última data de lançamento encontrada na exportação municipal é 9 de dezembro, cinco dias antes da solenidade. E mesmo uma despesa registrada depois do evento, se descrita apenas como serviço do mês, não resolveria a questão. É preciso saber o que foi solicitado para o dia 14, o que a Câmara recebeu, o que já estava à disposição da Casa e quanto custou o fornecimento efetivamente associado à sessão.",
         "Aos quatro minutos da transmissão, o cerimonial anuncia as comendas e os títulos. Aos 13 minutos, a presidência declara aberta a sessão solene. Aos 18min33, o anúncio passa para a entrega da Lei Orgânica e do Regimento Interno. Esses três momentos fixam o objeto da apuração. A edição dos livros tem contrato próprio. As honrarias podem ter sido produzidas em outro momento. A operação da sessão pode combinar trabalho de servidores com algum fornecimento externo. Será necessário identificar cada atividade antes de lhe atribuir um preço.",
@@ -1309,7 +1300,7 @@
         "À administração do prédio e à comunicação interessa perguntar quais recursos próprios foram utilizados e quais serviços extraordinários foram autorizados. O som empregado era da Câmara, alugado ou composto pelos dois? Quem foi designado para operar e transmitir? A edição da postagem do dia 17 foi feita pela equipe interna ou entregue por prestador? Para as homenagens, quais atos autorizam cada modalidade de distinção e de que estoque ou contratação vieram os objetos entregues? As informações podem ser acompanhadas de relação por item, sem exposição de dados pessoais de convidados ou homenageados.",
         "À contabilidade cabe indicar empenho, liquidação, pagamento ou saldo a pagar para as entregas identificadas pela unidade organizadora. Se a resposta for que nenhuma contratação foi aberta exclusivamente para o evento, ainda importa esclarecer eventual consumo de contratos gerais. Se a Câmara informar que a estrutura foi integralmente interna, o leitor poderá verificar a afirmação pelas requisições, escalas e saídas de material. A existência de um compromisso com o buffet, de equipamento no patrimônio ou de um contrato de livros nunca substitui essa conciliação.",
         "Por enquanto, a resposta à pergunta do título continua aberta. O registro oficial confirma a solenidade, identifica as homenagens e permite localizar o anúncio dos livros. O portal financeiro confirma os lançamentos consultados até 9 de dezembro. Os contratos confirmam condições de fornecimento para finalidades distintas. Nenhuma dessas provas, isoladamente ou somada às outras pelo valor de capa, demonstra quanto custou o dia 14. O documento que mudaria a conclusão é uma relação de entregas com vínculo demonstrado à sessão e seus respectivos valores, com indicação separada do que foi realizado com recursos já disponíveis.",
-        "A tabela discrimina valores que têm documento e indica para qual objeto ele serve. Não há total comprovável de 14 de dezembro. A coluna de vínculo registra se uma licitação ou um lançamento pode ser atribuído à sessão; um valor que aparece na mesma quinzena não vira parcela do evento. ‘Indeterminado’ não significa que a solenidade custou zero.",
+        "A planilha no início da matéria reúne a estimativa disponível. O valor confirmado corresponde à impressão contratada e o subtotal a confirmar corresponde à pista de buffet. Despesas específicas ainda não quantificadas podem alterar a conta.",
         "O portal da Câmara registra R$ 2.365 pagos em 9 de dezembro, com referência à nota fiscal 687 e à dispensa do contrato geral da Y.M.L. Serviços. Esse pagamento não se soma aos R$ 16.354 contratados como se fosse outra contratação. A despesa é real, mas os registros públicos consultados não identificam qual evento recebeu o buffet. Na página da dispensa no PNCP aparecem o aviso, o projeto básico e a minuta do contrato. Esses anexos não atestam o fornecimento no dia 14.",
         "Em uma conta que reúne itens de naturezas diferentes, há R$ 20.602,44 contratados para os 36 volumes da Lei Orgânica e do Regimento, apresentados na sessão, e mais R$ 2.365 já pagos por buffet, cujo vínculo com a sessão ainda precisa ser demonstrado. Se o vínculo for confirmado, a soma desses dois registros será de R$ 22.967,44. É um cenário parcial, não o total da solenidade nem o valor total pago: o pagamento dos livros não foi localizado no recorte consultado, e som, cerimonial, recepção e outros serviços seguem sem valor individualizado para aquela data.",
         "Três empresas aparecem nos contratos examinados a partir da cerimônia, cada uma por um objeto diferente. Y.M.L. Serviços foi contratada para buffet sob demanda; R.N.L. Costa para equipamentos de sonorização da Câmara; E. T. de Medeiros para os livros. A tabela identifica representantes com fonte primária e não classifica as três como prestadoras da noite de 14 de dezembro. Até aqui não foi identificado fornecedor inequivocamente contratado para executar a solenidade inteira ou serviço avulso nela.",
@@ -1391,77 +1382,52 @@
     ],
     "quadros_dados": [
       {
-        "titulo": "Valores que entram na estimativa e valores que ficam de fora",
+        "titulo": "Estimativa dos gastos — 14 de dezembro",
         "linhas": [
           [
-            "Despesa ou registro",
+            "Item",
             "Valor",
-            "O que a fonte permite afirmar"
+            "Situação"
           ],
           [
-            "Lei Orgânica: 18 × R$ 572,29",
+            "Lei Orgânica — E. T. de Medeiros (18 × R$ 572,29)",
             "R$ 10.301,22",
-            "Parcela contratada da impressão."
+            "Contratado e documentado"
           ],
           [
-            "Regimento Interno: 18 × R$ 572,29",
+            "Regimento Interno — E. T. de Medeiros (18 × R$ 572,29)",
             "R$ 10.301,22",
-            "Parcela contratada da impressão."
+            "Contratado e documentado"
           ],
           [
-            "Subtotal dos livros (36 volumes)",
+            "SUBTOTAL CONFIRMADO — impressão",
             "R$ 20.602,44",
-            "Contratado. Os livros foram apresentados na sessão; a impressão é um contrato próprio."
+            "Valor contratado"
           ],
           [
-            "Buffet: pagamento com referência à NF 687",
+            "Buffet — Y.M.L. Serviços (NF 687)",
             "R$ 2.365,00",
-            "Pago em 09/12. Evento atendido não identificado."
+            "Pago; vínculo com 14/12 a confirmar"
           ],
           [
-            "Cenário parcial: livros + buffet",
+            "SUBTOTAL A CONFIRMAR — valor localizado",
+            "R$ 2.365,00",
+            "Vínculo com o evento"
+          ],
+          [
+            "TOTAL PARCIAL ESTIMADO",
             "R$ 22.967,44",
-            "Só se o pagamento inteiro do buffet corresponder à sessão. Não é total da solenidade nem total pago."
+            "Se confirmado todo o buffet"
           ],
           [
-            "Buffet: contrato geral sob demanda",
+            "Contrato geral de buffet — Y.M.L. Serviços",
             "R$ 16.354,00",
-            "Fora da soma: contrato para vários eventos, não custo daquela noite."
+            "Fora da soma: vários eventos"
           ],
           [
-            "Equipamentos de som da Câmara",
+            "Sistema de som — R.N.L. Costa",
             "R$ 55.500,00",
-            "Fora da soma: aquisição para uso da Câmara, não o preço da operação na sessão."
-          ],
-          [
-            "Inauguração da sede em abril",
-            "R$ 38.000,00",
-            "Fora da soma: outro evento, identificado no objeto do contrato."
-          ],
-          [
-            "Material de expediente: NF 7708",
-            "R$ 2.056,70 pagos",
-            "Fora da soma: material para atividades gerais. Nenhum vínculo com certificados da sessão demonstrado."
-          ],
-          [
-            "Cerimonial e recepção",
-            "Não individualizado",
-            "Não foi encontrado valor atribuído ao dia 14."
-          ],
-          [
-            "Decoração, honrarias e certificados",
-            "Não individualizado",
-            "As imagens mostram objetos e atividades; não demonstram os respectivos preços."
-          ],
-          [
-            "Música, operação de som e audiovisual",
-            "Não individualizado",
-            "A gravação confirma as atividades, não cachê, diária de operador ou custo de transmissão."
-          ],
-          [
-            "Custo total de 14/12",
-            "Indeterminado",
-            "Falta comprovar o vínculo e o valor das despesas específicas. Indeterminado não significa zero."
+            "Fora da soma: equipamento da Câmara"
           ]
         ]
       },
@@ -1487,207 +1453,6 @@
             "E. T. de Medeiros Ltda. — 59.268.240/0001-14",
             "Emanuel Torres de Medeiros, representante no contrato da gráfica e sócio-administrador no espelho do CNPJ consultado. O objeto é produzir livros.",
             "Consulta por CNPJ não retornou contratos no cadastro do Executivo."
-          ]
-        ]
-      },
-      {
-        "titulo": "Buffet: o que foi contratado para atender vários eventos",
-        "linhas": [
-          [
-            "Item",
-            "Quantidade",
-            "Valor unitário",
-            "Subtotal"
-          ],
-          [
-            "Torta de frango",
-            "60 unid.",
-            "R$ 56,60",
-            "R$ 3.396,00"
-          ],
-          [
-            "Salgados",
-            "70 centos",
-            "R$ 62,60",
-            "R$ 4.382,00"
-          ],
-          [
-            "Bolo comum",
-            "70 unid.",
-            "R$ 34,00",
-            "R$ 2.380,00"
-          ],
-          [
-            "Bolo de aniversário",
-            "20 unid.",
-            "R$ 135,00",
-            "R$ 2.700,00"
-          ],
-          [
-            "Refrigerante de 2 L",
-            "100 unid.",
-            "R$ 13,00",
-            "R$ 1.300,00"
-          ],
-          [
-            "Suco de fruta",
-            "120 litros",
-            "R$ 18,30",
-            "R$ 2.196,00"
-          ],
-          [
-            "Total contratado",
-            "—",
-            "—",
-            "R$ 16.354,00"
-          ]
-        ]
-      },
-      {
-        "titulo": "Som: os 17 itens do contrato da R.N.L. Costa",
-        "linhas": [
-          [
-            "Item",
-            "Quantidade",
-            "Valor unitário",
-            "Subtotal"
-          ],
-          [
-            "Alto-falantes de teto",
-            "4 pares",
-            "R$ 790,00",
-            "R$ 3.160,00"
-          ],
-          [
-            "Cabo bicolor",
-            "200 unid.",
-            "R$ 8,00",
-            "R$ 1.600,00"
-          ],
-          [
-            "Amplificador",
-            "1 unid.",
-            "R$ 2.900,00",
-            "R$ 2.900,00"
-          ],
-          [
-            "Caixa acústica",
-            "4 unid.",
-            "R$ 3.900,00",
-            "R$ 15.600,00"
-          ],
-          [
-            "Mesa de som digital",
-            "1 unid.",
-            "R$ 8.900,00",
-            "R$ 8.900,00"
-          ],
-          [
-            "Suporte para caixa vertical",
-            "4 unid.",
-            "R$ 295,00",
-            "R$ 1.180,00"
-          ],
-          [
-            "Tripé para caixa",
-            "2 unid.",
-            "R$ 230,00",
-            "R$ 460,00"
-          ],
-          [
-            "Microfone com fio",
-            "1 unid.",
-            "R$ 250,00",
-            "R$ 250,00"
-          ],
-          [
-            "Mesa de som de 6 canais",
-            "1 unid.",
-            "R$ 1.980,00",
-            "R$ 1.980,00"
-          ],
-          [
-            "Retorno sem fio duplo",
-            "1 unid.",
-            "R$ 1.980,00",
-            "R$ 1.980,00"
-          ],
-          [
-            "Régua de tomadas",
-            "1 unid.",
-            "R$ 690,00",
-            "R$ 690,00"
-          ],
-          [
-            "Cabo de microfone",
-            "100 unid.",
-            "R$ 8,50",
-            "R$ 850,00"
-          ],
-          [
-            "Plug XLR fêmea",
-            "24 unid.",
-            "R$ 20,00",
-            "R$ 480,00"
-          ],
-          [
-            "Plug XLR macho",
-            "24 unid.",
-            "R$ 20,00",
-            "R$ 480,00"
-          ],
-          [
-            "Plug RCA",
-            "2 unid.",
-            "R$ 20,00",
-            "R$ 40,00"
-          ],
-          [
-            "Case rack",
-            "1 unid.",
-            "R$ 2.050,00",
-            "R$ 2.050,00"
-          ],
-          [
-            "Instalação, configuração, integração e testes",
-            "1 serviço",
-            "R$ 12.900,00",
-            "R$ 12.900,00"
-          ],
-          [
-            "Total contratado",
-            "—",
-            "—",
-            "R$ 55.500,00"
-          ]
-        ]
-      },
-      {
-        "titulo": "Livros: tiragem, preço por exemplar e subtotal por título",
-        "linhas": [
-          [
-            "Item",
-            "Quantidade",
-            "Valor unitário",
-            "Subtotal"
-          ],
-          [
-            "Lei Orgânica",
-            "18 exemplares",
-            "R$ 572,29",
-            "R$ 10.301,22"
-          ],
-          [
-            "Regimento Interno",
-            "18 exemplares",
-            "R$ 572,29",
-            "R$ 10.301,22"
-          ],
-          [
-            "Total contratado",
-            "—",
-            "—",
-            "R$ 20.602,44"
           ]
         ]
       }
