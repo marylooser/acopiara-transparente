@@ -9041,7 +9041,8 @@
       "Qual a capacidade e os critérios de encaminhamento, inclusive para acompanhante, e qual a lista de espera anonimizada?",
       "Quantos pacientes, diárias, refeições e traslados foram efetivamente atendidos desde 1º/12/2026?",
       "Qual a memória de cálculo do preço mensal e os pagamentos, notas fiscais e atestes desde a assinatura?",
-      "A Secretaria divulgou serviço, forma de acesso e regras em seus canais? Qual é o link da comunicação oficial?"
+      "A Secretaria divulgou serviço, forma de acesso e regras em seus canais? Qual é o link da comunicação oficial?",
+      "Por que o contrato cita a dotação 10.122.0402.2.016, enquanto o PPA prevê a ação 1008 de casa de apoio? Qual empenho e classificação efetivamente suportam a despesa?"
     ],
     "casos": [
       "exames-do-estado",
@@ -9107,7 +9108,9 @@
       "O termo de referência existente no acervo anterior descreve hospedagem, ao menos três refeições por dia, translado entre casa e local de tratamento e assistência logística. Essas são obrigações previstas, não atendimento já confirmado. A apuração atual não obteve o quadro de capacidade, planilha unitária completa nem os atestes da execução.",
       "O Plano Plurianual municipal 2026–2029 prevê a ação 1008, 'Implantação e Manutenção da Casa de Apoio Pacientes Transferidos', no programa de assistência ambulatorial e hospitalar, com R$ 20.000,00 planejados para 2026. O PPA não demonstra que o contrato 038/2026 foi empenhado nessa ação, nem que o valor previsto pagou o contrato. A relação orçamentária específica deve ser confirmada.",
       "O serviço se relaciona ao mecanismo de Tratamento Fora do Domicílio (TFD) do SUS, pelo qual pacientes que necessitam de atendimento não disponível no município podem solicitar apoio por encaminhamento médico e autorização dos gestores. A regra federal não comprova qual balcão, telefone ou procedimento Acopiara efetivamente oferece; cabe à Secretaria informar isso.",
-      "Pesquisas direcionadas em páginas oficiais e resultados indexados de redes sociais, realizadas em 22/12/2026, não localizaram divulgação municipal específica com instruções locais de acesso à casa contratada. Isso não prova ausência de toda divulgação, sobretudo em publicações não indexadas ou canais fechados."
+      "Pesquisas direcionadas em páginas oficiais e resultados indexados de redes sociais, realizadas em 22/12/2026, não localizaram divulgação municipal específica com instruções locais de acesso à casa contratada. Isso não prova ausência de toda divulgação, sobretudo em publicações não indexadas ou canais fechados.",
+      "O extrato de 02/12 identifica dotação 06.02, projeto/atividade 10.122.0402.2.016, elemento 3.3.90.39.00, subelemento 3.3.90.39.99 e fonte 1500000000; trata-se de classificação indicada para o contrato, não de comprovante de pagamento. A atividade é diferente da ação 1008 do PPA citada como planejamento de casa de apoio; portanto não se pode equiparar os dois registros sem conciliação orçamentária.",
+      "O extrato aponta Antonia Norma Teclane Marques Lima como signatária da Secretaria de Saúde e Alcione Ferreira Passos pela Casa de Apoio Acolhendo com Amor Ltda. Os nomes indicam a assinatura, não ateste de entrega."
     ],
     "cruzamentos": [
       {
@@ -9173,7 +9176,8 @@
         "O termo de referência existente no acervo anterior descreve hospedagem, ao menos três refeições por dia, translado entre casa e local de tratamento e assistência logística. Essas são obrigações previstas, não atendimento já confirmado. A apuração atual não obteve o quadro de capacidade, planilha unitária completa nem os atestes da execução.",
         "O Plano Plurianual municipal 2026–2029 prevê a ação 1008, 'Implantação e Manutenção da Casa de Apoio Pacientes Transferidos', no programa de assistência ambulatorial e hospitalar, com R$ 20.000,00 planejados para 2026. O PPA não demonstra que o contrato 038/2026 foi empenhado nessa ação, nem que o valor previsto pagou o contrato. A relação orçamentária específica deve ser confirmada.",
         "O serviço se relaciona ao mecanismo de Tratamento Fora do Domicílio (TFD) do SUS, pelo qual pacientes que necessitam de atendimento não disponível no município podem solicitar apoio por encaminhamento médico e autorização dos gestores. A regra federal não comprova qual balcão, telefone ou procedimento Acopiara efetivamente oferece; cabe à Secretaria informar isso.",
-        "Pesquisas direcionadas em páginas oficiais e resultados indexados de redes sociais, realizadas em 22/12/2026, não localizaram divulgação municipal específica com instruções locais de acesso à casa contratada. Isso não prova ausência de toda divulgação, sobretudo em publicações não indexadas ou canais fechados."
+        "Pesquisas direcionadas em páginas oficiais e resultados indexados de redes sociais, realizadas em 22/12/2026, não localizaram divulgação municipal específica com instruções locais de acesso à casa contratada. Isso não prova ausência de toda divulgação, sobretudo em publicações não indexadas ou canais fechados.",
+        "O extrato identifica a fonte orçamentária 1500000000, dotação 06.02, projeto/atividade 10.122.0402.2.016 e subelemento 3.3.90.39.99. Assinam Antonia Norma Teclane Marques Lima e Alcione Ferreira Passos. Esses dados não comprovam pagamento nem vinculação à ação 1008 do PPA."
       ],
       "destino_recursos": {
         "previsto": "O edital estimou R$ 172.375,56 para 12 meses; o contrato celebrado totaliza R$ 119.880,00, com parcelas mensais equivalentes a R$ 9.990. Não foram conferidos pagamentos individualizados na presente revisão.",
@@ -9197,7 +9201,8 @@
     "conferencia": [
       "Valor estimado de R$ 172.375,56 e contrato de R$ 119.880,00 são fases distintas. Diferença nominal de R$ 52.495,56 (30,45%). Sem pagamentos conciliados nesta rodada.",
       "O PPA registra R$ 20 mil para ação 1008 em 2026; não somar ao contrato sem identificar dotação, empenhos e objeto.",
-      "Buscas em redes indexadas e no sítio da Prefeitura não equivalem a auditoria exaustiva de todas as divulgações."
+      "Buscas em redes indexadas e no sítio da Prefeitura não equivalem a auditoria exaustiva de todas as divulgações.",
+      "A indicação de fonte 1500000000 e da atividade 10.122.0402.2.016 vem do extrato; não presumir execução na ação 1008 do PPA nem afirmar fonte federal específica."
     ],
     "entenda_regra": {
       "titulo": "Entenda por que isso importa",
