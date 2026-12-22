@@ -11,7 +11,7 @@
       "Licitações"
     ],
     "titulo": "Acopiara compra aparelhos hospitalares por R$ 226 mil e prevê locação de R$ 112 mil. O que será alugado?",
-    "subtitulo": "Compra inclui aparelho de anestesia, duas bombas de infusão e bisturi elétrico. A locação está descrita como lote único no resumo público, sem equipamentos discriminados.",
+    "subtitulo": "Compra inclui anestesia, bombas de infusão e bisturi; há duas licitações distintas de locação, e a relação entre elas ainda não foi explicada.",
     "fato": "A Secretaria de Saúde homologou R$ 226.300,00 na compra de quatro aparelhos hospitalares distribuídos por três itens do Pregão 035/2026. Outro procedimento, Pregão 036/2026-SMS, foi publicado para locação e instalação eventual de equipamentos médico-hospitalares, com estimativa de R$ 112.337,88. A documentação resumida consultada da locação exibe um lote único, não uma lista dos equipamentos; por isso ainda não é possível concluir sobre sobreposição.",
     "numeros": [
       {
@@ -42,6 +42,14 @@
       },
       {
         "t": "Portal do TCE-CE, procedimento de locação",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/275814/licit/190596"
+      },
+      {
+        "t": "Diário Oficial de 18/11/2026, edição 4096, p. 4, aviso Pregão 042/2026-SMS",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/8B18D10F#page=4"
+      },
+      {
+        "t": "TCE-CE, Pregão 036/2026, página com edital e anexos (download retornou restrição de acesso)",
         "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/275814/licit/190596"
       }
     ],
@@ -100,16 +108,18 @@
       "Quais equipamentos, quantidades, modelos, valores mensais e locais de instalação compõem o lote único do Pregão 036/2026-SMS?",
       "Qual é a razão técnica e econômica para locação e compra no mesmo exercício? Os objetos são distintos?",
       "Os equipamentos comprados foram entregues, recebidos e colocados em funcionamento? Há notas de empenho, liquidação e pagamento?",
-      "O procedimento de locação foi homologado, contratado e executado? Qual a empresa e o valor final?"
+      "O procedimento de locação foi homologado, contratado e executado? Qual a empresa e o valor final?",
+      "O Pregão 042/2026-SMS substitui, complementa ou repete o Pregão 036/2026-SMS? Qual o termo de referência, objeto por item, ata e valor adjudicado?"
     ],
     "materia": {
       "intro": "A Prefeitura de Acopiara homologou a aquisição de equipamentos hospitalares por R$ 226.300,00, enquanto também licitou a locação de equipamentos médico-hospitalares com orçamento estimado de R$ 112.337,88. A existência dos dois procedimentos não comprova compra em duplicidade. Para comparar, é indispensável conhecer a composição do lote único da locação.",
-      "problema": "A aquisição discrimina um aparelho de anestesia, duas bombas de infusão e um bisturi elétrico. A consulta ao quadro resumido da licitação de locação apresenta apenas 'lote único'. Sem seu termo de referência integral e a execução dos dois procedimentos, ainda não é possível avaliar eventual coincidência, necessidade complementar ou economicidade.",
+      "problema": "A aquisição discrimina um aparelho de anestesia, duas bombas de infusão e um bisturi elétrico. A consulta ao quadro resumido da licitação de locação apresenta apenas 'lote único'. Sem seu termo de referência integral e a execução dos dois procedimentos, ainda não é possível avaliar eventual coincidência, necessidade complementar ou economicidade. Uma terceira contratação potencial, o registro de preços 042/2026-SMS, amplia a necessidade de comparar editais antes de concluir sobre preços e eventual sobreposição.",
       "fatos_editoriais": [
         "Pregão 035/2026: aquisição de quatro aparelhos, três itens; valor estimado total R$ 263.822,07, homologado R$ 226.300,00.",
         "Item 1: um aparelho de anestesia para ventilação de pacientes de neonatos a obesos, referência de R$ 193.832,80; Matmed venceu por R$ 193.800,00.",
         "Itens 2 e 3: duas bombas de infusão de seringa alvo-controlado e um bisturi elétrico, referências unitárias de R$ 12.445,47 e R$ 45.098,33; Starmedical venceu os dois itens por R$ 32.500,00 no total. Os preços finais por item não foram identificados neste resumo.",
-        "Pregão 036/2026-SMS: orçamento estimado de R$ 112.337,88 para lote único de locação de equipamentos médico-hospitalares, incluindo instalação quando aplicável. A adjudicação, valor contratual e eventual pagamento ainda não foram comprovados."
+        "Pregão 036/2026-SMS: orçamento estimado de R$ 112.337,88 para lote único de locação de equipamentos médico-hospitalares, incluindo instalação quando aplicável. A adjudicação, valor contratual e eventual pagamento ainda não foram comprovados.",
+        "Em novembro, a Secretaria anunciou outro certame, Pregão 042/2026-SMS, para registro de preços de locação de equipamentos com manutenção preventiva e corretiva. O aviso saiu em 18/11 e marcou propostas até 03/12. Não foi estabelecida a relação entre este certame e a locação 036/2026."
       ],
       "destino_recursos": {
         "previsto": "R$ 226.300,00 homologados para compra de equipamentos que melhorem a assistência hospitalar; R$ 112.337,88 estimados na licitação separada de locação. São fases distintas e não devem ser somadas como pagamentos.",
@@ -147,7 +157,11 @@
         "A administração deve justificar as necessidades, características e custos de cada solução. A compra transfere a propriedade do bem; a locação remunera o uso ou serviços contratados por certo período.",
         "Sem a lista de aparelhos locados não se pode afirmar duplicidade de despesa. A fiscalização deve comparar objetos e custos, especialmente se os equipamentos forem instalados na mesma unidade."
       ]
-    }
+    },
+    "contexto": [
+      "Outra licitação relacionada foi identificada: Pregão Eletrônico 042/2026-SMS, anunciado no Diário Oficial dos Municípios do Ceará, edição 4096, de 18/11/2026, para registro de preços de locação de equipamentos hospitalares COM manutenção preventiva e corretiva, com recebimento de propostas até 03/12/2026. É procedimento diferente do 036/2026 e da aquisição 035/2026. Seu valor, itens e resultado ainda não foram conciliados; não somar à compra como gasto pago.",
+      "O TCE-CE oferece anexos do Pregão 036/2026, entre eles termo de referência e anexo I, mas a tentativa de download público nesta rodada retornou 'Você não tem permissão para acessar essa página'. A indisponibilidade do anexo impede identificar os modelos no documento completo, e não demonstra inexistência de especificações no edital."
+    ]
   },
   {
     "id": "cpi-acopiara-cinco-nove-assinaturas",
