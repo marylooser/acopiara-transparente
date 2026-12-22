@@ -1064,7 +1064,7 @@
     },
     "noticia/oncologia-cariri-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
+      "updatedAt": "2026-12-22T14:25:00-03:00",
       "contentHash": "9377e27395cf6f4701f3938cf1e50eb6a3fc9bf0b90ebf7405ad029e9446b35d",
       "events": [
         {
@@ -1086,6 +1086,14 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Identifica a casa de apoio em Barbalha, detalha os serviços e confirma o valor estimado no termo de referência do PNCP."
+        },
+        {
+          "at": "2026-12-22T14:25:00-03:00",
+          "description": "Confirma contrato oncológico de R$ 119.880,00, escopo mensal, relação com TFD e lacunas de atendimento e pagamento.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Contrato 2026.12.01.001 assinado em 01/12/2026 por R$ 119.880,00; valor por 12 meses, sem pagamentos atestados nesta revisão."
+          }
         }
       ]
     },
@@ -2491,6 +2499,16 @@
             "tipo": "documento",
             "texto": "Comparamos votação, regras da CPI, cassação, audiências e efeitos administrativos com os documentos de origem."
           }
+        }
+      ]
+    },
+    "noticia/equipamentos-hospitalares-compra-locacao-2026": {
+      "registeredAt": "2026-12-22T14:25:00-03:00",
+      "updatedAt": "2026-12-22T14:25:00-03:00",
+      "events": [
+        {
+          "at": "2026-12-22T14:25:00-03:00",
+          "description": "Publicação inicial: discrimina três itens da compra hospitalar e explica que a locação permanece como lote único no resumo consultado."
         }
       ]
     }
