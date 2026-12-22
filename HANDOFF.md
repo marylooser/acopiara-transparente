@@ -1,4 +1,11 @@
 # Handoff da publicação da Câmara de Acopiara
+## Complemento da apuração de equipamentos · 22/12/2026
+
+- Além do PE-036/2026 (locação estimada R$ 112.337,88) e do PE-035/2026 (compra homologada R$ 226.300), há o **PE-042/2026-SMS**, aviso no Diário Oficial de 18/11/2026, edição 4096, p.4, para registro de preços de locação COM manutenção preventiva e corretiva, com propostas até 03/12. Fonte: https://www.diariomunicipal.com.br/aprece/download/edicao/8B18D10F#page=4 . Não confirmado valor, julgamento, contrato, execução nem relação com PE-036.
+- Anexos do PE-036 listados no TCE, mas downloads de termo de referência e anexo I retornaram expressamente 'Você não tem permissão para acessar essa página' na consulta pública. Página: https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/275814/licit/190596 . Repetir por PNCP e plataforma municipal, ou solicitar LAI. Não concluir ausência de especificações sem o documento integral.
+- Tentativa de validação do domínio acopiaratransparente.com.br pelo navegador web retornou erro interno; ambiente de terminal retornou falha de resolução DNS. Isso é bloqueio de verificação no ambiente consultado, não prova de indisponibilidade para o público. Publicação **ainda não confirmada**. Não dizer que deploy funcionou.
+- Nova edição do catálogo: commit 83c1d84. Primeira página atualizada em commit posterior, sem somar valores estimados a pagamentos. Pedido de revisão ao Claude permanece em aberto; preparar divulgação somente depois de site validado, sem Pipe postar redes.
+
 
 ## Perguntas ao Claude / Revisão pós-publicação · 22/12/2026 · Saúde
 
