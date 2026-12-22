@@ -1,5 +1,155 @@
 [
   {
+    "id": "equipamentos-hospitalares-compra-locacao-2026",
+    "data": "2026-12-22",
+    "veiculo": "PNCP, Portal de Compras e Diário Oficial",
+    "url": "https://www.diariomunicipal.com.br/aprece/materia/1747DC5C",
+    "cena": "Saúde",
+    "tags": [
+      "Saúde",
+      "Equipamentos",
+      "Licitações"
+    ],
+    "titulo": "Acopiara compra aparelhos hospitalares por R$ 226 mil e prevê locação de R$ 112 mil. O que será alugado?",
+    "subtitulo": "Compra inclui aparelho de anestesia, duas bombas de infusão e bisturi elétrico. A locação está descrita como lote único no resumo público, sem equipamentos discriminados.",
+    "fato": "A Secretaria de Saúde homologou R$ 226.300,00 na compra de quatro aparelhos hospitalares distribuídos por três itens do Pregão 035/2026. Outro procedimento, Pregão 036/2026-SMS, foi publicado para locação e instalação eventual de equipamentos médico-hospitalares, com estimativa de R$ 112.337,88. A documentação resumida consultada da locação exibe um lote único, não uma lista dos equipamentos; por isso ainda não é possível concluir sobre sobreposição.",
+    "numeros": [
+      {
+        "n": "R$ 226.300",
+        "t": "compra homologada; não equivale a pagamento"
+      },
+      {
+        "n": "R$ 112.337,88",
+        "t": "estimativa do edital de locação; não equivale a contrato assinado"
+      },
+      {
+        "n": "4 aparelhos",
+        "t": "quantidades previstas nos três itens comprados"
+      }
+    ],
+    "documentos": [
+      {
+        "t": "Diário Oficial, homologação do Pregão 035/2026",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/1747DC5C"
+      },
+      {
+        "t": "PNCP, contratação 035/2026, itens detalhados",
+        "u": "https://pncp.gov.br/app/editais/07847379000119/2026/92"
+      },
+      {
+        "t": "PNCP, locação 036/2026-SMS, lote único",
+        "u": "https://pncp.gov.br/app/editais/07847379000119/2026/99"
+      },
+      {
+        "t": "Portal do TCE-CE, procedimento de locação",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/275814/licit/190596"
+      }
+    ],
+    "quadros_dados": [
+      {
+        "titulo": "Aparelhos previstos na aquisição (Pregão 035/2026)",
+        "linhas": [
+          [
+            "Item",
+            "Equipamento",
+            "Quantidade",
+            "Valor de referência unitário"
+          ],
+          [
+            "1",
+            "Aparelho de anestesia com ventilação para pacientes de neonatos a obesos",
+            "1",
+            "R$ 193.832,80"
+          ],
+          [
+            "2",
+            "Bomba de infusão universal de seringa alvo-controlado",
+            "2",
+            "R$ 12.445,47"
+          ],
+          [
+            "3",
+            "Bisturi elétrico",
+            "1",
+            "R$ 45.098,33"
+          ]
+        ]
+      },
+      {
+        "titulo": "Quem venceu a compra",
+        "linhas": [
+          [
+            "Empresa",
+            "Itens",
+            "Valor total homologado"
+          ],
+          [
+            "Matmed Comércio de Produtos Hospitalares Ltda.",
+            "1",
+            "R$ 193.800,00"
+          ],
+          [
+            "Starmedical Importação e Exportação de Produtos Hospitalares Ltda.",
+            "2 e 3",
+            "R$ 32.500,00"
+          ]
+        ]
+      }
+    ],
+    "perguntas": [
+      "Quais equipamentos, quantidades, modelos, valores mensais e locais de instalação compõem o lote único do Pregão 036/2026-SMS?",
+      "Qual é a razão técnica e econômica para locação e compra no mesmo exercício? Os objetos são distintos?",
+      "Os equipamentos comprados foram entregues, recebidos e colocados em funcionamento? Há notas de empenho, liquidação e pagamento?",
+      "O procedimento de locação foi homologado, contratado e executado? Qual a empresa e o valor final?"
+    ],
+    "materia": {
+      "intro": "A Prefeitura de Acopiara homologou a aquisição de equipamentos hospitalares por R$ 226.300,00, enquanto também licitou a locação de equipamentos médico-hospitalares com orçamento estimado de R$ 112.337,88. A existência dos dois procedimentos não comprova compra em duplicidade. Para comparar, é indispensável conhecer a composição do lote único da locação.",
+      "problema": "A aquisição discrimina um aparelho de anestesia, duas bombas de infusão e um bisturi elétrico. A consulta ao quadro resumido da licitação de locação apresenta apenas 'lote único'. Sem seu termo de referência integral e a execução dos dois procedimentos, ainda não é possível avaliar eventual coincidência, necessidade complementar ou economicidade.",
+      "fatos_editoriais": [
+        "Pregão 035/2026: aquisição de quatro aparelhos, três itens; valor estimado total R$ 263.822,07, homologado R$ 226.300,00.",
+        "Item 1: um aparelho de anestesia para ventilação de pacientes de neonatos a obesos, referência de R$ 193.832,80; Matmed venceu por R$ 193.800,00.",
+        "Itens 2 e 3: duas bombas de infusão de seringa alvo-controlado e um bisturi elétrico, referências unitárias de R$ 12.445,47 e R$ 45.098,33; Starmedical venceu os dois itens por R$ 32.500,00 no total. Os preços finais por item não foram identificados neste resumo.",
+        "Pregão 036/2026-SMS: orçamento estimado de R$ 112.337,88 para lote único de locação de equipamentos médico-hospitalares, incluindo instalação quando aplicável. A adjudicação, valor contratual e eventual pagamento ainda não foram comprovados."
+      ],
+      "destino_recursos": {
+        "previsto": "R$ 226.300,00 homologados para compra de equipamentos que melhorem a assistência hospitalar; R$ 112.337,88 estimados na licitação separada de locação. São fases distintas e não devem ser somadas como pagamentos.",
+        "usos": "Os equipamentos devem apoiar procedimentos anestésicos, administração controlada de medicamentos e procedimentos cirúrgicos; a localização e a utilização efetiva em unidades municipais ainda precisam de confirmação.",
+        "fontes": [
+          {
+            "titulo": "Homologação no Diário Oficial",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/1747DC5C"
+          },
+          {
+            "titulo": "Itens no PNCP",
+            "url": "https://pncp.gov.br/app/editais/07847379000119/2026/92"
+          },
+          {
+            "titulo": "Licitação de locação no PNCP",
+            "url": "https://pncp.gov.br/app/editais/07847379000119/2026/99"
+          }
+        ]
+      },
+      "leitura_editorial": {
+        "titulo": "Divulgar o lote da locação permite conferir se as despesas se justificam",
+        "paragrafos": [
+          "Comprar e alugar aparelhos não é irregular por si. Pode haver exigências distintas de manutenção, uso por período limitado, tecnologia, assistência e disponibilidade imediata. A Secretaria deve apresentar a comparação técnica que fundamentou essas escolhas.",
+          "A apuração precisa de contratos, ordens de fornecimento, recebimentos, atestes e pagamentos. Só então poderá informar se houve sobreposição ou qual o benefício concreto para o hospital e o paciente."
+        ]
+      },
+      "impactos_editoriais": {
+        "populacao": "A confirmação da entrega e entrada em operação é necessária para saber se os equipamentos estão disponíveis aos usuários do SUS.",
+        "patrimonio": "São R$ 226.300,00 homologados e R$ 112.337,88 estimados em processos diferentes; não há prova nesta rodada de que ambos foram pagos."
+      }
+    },
+    "entenda_regra": {
+      "titulo": "Por que a diferença entre comprar e alugar importa?",
+      "paragrafos": [
+        "A administração deve justificar as necessidades, características e custos de cada solução. A compra transfere a propriedade do bem; a locação remunera o uso ou serviços contratados por certo período.",
+        "Sem a lista de aparelhos locados não se pode afirmar duplicidade de despesa. A fiscalização deve comparar objetos e custos, especialmente se os equipamentos forem instalados na mesma unidade."
+      ]
+    }
+  },
+  {
     "id": "cpi-acopiara-cinco-nove-assinaturas",
     "data": "2026-12-20",
     "titulo": "Regimento de Acopiara exige nove assinaturas para abrir CPI. Lei Orgânica exige cinco",
@@ -8871,24 +9021,27 @@
   {
     "id": "oncologia-cariri-2026",
     "data": "2026-11-26",
-    "veiculo": "PNCP (via Alerta Licitação)",
-    "url": "https://alertalicitacao.com.br/!municipios/2300309",
+    "veiculo": "Diário Oficial dos Municípios, PNCP e Portal de Compras",
+    "url": "https://www.diariomunicipal.com.br/aprece/materia/67F23D87",
     "cena": "Saúde",
     "tags": [
       "Saúde",
       "Licitações"
     ],
-    "titulo": "Acopiara planeja apoiar quem viaja ao Cariri para tratar câncer. O edital estima R$ 172 mil",
-    "fato": "A Prefeitura publicou o Edital 038/2026, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.375,56, para contratar empresa de hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento oncológico na região do Cariri.",
+    "titulo": "Acopiara assina contrato de R$ 119,9 mil para apoiar pacientes com câncer no Cariri. Como conseguir o serviço?",
+    "fato": "A Secretaria Municipal de Saúde assinou em 1º de dezembro de 2026 o contrato 2026.12.01.001 com a Casa de Apoio Acolhendo com Amor Ltda., por R$ 119.880,00 em 12 meses, para hospedagem, alimentação, transporte e apoio logístico a moradores de Acopiara em tratamento oncológico na região do Cariri. O extrato saiu no Diário Oficial em 2 de dezembro. Não há comprovação nesta apuração de quantos pacientes efetivamente utilizaram o serviço ou quanto já foi pago.",
     "analise": [
-      "O edital responde a uma necessidade concreta de moradores que precisam sair de Acopiara para tratamento oncológico. A previsão de hospedagem, alimentação, transporte e apoio logístico deve ser lida como estimativa de contratação, e não como atendimento já entregue. A gestão precisa apresentar a forma de acesso ao serviço, a responsabilidade pelos encaminhamentos e a capacidade que pretende oferecer. Esses elementos determinam se a contratação organizará o atendimento ou apenas acrescentará outro contrato à estrutura existente.",
-      "O recorte de empenhos identificado por objeto somou R$ 28.249 de janeiro de 2025 a setembro de 2026. Esse subconjunto exige explicação, mas não mede sozinho todo apoio anterior: combustível, veículos, pessoal e despesas descritas em outros contratos podem integrar a operação. A Prefeitura deve consolidar viagens, usuários atendidos e custos por serviço, preservando a identidade dos pacientes. É essa conciliação que permite avaliar a cobertura e localizar a insuficiência da política de apoio.",
-      "Na saúde, uma regra de acesso pouco verificável compromete a igualdade entre quem precisa de atendimento. A ordem de encaminhamento deve respeitar critérios clínicos e administrativos demonstráveis, com possibilidade de acompanhamento e resposta aos usuários. A experiência municipal com seleções sem notas publicadas justifica exigir essa transparência desde o início. A comparação aponta uma necessidade de controle; não demonstra que o novo serviço já tenha distribuído vagas de maneira irregular."
+      "A assinatura responde a uma demanda concreta de pacientes, mas o valor global contratado não informa a oferta disponível. A Prefeitura deve publicar capacidade, encaminhamentos e meios de contato, sem identificar pessoas com câncer.",
+      "O preço mensal de R$ 9.990 inclui hospedagem, alimentação, transporte e apoio logístico segundo o objeto. Não há divisão pública confirmada nesta rodada que permita apurar custo por refeição, diária ou paciente. Em Mombaça, a mesma empresa foi credenciada por R$ 300 a diária em objeto de TFD, mas as unidades e escopos diferem: não cabe comparar diretamente R$ 300 com o preço mensal global de Acopiara.",
+      "A diferença nominal de R$ 52.495,56, ou 30,45%, ante a estimativa inicial, é resultado favorável no processo competitivo. Não pode ser tratada como economia efetivamente realizada nem como desembolso; para isso são necessários empenhos, liquidações e pagamentos.",
+      "No PPA 2026–2029, há previsão de R$ 20 mil para implantar/manter casa de apoio a pacientes transferidos, sem que isso demonstre identidade orçamentária com o contrato atual. A ação e a execução deverão ser conciliadas antes de somar valores."
     ],
     "perguntas": [
-      "Quantos pacientes o contrato prevê atender por mês?",
-      "Quem define a lista de beneficiários e como ela será publicada?",
-      "Qual empresa venceu e quais foram as propostas?"
+      "Qual é o setor, endereço institucional, telefone e horário de atendimento em Acopiara para solicitar TFD e acesso à casa de apoio?",
+      "Qual a capacidade e os critérios de encaminhamento, inclusive para acompanhante, e qual a lista de espera anonimizada?",
+      "Quantos pacientes, diárias, refeições e traslados foram efetivamente atendidos desde 1º/12/2026?",
+      "Qual a memória de cálculo do preço mensal e os pagamentos, notas fiscais e atestes desde a assinatura?",
+      "A Secretaria divulgou serviço, forma de acesso e regras em seus canais? Qual é o link da comunicação oficial?"
     ],
     "casos": [
       "exames-do-estado",
@@ -8896,45 +9049,65 @@
     ],
     "numeros": [
       {
-        "n": "R$ 172.376",
-        "t": "valor estimado do Edital 038/2026"
+        "n": "R$ 119.880",
+        "t": "valor global contratado; não equivale a pagamento"
+      },
+      {
+        "n": "R$ 9.990",
+        "t": "valor mensal global do contrato por 12 meses"
+      },
+      {
+        "n": "R$ 52.495,56",
+        "t": "diferença entre estimativa do edital e contrato; não é economia paga"
       },
       {
         "n": "R$ 28.249",
-        "t": "empenhos brutos identificados no recorte por objeto; não representam todo o apoio a pacientes"
-      },
-      {
-        "n": "6,1x",
-        "t": "relação aritmética entre estimativa do edital e empenhos identificados; bases de natureza e período diferentes"
+        "t": "empenhos anteriores identificados por objeto (jan./2025–set./2026), recorte incompleto"
       }
     ],
     "grafico": {
       "tipo": "barras",
-      "titulo": "Estimativa de novo edital e empenhos identificados por objeto (bases diferentes; R$)",
+      "titulo": "Edital estimado e contrato assinado (R$; nenhuma barra representa pagamento)",
       "dados": [
         [
-          "Recorte de empenhos brutos, jan./2025–set./2026",
-          28249
+          "Estimativa do edital",
+          172375.56
         ],
         [
-          "Estimativa do edital; contratação a confirmar",
-          172376
+          "Contrato assinado",
+          119880
         ]
       ]
     },
-    "conclusao": "O controle deve acompanhar o percurso completo: necessidade, contratação, encaminhamento, atendimento e pagamento. O benefício para quem enfrenta o câncer está na assistência efetiva e na continuidade do tratamento. O valor do contrato não pode ser usado como substituto desse resultado. A cobrança central é por uma organização que ofereça acesso impessoal e permita demonstrar, com registros, que o dinheiro está cumprindo a finalidade anunciada.",
+    "conclusao": "O contrato foi assinado, mas os documentos acessíveis ainda não demonstram quantas pessoas foram acolhidas nem o caminho local para obter atendimento. A publicação exige que a Secretaria esclareça como solicitar o TFD, capacidade da casa, frequência de traslados, regras para acompanhantes e documentos de execução. A contratação atende a uma finalidade legítima; avaliar se o gasto valeu a pena depende da entrega efetiva.",
     "documentos": [
       {
-        "t": "PNCP · Edital 038/2026, termo de referência, pp. 23–24",
+        "t": "Diário Oficial de 02/12/2026, edição 4105, p. 3; extrato do contrato 2026.12.01.001",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/67F23D87"
+      },
+      {
+        "t": "Portal de Compras de Acopiara, relação de contratos (verificar contrato 2026.12.01.001)",
+        "u": "https://www.comprasacopiara.com.br/pagina/portal/contratos.jsf"
+      },
+      {
+        "t": "PNCP, edital 038/2026, termo de referência, pp. 23–24",
         "u": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/105/arquivos/1#page=23"
       },
       {
-        "t": "PNCP: contratações de Acopiara",
-        "u": "https://pncp.gov.br/app/editais?q=Acopiara"
+        "t": "Ministério da Saúde, regras de Tratamento Fora do Domicílio (TFD)",
+        "u": "https://wiki.saude.gov.br/regulacao/index.php/Tratamento_Fora_do_Domic%C3%ADlio_%28TFD%29"
+      },
+      {
+        "t": "PPA de Acopiara 2026–2029, ação 1008 (casa de apoio a pacientes transferidos)",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/AC6E2E16"
       }
     ],
     "contexto": [
-      "O Edital 038/2026, publicado no Portal Nacional de Contratações Públicas, prevê contratar empresa para hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento de câncer na região do Cariri, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.375,56."
+      "O aviso de licitação foi divulgado em novembro de 2026, com estimativa de R$ 172.375,56. O contrato foi assinado em 1º de dezembro por R$ 119.880,00, vigência até 1º de dezembro de 2027; a divulgação no Diário Oficial ocorreu em 2 de dezembro. O preço do contrato é mensal e global: R$ 9.990; não é diária ou preço por paciente.",
+      "O termo de referência existente no acervo anterior descreve hospedagem, ao menos três refeições por dia, translado entre casa e local de tratamento e assistência logística. Essas são obrigações previstas, não atendimento já confirmado. A apuração atual não obteve o quadro de capacidade, planilha unitária completa nem os atestes da execução.",
+      "O Plano Plurianual municipal 2026–2029 prevê a ação 1008, 'Implantação e Manutenção da Casa de Apoio Pacientes Transferidos', no programa de assistência ambulatorial e hospitalar, com R$ 20.000,00 planejados para 2026. O PPA não demonstra que o contrato 038/2026 foi empenhado nessa ação, nem que o valor previsto pagou o contrato. A relação orçamentária específica deve ser confirmada.",
+      "O serviço se relaciona ao mecanismo de Tratamento Fora do Domicílio (TFD) do SUS, pelo qual pacientes que necessitam de atendimento não disponível no município podem solicitar apoio por encaminhamento médico e autorização dos gestores. A regra federal não comprova qual balcão, telefone ou procedimento Acopiara efetivamente oferece; cabe à Secretaria informar isso.",
+      "Pesquisas direcionadas em páginas oficiais e resultados indexados de redes sociais, realizadas em 22/12/2026, não localizaram divulgação municipal específica com instruções locais de acesso à casa contratada. Isso não prova ausência de toda divulgação, sobretudo em publicações não indexadas ou canais fechados."
     ],
     "cruzamentos": [
       {
@@ -8952,8 +9125,8 @@
       "Antonia Norma Teclane Marques Lima"
     ],
     "materia": {
-      "intro": "Acopiara publicou edital estimado em R$ 172.375,56 para hospedagem, alimentação, transporte e apoio a pacientes em tratamento de câncer no Cariri. O serviço precisa chegar a quem necessita, por uma regulação que permita conhecer os critérios e acompanhar o atendimento.",
-      "problema": "O anúncio da contratação precisa ser acompanhado de regras de acesso, encaminhamento, acompanhamento e prestação de contas. O valor estimado não demonstra a cobertura efetiva do serviço. A Prefeitura deve explicar como a necessidade dos pacientes será atendida e como a execução poderá ser conferida sem exposição de informações de saúde.",
+      "intro": "Acopiara já não está apenas planejando a casa de apoio para pacientes com câncer no Cariri. A Secretaria de Saúde assinou em 1º de dezembro de 2026 contrato de R$ 119.880,00 com a Casa de Apoio Acolhendo com Amor Ltda. para 12 meses de hospedagem, alimentação, transporte e apoio logístico. A dúvida concreta agora é como o morador solicita o serviço, quantas vagas estão disponíveis e como o Município comprovará as entregas.",
+      "problema": "O contrato tem preço global de R$ 9.990 mensais. O extrato identifica a empresa e os serviços, mas não demonstra quantos pacientes foram atendidos, quantas diárias, refeições e deslocamentos ocorreram, ou quanto foi efetivamente pago. Sem informação pública de capacidade e do canal municipal de acesso, o cidadão não sabe como usar o benefício contratado.",
       "direitos": [
         {
           "t": "Moralidade e probidade",
@@ -8984,47 +9157,56 @@
       ],
       "conclusao": "O controle deve acompanhar o percurso completo: necessidade, contratação, encaminhamento, atendimento e pagamento. O benefício para quem enfrenta o câncer está na assistência efetiva e na continuidade do tratamento. O valor do contrato não pode ser usado como substituto desse resultado. A cobrança central é por uma organização que ofereça acesso impessoal e permita demonstrar, com registros, que o dinheiro está cumprindo a finalidade anunciada.",
       "leitura_editorial": {
-        "titulo": "O apoio ao tratamento precisa de uma porta de entrada pública e verificável",
+        "titulo": "O paciente precisa conhecer a porta de entrada do serviço",
         "paragrafos": [
-          "A Prefeitura deve transformar o edital em um procedimento de atendimento conhecido pela população. Critérios, canais de solicitação, responsabilidades e informação sobre o andamento do pedido precisam estar disponíveis antes que o usuário dependa de uma intervenção informal para conseguir orientação. A prestação de contas deve mostrar o serviço entregue, o custo das viagens e a capacidade utilizada, sem revelar diagnósticos ou nomes de pacientes.",
-          "O controle deve acompanhar o percurso completo: necessidade, contratação, encaminhamento, atendimento e pagamento. O benefício para quem enfrenta o câncer está na assistência efetiva e na continuidade do tratamento. O valor do contrato não pode ser usado como substituto desse resultado. A cobrança central é por uma organização que ofereça acesso impessoal e permita demonstrar, com registros, que o dinheiro está cumprindo a finalidade anunciada."
+          "O tratamento fora do domicílio envolve mais que a viagem. A casa contratada deverá dar apoio de hospedagem, refeições e deslocamentos durante o atendimento no Cariri. A Prefeitura pode comprovar o benefício por dados agregados de ocupação e atestes, preservando os dados de saúde.",
+          "O Município deve informar o endereço e contato do setor responsável, a documentação exigida, a forma de autorização, os critérios para acompanhantes e o percurso para reclamar de negativa. Não se deve afirmar que o serviço inexiste, nem que foi prestado, sem os registros de execução."
         ]
       },
       "impactos_editoriais": {
-        "populacao": "Para o paciente, a viagem envolve mais que um lugar no veículo: é preciso conciliar consulta, deslocamento, alimentação e permanência fora de casa. A previsibilidade do apoio ajuda a organizar o tratamento e a rotina de quem acompanha. O anúncio do edital ainda não permite saber como essas necessidades serão atendidas em cada solicitação.",
-        "patrimonio": "O valor estimado reúne serviços que precisam ser identificados na execução. Hospedagem, alimentação e transporte devem ter registros compatíveis com as cobranças apresentadas, evitando confundir o limite previsto no edital com despesa já realizada. A conferência deve ligar cada pagamento ao apoio efetivamente prestado, com proteção dos dados dos pacientes."
+        "populacao": "Sem uma orientação municipal verificável, famílias podem ter dificuldade de descobrir o local de solicitação e as condições do atendimento, ainda que o contrato exista. Isso é uma lacuna informacional, não uma negativa comprovada de acesso.",
+        "patrimonio": "O município assumiu obrigação contratual de R$ 119.880,00. O valor precisa ser ligado a prestações efetivas e atestadas antes de se concluir sobre economicidade, quantidade de usuários ou desperdício."
       },
       "fatos_editoriais": [
-        "A Prefeitura publicou o Edital 038/2026, com abertura em 26 de novembro de 2026 e valor estimado de R$ 172.375,56, para contratar empresa de hospedagem, alimentação, transporte e apoio logístico a pacientes de Acopiara em tratamento oncológico na região do Cariri."
+        "A Secretaria Municipal de Saúde assinou em 1º de dezembro de 2026 o contrato 2026.12.01.001 com a Casa de Apoio Acolhendo com Amor Ltda., por R$ 119.880,00 em 12 meses, para hospedagem, alimentação, transporte e apoio logístico a moradores de Acopiara em tratamento oncológico na região do Cariri. O extrato saiu no Diário Oficial em 2 de dezembro. Não há comprovação nesta apuração de quantos pacientes efetivamente utilizaram o serviço ou quanto já foi pago.",
+        "O aviso de licitação foi divulgado em novembro de 2026, com estimativa de R$ 172.375,56. O contrato foi assinado em 1º de dezembro por R$ 119.880,00, vigência até 1º de dezembro de 2027; a divulgação no Diário Oficial ocorreu em 2 de dezembro. O preço do contrato é mensal e global: R$ 9.990; não é diária ou preço por paciente.",
+        "O termo de referência existente no acervo anterior descreve hospedagem, ao menos três refeições por dia, translado entre casa e local de tratamento e assistência logística. Essas são obrigações previstas, não atendimento já confirmado. A apuração atual não obteve o quadro de capacidade, planilha unitária completa nem os atestes da execução.",
+        "O Plano Plurianual municipal 2026–2029 prevê a ação 1008, 'Implantação e Manutenção da Casa de Apoio Pacientes Transferidos', no programa de assistência ambulatorial e hospitalar, com R$ 20.000,00 planejados para 2026. O PPA não demonstra que o contrato 038/2026 foi empenhado nessa ação, nem que o valor previsto pagou o contrato. A relação orçamentária específica deve ser confirmada.",
+        "O serviço se relaciona ao mecanismo de Tratamento Fora do Domicílio (TFD) do SUS, pelo qual pacientes que necessitam de atendimento não disponível no município podem solicitar apoio por encaminhamento médico e autorização dos gestores. A regra federal não comprova qual balcão, telefone ou procedimento Acopiara efetivamente oferece; cabe à Secretaria informar isso.",
+        "Pesquisas direcionadas em páginas oficiais e resultados indexados de redes sociais, realizadas em 22/12/2026, não localizaram divulgação municipal específica com instruções locais de acesso à casa contratada. Isso não prova ausência de toda divulgação, sobretudo em publicações não indexadas ou canais fechados."
       ],
       "destino_recursos": {
-        "previsto": "O termo de referência do Edital 038/2026 estima R$ 14.364,63 por mês, durante 12 meses, para uma casa de apoio em Barbalha. O total estimado de R$ 172.375,56 abrange hospedagem, alimentação, transporte e apoio a moradores de Acopiara em tratamento oncológico pelo SUS no Cariri.",
-        "usos": "O edital prevê pelo menos três refeições por dia e transporte de ida e volta entre a casa de apoio e o local de tratamento. O preço é mensal para o conjunto dos serviços. A fiscalização pode mostrar quantos pacientes foram atendidos, os períodos de hospedagem e os deslocamentos realizados, em dados que preservem a identidade dos pacientes.",
+        "previsto": "O edital estimou R$ 172.375,56 para 12 meses; o contrato celebrado totaliza R$ 119.880,00, com parcelas mensais equivalentes a R$ 9.990. Não foram conferidos pagamentos individualizados na presente revisão.",
+        "usos": "Hospedagem, pelo menos três refeições diárias, deslocamentos de ida e volta entre a casa de apoio e os locais de tratamento, e apoio logístico, conforme termo de referência citado na documentação anterior. É necessário conferir se cada componente é executado, capacidade e frequência.",
         "fontes": [
           {
-            "titulo": "PNCP · Edital 038/2026, termo de referência, pp. 23–24",
+            "titulo": "Diário Oficial, extrato de 02/12/2026",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/67F23D87"
+          },
+          {
+            "titulo": "Termo de referência no PNCP",
             "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/105/arquivos/1#page=23"
           },
           {
-            "titulo": "Ministério da Saúde · tratamento fora do domicílio",
+            "titulo": "Regras federais de TFD",
             "url": "https://wiki.saude.gov.br/regulacao/index.php/Tratamento_Fora_do_Domic%C3%ADlio_%28TFD%29"
-          },
-          {
-            "titulo": "Lei 4.320/1964, arts. 62 e 63",
-            "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm#art62"
           }
         ]
       }
     },
     "conferencia": [
-      "R$ 172.376 é arredondamento da estimativa de R$ 172.375,56 registrada no PNCP. Não se trata, por si, de contrato assinado nem de pagamento. O recorte de R$ 28.249 não autoriza concluir que o apoio total a pacientes se limitou a esse valor."
+      "Valor estimado de R$ 172.375,56 e contrato de R$ 119.880,00 são fases distintas. Diferença nominal de R$ 52.495,56 (30,45%). Sem pagamentos conciliados nesta rodada.",
+      "O PPA registra R$ 20 mil para ação 1008 em 2026; não somar ao contrato sem identificar dotação, empenhos e objeto.",
+      "Buscas em redes indexadas e no sítio da Prefeitura não equivalem a auditoria exaustiva de todas as divulgações."
     ],
     "entenda_regra": {
-      "titulo": "Entenda por que isso pode ser errado",
+      "titulo": "Entenda por que isso importa",
       "paragrafos": [
-        "A contratação de apoio a pacientes deve definir acesso, encaminhamento e atendimento. Se vagas ou serviços forem distribuídos sem critérios previstos ou pagos sem entrega, pacientes podem ficar desassistidos. Uma estimativa de edital não prova gasto indevido; execução e prestação de contas são necessárias."
+        "TFD é mecanismo do SUS para apoiar pacientes que precisam de atendimento em outra cidade. A necessidade de deslocamento deve passar por solicitação médica e autorização conforme regras vigentes. A Prefeitura deve esclarecer como esse procedimento funciona em Acopiara.",
+        "Sem critérios transparentes e controle da entrega, cidadãos não conseguem avaliar se o serviço atende a todos que dele precisam. O contrato assinado não prova irregularidade nem comprova, sozinho, a execução."
       ]
-    }
+    },
+    "subtitulo": "Casa de apoio contratada desde 1º de dezembro deve oferecer hospedagem, refeições e traslados; número de vagas, acesso local e serviços executados ainda exigem esclarecimento."
   },
   {
     "id": "sessao-camara-mcmv-2026",
