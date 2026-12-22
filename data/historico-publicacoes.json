@@ -2504,11 +2504,19 @@
     },
     "noticia/equipamentos-hospitalares-compra-locacao-2026": {
       "registeredAt": "2026-12-22T14:25:00-03:00",
-      "updatedAt": "2026-12-22T14:25:00-03:00",
+      "updatedAt": "2026-12-22T15:30:00-03:00",
       "events": [
         {
           "at": "2026-12-22T14:25:00-03:00",
           "description": "Publicação inicial: discrimina três itens da compra hospitalar e explica que a locação permanece como lote único no resumo consultado."
+        },
+        {
+          "at": "2026-12-22T15:30:00-03:00",
+          "description": "Amplia a investigação com novo edital de locação PE-042/2026-SMS, publicado em 18/11, e registra impedimento de acesso público aos anexos do PE-036/2026.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "PE-042/2026-SMS é registro de preços para locação com manutenção; não confundir com PE-036/2026, nem somar estimativas a pagamentos."
+          }
         }
       ]
     }
