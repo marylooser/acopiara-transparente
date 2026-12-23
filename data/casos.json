@@ -142,7 +142,8 @@
       "Quanto à Câmara, o descompasso mais importante permanece comprovado nas páginas do Diário Oficial: nove assinaturas na regra de instalação e cinco na Lei Orgânica e em outro artigo do Regimento. É investigável quem propôs a alteração e por que ela permaneceu publicada. Não se comprovou que Jonathas Pinho Cavalcante a tenha escrito, que uma CPI tenha sido recusada por aquele motivo, ou que qualquer pessoa tenha deliberadamente manipulado a publicação. A cobrança se dirige ao processo de revisão, que pode ser documentado.",
       "Sobre a votação, a reportagem não escolhe entre o boletim e o vídeo como se um pudesse apagar o outro. O resultado eletrônico divulgado, o anúncio de aprovação e o ato de promulgação são fatos documentais que convivem no acervo. O que os reconciliaria é a contagem válida junto das versões efetivamente deliberadas. Se aparecerem atas, termos de retificação ou pareceres, devem ser vinculados a este dossiê com data e indicação de qual conclusão alteram. Material novo não precisa substituir silenciosamente o que estava disponível.",
       "O cidadão não precisa resolver de imediato todas as controvérsias para cobrar o básico. Deve ser possível ler a lei vigente em arquivo acessível, saber quantos votos a aprovaram, reconhecer qual artigo vale para requerer uma investigação e reconstruir a destinação de dinheiro público com documentos individualizados. Quando essas respostas não cabem numa única versão do Regimento ou numa única página de despesas, o papel do dossiê é orientar a procura. O papel da Câmara é publicar uma trilha que qualquer pessoa possa conferir.",
-      "Em outra publicação institucional sobre a solenidade de 14 de dezembro, a Câmara afirma que entregou aos vereadores os novos textos e apresenta fotografias de entregas individuais de volumes com títulos nas capas. O registro reforça a destinação parlamentar anunciada no vídeo, mas não comprova a remessa a escolas ou entidades. Considerando os 13 vereadores e a declaração de entrega de um exemplar de cada título a cada parlamentar, restariam, em tese, cinco exemplares de cada título da tiragem contratada de 18, se todos os volumes tiverem sido fornecidos. Esse saldo é uma hipótese aritmética, não inventário confirmado. A Câmara deve esclarecer os destinos e a versão do Regimento impressa, considerando a alteração de 10 de novembro."
+      "Em outra publicação institucional sobre a solenidade de 14 de dezembro, a Câmara afirma que entregou aos vereadores os novos textos e apresenta fotografias de entregas individuais de volumes com títulos nas capas. O registro reforça a destinação parlamentar anunciada no vídeo, mas não comprova a remessa a escolas ou entidades. Considerando os 13 vereadores e a declaração de entrega de um exemplar de cada título a cada parlamentar, restariam, em tese, cinco exemplares de cada título da tiragem contratada de 18, se todos os volumes tiverem sido fornecidos. Esse saldo é uma hipótese aritmética, não inventário confirmado. A Câmara deve esclarecer os destinos e a versão do Regimento impressa, considerando a alteração de 10 de novembro.",
+      "Em publicação no perfil público @simonefelixvereadora, Simone Félix relata visita à residência de Ana Patrícia, ex-vice-prefeita, e afirma ter-lhe entregue a nova Lei Orgânica e o novo Regimento Interno. A fotografia acompanha a declaração e mostra os dois títulos. Se os volumes pertencem à tiragem contratada e os 13 vereadores receberam os conjuntos anunciados, seriam 14 conjuntos destinados e quatro restantes, em tese. O valor contratual de um conjunto é R$ 1.144,58. Não há comprovação de que essa entrega seja irregular; interessa esclarecer o critério de distribuição, a origem dos exemplares e o cumprimento das remessas às escolas e entidades."
     ],
     "datas": [
       {
@@ -497,6 +498,11 @@
         "tipo": "Registro institucional",
         "titulo": "Câmara Municipal, publicação sobre entrega dos livros",
         "url": "https://www.instagram.com/p/DhAyRm_pfe_/"
+      },
+      {
+        "tipo": "Registro público",
+        "titulo": "Simone Félix, publicação sobre entrega a Ana Patrícia",
+        "url": "https://www.instagram.com/p/DhBzABskV7k/"
       }
     ],
     "relacionados": [],
@@ -771,6 +777,12 @@
           "titulo": "Novo registro institucional da entrega",
           "de": 110,
           "ate": 110
+        },
+        {
+          "id": "entrega-ex-gestora",
+          "titulo": "Entrega de exemplares à ex-vice-prefeita",
+          "de": 111,
+          "ate": 111
         }
       ]
     },
