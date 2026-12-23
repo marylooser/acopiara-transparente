@@ -1,4 +1,9 @@
 # Handoff da publicação da Câmara de Acopiara
+
+## Distribuição dos livros · 22/12/2026
+
+- Complementados `data/noticias.json` e `data/casos.json` com o registro institucional https://www.instagram.com/p/DhAyRm_pfe_/ e a hipótese de saldo de cinco exemplares por título, condicionada à entrega integral e à declaração de destinação aos 13 vereadores. Commits fa8a3cb e f5c3f7b. Sem anexar capturas de interface pessoal. Pendente confirmar remessas, edição consolidada, prévias, PDFs editoriais e implantação pública. Sem alteração de valores financeiros ou PDFs com fontes. Não publicar nas redes pelo Pipe.
+
 ## Complemento da apuração de equipamentos · 22/12/2026
 
 - Além do PE-036/2026 (locação estimada R$ 112.337,88) e do PE-035/2026 (compra homologada R$ 226.300), há o **PE-042/2026-SMS**, aviso no Diário Oficial de 18/11/2026, edição 4096, p.4, para registro de preços de locação COM manutenção preventiva e corretiva, com propostas até 03/12. Fonte: https://www.diariomunicipal.com.br/aprece/download/edicao/8B18D10F#page=4 . Não confirmado valor, julgamento, contrato, execução nem relação com PE-036.
