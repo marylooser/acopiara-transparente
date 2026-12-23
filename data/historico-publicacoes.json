@@ -2145,8 +2145,8 @@
     },
     "noticia/sessao-camara-36a-dezembro-2026": {
       "registeredAt": "2026-12-08T21:07:38-03:00",
-      "updatedAt": "2026-12-13T17:05:30-03:00",
-      "contentHash": "3d690353a9ef310e8a2efe474607ec027ae47fa45a1a841b32ace6f4b23e7032",
+      "updatedAt": "2026-12-23T09:54:58-03:00",
+      "contentHash": "d525b0f921e99db51156feb03f58131cf873c316bf695cc92c64d65343de792e",
       "events": [
         {
           "at": "2026-12-08T21:07:38-03:00",
@@ -2158,6 +2158,14 @@
           "nota": {
             "tipo": "novidade",
             "texto": "Conferimos o registro do pedido de terrenos, os reparos de iluminação e o projeto da vaquejada. Na votação da ata anterior, o painel mostrou total zero e o PDF registrou 11 votos."
+          }
+        },
+        {
+          "at": "2026-12-23T09:54:58-03:00",
+          "description": "Lei municipal publicada em 16 de dezembro. Ata estadual de 17 de dezembro registra a aprovação com Acopiara na descrição.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Lei municipal publicada em 16 de dezembro. Ata estadual de 17 de dezembro registra a aprovação com Acopiara na descrição."
           }
         }
       ]
@@ -2179,10 +2187,18 @@
         {
           "at": "2026-12-13T17:05:30-03:00",
           "description": "Projeto 665/2026 e votação municipal do projeto 60/2026."
+        },
+        {
+          "at": "2026-12-23T09:54:58-03:00",
+          "description": "Lei municipal publicada em 16 de dezembro. Ata estadual de 17 de dezembro registra a aprovação com Acopiara na descrição.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Lei municipal publicada em 16 de dezembro. Ata estadual de 17 de dezembro registra a aprovação com Acopiara na descrição."
+          }
         }
       ],
-      "updatedAt": "2026-12-13T17:05:30-03:00",
-      "contentHash": "9c3e499e7e412990323d3c6b15a64bf0ea2cf37b5d9f36116248b02cf97353bc"
+      "updatedAt": "2026-12-23T09:54:58-03:00",
+      "contentHash": "f45355300e5d745bcc58674b53a0b403c0dc86f5b4d231d88217ca7a16c66f66"
     },
     "noticia/mcmv-acopiara-entrevistas-renda-dezembro-2026": {
       "registeredAt": "2026-12-13T17:05:30-03:00",

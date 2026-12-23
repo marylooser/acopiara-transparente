@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "publications": [
     {
       "id": "messias-pinheiro-retorno-folha",
@@ -119,11 +119,11 @@
       "kind": "noticia",
       "title": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
       "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/",
-      "pdf": "publicacoes/noticia-sessao-camara-36a-dezembro-2026-20261213.pdf",
-      "pages": 7,
-      "bytes": 452017,
-      "sha256": "8a806c529f648992094e04d8d4fe9808c205716a56bee5806d096ba06a201700",
-      "exported": "2026-12-13"
+      "pdf": "publicacoes/noticia-sessao-camara-36a-dezembro-2026-20261223.pdf",
+      "pages": 10,
+      "bytes": 1913984,
+      "sha256": "ce730b1742ba47f2ea88ddebb75fa62c25649298421fd7fe940334cb8f7ec836",
+      "exported": "2026-12-23"
     },
     {
       "id": "mcmv-40-familias",
@@ -161,13 +161,13 @@
     {
       "id": "vaquejada-acopiara-aracoiaba-projeto-665-2026",
       "kind": "noticia",
-      "title": "Projeto da vaquejada cita Acopiara, mas a Assembleia divulgou Aracoiaba",
+      "title": "Assembleia aprovou a vaquejada em Acopiara. Por que a ficha ainda diz Aracoiaba?",
       "url": "https://acopiaratransparente.com.br/noticia/vaquejada-acopiara-aracoiaba-projeto-665-2026/",
-      "pdf": "publicacoes/noticia-vaquejada-acopiara-aracoiaba-projeto-665-2026-20261213.pdf",
-      "pages": 4,
-      "bytes": 457856,
-      "sha256": "73296ec3d8613b3949f637fe86fa609f3f299607096710b9ba99525e7648b912",
-      "exported": "2026-12-13"
+      "pdf": "publicacoes/noticia-vaquejada-acopiara-aracoiaba-projeto-665-2026-20261223.pdf",
+      "pages": 5,
+      "bytes": 1811490,
+      "sha256": "88c29b298bfae27d61dc655ed0dc37f3d5c01594777db012b80d364546d26bf8",
+      "exported": "2026-12-23"
     },
     {
       "id": "iluminacao-publica-acopiara-aditivo-2026",

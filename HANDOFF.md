@@ -1,5 +1,11 @@
 # Handoff da publicação da Câmara de Acopiara
 
+## Cobertura de 22 de dezembro de 2026
+
+- Consulta em 23/12. O catálogo e o canal da Câmara não exibiam sessão de 22/12, data posterior ao encerramento do período ordinário previsto no Regimento. Mantidos os registros da última ordinária em 7/12 e da solenidade em 14/12.
+- Atualiza a cobertura da 36ª sessão e a notícia da vaquejada no endereço existente. A Lei 2.334/2026 saiu no Diário Oficial de 16/12. A ata estadual de 17/12 cita Acopiara e a ementa da ficha ainda indica Aracoiaba. Os dois PDFs e o histórico foram revisados. O dossiê guarda a íntegra da lei e os resultados da checagem.
+- O controle de valores permanece em 897 empenhos de 18 casos, com corte de 30/09/2026. A inclusão em calendário não gerou valor novo comprovado. Seguem pendentes eventual instrumento de apoio, publicação estadual e as cópias das atas municipais 34ª, 35ª e 36ª.
+
 ## Distribuição dos livros · 22/12/2026
 
 - Complementados `data/noticias.json` e `data/casos.json` com o registro institucional https://www.instagram.com/p/DhAyRm_pfe_/ e a hipótese de saldo de cinco exemplares por título, condicionada à entrega integral e à declaração de destinação aos 13 vereadores. Commits fa8a3cb e f5c3f7b. Sem anexar capturas de interface pessoal. Pendente confirmar remessas, edição consolidada, prévias, PDFs editoriais e implantação pública. Sem alteração de valores financeiros ou PDFs com fontes. Não publicar nas redes pelo Pipe.

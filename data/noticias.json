@@ -2853,9 +2853,9 @@
       "Cultura",
       "Transparência"
     ],
-    "titulo": "Projeto da vaquejada cita Acopiara, mas a Assembleia divulgou Aracoiaba",
-    "subtitulo": "O texto assinado pelo deputado Marcos Sobreira e a divulgação da Assembleia indicam cidades diferentes para a mesma vaquejada.",
-    "fato": "A Vaquejada do Parque Haras Manuel Camilo aparece em duas cidades nos registros da Assembleia Legislativa do Ceará. O artigo 1º do projeto estadual 665/2026, assinado em 9 de dezembro, situa o evento em Acopiara. A descrição no expediente e a notícia institucional indicam Aracoiaba.",
+    "titulo": "Assembleia aprovou a vaquejada em Acopiara. Por que a ficha ainda diz Aracoiaba?",
+    "subtitulo": "A ata da votação estadual e a lei municipal apontam Acopiara. O cadastro do projeto ainda mostra outro município.",
+    "fato": "A Assembleia Legislativa do Ceará aprovou em 17 de dezembro a inclusão da Vaquejada do Parque Haras Manuel Camilo no calendário estadual. A ata cita Acopiara. A descrição na ficha do projeto ainda dizia Aracoiaba na consulta de 23 de dezembro. Em Acopiara, a lei municipal que incluiu a vaquejada no calendário saiu no Diário Oficial de 16 de dezembro.",
     "casos": [],
     "documentos": [
       {
@@ -2893,6 +2893,26 @@
       {
         "t": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
         "u": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/"
+      },
+      {
+        "t": "Lei municipal 2.334/2026, íntegra em HTML",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/90FDFEE0"
+      },
+      {
+        "t": "Lei municipal 2.334/2026, Diário Oficial de 16/12/2026, p. 4",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/90FDFEE0#page=4"
+      },
+      {
+        "t": "Assembleia Legislativa, aprovação em 17/12, 135ª sessão extraordinária",
+        "u": "https://www.al.ce.gov.br/index.php/atas/7175"
+      },
+      {
+        "t": "Assembleia Legislativa, ficha do projeto estadual 665/2026",
+        "u": "https://www2.al.ce.gov.br/legislativo/proposicoes/ver.php?codigo=4016&nome=31_legislatura&tabela=projeto_lei"
+      },
+      {
+        "t": "Assembleia Legislativa, notícia da aprovação estadual em 17/12",
+        "u": "https://www.al.ce.gov.br/noticias/54718-alece-aprova-contas-do-governo-de-2025-e-outros-70-projetos"
       }
     ],
     "recortes": [
@@ -2923,6 +2943,13 @@
         "url": "https://www.al.ce.gov.br/legislativo/tramit/tramit2026/up_j3PhwkXcKv5AQmUpSYLXSxoM4LevajIVMxNvX6u7.pdf?v=2",
         "doc": "Assembleia • projeto 665, arts. 1º e 2º e justificativa",
         "apos": 4
+      },
+      {
+        "img": "/img/recortes/vaquejada-lei-2334-diario-4115.webp",
+        "legenda": "O Diário Oficial publicou a inclusão da vaquejada no calendário de Acopiara. O art. 4º indica que a lei, por si só, não obriga repasse.",
+        "doc": "Lei municipal 2.334/2026, Diário Oficial de 16/12/2026, p. 4",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/90FDFEE0#page=4",
+        "apos": 3
       }
     ],
     "quadros_dados": [],
@@ -2931,7 +2958,7 @@
       "grupos": [
         {
           "id": "municipio",
-          "titulo": "Como conferir os dois nomes",
+          "titulo": "Onde ainda aparece Aracoiaba",
           "de": 0,
           "ate": 0,
           "quadros": []
@@ -2945,7 +2972,7 @@
         },
         {
           "id": "alcance",
-          "titulo": "O alcance dos dois projetos",
+          "titulo": "O que a lei municipal permite",
           "de": 3,
           "ate": 5,
           "quadros": []
@@ -2953,15 +2980,15 @@
       ]
     },
     "materia": {
-      "intro": "A Vaquejada do Parque Haras Manuel Camilo aparece em duas cidades nos registros da Assembleia Legislativa do Ceará. O artigo 1º do projeto estadual 665/2026, assinado em 9 de dezembro, situa o evento em Acopiara. A descrição no expediente e a notícia institucional indicam Aracoiaba.",
-      "problema": "O texto assinado pelo deputado Marcos Sobreira e a divulgação da Assembleia indicam cidades diferentes para a mesma vaquejada.",
+      "intro": "A Assembleia Legislativa do Ceará aprovou em 17 de dezembro a inclusão da Vaquejada do Parque Haras Manuel Camilo no calendário estadual. A ata cita Acopiara. A descrição na ficha do projeto ainda dizia Aracoiaba na consulta de 23 de dezembro. Em Acopiara, a lei municipal que incluiu a vaquejada no calendário saiu no Diário Oficial de 16 de dezembro.",
+      "problema": "A consulta pelo número 665/2026 retorna Aracoiaba na ficha e Acopiara na ata de aprovação. A divergência atrapalha quem busca o evento pela cidade e quer acompanhar a tramitação.",
       "fatos_editoriais": [
-        "A diferença pode ser conferida sem sair dos registros da própria Assembleia. No expediente de 9 de dezembro, localize o número 665 e abra o documento vinculado. O nome do município muda entre a descrição e o texto assinado. A divergência dificulta a pesquisa de quem acompanha o projeto pela cidade.",
-        "Dois dias antes, a Câmara de Acopiara havia aprovado o Projeto de Lei Ordinária 60/2026, de Simone Félix, para incluir a vaquejada no calendário municipal. A relação de votantes registra dez votos favoráveis, nenhum contrário e nenhuma abstenção nessa deliberação.",
+        "Em 9 de dezembro, o expediente e a primeira notícia da Assembleia usaram Aracoiaba. O texto assinado pelo deputado Marcos Sobreira no mesmo dia situa a vaquejada em Acopiara. A Assembleia aprovou o projeto estadual em 17 de dezembro e a ata da votação identifica Acopiara. A notícia institucional da aprovação também usa Acopiara. Na consulta de 23 de dezembro, a ficha do projeto ainda exibia Aracoiaba na descrição, embora registrasse a aprovação do plenário. Os campos de autógrafo e lei estavam vazios na ficha consultada.",
+        "A Câmara de Acopiara aprovou em 7 de dezembro, por dez votos a favor, a inclusão da Vaquejada Parque Haras Manuel Camilo no calendário municipal. A Lei 2.334/2026 foi sancionada em 15 de dezembro e publicada no Diário Oficial do dia 16. A ficha da Câmara ainda exibia “Em tramitação” em 23 de dezembro.",
         "Votaram a favor Charles Moreira, Dênis Bastos, Jeffim, Maninho dos Frangos, Marilak Teixeira, Mundoca, Ricardo Costa, Robério Leite, Sheila e Tiago do Umari. Dannila e Zé Estenio constam como ausentes nessa votação. Simone Félix presidiu e não votou.",
-        "A proposta estadual trata do calendário do Ceará. A inclusão em um calendário não substitui a tramitação do outro. No material conferido há comprovação da votação municipal e da apresentação do texto estadual. Para confirmar a transformação em lei, é preciso localizar os atos publicados.",
+        "A Lei 2.334/2026 produz efeitos no calendário municipal desde a publicação. Na esfera estadual, a ata comprova a aprovação do projeto. Até 23 de dezembro, a pesquisa não localizou a publicação de uma lei estadual correspondente.",
         "A justificativa assinada pelo deputado Marcos Sobreira descreve a vaquejada como iniciativa privada e cita Manuel Ferreira dos Ramos entre seus idealizadores e organizadores. A referência ajuda a identificar quem pode esclarecer o formato do evento. Ela não comprova propriedade do parque nem recebimento de recurso público.",
-        "Os dois artigos do projeto estadual tratam da inclusão no calendário e da entrada em vigor. O texto não fixa pagamento, patrocínio ou transferência ao parque. Eventual apoio em estrutura, bens ou serviços exigiria verificação separada."
+        "A lei municipal permite divulgação oficial, apoio logístico conforme a disponibilidade e integração a políticas de turismo e cultura. O art. 4º estabelece que a inclusão, por si só, não torna obrigatório o repasse de dinheiro. Na pesquisa pelo nome do evento, não foi localizado instrumento específico de apoio financeiro. Se houver apoio, o instrumento deve permitir conferir o objeto, o beneficiário, o custo e a origem do recurso. O projeto estadual apresentado em 9 de dezembro trata da inclusão no calendário e da entrada em vigor."
       ],
       "direitos": [],
       "tomadas": [],
@@ -2969,7 +2996,7 @@
       "leitura_editorial": {
         "titulo": "Nossa leitura",
         "paragrafos": [
-          "A Assembleia e o autor podem esclarecer qual município deve constar na tramitação e alinhar os registros. Quem consulta pelo nome de Acopiara precisa encontrar o mesmo projeto que quem procura pelo número."
+          "O morador que procura pelo nome de Acopiara precisa encontrar o mesmo processo que quem pesquisa pelo número 665/2026. A correção da ficha facilitaria acompanhar a publicação estadual e eventual apoio ao evento."
         ]
       },
       "conclusao": "A identificação de um organizador na justificativa não comprova propriedade, vínculo contratual ou recebimento de dinheiro público."
@@ -3136,6 +3163,22 @@
       {
         "t": "Versão anterior da reportagem em PDF • 08/12/2026",
         "u": "https://acopiaratransparente.com.br/publicacoes/noticia-sessao-camara-36a-dezembro-2026.pdf"
+      },
+      {
+        "t": "Lei municipal 2.334/2026, íntegra em HTML",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/90FDFEE0"
+      },
+      {
+        "t": "Lei municipal 2.334/2026, Diário Oficial de 16/12/2026, p. 4",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/90FDFEE0#page=4"
+      },
+      {
+        "t": "Assembleia Legislativa, aprovação em 17/12, 135ª sessão extraordinária",
+        "u": "https://www.al.ce.gov.br/index.php/atas/7175"
+      },
+      {
+        "t": "Assembleia Legislativa, ficha do projeto estadual 665/2026",
+        "u": "https://www2.al.ce.gov.br/legislativo/proposicoes/ver.php?codigo=4016&nome=31_legislatura&tabela=projeto_lei"
       }
     ],
     "quadros_dados": [
@@ -3154,8 +3197,8 @@
           ],
           [
             "Calendário da vaquejada",
-            "10 votos a favor no painel nominal",
-            "Publicação da lei e eventual instrumento de apoio"
+            "Dez votos favoráveis em 7/12. Lei municipal publicada em 16/12.",
+            "Eventual convênio, contrato ou outro instrumento de apoio"
           ],
           [
             "Ata da 35ª sessão",
@@ -3200,6 +3243,13 @@
         "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resultados/pdf/",
         "doc": "36ª sessão • ata anterior na p. 1 e projeto na p. 2",
         "apos": 19
+      },
+      {
+        "img": "/img/recortes/vaquejada-lei-2334-diario-4115.webp",
+        "legenda": "O Diário Oficial publicou a inclusão da vaquejada no calendário de Acopiara. O art. 4º indica que a lei, por si só, não obriga repasse.",
+        "doc": "Lei municipal 2.334/2026, Diário Oficial de 16/12/2026, p. 4",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/90FDFEE0#page=4",
+        "apos": 4
       }
     ],
     "materia": {
@@ -3209,8 +3259,8 @@
         "a) Terrenos para quem ficou fora das 40 casas",
         "Dênis Bastos apresentou o requerimento verbal. A Presidência anunciou sua aprovação por volta de 50min31s. O painel oficial da sessão traz a votação da ata anterior e a do projeto da vaquejada. Para o pedido dos terrenos, faltam o registro próprio, a identificação dos imóveis, a matrícula, os critérios de atendimento e a posição da Prefeitura sobre a proposta.",
         "Ricardo Costa voltou a cobrar a resposta ao Requerimento 218/2026. A convocação publicada em 8 de dezembro marcou entrevistas das famílias de 8 a 10 daquele mês. Os critérios aplicados e a pontuação individual anonimizada continuam necessários para conferir a classificação.",
-        "b) Projeto da vaquejada recebeu dez votos favoráveis",
-        "O plenário aprovou, em turno único, o Projeto de Lei Ordinária 60/2026, de Simone Félix, para incluir a Vaquejada Parque Haras Manuel Camilo no calendário oficial. O vídeo traz a votação entre 46min11s e 47min20s. Na consulta de 8 de dezembro, a Câmara registrava aprovação em plenário. A apuração acompanha a publicação da lei e eventual instrumento de apoio ou despesa que venha a ser divulgado.",
+        "b) A vaquejada entrou no calendário de Acopiara",
+        "A Câmara de Acopiara aprovou em 7 de dezembro, por dez votos a favor, a inclusão da Vaquejada Parque Haras Manuel Camilo no calendário municipal. A Lei 2.334/2026 foi sancionada em 15 de dezembro e publicada no Diário Oficial do dia 16. A ficha da Câmara ainda exibia “Em tramitação” em 23 de dezembro. A votação do projeto de Simone Félix aparece entre 46min11s e 47min20s na gravação.",
         "c) A TIM informou reparo em Vila do Umari",
         "Na abertura, a Câmara leu resposta da TIM sobre a interrupção de telefonia móvel em Vila do Umari, no distrito de Santa Felícia. A empresa informou que fez manutenção no equipamento de rádio e restabeleceu o serviço. A leitura começa a partir de 5min41s. A íntegra do ofício, o período da interrupção e a confirmação atual do serviço na comunidade seguem em apuração.",
         "d) Mundoca reconheceu reparo na sede de São Paulinho e cobrou iluminação em outras comunidades",
@@ -3221,8 +3271,8 @@
         "f) De quem são os terrenos?",
         "A referência à proximidade das casas populares não individualiza os lotes. A Prefeitura pode informar a planta, a matrícula, as restrições de uso e, se houver patrimônio municipal, o registro no cadastro de imóveis. Também faltam informações sobre água, acesso, energia, custo e critérios de atendimento.",
         "g) O que o calendário da vaquejada autoriza?",
-        "Em 9 de dezembro, Marcos Sobreira assinou uma proposta estadual para incluir o evento no calendário do Ceará. O artigo 1º menciona Acopiara. O expediente e a notícia da Assembleia indicam Aracoiaba. A justificativa aponta organização privada e cita Manuel Ferreira dos Ramos entre os idealizadores e organizadores.",
-        "A inclusão no calendário não garante repasse. A justificativa tampouco comprova quem é dono do parque. Se houver apoio do poder público, pode estar em convênio, contrato, cessão de estrutura ou ordem de serviço. Cada um exige documento próprio.",
+        "O artigo 1º do projeto estadual de Marcos Sobreira menciona Acopiara. Em 9 de dezembro, o expediente e a notícia da Assembleia indicavam Aracoiaba. A Assembleia aprovou o projeto estadual em 17 de dezembro e a ata da votação identifica Acopiara. A notícia institucional da aprovação também usa Acopiara. Na consulta de 23 de dezembro, a ficha do projeto ainda exibia Aracoiaba na descrição, embora registrasse a aprovação do plenário. Os campos de autógrafo e lei estavam vazios na ficha consultada.",
+        "A lei municipal permite divulgação oficial, apoio logístico conforme a disponibilidade e integração a políticas de turismo e cultura. O art. 4º estabelece que a inclusão, por si só, não torna obrigatório o repasse de dinheiro. Na pesquisa pelo nome do evento, não foi localizado instrumento específico de apoio financeiro. Se houver apoio, o instrumento deve permitir conferir o objeto, o beneficiário, o custo e a origem do recurso.",
         "h) Dez votos e uma abstenção, mas o painel somou zero",
         "Em 7 de dezembro, os vereadores aprovaram a ata da 35ª sessão. Na consulta de 13 de dezembro, a tela registrava dez votos a favor, nenhum contra e uma abstenção. No campo do total, aparecia zero.",
         "O PDF da Câmara traz o total correto de 11. Dannila se absteve, Zé Estenio estava ausente e Simone Félix não votou. Os dois formatos indicam aprovação. O erro demonstrado está na exibição do total. Essa votação é da ata anterior, distinta da ata que deve narrar a própria sessão de 7 de dezembro."
@@ -3239,7 +3289,7 @@
       },
       "consequencias": "A gravação registra a deliberação sobre o requerimento verbal. A implementação da proposta depende de identificação dos imóveis e de ato do órgão competente.",
       "tomadas": [
-        "A vereança debateu a seleção e a Presidência anunciou a aprovação do pedido verbal. O painel publicou o resultado nominal do projeto da vaquejada."
+        "A vereança debateu a seleção e a Presidência anunciou a aprovação do pedido verbal. O painel publicou o resultado nominal do projeto da vaquejada. A Prefeitura publicou a lei que incluiu a vaquejada no calendário municipal."
       ],
       "cabiveis": [
         "Publicar o registro do requerimento verbal e seu encaminhamento à Prefeitura.",
