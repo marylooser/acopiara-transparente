@@ -633,8 +633,8 @@
   {
     "id": "livros-camara-acopiara-572-reais-exemplar",
     "data": "2026-12-20",
-    "titulo": "Câmara contratou 36 livros a R$ 572,29 cada. Como verificar a remessa da Lei Orgânica?",
-    "subtitulo": "O contrato inclui preparação gráfica e encadernação artesanal. A Lei Orgânica prevê remessa gratuita a escolas municipais e entidades da sociedade civil.",
+    "titulo": "Câmara contratou livros a R$ 572,29 cada. Quem recebeu os exemplares?",
+    "subtitulo": "Registros públicos apontam entregas aos vereadores e à ex-vice-prefeita. A remessa a escolas e entidades ainda precisa ser documentada.",
     "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
     "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf",
     "cena": "Câmara Municipal",
@@ -643,7 +643,7 @@
       "Contratos",
       "Transparência"
     ],
-    "fato": "A Câmara de Acopiara contratou a E. T. de Medeiros Ltda. por R$ 20.602,44 para produzir 18 exemplares da Lei Orgânica e 18 do Regimento Interno. O contrato informa o preço de levar os dois textos ao papel. Os registros de envio permitiriam verificar como a distribuição ocorreu.",
+    "fato": "A Câmara de Acopiara contratou 36 livros por R$ 20.602,44: 18 exemplares da Lei Orgânica e 18 do Regimento Interno, a R$ 572,29 por volume. A solenidade de 14 de dezembro registrou o anúncio da entrega aos 13 vereadores. Em outra publicação pública, a presidente Simone Félix informou a entrega dos dois títulos à ex-vice-prefeita Ana Patrícia. Se todos os volumes contratados foram fornecidos e essas entregas saíram do mesmo lote, restariam quatro exemplares de cada título. A destinação às escolas municipais e entidades da sociedade civil, prevista na Lei Orgânica, ainda precisa ser documentada. O valor é contratual, não pagamento confirmado.",
     "numeros": [
       {
         "n": "R$ 572,29",
@@ -787,6 +787,12 @@
           "titulo": "Entrega de exemplares à ex-vice-prefeita",
           "de": 87,
           "ate": 87
+        },
+        {
+          "id": "controle-destinacao-livros",
+          "titulo": "Por que importa saber quem recebeu os exemplares",
+          "de": 88,
+          "ate": 88
         }
       ]
     },
@@ -893,7 +899,7 @@
       }
     ],
     "materia": {
-      "intro": "A Câmara de Acopiara contratou a E. T. de Medeiros Ltda. por R$ 20.602,44 para produzir 18 exemplares da Lei Orgânica e 18 do Regimento Interno. O contrato informa o preço de levar os dois textos ao papel. Os registros de envio permitiriam verificar como a distribuição ocorreu.",
+      "intro": "A Câmara de Acopiara contratou 36 livros por R$ 20.602,44: 18 exemplares da Lei Orgânica e 18 do Regimento Interno, a R$ 572,29 por volume. A solenidade de 14 de dezembro registrou o anúncio da entrega aos 13 vereadores. Em outra publicação pública, a presidente Simone Félix informou a entrega dos dois títulos à ex-vice-prefeita Ana Patrícia. Se todos os volumes contratados foram fornecidos e essas entregas saíram do mesmo lote, restariam quatro exemplares de cada título. A destinação às escolas municipais e entidades da sociedade civil, prevista na Lei Orgânica, ainda precisa ser documentada. O valor é contratual, não pagamento confirmado.",
       "fatos_editoriais": [
         "O contrato 202612070001, de 7 de dezembro, decorre da dispensa eletrônica 11.25.2026-20. Cada título responde por R$ 10.301,22. O preço unitário inclui preparação gráfica, diagramação, impressão, encadernação, acabamento e fornecimento. A encomenda trata de normas já promulgadas em setembro.",
         "A promulgação foi em 28 de setembro e a publicação em 29 de setembro. A norma já podia ser consultada antes da escolha da gráfica. Quem procura o custo da redação da lei encontrará aqui um contrato com objeto diferente: transformar dois textos existentes em livros para manuseio e consulta. O preço da edição não mede o trabalho da comissão legislativa.",
@@ -982,7 +988,8 @@
         "No espelho público do CNPJ consultado, a atividade principal da empresa é comércio varejista de carnes. Entre as 18 atividades secundárias listadas na consulta, aparece comércio de artigos de papelaria, mas não foi identificada atividade de impressão ou encadernação. O código cadastral, por si só, não resolve se a empresa tinha capacidade para executar o contrato. O atestado exigido no aviso é a peça que permitiria conferir que experiência anterior foi apresentada.",
         "O aviso, o projeto básico e a minuta estão acessíveis nos portais oficiais consultados. Não foi localizado, entre os anexos públicos do processo no PNCP e no portal da Câmara, o atestado da vencedora. Isso não significa que o documento não tenha sido apresentado no processo. Também não foi localizado registro que permita identificar quem executou a impressão na prática. Não há base, nesses anexos, para concluir que houve subcontratação ou habilitação irregular.",
         "Em outra publicação institucional sobre a solenidade de 14 de dezembro, a Câmara afirma que entregou aos vereadores os novos textos e apresenta fotografias de entregas individuais de volumes com títulos nas capas. O registro reforça a destinação parlamentar anunciada no vídeo, mas não comprova a remessa a escolas ou entidades. Considerando os 13 vereadores e a declaração de entrega de um exemplar de cada título a cada parlamentar, restariam, em tese, cinco exemplares de cada título da tiragem contratada de 18, se todos os volumes tiverem sido fornecidos. Esse saldo é uma hipótese aritmética, não inventário confirmado. A Câmara deve esclarecer os destinos e a versão do Regimento impressa, considerando a alteração de 10 de novembro.",
-        "Em publicação no perfil público @simonefelixvereadora, Simone Félix relata visita à residência de Ana Patrícia, ex-vice-prefeita, e afirma ter-lhe entregue a nova Lei Orgânica e o novo Regimento Interno. A fotografia acompanha a declaração e mostra os dois títulos. Se os volumes pertencem à tiragem contratada e os 13 vereadores receberam os conjuntos anunciados, seriam 14 conjuntos destinados e quatro restantes, em tese. O valor contratual de um conjunto é R$ 1.144,58. Não há comprovação de que essa entrega seja irregular; interessa esclarecer o critério de distribuição, a origem dos exemplares e o cumprimento das remessas às escolas e entidades."
+        "Em publicação no perfil público @simonefelixvereadora, Simone Félix relata visita à residência de Ana Patrícia, ex-vice-prefeita, e afirma ter-lhe entregue a nova Lei Orgânica e o novo Regimento Interno. A fotografia acompanha a declaração e mostra os dois títulos. Se os volumes pertencem à tiragem contratada e os 13 vereadores receberam os conjuntos anunciados, seriam 14 conjuntos destinados e quatro restantes, em tese. O valor contratual de um conjunto é R$ 1.144,58. Não há comprovação de que essa entrega seja irregular; interessa esclarecer o critério de distribuição, a origem dos exemplares e o cumprimento das remessas às escolas e entidades.",
+        "A questão de interesse público não é a identidade de quem recebeu um livro, isoladamente, mas a possibilidade de acompanhar a destinação de bens adquiridos com recursos públicos. As fotografias e legendas institucionais ajudam a reconstruir essa distribuição; não demonstram participação dos destinatários na contratação. Uma relação de remessas por título, quantidade, data, destinatário institucional e meio de envio permitiria conferir o cumprimento da norma, sem divulgar dados pessoais desnecessários. A Câmara pode esclarecer também a origem dos volumes entregues, o saldo e a edição impressa."
       ]
     },
     "perguntas": [],
