@@ -378,13 +378,13 @@ window.EDITORIAL_IMAGES = {
       "nightSha256": "f79993f69beb2acde342cb77055cf3b57556e4370407e9887d8f8c4881abc361"
     },
     "fracionamento-dispensas-camara-acopiara": {
-      "src": "img/editorial/camara-apuracao.webp",
-      "width": 1254,
-      "height": 627,
-      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
-      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
-      "nightSrc": "img/editorial/night/camara-apuracao.webp",
-      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
+      "src": "img/editorial/fracionamento-dispensas-camara-acopiara.webp",
+      "width": 1774,
+      "height": 887,
+      "alt": "Ilustração editorial de dossiê aberto com gráficos, pranchetas, régua e lupa, simbolizando investigação documental",
+      "sha256": "9aedcbfe3775fdb3152f30f7903ab975d41b450fe5563980bcd622678761713a",
+      "nightSrc": "img/editorial/night/fracionamento-dispensas-camara-acopiara.webp",
+      "nightSha256": "4f1cc3cc2019d6ef56bcd22d98433017e59501a0db8b99ae5ba331b6f97799f6"
     }
   },
   "noticias": {
@@ -639,31 +639,31 @@ window.EDITORIAL_IMAGES = {
       "nightSha256": "2f0e228827628487fdf8c9086f4e3c62ac84c2da537cf4cc1b11100d7d13fed3"
     },
     "imperius-camara-acopiara-contratos-planejamento-2026": {
-      "src": "img/editorial/camara-apuracao.webp",
-      "width": 1254,
-      "height": 627,
-      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
-      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
-      "nightSrc": "img/editorial/night/camara-apuracao.webp",
-      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
+      "src": "img/editorial/imperius-camara-acopiara-contratos-planejamento-2026.webp",
+      "width": 1774,
+      "height": 887,
+      "alt": "Ilustração editorial de monitor com tabela vazia, pasta, carimbo e bandeja de documentos",
+      "sha256": "fc2ac5156ff53cacefc626921a72aa4929777a42d1bcbefbfef3026ac95108a2",
+      "nightSrc": "img/editorial/night/imperius-camara-acopiara-contratos-planejamento-2026.webp",
+      "nightSha256": "cb47ed5b1f1ebecd57b1b5dfd53c933a3118eaa46467a0f93364602ce86b0c55"
     },
     "assessorias-camara-acopiara-pagamentos-2025-2026": {
-      "src": "img/editorial/camara-apuracao.webp",
-      "width": 1254,
-      "height": 627,
-      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
-      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
-      "nightSrc": "img/editorial/night/camara-apuracao.webp",
-      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
+      "src": "img/editorial/assessorias-camara-acopiara-pagamentos-2025-2026.webp",
+      "width": 1774,
+      "height": 887,
+      "alt": "Ilustração editorial de pastas, livro de registros, lupa e calculadora",
+      "sha256": "0e5c119a835e3808a68b75d8feb34856f1e2a74ff3aad3d22f23c8a2b1364e23",
+      "nightSrc": "img/editorial/night/assessorias-camara-acopiara-pagamentos-2025-2026.webp",
+      "nightSha256": "2de1179647eb9c8106cd4450ef8013f37a4438c40c4dcf8143fcb67401a58b3a"
     },
     "dispensas-camara-acopiara-fracionamento-2025-2026": {
-      "src": "img/editorial/camara-apuracao.webp",
-      "width": 1254,
-      "height": 627,
-      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
-      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
-      "nightSrc": "img/editorial/night/camara-apuracao.webp",
-      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
+      "src": "img/editorial/dispensas-camara-acopiara-fracionamento-2025-2026.webp",
+      "width": 1774,
+      "height": 887,
+      "alt": "Ilustração editorial de três grupos de pastas sob uma régua, simbolizando a comparação dos limites de contratação",
+      "sha256": "c93260f54e068bed652895adef2e673aef208e81524dc01476a51675162ff930",
+      "nightSrc": "img/editorial/night/dispensas-camara-acopiara-fracionamento-2025-2026.webp",
+      "nightSha256": "2c43b37a19e3f116114c1299cbaf6d04ddce9ee340157ad764ea9063e8887c48"
     }
   },
   "categories": {
