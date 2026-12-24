@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "publications": [
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Câmara paga R$ 54,1 mil por plano estratégico que não aparece no portal",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261224-manchete.pdf",
+      "pages": 18,
+      "bytes": 276985,
+      "sha256": "aebb6a31ef1ba76851545f4816fab64765810160c770f1f27f11b0dcadf98416",
+      "exported": "2026-12-24",
+      "editionNote": "Edição revista em 24/12/2026; a data original de publicação permanece preservada."
+    },
     {
       "id": "dispensas-camara-acopiara-fracionamento-2025-2026",
       "kind": "noticia",
@@ -32,18 +44,6 @@
       "pages": 18,
       "bytes": 726047,
       "sha256": "55e6da60da8848f4158596923d2f2f947218c39acfca84e6bfd6529b321dbc77",
-      "exported": "2026-12-23",
-      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores."
-    },
-    {
-      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
-      "kind": "noticia",
-      "title": "Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
-      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
-      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-perfis.pdf",
-      "pages": 18,
-      "bytes": 276546,
-      "sha256": "d7b7a9fc71e9d95f74e619bfefdda15182c9f7c5d4799e27aec13513c7003c12",
       "exported": "2026-12-23",
       "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores."
     },
@@ -1317,6 +1317,20 @@
       "editionNote": "Edição ampliada com levantamento por credor e objeto e fotografias de contexto identificadas; versão anterior arquivada.",
       "archived": "2026-12-23",
       "reason": "Preservação da edição anterior à inclusão de referências profissionais."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à reconfirmação de 24/12 — Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-perfis.pdf",
+      "pages": 18,
+      "bytes": 276546,
+      "sha256": "d7b7a9fc71e9d95f74e619bfefdda15182c9f7c5d4799e27aec13513c7003c12",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores.",
+      "archived": "2026-12-24",
+      "reason": "Preservação da edição anterior à revisão editorial e reconfirmação da exportação oficial."
     }
   ]
 }
