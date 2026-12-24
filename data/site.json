@@ -7,6 +7,7 @@
     "Em cada caso, os recortes de documentos trazem em <mark>amarelo</mark> o trecho que sustenta a informação, com o nome do documento e o caminho para conferir."
   ],
   "destaques": [
+    "fracionamento-dispensas-camara-acopiara",
     "reforma-lei-organica-regimento-acopiara",
     "consultorias-camara-acopiara",
     "assessorias-juridicas-camara-acopiara",
@@ -85,6 +86,10 @@
     {
       "data": "2026-12-23",
       "evento": "Ampliação da apuração: R$ 2.579.440,00 em pagamentos de assessoria e consultoria externa a 14 CNPJs em 2025–2026, em recorte mínimo independente. Inclui o subtotal jurídico de R$ 681.900: não somar os recortes nem adicionar a indicadores globais sem reconciliação integral."
+    },
+    {
+      "data": "2026-12-24",
+      "evento": "Dossiê específico cruza dispensas da Câmara em 2025 e 2026 com o limite anual por ramo de atividade e a Resolução CADA de maio de 2026, apontando hipótese de fracionamento a investigar. Não atribui dano, dolo ou novo valor à base global."
     }
   ],
   "fluxo": [

@@ -376,6 +376,15 @@ window.EDITORIAL_IMAGES = {
       "sha256": "47b8322606be9406624d11ba14e4f1f82711beaf3328a7c3c8938a4b524980cd",
       "nightSrc": "img/editorial/reforma/dossie-reforma-escuro.webp",
       "nightSha256": "f79993f69beb2acde342cb77055cf3b57556e4370407e9887d8f8c4881abc361"
+    },
+    "fracionamento-dispensas-camara-acopiara": {
+      "src": "img/editorial/camara-apuracao.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
+      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+      "nightSrc": "img/editorial/night/camara-apuracao.webp",
+      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
     }
   },
   "noticias": {
@@ -639,6 +648,15 @@ window.EDITORIAL_IMAGES = {
       "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
     },
     "assessorias-camara-acopiara-pagamentos-2025-2026": {
+      "src": "img/editorial/camara-apuracao.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
+      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+      "nightSrc": "img/editorial/night/camara-apuracao.webp",
+      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
+    },
+    "dispensas-camara-acopiara-fracionamento-2025-2026": {
       "src": "img/editorial/camara-apuracao.webp",
       "width": 1254,
       "height": 627,

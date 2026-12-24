@@ -2,6 +2,28 @@
   "updated": "2026-12-23",
   "publications": [
     {
+      "id": "dispensas-camara-acopiara-fracionamento-2025-2026",
+      "kind": "noticia",
+      "title": "Três grupos de dispensas da Câmara sob suspeita de fracionamento indevido",
+      "url": "https://acopiaratransparente.com.br/noticia/dispensas-camara-acopiara-fracionamento-2025-2026/",
+      "pdf": "publicacoes/noticia-dispensas-camara-acopiara-fracionamento-2025-2026-20261224.pdf",
+      "pages": 10,
+      "bytes": 868212,
+      "sha256": "21c270eee16d94abc240aacd4f29826a292f48d56e6a9e077fd271339736ae6d",
+      "exported": "2026-12-24"
+    },
+    {
+      "id": "fracionamento-dispensas-camara-acopiara",
+      "kind": "caso",
+      "title": "Dispensas de licitação da Câmara levantam suspeita de fracionamento indevido",
+      "url": "https://acopiaratransparente.com.br/caso/fracionamento-dispensas-camara-acopiara/",
+      "pdf": "publicacoes/caso-fracionamento-dispensas-camara-acopiara-20261224.pdf",
+      "pages": 29,
+      "bytes": 2256413,
+      "sha256": "8acc7f6c875c92e4be0692bb879bcdfd643ba5c7d18ce4753b0b0991bdcd553d",
+      "exported": "2026-12-24"
+    },
+    {
       "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
       "kind": "noticia",
       "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",

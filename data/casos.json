@@ -1,5 +1,1072 @@
 [
   {
+    "id": "fracionamento-dispensas-camara-acopiara",
+    "secao": "Câmara Municipal",
+    "area": "Administração e finanças",
+    "secretaria": "Câmara Municipal de Acopiara",
+    "cena": "Câmara Municipal",
+    "periodo": {
+      "inicio": "2025-10-31",
+      "fim": "2026-12-24"
+    },
+    "titulo": "Dispensas de licitação da Câmara levantam suspeita de fracionamento indevido",
+    "subtitulo": "Contratos de R$ 85 mil em 2025 e R$ 105 mil e R$ 80.110 em 2026 superam isoladamente os limites anuais se os objetos forem da mesma natureza; quatro dispensas simultâneas somam R$ 162.010.",
+    "resumo": "A Câmara assinou duas dispensas com o mesmo escritório em um único dia de 2025. Em 2026, abriu quatro procedimentos de gestão e governança na mesma data e voltou a contratar dois dos fornecedores por dispensa no mesmo exercício. A lei exige considerar a soma anual por unidade gestora e ramo de atividade. O cruzamento indica risco concreto de fracionamento, mas não comprova fraude, dano ou dolo.",
+    "status": "indício a apurar",
+    "valor": null,
+    "valor_rotulo": "Não se atribui novo valor agregado: cruzamento nominal de contratos já analisados em casos correlatos.",
+    "pessoas": [],
+    "o_que_aconteceu": [
+      "O dossiê geral de dispensas do Município já registra o padrão de contratações próximas ao limite e a investigação das consultorias da Câmara quantifica os pagamentos externos. Este caso tem pergunta jurídica diferente: a Câmara identificou necessidades da mesma natureza, mas as separou em processos de pequeno valor para não promover disputa compatível com o total anual? A resposta depende da unidade gestora, do exercício financeiro, da classificação do objeto e do planejamento disponível no momento de decidir.",
+      "Não se investiga se toda assessoria era inútil. Um serviço pode ser necessário e entregue corretamente, mas ainda assim ter sido contratado por um rito inadequado. Inversamente, a mera repetição da empresa, a proximidade das datas ou um valor superior ao teto quando somado a outro objeto diferente não bastam para concluir que havia obrigação de licitar em conjunto.",
+      "O recorte principal reúne oito contratos: dois de 2025 e seis de 2026, correspondentes às quatro dispensas simultâneas, à posterior regulamentação da LAI e ao contrato de planejamento estratégico da Imperius. São R$ 85 mil no núcleo de 2025 e R$ 270.110 no universo de seis contratos de 2026 (R$ 162.010 do conjunto de maio mais R$ 54 mil da LAI e R$ 54.100 de planejamento). Os valores são nominais dos instrumentos originais, não prejuízo nem desembolso adicional. As comparações por fornecedor e conjunto de objetos se sobrepõem ao próprio universo: não devem ser somadas entre si ou aos outros casos do portal.",
+      "A Câmara figura no PNCP sob o CNPJ institucional 06.748.321/0001-55. Os registros de 2025 e 2026 exibem códigos de unidade diferentes (202599 e 99), ambos nominados Câmara Municipal de Acopiara. A aferição da unidade gestora concreta e da despesa anual deve usar a identidade orçamentária e os empenhos, não apenas a mudança do código cadastral.",
+      "A Constituição, art. 37, XXI, estabelece licitação como regra, ressalvadas hipóteses legais. A dispensa por pequeno valor não é autorização para escolher qualquer valor isolado abaixo do teto: a Lei 14.133/2021, art. 75, II e § 1º, exige olhar o que a unidade gestora despende no exercício e o conjunto de objetos da mesma natureza, isto é, contratações no mesmo ramo de atividade. Os decretos de atualização fixaram os limites de outros serviços e compras em R$ 62.725,59 em 2025 e R$ 65.492,11 em 2026.",
+      "O exame tem de distinguir fracionamento ilícito do parcelamento tecnicamente justificável. Por exemplo, o mesmo programa de governança pode ter entregáveis diversos, e um certame único com itens ou lotes pode permitir que fornecedores especializados concorram de forma independente. Já a divisão em processos diretos só para que nenhum ultrapasse o teto pode reduzir a competição que o total global exigiria. A hipótese é especialmente relevante quando a própria documentação evidenciava várias necessidades contemporâneas.",
+      "Não basta comparar nomes de contratos ou o CNPJ vencedor. CNAE, catálogo de serviços, linha de fornecimento, qualificação exigida e cadeia de mercado servem como evidência de ramo, não substituem a análise dos resultados contratados. A IN SEGES/MGI 8/2023 alterou a IN federal 67/2021: no regime federal, o ramo é associado à linha de fornecimento cadastrada no Sicaf, ligada à descrição de serviços/obras do catálogo. É uma referência metodológica, não norma municipal automaticamente vinculante. No recorte da Câmara não se demonstrou qual regra local de categorização foi adotada nem um CATSER comum verificável para todos os objetos.",
+      "Em 18 de novembro de 2025, a Câmara assinou os contratos 202511180001 e 202511180002 com Rodrigues & Rocha Advogados Associados, CNPJ 51.337.134/0001-33. O primeiro, por R$ 36 mil, prevê a elaboração de norma de gestão por competências. O segundo, por R$ 49 mil, prevê o Plano de Integridade. Ambos têm vigência de 18/11/2025 a 17/01/2026. Os respectivos projetos básicos vinculam os avisos 11.10.01-2025 e 11.10.2025-02 ao mesmo marco administrativo, 31/10/2025, em sequenciais 0001-66 e 0002-66.",
+      "O documento de competências prevê diagnóstico da estrutura de pessoal, atribuições, lacunas, aderência legislativa, redação de minuta e governança da política. O de integridade prevê estudar a estrutura, o Regimento, processos e normativos, avaliar governança e controles internos, formular políticas, indicadores, cronograma e apoio inicial à implantação. Ambos requerem diagnóstico institucional e produtos normativos. A diferença de foco — gestão de pessoas de um lado, controles e riscos de integridade de outro — é real e precisa ser preservada na comparação.",
+      "Se as duas consultorias integrarem o mesmo ramo no exercício de 2025 e se seus valores forem computáveis na mesma unidade, a soma de R$ 85 mil supera o limite de R$ 62.725,59 em R$ 22.274,41, cerca de 35,5%. A vigência atravessar janeiro de 2026 não resolve o teste por si só: deve-se verificar programação, empenhos e imputação por exercício à época da contratação. O ponto para investigação é se os processos reconheceram essa proximidade e demonstraram autonomia técnica, sem arbitrariedade.",
+      "O mesmo escritório já tinha contratação anterior de práticas de gestão e a Câmara dispunha de outras assessorias. Não adicionamos automaticamente os serviços anteriores ao par de novembro, porque a natureza e base legal de cada instrumento exigem confirmação. A planilha de pagamentos identifica R$ 235 mil em 2025–2026 ao CNPJ, mas essa soma mistura objetos e não representa exclusivamente os contratos de novembro.",
+      "Os registros de logística sustentável, gestão de riscos, governança técnico-jurídica e plano anual de contratações apontam processo de 18/05/2026. Os avisos de dispensa são consecutivos, 05.26.2026-06 a 05.26.2026-09. Os três processos de Administração e o jurídico foram conhecidos simultaneamente e os resultados foram homologados nos primeiros dias de junho. O conjunto soma R$ 162.010 nos contratos originais.",
+      "O fato de a abertura ser simultânea reduz a plausibilidade de tratar cada necessidade como surpresa independente, mas não demonstra que os quatro objetos pertençam à mesma classe. Logística sustentável, gestão de riscos e PCA podem envolver competências administrativas próximas, enquanto a consultoria técnico-jurídica pode exigir formação e responsabilidade específicas. A pergunta documental é por que cada demanda precisou de uma dispensa autônoma, e qual classificação de mercado sustentou tal decisão.",
+      "Mesmo retirando o objeto jurídico de R$ 51 mil, as três contratações administrativas atingem R$ 111.010, R$ 45.517,89 acima do teto de 2026, sob a hipótese de ramo comum. Se todos os quatro fossem da mesma natureza, a diferença seria R$ 96.517,89. Não trate essas diferenças como danos, multas, ou somas cumulativas: são testes condicionais sobre dois conjuntos alternativos e sobrepostos.",
+      "O número do procedimento por si não identifica a intenção de quem o estruturou. A autoridade responsável pode demonstrar critérios técnicos de separação, vantagem de processos próprios e classificação objetiva. Sem confronto do DFD, estudo técnico, mapa comparativo, parecer jurídico e autorizações, o cruzamento permite levantar risco concreto, não fechar autoria ou fraude.",
+      "O contrato de logística sustentável, E.F. de Carvalho, prevê exame da organização das atividades logísticas, fluxos de aquisição, armazenamento, descarte, recursos humanos, tecnologia e custos. É um serviço com dimensão ambiental, mas também com diagnóstico de processos administrativos. Ao cotejar com a gestão de riscos, é preciso discriminar qual etapa analisa fluxos, quais riscos específicos são exclusivos de cada plano e onde os resultados se encontram.",
+      "O contrato da D.S. Serviços tem como núcleo a implantação de uma política de gestão de riscos. Um desenho de riscos institucionais pode se cruzar com diagnóstico de controles internos e fluxos de compras, sem necessariamente equivaler a um plano logístico. O controle deve comparar matrizes, responsáveis, processos selecionados e critérios de monitoramento, e não apenas a expressão genérica “gestão”.",
+      "O plano anual de contratações da Imperius se vincula a fluxos de compras e planejamento. Já o projeto de Yuri define diagnóstico dos instrumentos administrativos, orçamentários e de controle, proposta normativa de governança, capacitação dos agentes e monitoramento de estratégias. As áreas de contato são claras; os resultados jurídicos e técnicos podem ser complementares. O que falta à hipótese de fracionamento é a classificação oficial dos objetos e a prova de qual mercado fornecedor poderia executar ambos.",
+      "Uma solução de contratação que agrega planejamento, governança e controles em lotes pode ser apropriada em determinados contextos, porém não é possível presumir que essa seria sempre a menor despesa ou a melhor técnica. A análise da licitação que seria adequada depende das exigências de habilitação, especialidade e justificativas de parcelamento no estudo técnico anterior à contratação.",
+      "O contrato 202606020003 do escritório Yuri Oliveira Sociedade Unipessoal de Advocacia, CNPJ 51.744.434/0001-37, foi assinado em 02/06/2026 e prevê R$ 51 mil pela consultoria técnico-jurídica de governança. O projeto básico da compra PNCP 2026/7 invoca expressamente a dispensa do art. 75, II. A vigência registrada termina em 02/06/2027; o projeto básico registra literalmente “00 meses” no prazo de execução, lacuna que torna a regulação das entregas ainda mais relevante.",
+      "Em 15/10/2026, o mesmo escritório celebrou o contrato 202610150002, de R$ 54 mil, para regulamentação da Lei de Acesso à Informação no Legislativo. O projeto básico PNCP 2026/18 também invoca art. 75, II e exige diagnóstico, minuta de regulamentação, procedimentos de atendimento, orientação sobre informações do portal, suporte à implantação e relatório final. O contrato vence em 31/12/2026. A conciliação dos pagamentos encontrou R$ 105 mil desembolsados em 2026 pelos dois instrumentos, sem transformar o valor pago em dano.",
+      "A soma supera o limite do exercício em R$ 39.507,89 se ambos forem da mesma natureza e computáveis na mesma unidade. O fornecedor é sociedade de advocacia e parte do trabalho envolve elaboração normativa, diagnóstico de gestão, orientação e capacitação. A LAI tem objeto próprio e dimensão operacional de transparência. Essas diferenças devem ser examinadas, não apagadas: a análise não pode presumir que todo serviço jurídico pertença ao mesmo ramo para o art. 75, nem aceitar a mera alteração do título como justificativa suficiente.",
+      "No processo 2026/18 foram publicados valores de referência de R$ 56.953,33, enquanto o instrumento final registra R$ 54 mil. A existência de pesquisa de preços do objeto isolado não demonstra que a modalidade da contratação estava correta. O exame deve buscar a classificação do serviço, a memória de gastos acumulados e a razão da escolha da via de dispensa quando a mesma sociedade já tinha sido contratada por R$ 51 mil naquele ano.",
+      "A Resolução nº 001/2026, de 26/05/2026, publicada no Diário Oficial dos Municípios nº 3976 de 29/05/2026, p. 2, instituiu a Comissão de Avaliação de Documentos e Acesso (CADA). O ato foi assinado pela presidente da Câmara, Maria Simone Félix Gurgel Vieira, e entrou em vigor na publicação, antes das assinaturas dos contratos de governança em junho e de LAI em outubro. A comissão foi concebida para análise, avaliação, destino documental e garantia de acesso às informações.",
+      "Segundo o art. 2º, VI e VII, a CADA tem atribuições de apoio à política de acesso à informação e de consulta nos recursos sobre pedidos não atendidos ou negados. O art. 3º prevê cinco servidores, reuniões periódicas e participação não remunerada. A minuta de regulamentação da LAI e a orientação de procedimentos previstas no contrato de R$ 54 mil dialogam diretamente com as funções institucionais da comissão, embora uma consultoria possa elaborar tecnicamente o marco normativo e apoiar sua implantação sem substituir a CADA.",
+      "A resolução acrescenta uma pergunta distinta do fracionamento: por que a estrutura interna instituída meses antes não era suficiente, quais produtos do escritório ampliaram sua capacidade, e quem conduziu cada etapa? O ato não prova que os integrantes tenham sido de fato designados nem que tenham cumprido as funções, tampouco comprova a entrega da consultoria. A documentação de execução deve mostrar a divisão de responsabilidades, produto final e integração com a comissão.",
+      "A própria Câmara já dispunha de assessoria jurídica geral em contrato de 2025 com Jonathas Pinho e de consultoria de gestão com Amplius. Nenhuma dessas circunstâncias demonstra por si a equivalência das entregas. Em conjunto, elas aumentam a importância da justificativa de capacidade adicional e da delimitação do que cada prestador faria que não estava abrangido pela atividade institucional já organizada.",
+      "A Imperius Assessoria e Consultoria Ltda., CNPJ 45.895.498/0001-36, aparece em dois contratos de 2026: elaboração do plano anual de contratações por R$ 26.010, e planejamento estratégico institucional pelo contrato 202610080002, de 08/10, por R$ 54.100. Os valores originais — sem aditivo — somam R$ 80.110, e a memória dos pagamentos também identificou desembolso de R$ 80.110 para essas duas consultorias.",
+      "O primeiro objeto trata de planejamento das compras, fluxos e procedimentos. O segundo prevê diagnóstico institucional, missão, visão, objetivos, mapa estratégico, metas, indicadores e plano de ações. Ambos incidem sobre planejamento administrativo e organização institucional, ainda que um seja dirigido à contratação pública e o outro à estratégia mais ampla. Importa saber se o planejamento global inclui o plano de compras, e se os projetos separaram adequadamente seus produtos e metodologia.",
+      "A soma excede R$ 65.492,11 em R$ 14.617,89, de modo condicional à natureza dos objetos e ao exercício. A ficha original e a consulta dos projetos permitem formar o alerta, mas a investigação deve recuperar a memória do ramo de atividade e a justificativa da dispensa posterior. O fato de a empresa ter CNAE relacionado a apoio administrativo e atividades variadas, segundo o cadastro consultado na reportagem, não permite sozinho decidir o ramo de cada consultoria; tampouco um CNAE secundário basta para provar habilitação técnica.",
+      "A empresa recebeu ainda R$ 11.900 pelo vídeo institucional. Esse serviço audiovisual tem natureza distinta da consultoria de planejamento em princípio; foi excluído deste grupo. O total maior de pagamentos em 2026 à Imperius, R$ 92.010, não pode ser usado para mascarar a necessidade de classificar separadamente os objetos. A seção de planos estratégicos da Câmara estava sem registros na consulta de 23/12; isso é um problema de transparência do produto, não prova de inexecução.",
+      "O processo administrativo 00001.20260921/0001-42 deu origem ao aviso 10.01.2026-13 para elaboração do Código de Ética; o processo 00001.20260921/0002-42 deu origem ao aviso 10.09.2026-18 de regulamentação da LAI. São procedimentos de 21/09/2026, com sequenciais consecutivos. Os contratos finais, assinados em 08/10 e 15/10, são de R$ 55.900 e R$ 54 mil, respectivamente, com fornecedores distintos.",
+      "O projeto do Código de Ética, adjudicado ao escritório Renato Novais Sociedade Individual de Advocacia, prevê análise legal, reunião institucional, minuta de resolução, texto completo, adequação regimental e delimitação de competências. Exclui representação em processos disciplinares concretos e substituição do parecer da procuradoria. O objeto LAI também envolve estudo de necessidades, minuta e orientação, mas não se confunde com padrões de conduta parlamentar. Há semelhança do tipo de produto, não identidade material das normas.",
+      "Os dois contratos somam R$ 109.900; se pertencentes ao mesmo ramo e unidade no exercício, ultrapassariam o limite em R$ 44.407,89. Este é um indício adicional que exige investigação, e não integra o universo principal de seis contratos de 2026 porque a LAI já está contabilizada nele e o Código de Ética é usado como comparativo externo ao universo. Não somar esse par aos demais testes condicionais.",
+      "A Resolução 006/2026 que instituiu o Código de Ética é uma entrega institucional publicamente identificável, mas a publicação de uma norma não individualiza todo o trabalho contratado nem demonstra a adequação da modalidade. O teste é dois: verificar o resultado e verificar a decisão anterior de contratar sem licitação competitiva própria para o agregado, se aplicável.",
+      "A memória ampliada conciliou 232 registros de pagamentos de consultorias e assessorias da Câmara, 14 CNPJs, R$ 2.579.440 em 2025–2026. Esse alcance maior não é a base de cálculo deste caso. Aqui os valores nominais são selecionados por proximidade temporal e material; eles já se encontram, total ou parcialmente, nos recortes de pagamentos do portal. O novo caso não atribui um valor agregado de prejuízo à base geral.",
+      "O valor de referência da compra indica a estimativa; o valor homologado ou contratado descreve o compromisso; o empenho reserva dotação; a liquidação verifica o direito do credor; o pagamento é o desembolso. Uma comparação válida exige fase, fornecedor, contrato, objeto, exercício, unidade e ausência de duplicidade. Contratos que cruzam exercícios exigem conferir a memória de execução financeira, principalmente para a aplicação do limite anual.",
+      "Superar o teto em uma soma comparativa não significa que a Administração perdeu exatamente a diferença. Um preço pode estar alinhado ao mercado, mesmo quando o procedimento de contratação merece questionamento. A lesão deve ser apurada mediante concorrência potencial, preços contemporâneos, entrega, utilidade e eventual duplicação efetiva. A distinção evita tanto minimizar uma contratação ilegal quanto inventar dano sem prova.",
+      "O art. 72 da Lei 14.133/2021 exige a instrução da contratação direta: documento de formalização da demanda e demais estudos quando cabíveis, estimativa compatível com art. 23, pareceres pertinentes, compatibilidade orçamentária, prova de habilitação, razão da escolha do contratado, justificativa do preço e autorização competente. Nesta investigação, o teste-chave não consiste só em localizar cada formulário, mas em verificar se a soma por ramo e exercício foi enfrentada em sua fundamentação.",
+      "A eventual contratação direta indevida, quando presentes dolo, fraude ou erro grosseiro, pode levar à responsabilidade solidária do contratado e do agente público pelo dano ao erário, nos termos do art. 73, sem prejuízo de outras sanções legais. O dispositivo tem requisitos próprios. O excesso condicional calculado neste caso não é automaticamente dano nem demonstra erro grosseiro, dolo, fraude, participação pessoal ou responsabilidade solidária.",
+      "Para improbidade do art. 10, VIII, da Lei 8.429/1992, na redação posterior à Lei 14.230/2021, a dispensa indevida ou frustração da licitude do processo precisa estar associada a conduta dolosa e perda patrimonial efetiva e comprovada. O art. 11, V, disciplina a frustração em ofensa à imparcialidade do caráter concorrencial, exigindo finalidade de obter benefício próprio ou de terceiro e adequação típica, observados os demais requisitos do artigo. Não basta a ilegalidade abstrata; erro ou negligência não equivalem ao dolo legalmente exigido.",
+      "O art. 337-E do Código Penal tipifica admitir, possibilitar ou causar contratação direta fora das hipóteses legais. A análise penal depende de prova da contratação indevida, conduta e elemento subjetivo e individualização da participação. O art. 337-F trata do caráter competitivo e pressupõe finalidade de obter vantagem decorrente da adjudicação. Nenhum desses crimes pode ser afirmado como consumado só com a coincidência de datas, CNPJ ou valores. O caso reúne elementos para apuração, não uma sentença.",
+      "Primeiro passo: obter por fonte pública a íntegra dos processos de 2025 e 2026 e as fichas de empenhos da unidade gestora, na versão existente na data de autorização. Mapear a cronologia dos DFDs, estudos técnicos, PCA, avisos, classificação dos serviços, cotações, atas, pareceres, decisões e alterações. Os registros PNCP e SIM permitem cruzar números e datas; as versões devem ser preservadas para diferenciar inclusão tardia de informação disponível na decisão original.",
+      "Segundo passo: preencher uma matriz por objeto com os códigos de classificação usados no processo, CNAEs e linhas de fornecimento, competências exigidas, fornecedores aptos, produtos mínimos, fases e vigência, especificação de resultado e prazo. Confrontar os projetos básicos antes de concluir ramo comum, verificando se a separação tem razão técnica ou se coincide apenas com o teto de valor.",
+      "Terceiro passo: cotejar a execução - relatórios e minutas com datas, planos aprovados e anexos, aceite dos fiscais, reuniões e capacitações comprovadas, notas fiscais, pagamentos e estornos. Para a CADA, identificar por ato público a composição, atas e atribuições efetivamente exercidas. Comparar documentos finais entre contratados e estrutura interna para esclarecer complementaridade ou eventual remuneração repetida.",
+      "Quarto passo: reconstruir a apropriação por exercício e unidade, inclusive contratos com término em ano seguinte, outras dispensas de mesma natureza e contratações eventualmente sob base legal diversa. Evitar somar categorias e recortes que se sobrepõem. Se houver evidência de contratação direta irregular, o controle externo pode analisar a legalidade, necessidade de correção e eventual responsabilização; para sanções mais graves são necessárias provas individualizadas.",
+      "A hipótese concreta nasce do conjunto de fatos: contratos de mesma área temática, processos consecutivos, duas assinaturas no mesmo dia em 2025, quatro procedimentos de gestão abertos juntos em maio de 2026 e recontratação por dispensa de dois fornecedores naquele exercício. O limite anual não se mede por cada papel isoladamente. É esse o motivo de encaminhar o caso para investigação específica.",
+      "A documentação atualmente identificada permite apontar a materialidade das contratações e os valores. Não resolve integralmente a classificação dos ramos nem demonstra que a divisão foi artificial, que o preço foi excessivo ou que houve dolo. Cabe ao controle examinar a justificativa originária, as entregas e o tratamento legal de objetos afins, e individualizar eventual responsabilidade sem inferência automática.",
+      "Para a população, a consequência concreta é a possibilidade de redução da competição e de controle insuficiente das despesas com governança, transparência e planejamento. A Câmara pode defender a autonomia técnica dos objetos mediante documentos verificáveis. A resposta pública precisa ser o resultado do serviço e a justificativa da modalidade, não apenas o fato de cada contrato isolado ser inferior ao limite.",
+      "A consulta direta da API pública do PNCP em 24/12/2026 recuperou nove itens de compras: 2025/15 e 2025/16; 2026/5, 6, 7, 8, 13, 14 e 18. Todos constam cadastrados como material (campo materialOuServico = M), embora os textos descrevam serviços e a unidade informada seja SRV. Os campos catalogo, catalogoCodigoItem e ncmNbsCodigo aparecem nulos. Isto é uma inconsistência cadastral verificável, não prova de fraude ou de ramo comum.",
+      "O cadastro deixa de oferecer a classificação pública de catálogo com que o auditor poderia começar a agrupar objetos. É relevante para a hipótese do art. 75, § 1º, pois a descrição do item é essencial para apurar a despesa por natureza. A investigação deve cotejar o registro com os projetos, a classificação adotada internamente, o mercado e a regra de categorização aplicável. O erro de campo não determina, sozinho, ilegalidade da modalidade nem equivale a ocultação dolosa.",
+      "A consulta também separa estimativas e valores adjudicados: em 2025 as estimativas das duas compras Rodrigues & Rocha eram R$ 38.233,33 e R$ 50.733,33, somando R$ 88.966,66 antes da seleção do fornecedor. Os itens de ambas as compras foram incluídos no PNCP em 17/11/2025, às 12h24 e 15h24, um dia antes dos contratos de R$ 36 mil e R$ 49 mil. A coincidência é temporal e objetiva.",
+      "No escritório Yuri, as estimativas publicadas foram R$ 51 mil e R$ 56.953,33, total de R$ 107.953,33, e o contratado foi R$ 105 mil. Na Imperius, PCA e planejamento estratégico tinham estimativas de R$ 26.375 e R$ 55.676,67 (total R$ 82.051,67), ante R$ 80.110 originalmente contratados. Estimativas não são pagamentos; a proximidade da previsão inicial ajuda a averiguar a previsibilidade da despesa e a escolha da modalidade.",
+      "A leitura do item 4.1 dos seis projetos básicos — competências, integridade, governança, LAI, PCA e planejamento estratégico — permite comparar a justificativa da dispensa. Os textos empregam construção essencialmente semelhante: defendem a contratação pelo pequeno valor individual e pela desproporção dos custos de uma licitação, citando a atualização do teto aplicável ao ano. Nenhum dos seis documentos consultados contém demonstração expressa do somatório por ramo e unidade imposto pelo art. 75, § 1º.",
+      "Isso não autoriza afirmar que o cálculo inexista nos autos integrais. O documento que justifica a modalidade, entretanto, precisa demonstrar de forma suficiente as condições econômicas e jurídicas. Se o exame do somatório foi feito em relatório separado, deve ser confrontado com a planilha de despesas e as classificações efetivas. A semelhança da justificativa centrada no valor de cada objeto, confrontada com a cronologia e as estimativas, é um elemento objetivo que merece investigação.",
+      "Os seis projetos trazem a identificação de Roberlandia Vieira Martins Teixeira, responsável pela elaboração do termo de referência, com indicação de assinatura eletrônica, e indicam a mesma dotação 0101.01.031.0101.2.001, elemento 33903900 (Outros Serviços de Terceiros, Pessoa Jurídica). O campo de data impressa consta “Acopiara/CE, --”. Nos dois projetos de Rodrigues & Rocha de 2025, a última página contém aprovação expressa em nome da ordenadora Maria Simone Félix Gurgel Vieira. Os quatro de 2026 consultados não exibem na última página a mesma aprovação; o ato autorizador pode estar em documento próprio.",
+      "Identificação da elaboradora, aprovação e dotação documentam papéis formais e uma trilha de verificação; não identificam, por si, quem decidiu a modalidade, propósito ilícito, autoria material integral ou dolo. A dotação comum reforça a pergunta de unidade e previsibilidade, mas não demonstra ramo comum, pois o elemento 33903900 é amplo e pode abrigar serviços diferentes. O controle deve reconstruir a decisão, suas competências e justificativas e não atribuir responsabilidade por mera identificação nominal.",
+      "A Portaria 006/2025, de 04/01/2025, publicada em 15/01, designou Roberlandia Vieira Martins Teixeira e Vilária Batista de Lemos para a equipe de apoio às contratações, e Cícera Patrícia Florentino Leite como agente de contratação. O art. 5º estabeleceu permanência até modificação. É uma designação histórica; não se presume que não tenha havido ato modificador posterior.",
+      "Nas folhas públicas de maio e setembro de 2026, Roberlandia aparece como tesoureira comissionada, remuneração bruta de R$ 4.848. A documentação anterior já a identifica como responsável formal pela elaboração dos termos de referência. Os registros mostram as funções declaradas nesses momentos, mas não demonstram que ela executou pagamento específico, tenha exercido simultaneamente todas as tarefas ou praticado ato incompatível.",
+      "A Lei 14.133/2021, art. 7º, § 1º, determina observar segregação de funções e evitar a atuação simultânea do mesmo agente em funções mais suscetíveis a riscos. É pertinente recuperar as designações e atribuições efetivas, as assinaturas dos empenhos e pagamentos e os controles de aprovação, sem presumir que o cargo de tesoureiro ou a participação na equipe de apoio sejam, isoladamente, ilegais. A apuração deve distinguir competência, exercício efetivo e ato atribuído."
+    ],
+    "estrutura_editorial": {
+      "rotulo": "Dossiê de investigação documental",
+      "grupos": [
+        {
+          "id": "escopo",
+          "titulo": "Por que este caso precisa de investigação própria",
+          "de": 0,
+          "ate": 3,
+          "quadros": [
+            0
+          ]
+        },
+        {
+          "id": "regra",
+          "titulo": "Como a lei manda contabilizar as dispensas",
+          "de": 4,
+          "ate": 6,
+          "quadros": [
+            1
+          ]
+        },
+        {
+          "id": "2025-competencias-integridade",
+          "titulo": "2025: dois contratos do mesmo escritório, na mesma data",
+          "de": 7,
+          "ate": 10,
+          "quadros": [
+            2
+          ]
+        },
+        {
+          "id": "maio2026",
+          "titulo": "Maio de 2026: quatro processos nasceram juntos",
+          "de": 11,
+          "ate": 14,
+          "quadros": [
+            3
+          ]
+        },
+        {
+          "id": "objetos-maio",
+          "titulo": "O trabalho que cada fornecedor vendeu",
+          "de": 15,
+          "ate": 18,
+          "quadros": [
+            4
+          ]
+        },
+        {
+          "id": "yuri",
+          "titulo": "Yuri Oliveira: R$ 105 mil em duas dispensas no mesmo exercício",
+          "de": 19,
+          "ate": 22,
+          "quadros": [
+            5
+          ]
+        },
+        {
+          "id": "cada",
+          "titulo": "A Câmara já havia criado uma comissão de acesso à informação",
+          "de": 23,
+          "ate": 26,
+          "quadros": [
+            6
+          ]
+        },
+        {
+          "id": "imperius",
+          "titulo": "Imperius: PCA e planejamento estratégico",
+          "de": 27,
+          "ate": 30,
+          "quadros": [
+            7
+          ]
+        },
+        {
+          "id": "outubro",
+          "titulo": "Outubro: o processo da LAI foi aberto junto ao do Código de Ética",
+          "de": 31,
+          "ate": 34,
+          "quadros": [
+            8
+          ]
+        },
+        {
+          "id": "contabilidade",
+          "titulo": "Como distinguir valor contratado, pagamento e dano",
+          "de": 35,
+          "ate": 37,
+          "quadros": [
+            9
+          ]
+        },
+        {
+          "id": "juridico",
+          "titulo": "Quais irregularidades a prova poderá confirmar",
+          "de": 38,
+          "ate": 41,
+          "quadros": [
+            10
+          ]
+        },
+        {
+          "id": "diligencias",
+          "titulo": "Roteiro de investigação: documentos indispensáveis",
+          "de": 42,
+          "ate": 45,
+          "quadros": [
+            11
+          ]
+        },
+        {
+          "id": "conclusao",
+          "titulo": "Conclusão: o padrão precisa ser explicado, não presumido inocente nem culpado",
+          "de": 46,
+          "ate": 48,
+          "quadros": []
+        },
+        {
+          "id": "pncp-classificacao",
+          "titulo": "PNCP: serviços cadastrados como material e sem código de catálogo",
+          "de": 49,
+          "ate": 52,
+          "quadros": [
+            12
+          ]
+        },
+        {
+          "id": "justificativas",
+          "titulo": "Seis justificativas de dispensa e a mesma elaboração formal",
+          "de": 53,
+          "ate": 56,
+          "quadros": [
+            13
+          ]
+        },
+        {
+          "id": "segregacao-funcoes",
+          "titulo": "A elaboração dos projetos e a segregação de funções",
+          "de": 57,
+          "ate": 59,
+          "quadros": []
+        }
+      ]
+    },
+    "quadros_dados": [
+      {
+        "titulo": "Universo nominal de instrumentos selecionados, não total de dano",
+        "linhas": [
+          [
+            "Exercício",
+            "Contratos sem dupla contagem",
+            "Valor nominal"
+          ],
+          [
+            "2025",
+            "Competências + Integridade",
+            "R$ 85.000"
+          ],
+          [
+            "2026",
+            "Quatro dispensas de maio/junho",
+            "R$ 162.010"
+          ],
+          [
+            "2026",
+            "LAI e planejamento estratégico (posteriores)",
+            "R$ 108.100"
+          ],
+          [
+            "2026",
+            "Subtotal dos seis instrumentos",
+            "R$ 270.110"
+          ]
+        ]
+      },
+      {
+        "titulo": "Limites e testes documentais",
+        "linhas": [
+          [
+            "Critério",
+            "2025",
+            "2026"
+          ],
+          [
+            "Dispensa por valor, outros serviços/compras",
+            "R$ 62.725,59",
+            "R$ 65.492,11"
+          ],
+          [
+            "Unidade gestora e exercício",
+            "Identificar empenhos, UO e planejamento",
+            "Mesma verificação"
+          ],
+          [
+            "Ramo de atividade",
+            "Classificar por objeto e mercado",
+            "Não inferir apenas pelo fornecedor"
+          ]
+        ]
+      },
+      {
+        "titulo": "Núcleo de 2025",
+        "linhas": [
+          [
+            "Contrato",
+            "Objeto",
+            "Valor"
+          ],
+          [
+            "202511180001",
+            "Normativa de gestão por competências",
+            "R$ 36.000"
+          ],
+          [
+            "202511180002",
+            "Plano de Integridade",
+            "R$ 49.000"
+          ],
+          [
+            "Soma condicional por natureza",
+            "Mesmo fornecedor/data",
+            "R$ 85.000"
+          ],
+          [
+            "Limite 2025",
+            "Art. 75 II",
+            "R$ 62.725,59"
+          ],
+          [
+            "Excesso hipotético",
+            "Se mesmo ramo e exercício",
+            "R$ 22.274,41"
+          ]
+        ]
+      },
+      {
+        "titulo": "Quatro dispensas de 2026",
+        "linhas": [
+          [
+            "Aviso",
+            "Fornecedor e finalidade",
+            "Valor"
+          ],
+          [
+            "05.26.2026-06",
+            "E.F. de Carvalho — logística sustentável",
+            "R$ 41.000"
+          ],
+          [
+            "05.26.2026-07",
+            "D.S. Serviços — política de riscos",
+            "R$ 44.000"
+          ],
+          [
+            "05.26.2026-08",
+            "Yuri Oliveira — governança técnico-jurídica",
+            "R$ 51.000"
+          ],
+          [
+            "05.26.2026-09",
+            "Imperius — PCA",
+            "R$ 26.010"
+          ],
+          [
+            "Total dos quatro",
+            "Universo nominal",
+            "R$ 162.010"
+          ],
+          [
+            "Subtotal sem Yuri",
+            "Três administrativos",
+            "R$ 111.010"
+          ]
+        ]
+      },
+      {
+        "titulo": "Matriz de afinidade e diferenciação",
+        "linhas": [
+          [
+            "Objeto",
+            "Núcleo distintivo",
+            "Zona a comparar"
+          ],
+          [
+            "Logística sustentável",
+            "Fluxos logísticos e sustentabilidade",
+            "Compras, pessoas, processos, custos"
+          ],
+          [
+            "Gestão de riscos",
+            "Política e controles de riscos",
+            "Diagnóstico e controles internos"
+          ],
+          [
+            "Governança técnico-jurídica",
+            "Minuta normativa e acompanhamento",
+            "Instrumentos de gestão, planos e controles"
+          ],
+          [
+            "PCA",
+            "Planejamento das compras",
+            "Fluxograma, governança e controles das contratações"
+          ]
+        ]
+      },
+      {
+        "titulo": "Contratos do escritório Yuri — 2026",
+        "linhas": [
+          [
+            "Contrato / data",
+            "Objeto",
+            "Valor nominal e pagamento identificado"
+          ],
+          [
+            "202606020003 — 02/06",
+            "Governança técnico-jurídica",
+            "R$ 51.000"
+          ],
+          [
+            "202610150002 — 15/10",
+            "Regulamentação LAI",
+            "R$ 54.000"
+          ],
+          [
+            "Soma condicional",
+            "Dois contratos",
+            "R$ 105.000"
+          ],
+          [
+            "Limite",
+            "Art. 75 II",
+            "R$ 65.492,11"
+          ],
+          [
+            "Diferença hipotética",
+            "Se mesmo ramo",
+            "R$ 39.507,89"
+          ]
+        ]
+      },
+      {
+        "titulo": "Comparação normativa e contratual",
+        "linhas": [
+          [
+            "Estrutura/contrato",
+            "Atribuições",
+            "Evidência que permite separar"
+          ],
+          [
+            "CADA — art. 2 VI/VII",
+            "Apoio à política LAI e consulta em recursos",
+            "Atos de designação, atas, pareceres"
+          ],
+          [
+            "Yuri — governança",
+            "Diagnóstico, política, capacitação, monitoramento",
+            "Minuta, relatório, registros de orientação"
+          ],
+          [
+            "Yuri — regulamentação LAI",
+            "Procedimentos, ato normativo, orientação/implantação",
+            "Minuta, ato final, relatório, recibo de entrega"
+          ]
+        ]
+      },
+      {
+        "titulo": "Consultorias da Imperius — 2026",
+        "linhas": [
+          [
+            "Objeto",
+            "Valor"
+          ],
+          [
+            "PCA",
+            "R$ 26.010"
+          ],
+          [
+            "Planejamento estratégico",
+            "R$ 54.100"
+          ],
+          [
+            "Soma condicional",
+            "R$ 80.110"
+          ],
+          [
+            "Limite",
+            "R$ 65.492,11"
+          ],
+          [
+            "Diferença hipotética",
+            "R$ 14.617,89"
+          ],
+          [
+            "Vídeo institucional, excluído",
+            "R$ 11.900"
+          ]
+        ]
+      },
+      {
+        "titulo": "Comparação adicional, não aditiva",
+        "linhas": [
+          [
+            "Processo",
+            "Objeto",
+            "Valor"
+          ],
+          [
+            "20260921/0001-42",
+            "Código de Ética",
+            "R$ 55.900"
+          ],
+          [
+            "20260921/0002-42",
+            "LAI (já incluída no universo principal)",
+            "R$ 54.000"
+          ],
+          [
+            "Soma comparativa",
+            "Hipótese a testar",
+            "R$ 109.900"
+          ]
+        ]
+      },
+      {
+        "titulo": "Testes condicionais, não somáveis",
+        "linhas": [
+          [
+            "Comparação",
+            "Valor nominal",
+            "Excesso hipotético"
+          ],
+          [
+            "Rodrigues & Rocha 2025",
+            "R$ 85.000",
+            "R$ 22.274,41"
+          ],
+          [
+            "Maio 2026, quatro contratos",
+            "R$ 162.010",
+            "R$ 96.517,89"
+          ],
+          [
+            "Maio 2026, três administrativos",
+            "R$ 111.010",
+            "R$ 45.517,89"
+          ],
+          [
+            "Yuri 2026",
+            "R$ 105.000",
+            "R$ 39.507,89"
+          ],
+          [
+            "Imperius 2026",
+            "R$ 80.110",
+            "R$ 14.617,89"
+          ],
+          [
+            "Código de Ética + LAI",
+            "R$ 109.900",
+            "R$ 44.407,89"
+          ]
+        ]
+      },
+      {
+        "titulo": "Enquadramento condicionado à prova",
+        "linhas": [
+          [
+            "Regra",
+            "O que examinar",
+            "O que não se presume"
+          ],
+          [
+            "Art. 75 §1º",
+            "Unidade, exercício e ramo",
+            "Que todo serviço seja da mesma natureza"
+          ],
+          [
+            "Art. 72",
+            "Planejamento, preço, escolha, autorização",
+            "Que documentos existam ou inexistam sem conferência"
+          ],
+          [
+            "Art. 73",
+            "Dano; dolo, fraude ou erro grosseiro",
+            "Que excesso do limite seja dano"
+          ],
+          [
+            "LIA art. 10 VIII / 11 V",
+            "Dolo, perda efetiva ou tipicidade/benefício",
+            "Improbidade automática"
+          ],
+          [
+            "CP 337-E / 337-F",
+            "Contratação direta indevida / competição, elemento subjetivo",
+            "Crime consumado sem prova"
+          ]
+        ]
+      },
+      {
+        "titulo": "Perguntas objetivas para o controle externo",
+        "linhas": [
+          [
+            "Eixo",
+            "Documento ou dado"
+          ],
+          [
+            "Ramo de atividade",
+            "Classificação usada na contratação, descrição de catálogo, requisitos técnicos, justificativa de autonomia"
+          ],
+          [
+            "Exercício/unidade",
+            "DFD/PCA da época, empenhos por exercício, UO e gestão orçamentária"
+          ],
+          [
+            "Modalidade",
+            "Memória do cálculo do limite, pareceres e autorização"
+          ],
+          [
+            "Preço",
+            "Cotações comparáveis, propostas, estimativa consolidada"
+          ],
+          [
+            "Entrega e sobreposição",
+            "Minutas, planos, indicadores, aceite, registros de reuniões e CADA"
+          ],
+          [
+            "Responsabilização",
+            "Ato, agente, competência, ciência, dolo/erro grosseiro quando exigido, nexo e dano"
+          ]
+        ]
+      },
+      {
+        "titulo": "Classificação pública e valores dos nove itens — todos rotulados Material, unidade SRV",
+        "linhas": [
+          [
+            "Compra PNCP",
+            "Objeto abreviado",
+            "Estimado",
+            "Contratado"
+          ],
+          [
+            "2025/15",
+            "Competências",
+            "R$ 38.233,33",
+            "R$ 36.000,00"
+          ],
+          [
+            "2025/16",
+            "Integridade",
+            "R$ 50.733,33",
+            "R$ 49.000,00"
+          ],
+          [
+            "2026/5",
+            "Logística",
+            "R$ 41.366,67",
+            "R$ 41.000,00"
+          ],
+          [
+            "2026/6",
+            "Riscos",
+            "R$ 44.300,00",
+            "R$ 44.000,00"
+          ],
+          [
+            "2026/7",
+            "Governança",
+            "R$ 51.000,00",
+            "R$ 51.000,00"
+          ],
+          [
+            "2026/8",
+            "PCA",
+            "R$ 26.375,00",
+            "R$ 26.010,00"
+          ],
+          [
+            "2026/13",
+            "Código de Ética",
+            "R$ 58.050,00",
+            "R$ 55.900,00"
+          ],
+          [
+            "2026/14",
+            "Planejamento",
+            "R$ 55.676,67",
+            "R$ 54.100,00"
+          ],
+          [
+            "2026/18",
+            "LAI",
+            "R$ 56.953,33",
+            "R$ 54.000,00"
+          ]
+        ]
+      },
+      {
+        "titulo": "Marcos formais encontrados nos seis projetos básicos",
+        "linhas": [
+          [
+            "Campo",
+            "Achado"
+          ],
+          [
+            "Item 4.1 (página 2)",
+            "Justificativa centrada no valor individual, sem somatório demonstrado nos seis documentos"
+          ],
+          [
+            "Elaboração do termo de referência",
+            "Roberlandia Vieira Martins Teixeira, seis documentos"
+          ],
+          [
+            "Dotação / elemento",
+            "0101.01.031.0101.2.001 / 33903900"
+          ],
+          [
+            "Aprovação impressa na última página",
+            "Os dois projetos de 2025: Maria Simone Félix Gurgel Vieira"
+          ],
+          [
+            "2026",
+            "Identificação da elaboradora; aprovação pode constar em ato próprio"
+          ]
+        ]
+      }
+    ],
+    "tabelas": [],
+    "fontes": [
+      {
+        "tipo": "Norma",
+        "titulo": "Lei 14.133/2021: arts. 5º, 18, 23, 53, 72, 73, 75 e 117",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "tipo": "Norma",
+        "titulo": "Decreto 12.343/2024 — limite da dispensa por valor para 2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12343.htm"
+      },
+      {
+        "tipo": "Norma",
+        "titulo": "Decreto 12.807/2025 — limite da dispensa por valor para 2026",
+        "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12807.htm"
+      },
+      {
+        "tipo": "Norma",
+        "titulo": "IN SEGES/MGI 8/2023 — critério federal referencial de ramo de atividade",
+        "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/instrucoes-normativas/instrucao-normativa-seges-mgi-no-8-de-23-de-marco-de-2023"
+      },
+      {
+        "tipo": "Norma",
+        "titulo": "Lei de Improbidade Administrativa, redação atual",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm"
+      },
+      {
+        "tipo": "Norma",
+        "titulo": "Código Penal, art. 337-E e seguintes",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — contrato 202511180001",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/10"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — contrato 202511180002",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/11"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Projeto básico gestão de competências, compra 2025/15",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/15/arquivos/2"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Projeto básico Plano de Integridade, compra 2025/16",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/16/arquivos/2"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — governança, contrato 202606020003",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2026/8"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Projeto básico governança, compra 2026/7",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/7/arquivos/2"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — LAI, contrato 202610150002",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2026/18"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Projeto básico regulamentação LAI, compra 2026/18",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/18/arquivos/2"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Projeto básico Código de Ética, compra 2026/13",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/13/arquivos/2"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — Código de Ética, contrato 202610080001",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2026/13"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Projeto básico PCA",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/anexo-i-projeto-basico_OD4z8VH.pdf"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Projeto básico planejamento estratégico",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/ANEXO_I_-_PROJETO_B%C3%81SICO_wv7ICqd.pdf"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Ficha contrato PCA",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/80/resumo/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Ficha contrato planejamento estratégico",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/88/resumo/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Dispensa 05.26.2026-06, logística sustentável",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/32444133-690d-4489-8efa-93d3b753c6aa/detalhe/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Dispensa 05.26.2026-07, gestão de riscos",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/98f4eb76-f362-4d5a-ad3c-791483d50f69/detalhe/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Dispensa 05.26.2026-08, governança",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/736ef2cd-33e9-48cb-9030-3760fe353528/detalhe/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Contrato Câmara/E.F. de Carvalho",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_CzC6tEt.pdf"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Resolução 001/2026 — CADA, Diário Oficial nº 3976, p. 2",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/070DCB51#page=2"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Pagamentos conciliados — 232 registros de assessoria e consultoria",
+        "url": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-pagamentos-2025-2026.csv"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Memória da conciliação, metodologia e exclusões",
+        "url": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-metodo-2025-2026.md"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara: catálogo oficial de contratações",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara: exportação de pagamentos 2025",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2025&export_parts=1&format=json"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara: exportação de pagamentos 2026",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&export_parts=1&format=json"
+      },
+      {
+        "tipo": "Reportagem",
+        "titulo": "Investigação das quatro dispensas simultâneas e da Imperius",
+        "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/"
+      },
+      {
+        "tipo": "Reportagem",
+        "titulo": "Apuração ampliada das assessorias e consultorias",
+        "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2025/15, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2025/15/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2025/16, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2025/16/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2026/5, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/5/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2026/6, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/6/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2026/7, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/7/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2026/8, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/8/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2026/13, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/13/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2026/14, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/14/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP — item 2026/18, classificação e valor estimado",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/compras/2026/18/itens?pagina=1&tamanhoPagina=50"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Matriz de nove itens PNCP: consulta e metodologia de classificação",
+        "url": "https://acopiaratransparente.com.br/publicacoes/apoio-fracionamento-matriz-pncp-2025-2026.pdf"
+      },
+      {
+        "tipo": "Reportagem",
+        "titulo": "Notícia: três grupos de dispensas e classificação no PNCP",
+        "url": "https://acopiaratransparente.com.br/noticia/dispensas-camara-acopiara-fracionamento-2025-2026/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Portaria 006/2025 — equipe de apoio à contratação e agente",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/C8E93811"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Folha oficial da Câmara — cargos e remunerações",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-recursos-humanos/?page=7"
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/projeto-2025-15-p1.webp",
+        "doc": "Projeto básico 2025/15 — competências; página 1 (recorte)",
+        "legenda": "Cabeçalho, identificação do procedimento e descrição do objeto na primeira página do documento público. Consulte o projeto integral.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/15/arquivos/2",
+        "apos": 7
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/projeto-2025-16-p1.webp",
+        "doc": "Projeto básico 2025/16 — Plano de Integridade; página 1 (recorte)",
+        "legenda": "Cabeçalho, identificação do procedimento e descrição do objeto na primeira página do documento público. Consulte o projeto integral.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/16/arquivos/2",
+        "apos": 8
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/projeto-2026-7-p1.webp",
+        "doc": "Projeto básico 2026/7 — governança; página 1 (recorte)",
+        "legenda": "Cabeçalho, identificação do procedimento e descrição do objeto na primeira página do documento público. Consulte o projeto integral.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/7/arquivos/2",
+        "apos": 19
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/projeto-2026-18-p1.webp",
+        "doc": "Projeto básico 2026/18 — LAI; página 1 (recorte)",
+        "legenda": "Cabeçalho, identificação do procedimento e descrição do objeto na primeira página do documento público. Consulte o projeto integral.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/18/arquivos/2",
+        "apos": 20
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/projeto-2026-13-p1.webp",
+        "doc": "Projeto básico 2026/13 — Código de Ética; página 1 (recorte)",
+        "legenda": "Cabeçalho, identificação do procedimento e descrição do objeto na primeira página do documento público. Consulte o projeto integral.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/13/arquivos/2",
+        "apos": 31
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/cada-resolucao-001.webp",
+        "doc": "Resolução nº 001/2026, Diário Oficial 3976, p. 2",
+        "legenda": "Síntese editorial dos arts. 2º VI e VII, não fac-símile. O ato antecede os contratos de governança e LAI.",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/070DCB51#page=2",
+        "apos": 24
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/seis-justificativas-item-4-1.webp",
+        "doc": "Seis projetos básicos, p. 2 — recortes comparativos",
+        "legenda": "Justificativas dos seis projetos com menção ao limite individual. Os documentos integrais constam nas fontes; confira o item 4.1 no original.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/15/arquivos/2",
+        "apos": 53
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/identificacao-competencias.webp",
+        "doc": "Projeto competencias — identificação formal, p. 12",
+        "legenda": "Campos oficiais de elaboração e, quando consta no recorte de 2025, aprovação. Não indica intenção ou responsabilidade individual por irregularidade.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/15/arquivos/2",
+        "apos": 55
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/identificacao-governanca.webp",
+        "doc": "Projeto governanca — identificação formal, p. 11",
+        "legenda": "Campos oficiais de elaboração e, quando consta no recorte de 2025, aprovação. Não indica intenção ou responsabilidade individual por irregularidade.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/7/arquivos/2",
+        "apos": 55
+      },
+      {
+        "img": "/img/recortes/fracionamento-camara-2026/portaria-006-2025-equipe-licitacao.webp",
+        "doc": "Portaria 006/2025 — Diário Oficial, recorte visual com identificadores pessoais tarjados",
+        "legenda": "Designação histórica da equipe de apoio e do agente de contratação, sem presunção de vigência posterior.",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/C8E93811",
+        "apos": 57
+      }
+    ],
+    "relacionados": [
+      "dispensas-fracionadas",
+      "consultorias-camara-acopiara",
+      "assessorias-juridicas-camara-acopiara",
+      "reforma-lei-organica-regimento-acopiara"
+    ],
+    "entenda_regra": {
+      "titulo": "Entenda por que isso pode ser errado",
+      "paragrafos": [
+        "O teto de dispensa por valor deve ser aferido pelo conjunto anual de contratações da mesma natureza na unidade gestora. Dividir artificialmente uma demanda para manter os contratos abaixo do teto pode impedir uma licitação que deveria ocorrer.",
+        "A lei não exige agrupar todos os serviços vagamente semelhantes. É necessária comparação de objeto e mercado, planejamento, exercício e unidade. Contratações autônomas podem ter fundamento jurídico e técnico.",
+        "Uma irregularidade na modalidade não implica automaticamente dano, improbidade ou crime. Isso exige prova dos elementos legais e da participação individual."
+      ]
+    },
+    "materia": {
+      "intro": "A Câmara assinou duas dispensas com o mesmo escritório em um único dia de 2025. Em 2026, abriu quatro procedimentos de gestão e governança na mesma data e voltou a contratar dois dos fornecedores por dispensa no mesmo exercício. A lei exige considerar a soma anual por unidade gestora e ramo de atividade. O cruzamento indica risco concreto de fracionamento, mas não comprova fraude, dano ou dolo.",
+      "problema": "Os contratos selecionados têm proximidades temporais e de objeto, alguns foram celebrados com os mesmos fornecedores, e as somas superam condicionalmente os limites legais aplicáveis. É preciso investigar a classificação e o planejamento sem antecipar condenação.",
+      "destino_recursos": {
+        "previsto": "Recursos do Legislativo destinados às atividades administrativas e normativas; cada contrato precisa corresponder ao resultado que justificou a despesa.",
+        "usos": "A população deve poder conferir entregas e preços e a razão da escolha da modalidade. A troca de destinação depende de orçamento e legalidade.",
+        "fontes": [
+          {
+            "titulo": "Lei 14.133/2021",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+          }
+        ]
+      },
+      "direitos": [
+        {
+          "t": "Legalidade, impessoalidade e competição",
+          "d": "Constituição, art. 37, caput e XXI; Lei 14.133/2021, arts. 5º e 75."
+        },
+        {
+          "t": "Transparência e controle",
+          "d": "Art. 72 da Lei de Licitações: motivação e instrução da contratação direta; LAI e Resolução 001/2026."
+        }
+      ],
+      "impactos_editoriais": {
+        "populacao": "A concorrência compatível com o volume da demanda favorece igualdade entre fornecedores e fiscalização dos produtos de gestão, controle e transparência.",
+        "patrimonio": "O risco é contratação inadequada ou sobreposição de entregas; os excedentes hipotéticos do teto não constituem prejuízo demonstrado."
+      },
+      "consequencias": "A Lei 14.133/2021 prevê responsabilidade em contratação direta indevida nas condições específicas do art. 73. Improbidade e crime dependem dos requisitos legais, prova de dolo quando exigido, dano efetivo na hipótese do art. 10 da LIA e individualização.",
+      "tomadas": [
+        "Cruzamento dos projetos básicos, PNCP, atos da Câmara, CADA e planilha de pagamentos; cálculo dos limites condicionais sem dupla contagem."
+      ],
+      "cabiveis": [
+        "Conferir a classificação de cada objeto e o acumulado por unidade e exercício.",
+        "Comparar os estudos técnicos e pareceres que fundamentaram a separação.",
+        "Examinar as entregas, a atuação da CADA e a eventual sobreposição.",
+        "Submeter os indícios aos órgãos competentes pelos canais legais de fiscalização, sem imputar responsabilidade não comprovada."
+      ],
+      "leitura_editorial": {
+        "titulo": "Nossa leitura",
+        "paragrafos": [
+          "A hipótese concreta nasce do conjunto de fatos: contratos de mesma área temática, processos consecutivos, duas assinaturas no mesmo dia em 2025, quatro procedimentos de gestão abertos juntos em maio de 2026 e recontratação por dispensa de dois fornecedores naquele exercício. O limite anual não se mede por cada papel isoladamente. É esse o motivo de encaminhar o caso para investigação específica.",
+          "A documentação atualmente identificada permite apontar a materialidade das contratações e os valores. Não resolve integralmente a classificação dos ramos nem demonstra que a divisão foi artificial, que o preço foi excessivo ou que houve dolo. Cabe ao controle examinar a justificativa originária, as entregas e o tratamento legal de objetos afins, e individualizar eventual responsabilidade sem inferência automática.",
+          "Para a população, a consequência concreta é a possibilidade de redução da competição e de controle insuficiente das despesas com governança, transparência e planejamento. A Câmara pode defender a autonomia técnica dos objetos mediante documentos verificáveis. A resposta pública precisa ser o resultado do serviço e a justificativa da modalidade, não apenas o fato de cada contrato isolado ser inferior ao limite."
+        ]
+      }
+    }
+  },
+  {
     "id": "reforma-lei-organica-regimento-acopiara",
     "secao": "Câmara",
     "area": "Transparência e controle",
@@ -506,7 +1573,9 @@
         "url": "https://www.instagram.com/p/DhBzABskV7k/"
       }
     ],
-    "relacionados": [],
+    "relacionados": [
+      "fracionamento-dispensas-camara-acopiara"
+    ],
     "o_que_falta_explicar": [
       "Atas assinadas, versões votadas e contagem válida em ambos os turnos da Lei Orgânica.",
       "Histórico da inclusão de dois terços no art. 79 e posição formal da Presidência sobre um pedido com cinco assinaturas.",
@@ -4386,7 +5455,8 @@
     ],
     "relacionados": [
       "sede-camara-acopiara",
-      "consultorias-camara-acopiara"
+      "consultorias-camara-acopiara",
+      "fracionamento-dispensas-camara-acopiara"
     ],
     "materia": {
       "intro": "Na Câmara presidida por Simone Félix, Jonathas Pinho assessorou as reformas da Lei Orgânica e do Regimento Interno e aparece como responsável jurídico nas fichas de quatro licitações. Seu escritório recebeu R$ 286 mil pela assessoria geral em 2025 e no recorte de 2026 até 23/12. Enquanto isso, Carlos Eduardo Maciel Pereira, que havia atendido a Câmara, foi contratado para quatro secretarias da Prefeitura de Dr. Vilmar.",
@@ -5027,7 +6097,8 @@
     "relacionados": [
       "assessorias-juridicas-camara-acopiara",
       "sede-camara-acopiara",
-      "diarias-camara-acopiara"
+      "diarias-camara-acopiara",
+      "fracionamento-dispensas-camara-acopiara"
     ],
     "materia": {
       "intro": "A Câmara de Acopiara recebeu quase R$ 1,28 milhão a mais em 2025. Em dois anos, oito credores de assessoria e consultoria concentraram perto de R$ 2 milhões em despesas comprometidas, da contabilidade a serviços jurídicos e de gestão.",
@@ -11942,7 +13013,8 @@
       "so-no-papel",
       "servidor-credenciado-veterinaria",
       "redes-sociais-oficiais",
-      "pncp-publicidade"
+      "pncp-publicidade",
+      "fracionamento-dispensas-camara-acopiara"
     ],
     "serie": {
       "meses": [

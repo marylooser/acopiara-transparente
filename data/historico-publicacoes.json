@@ -447,7 +447,7 @@
     "caso/dispensas-fracionadas": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
       "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "4b22ef203e2fdf3195a56e31f95d31b9cc10732cec3aa7498609259ed0f65072",
+      "contentHash": "b1ae257582143bfaee09590208b61096198b842c65bfb604f4822fc4a2a9146a",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -1708,7 +1708,7 @@
     "caso/assessorias-juridicas-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
       "updatedAt": "2026-12-23T23:41:10-03:00",
-      "contentHash": "ce2ee2dcf9d4e109bf14c18075496feabcc81cb4ddb106e216db7ecabb926e70",
+      "contentHash": "a3270f577204eaa77edfe223e7e545f605a066df02437b6082bf6e820cacb8d7",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1755,7 +1755,7 @@
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
       "updatedAt": "2026-12-23T23:48:44-03:00",
-      "contentHash": "dbb2825f10e0ec52ca98c4f3b377fb99bac69578f085a731590f46663764c57f",
+      "contentHash": "c53786d9a67dc0060bf95eed1b9833659eaaf966f50000ea688dba732ddc78c4",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
@@ -2449,7 +2449,7 @@
     "caso/reforma-lei-organica-regimento-acopiara": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
       "updatedAt": "2026-12-20T13:52:26-03:00",
-      "contentHash": "d51e54bb66f058f975f226003073210c9403ffb5530765a657e54a12bbb1dc67",
+      "contentHash": "25316572fa121d4594212632b994f4755f307bd25c6b9166e9b83ce269efd742",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2675,7 +2675,7 @@
     "noticia/imperius-camara-acopiara-contratos-planejamento-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
       "updatedAt": "2026-12-23T23:53:06-03:00",
-      "contentHash": "3f8c2d2476471ca361fc52ca4ac36358437d25c426434f5ab658090cf669be9b",
+      "contentHash": "85540973fb93f5e897020f80109594aabfb7e2d8882cfc1a84d30ab790385426",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2702,7 +2702,7 @@
     "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
       "updatedAt": "2026-12-23T23:54:22-03:00",
-      "contentHash": "4a923a1c64b21b751869b2d995c9de79df8eb52954321acc2bff237a00667361",
+      "contentHash": "4d09e9b1743d4a40b10bc99c14ad9cba08175c6e05d4ab220faa1f0e806d88a7",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2727,6 +2727,28 @@
         {
           "at": "2026-12-23T23:54:22-03:00",
           "description": "Revisão editorial da manchete, sem alteração do conteúdo, valores ou fontes."
+        }
+      ]
+    },
+    "caso/fracionamento-dispensas-camara-acopiara": {
+      "registeredAt": "2026-12-24T00:11:28-03:00",
+      "updatedAt": "2026-12-24T00:11:28-03:00",
+      "contentHash": "6ad44b78bf180268267596c6639ed52e536c8204d33b598a270fecaaf04d4585",
+      "events": [
+        {
+          "at": "2026-12-24T00:11:28-03:00",
+          "description": "Primeiro registro do dossiê específico sobre hipótese de fracionamento de dispensas da Câmara; sem atribuição de dano ou dupla contagem."
+        }
+      ]
+    },
+    "noticia/dispensas-camara-acopiara-fracionamento-2025-2026": {
+      "registeredAt": "2026-12-24T00:13:19-03:00",
+      "updatedAt": "2026-12-24T00:13:19-03:00",
+      "contentHash": "a72d7b71cc08705d3ae40a06a3a68f96c45d5d8f4a50c5180b37ec7c820cd568",
+      "events": [
+        {
+          "at": "2026-12-24T00:13:19-03:00",
+          "description": "Publicação da reportagem específica sobre três grupos de dispensas e inconsistência de classificação dos serviços no PNCP."
         }
       ]
     }
