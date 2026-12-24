@@ -2,8 +2,8 @@
   {
     "id": "imperius-camara-acopiara-contratos-planejamento-2026",
     "data": "2026-12-23",
-    "titulo": "Câmara pagou R$ 92 mil à Imperius em 2026: contratos de planejamento, vídeo e governança exigem explicações",
-    "subtitulo": "R$ 160.810 em pagamentos à empresa em 2025–2026 na Câmara e AcopiaraPrev. Contratos de planejamento e vídeo exigem comprovação das entregas.",
+    "titulo": "Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
+    "subtitulo": "Quatro processos no mesmo dia suscitam risco de fracionamento se os objetos forem de mesma natureza. Plano estratégico de R$ 54.100 não aparecia na seção oficial de planos consultada em 23/12.",
     "veiculo": "Câmara Municipal, PNCP, Diário Oficial e TCE-CE",
     "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&credor_cpf_cnpj=45895498000136&export_parts=1&format=json",
     "cena": "Câmara Municipal",
@@ -279,6 +279,10 @@
       {
         "t": "TCE-CE: F.O. Santos, Câmara de Baturité, 2025 — serviços audiovisuais",
         "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/257274/licit/50584"
+      },
+      {
+        "t": "Revista Jurídica OAB/ESA-CE — agosto de 2023, p. 37",
+        "u": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37"
       }
     ],
     "materia": {
@@ -569,14 +573,21 @@
         "legenda": "Simone Félix, presidente da Câmara no período da apuração. Retrato institucional; não constitui por si prova de irregularidade.",
         "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/parlamentar/12/simone_felix.jpg.jpeg.800x800_q85.jpg",
         "apos": 0
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/yuri-oliveira-revista-esa.webp",
+        "doc": "Revista Jurídica OAB/ESA-CE — agosto de 2023, p. 37",
+        "legenda": "Francisco Yuri Silva de Oliveira, identificado como autor na edição de agosto de 2023. Retrato editorial do advogado; a fotografia não comprova vínculo político ou irregularidade.",
+        "url": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37",
+        "apos": 19
       }
     ]
   },
   {
     "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
     "data": "2026-12-23",
-    "titulo": "Quatro escritórios, R$ 681,9 mil e regras que limitam a fiscalização: o que a Câmara de Acopiara contratou?",
-    "subtitulo": "Quatro escritórios receberam R$ 681.900. Com a consultoria Amplius, são R$ 877.740 em pagamentos identificados em 2025–2026. O que consta dos contratos e das normas?",
+    "titulo": "Câmara gasta mais de R$ 2,5 milhões com assessorias e aprova regra que dificulta abrir CPI",
+    "subtitulo": "Levantamento mínimo de R$ 2.579.440 pagos em 2025–2026 a 14 CNPJs, dos quais R$ 681.900 a quatro escritórios jurídicos. Regimento passou de cinco para nove assinaturas para abrir CPI.",
     "veiculo": "Câmara Municipal, PNCP, Diário Oficial e TCE-CE",
     "url": "https://pje-consultapublica-1g.tjce.jus.br/documento?x=25012211232314200000130241725",
     "cena": "Câmara Municipal",
@@ -586,7 +597,7 @@
       "Transparência",
       "Fiscalização"
     ],
-    "fato": "Em 2025 e 2026, a Câmara pagou R$ 681.900 a quatro sociedades de advocacia; somada uma consultoria de gestão pública, o valor chega a R$ 877.740. A reforma que deveria aprimorar as normas internas trouxe dispositivos que restringem a fiscalização e as garantias de defesa e suscitam dúvida de compatibilidade com as normas superiores.",
+    "fato": "A Câmara Municipal de Acopiara pagou ao menos R$ 2.579.440,00 a 14 CNPJs de assessoria e consultoria externa em 2025–2026, no recorte da consulta de 23/12/2026. Mesmo com esse investimento, a reforma que deveria aprimorar as normas internas criou um obstáculo à fiscalização do Executivo: o art. 79 do Regimento passou a exigir dois terços dos vereadores para instaurar CPI, em conflito com a regra de um terço mantida em outros dispositivos locais. A apuração separa os objetos contratados e não presume que todos os prestadores participaram da reforma.",
     "numeros": [],
     "casos": [
       "assessorias-juridicas-camara-acopiara",
@@ -603,6 +614,7 @@
           "de": 0,
           "ate": 2,
           "quadros": [
+            3,
             0,
             2
           ]
@@ -782,14 +794,38 @@
       {
         "t": "Diário Oficial — reforma e dispositivos de CPI e defesa",
         "u": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+      },
+      {
+        "t": "Blog do Will Moreira — reportagem de 07/10/2022",
+        "u": "https://www.blogdowillmoreira.com.br/2022/10/jonathas-pinho-admite-disputar-as.html"
+      },
+      {
+        "t": "Composição dos retratos institucionais do Portal da Câmara de Acopiara",
+        "u": "https://camaraacopiara.ce.gov.br/parlamentares/"
+      },
+      {
+        "t": "Planilha de conciliação ampliada — resumo por credor e objeto",
+        "u": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-resumo-2025-2026.csv"
+      },
+      {
+        "t": "Planilha de conciliação ampliada — registros individuais e fontes",
+        "u": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-pagamentos-2025-2026.csv"
+      },
+      {
+        "t": "Revista Jurídica OAB/ESA-CE — agosto de 2023, p. 37",
+        "u": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37"
+      },
+      {
+        "t": "Memória da conciliação, critérios, exclusões e fontes",
+        "u": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-metodo-2025-2026.md"
       }
     ],
     "materia": {
-      "intro": "Em 2025 e 2026, a Câmara pagou R$ 681.900 a quatro sociedades de advocacia; somada uma consultoria de gestão pública, o valor chega a R$ 877.740. A reforma que deveria aprimorar as normas internas trouxe dispositivos que restringem a fiscalização e as garantias de defesa e suscitam dúvida de compatibilidade com as normas superiores.",
+      "intro": "A Câmara Municipal de Acopiara pagou ao menos R$ 2.579.440,00 a 14 CNPJs de assessoria e consultoria externa em 2025–2026, no recorte da consulta de 23/12/2026. Mesmo com esse investimento, a reforma que deveria aprimorar as normas internas criou um obstáculo à fiscalização do Executivo: o art. 79 do Regimento passou a exigir dois terços dos vereadores para instaurar CPI, em conflito com a regra de um terço mantida em outros dispositivos locais. A apuração separa os objetos contratados e não presume que todos os prestadores participaram da reforma.",
       "fatos_editoriais": [
-        "A Câmara Municipal de Acopiara pagou R$ 288.000 a sociedades de advocacia em 2025 e R$ 393.900 em 2026, totalizando R$ 681.900. O crescimento nominal é de R$ 105.900, ou 36,8%, entre os dois exercícios. Os números identificam quatro CNPJs distintos, não quatro assessores com atribuições necessariamente idênticas.",
-        "Uma quinta empresa, Amplius, não é contabilizada como escritório de advocacia. Ela aparece separadamente porque seu objeto é assessoria e consultoria em gestão pública e porque esse tipo de serviço dialoga com as contratações de governança realizadas pela Câmara. Os cinco CNPJs somados receberam R$ 877.740 nos dois anos.",
-        "Para reproduzir o levantamento, o leitor deve considerar pagamentos, não empenhos e liquidações adicionados entre si. A reportagem conciliou pelo CNPJ do contratado, data e número do pagamento, verificando a correspondência do valor e excluindo registros estornados. A planilha de 76 pagamentos documenta a conta. O resultado não equivale ao custo de todo o pessoal jurídico da Câmara, porque não inclui folha salarial nem remunerações de servidores.",
+        "No recorte ampliado, são R$ 1.114.440,00 pagos em 2025 e R$ 1.465.000,00 em 2026, totalizando R$ 2.579.440,00. Os quatro CNPJs de sociedades de advocacia receberam R$ 288.000 em 2025 e R$ 393.900 em 2026, totalizando R$ 681.900. Os demais prestadores aparecem em R$ 1.897.540,00; trata-se de atividades específicas que não se confundem com o exercício da advocacia.",
+        "A conta anterior de R$ 877.740, referente aos quatro escritórios e à Amplius, constitui um subtotal do novo levantamento e não pode ser somada novamente. O escopo ampliado inclui assessoria e consultoria técnica em gestão pública, planejamento, governança, contabilidade, gestão de contratos, controle interno, recursos humanos, logística sustentável, transparência e comunicação/imprensa quando o objeto é expressamente assessoria. Os valores por credor e objeto constam no quadro e na planilha.",
+        "A reportagem conciliou registros do Portal da Câmara e do SIM/TCE-CE por CNPJ, órgão, data e número do pagamento, mantendo o efeito dos estornos nos valores líquidos. A planilha pública registra 232 lançamentos classificados, incluindo registros negativos compensados. Os dados são o mínimo identificado, não um censo completo de pagamentos da Câmara. O levantamento exclui empenhos, liquidações, valores nominais de contratos, folha e pagamentos da Prefeitura. Serviços autônomos de digitalização, locação, vídeo, serviços de TI, inventário, obras e fornecimentos também não integram esse total, ainda que pagos às mesmas empresas. A conciliação final incluiu 48 consultas mensais de empenhos e pagamentos no TCE. Foram incorporadas 29 notas de R$ 285.550 e substituídas, de forma conservadora, duas linhas do portal (R$ 20.400) pelos registros TCE de mesmo objeto e valor. A consulta de dezembro de 2026 no TCE não retornava pagamentos; por isso, mantivemos os lançamentos daquele mês já disponíveis no portal da Câmara. O incremento líquido foi R$ 265.150.",
         "A contratação não ocorreu de uma única vez. Parte dos objetos vinha de contratos anteriores, parte surgiu de novas despesas em 2025, e outra parte foi acrescentada em 2026. A cronologia importa: revela quais serviços já existiam quando novas necessidades foram justificadas.",
         "Duas conclusões são possíveis desde já. A primeira é que nem todos os serviços contratados consistiam em defesa judicial: havia trabalhos normativos e de organização administrativa. A segunda é que a sequência de consultorias e assessorias exige uma justificativa material para a contratação de novos objetos: qual era a necessidade distinta e por que os serviços anteriores não poderiam atendê-la?",
         "A questão central é a eficiência do gasto público, não o simples número de contratados. O art. 37 da Constituição impõe legalidade, moralidade, publicidade e eficiência. Pela Lei 14.133/2021, planejamento, definição da necessidade, fiscalização e comprovação de entregas são elementos diferentes da mera emissão de uma nota fiscal. A existência dos contratos é o ponto de partida; a avaliação exige confrontar seus objetos com resultados.",
@@ -810,7 +846,7 @@
         "Em outubro, outro contrato de R$ 54 mil com o mesmo escritório previu a regulamentação da Lei de Acesso à Informação: levantamento de necessidades, minuta do ato, procedimentos de atendimento, orientação sobre o portal, suporte à implantação e relatório final. A aferição da execução deve distinguir cada item e seu prazo, em vez de considerar a publicação de qualquer ato como prova de todos os serviços.",
         "O contrato de assessoria jurídica geral não começou com a reforma: foi celebrado em 3 de fevereiro de 2025, por inexigibilidade nº 001/2025-INX. O instrumento assinado prevê R$ 13 mil mensais, R$ 156 mil em 12 meses, e sua cláusula quarta especifica acompanhamento de processos judiciais de primeira e segunda instâncias e tribunais superiores, elaboração de defesas e recursos (inclusive administrativos), participação em audiências, sessões legislativas e reuniões, além de pareceres e relatórios. A cláusula 5.1.4 atribui responsabilidade pelo acompanhamento das causas em que o contratado seja constituído procurador. Na ação popular 3002615-06.2025.8.06.0029, em 30/06/2025, a Câmara apresentou contestação assinada por Jonathas (ID 162702560). Houve também petição posterior em 18/12/2025 (ID 187777434). A busca pública pelo CNPJ da Câmara identificou cinco processos, dois iniciados em 2025–2026; houve manifestação identificada nos dois (inclusive no mandado de segurança 3001695-32.2025.8.06.0029, informações ID 149707323). O levantamento não comprova uma omissão judicial generalizada nem atribui falta de defesa. A Câmara já dispunha, assim, de serviço especializado antes da abertura de novas contratações de gestão, integridade, governança, transparência e ética. A mera coexistência dos contratos não comprova duplicidade.",
         "O encadeamento dos objetos evidencia uma pergunta que o controle externo precisa enfrentar com dados: que capacidade adicional foi contratada em cada momento e como o gestor demonstrou que não havia sobreposição? O art. 18 da Lei 14.133/2021 exige planejamento e justificativa da necessidade; o art. 117 prevê acompanhamento e fiscalização da execução contratual. A comprovação de um produto final não encerra a verificação do preço, do escopo ou da necessidade.",
-        "Uma Câmara que contrata serviços especializados deve ser capaz de demonstrar resultados compatíveis com os valores pagos. A crítica não decorre do fato de ter assessoria, mas do contraste entre os recursos despendidos e as incompatibilidades normativas concretamente identificadas. A conta de R$ 877.740 merece ser lida juntamente com o texto que saiu da revisão: o quórum da CPI e as garantias de defesa são exemplos em que a qualidade do resultado importa diretamente à população.",
+        "Uma Câmara que contrata serviços especializados deve ser capaz de demonstrar resultados compatíveis com os valores pagos. A crítica não decorre do fato de ter assessoria, mas do contraste entre os recursos despendidos e as incompatibilidades normativas concretamente identificadas. A conta dos quatro escritórios e Amplius, de R$ 877.740, integra a apuração ampliada de R$ 2.579.440,00; o quórum da CPI e as garantias de defesa são exemplos concretos da consequência institucional. Não há demonstração de que todos os prestadores tenham participado da revisão regimental.",
         "A ação civil pública 3000579-25.2024.8.06.0029 foi ajuizada em abril de 2024. Em 22/01/2025, o despacho ID 132962107 intimou pessoalmente a Câmara, pela Presidência, a informar em dez dias se a Lei Orgânica fora alterada. O mandado foi expedido em 11/02 e entregue em 17/02/2025, quando já vigorava a contratação de assessoria jurídica iniciada em 03/02.",
         "O histórico público registra dois decursos em 06/03/2025 e depois uma petição juntada em 18/03, sem identificação pública de autoria. A sentença de 22/05/2025 (ID 153494392) consignou que Câmara e Município, citados, deixaram passar o prazo de contestação (os decursos originais da Câmara foram em 09/07 e 16/07/2024, e o do Município em 10/07/2024), e determinou a adequação de 15 para 13 cadeiras na legislatura 2025–2028, declarando inconstitucional dispositivo da antiga Lei Orgânica.",
         "O caso documenta um problema de resposta institucional, mas não permite atribuir a ausência de contestação ao escritório atual: o ajuizamento antecede a contratação e a posterior intimação era destinada à Presidência. Já durante a contratação de 2025, o histórico também registra decurso em 01/07/2025, após sentença. O registro da petição posterior impede concluir inexistência de qualquer atuação. Nenhum desses elementos identifica pessoalmente quem deixou de agir. O processo não se inclui na contagem dos ajuizados em 2025–2026.",
@@ -968,6 +1004,107 @@
             "Amplius Assessoria e Consultoria Ltda."
           ]
         ]
+      },
+      {
+        "titulo": "Assessoria e consultoria externa — pagamentos identificados por credor e objeto",
+        "linhas": [
+          [
+            "Credor / serviço",
+            "2025",
+            "2026",
+            "Total"
+          ],
+          [
+            "Millenium Consultoria, Assessoria Contábil e Serviços Ltda. — Controle interno e recursos humanos",
+            "R$ 195.720",
+            "R$ 195.720",
+            "R$ 391.440"
+          ],
+          [
+            "F O Santos Serviços e Assessoria EIRELI — Assessoria, coordenação e organização de comunicação e imprensa",
+            "R$ 187.200",
+            "R$ 171.600",
+            "R$ 358.800"
+          ],
+          [
+            "Merithus Consultoria e Contabilidade Governamental — Assessoria e execução contábil",
+            "R$ 144.000",
+            "R$ 144.000",
+            "R$ 288.000"
+          ],
+          [
+            "Jonathas Pinho Sociedade Individual de Advocacia — Assessoria jurídica geral",
+            "R$ 143.000",
+            "R$ 143.000",
+            "R$ 286.000"
+          ],
+          [
+            "Solutions Contabilidade Ltda. — Assessoria e consultoria em gestão de contratos (com software); Assessoria técnica para relatório de transição",
+            "R$ 100.800",
+            "R$ 150.900",
+            "R$ 251.700"
+          ],
+          [
+            "Rodrigues & Rocha / João Orleans (mesmo CNPJ) — Governança, compliance, gestão por competências, integridade",
+            "R$ 145.000",
+            "R$ 90.000",
+            "R$ 235.000"
+          ],
+          [
+            "Amplius Assessoria e Consultoria Ltda. — Gestão pública",
+            "R$ 97.920",
+            "R$ 97.920",
+            "R$ 195.840"
+          ],
+          [
+            "E. J. Assessoria e Controladoria Contábil Ltda. — Assessoria e consultoria legislativa administrativa",
+            "R$ 100.800",
+            "R$ 92.400",
+            "R$ 193.200"
+          ],
+          [
+            "Yuri Oliveira Sociedade Unipessoal de Advocacia — Assessoria técnico-jurídica da Mesa Diretora e regulamentação da LAI",
+            "R$ 0",
+            "R$ 105.000",
+            "R$ 105.000"
+          ],
+          [
+            "Imperius Assessoria e Consultoria Ltda. — PCA: fluxograma planejamento, compras e contratações; Planejamento estratégico institucional",
+            "R$ 0",
+            "R$ 80.110",
+            "R$ 80.110"
+          ],
+          [
+            "Renato Novais Sociedade Individual de Advocacia — Elaboração e formalização de código de ética",
+            "R$ 0",
+            "R$ 55.900",
+            "R$ 55.900"
+          ],
+          [
+            "A3 Soluções em Contabilidade, Auditoria e Perícia Ltda. — Diagnóstico e análise de transparência ativa",
+            "R$ 0",
+            "R$ 53.450",
+            "R$ 53.450"
+          ],
+          [
+            "D S Serviços e Assessoria Ltda. — Consultoria para política de gestão de riscos",
+            "R$ 0",
+            "R$ 44.000",
+            "R$ 44.000"
+          ],
+          [
+            "E. F. de Carvalho — Consultoria para Plano de Logística Sustentável",
+            "R$ 0",
+            "R$ 41.000",
+            "R$ 41.000"
+          ],
+          [
+            "Total mínimo — 14 CNPJs",
+            "R$ 1.114.440",
+            "R$ 1.465.000",
+            "R$ 2.579.440"
+          ]
+        ]
       }
     ],
     "recortes": [
@@ -991,6 +1128,27 @@
         "legenda": "Jonathas Pinho Cavalcante, assessor jurídico identificado no Diário Oficial da reforma. Foto de perfil, não constitui prova de irregularidade.",
         "url": "https://ugc.production.linktr.ee/ad13562a-b780-4424-9a38-8526f2e9418c_166-Thiago-Ferreira.jpeg?io=true&size=avatar-v3_0",
         "apos": 12
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/jonathas-pinho-blog-2022.webp",
+        "doc": "Blog do Will Moreira — reportagem de 07/10/2022",
+        "legenda": "Jonathas Pinho em fotografia publicada por reportagem nominal em 2022. Registro de contexto anterior aos contratos examinados, sem inferência de irregularidade.",
+        "url": "https://www.blogdowillmoreira.com.br/2022/10/jonathas-pinho-admite-disputar-as.html",
+        "apos": 12
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/galeria-vereadores-2025-2028.webp",
+        "doc": "Composição dos retratos institucionais do Portal da Câmara de Acopiara",
+        "legenda": "Galeria da legislatura 2025–2028, apresentada para contextualizar a composição do Legislativo. A presença na galeria não atribui conduta, participação contratual ou irregularidade aos parlamentares fotografados.",
+        "url": "https://camaraacopiara.ce.gov.br/parlamentares/",
+        "apos": 26
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/yuri-oliveira-revista-esa.webp",
+        "doc": "Revista Jurídica OAB/ESA-CE — agosto de 2023, p. 37",
+        "legenda": "Francisco Yuri Silva de Oliveira, identificado como autor na edição de agosto de 2023. Retrato editorial do advogado; a fotografia não comprova vínculo político ou irregularidade.",
+        "url": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37",
+        "apos": 18
       }
     ]
   },

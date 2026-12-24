@@ -4511,7 +4511,9 @@
       "Atualização de 23/12/2026 — pagamentos conciliados em recortes próprios",
       "A nova apuração identificou R$ 92.010 pagos pela Câmara à Imperius em 2026 (PCA, planejamento estratégico e vídeo institucional). A mesma empresa recebeu R$ 68.800 da AcopiaraPrev em 2025–2026 por EFD-Reinf. Esses são recortes de pagamentos, não acréscimos automáticos aos empenhos históricos da matéria.",
       "Em recorte independente, F.O. Santos recebeu R$ 306 mil da Câmara em 2025 e R$ 280.500 em 2026. O SIM identificou ainda R$ 75 mil pagos pela Prefeitura em 2026, em 15 notas sem estorno entre julho e setembro; o mínimo identificado nos recortes é R$ 661.500. O objeto dos cinco contratos da Prefeitura não é comunicação. A consulta mensal apresentou falhas pontuais e a soma não é exaustiva.",
-      "Os quatro escritórios jurídicos receberam R$ 681.900 em 2025–2026 e a consultoria de gestão Amplius R$ 195.840. A reportagem própria identifica objetos, normas e limites das provas. Esses dados podem se sobrepor às notas já contempladas no levantamento de empenhos de 2024–2025, que continua delimitado ao recorte original."
+      "Os quatro escritórios jurídicos receberam R$ 681.900 em 2025–2026 e a consultoria de gestão Amplius R$ 195.840. A reportagem própria identifica objetos, normas e limites das provas. Esses dados podem se sobrepor às notas já contempladas no levantamento de empenhos de 2024–2025, que continua delimitado ao recorte original.",
+      "A conciliação ampliada de assessorias e consultorias especializadas da Câmara, no recorte de pagamentos líquidos identificado até a consulta de 23/12/2026, alcançou R$ 2.579.440 para 14 CNPJs: R$ 1.114.440 em 2025 e R$ 1.465.000 em 2026. Foram classificados 232 registros, incluindo estornos negativos compensados. É um mínimo identificado, não um total exaustivo de todos os gastos da Câmara.",
+      "O recorte ampliado inclui R$ 681.900 dos quatro escritórios de advocacia, R$ 195.840 de Amplius, R$ 358.800 de F.O. Santos apenas pela assessoria de imprensa, R$ 80.110 de Imperius por PCA e planejamento estratégico, e outros serviços de consultoria técnica especificados na reportagem. Não inclui vídeo, digitalização, locação, capacitação, inventário, obras, fornecimentos e serviços autônomos. Não deve ser somado aos recortes anteriores, aos empenhos do histórico 2024–2025 ou aos totais globais do portal."
     ],
     "tabelas": [
       [
@@ -4752,6 +4754,32 @@
           "R$ 195.840",
           "2025–2026"
         ]
+      ],
+      [
+        [
+          "Recorte ampliado independente — Câmara",
+          "Valor pago identificado"
+        ],
+        [
+          "2025",
+          "R$ 1.114.440"
+        ],
+        [
+          "2026",
+          "R$ 1.465.000"
+        ],
+        [
+          "Total mínimo (14 CNPJs)",
+          "R$ 2.579.440"
+        ],
+        [
+          "Subconjunto: quatro sociedades de advocacia",
+          "R$ 681.900"
+        ],
+        [
+          "Outros prestadores de assessoria e consultoria especializada",
+          "R$ 1.897.540"
+        ]
       ]
     ],
     "fontes": [
@@ -4979,6 +5007,21 @@
         "tipo": "Documento público",
         "titulo": "F.O. Santos: planilha dos pagamentos da Prefeitura em 2026",
         "url": "https://acopiaratransparente.com.br/data/fo-prefeitura-pagamentos-2026.csv"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Resumo ampliado de assessorias e consultorias por credor e objeto",
+        "url": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-resumo-2025-2026.csv"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Planilha ampliada de pagamentos, registros individualizados e respectivas fontes",
+        "url": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-pagamentos-2025-2026.csv"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Memória da conciliação, critérios, exclusões e fontes",
+        "url": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-metodo-2025-2026.md"
       }
     ],
     "relacionados": [

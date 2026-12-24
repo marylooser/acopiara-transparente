@@ -6,12 +6,36 @@
       "kind": "caso",
       "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
       "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
-      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223.pdf",
-      "pages": 9,
-      "bytes": 79601,
-      "sha256": "771d27c4dc5188558d0ab5921edeaccc9644b43c607224cc16b1c4e001b92d49",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223-ampliado.pdf",
+      "pages": 10,
+      "bytes": 81781,
+      "sha256": "cc86d5e0af16b7d4314a473ff80e29b4880d69e6ecae0f9f77e1fd7d882944f9",
       "exported": "2026-12-23",
-      "editionNote": "PDF editorial atualizado em 23/12/2026. Os documentos e as fontes anteriores permanecem disponíveis."
+      "editionNote": "Edição ampliada com levantamento por credor e objeto; versão anterior arquivada."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias e aprova regra que dificulta abrir CPI",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-fotos.pdf",
+      "pages": 14,
+      "bytes": 638407,
+      "sha256": "0c7cf69f20507e1ffc7d7fb3c1506e04e0fced6e7a70d07c61cfa475e0864ff0",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com levantamento por credor e objeto e fotografias de contexto identificadas; versão anterior arquivada."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-fotos.pdf",
+      "pages": 15,
+      "bytes": 189482,
+      "sha256": "3d77f64bac75412b1fb8bdd8f6ddcafb48c8ca66420da7d8f63cf27eb6c33bb2",
+      "exported": "2026-12-23",
+      "editionNote": "Edição com fotografias de contexto identificadas, respectivas fontes e título ajustado para destacar as dispensas simultâneas; versão anterior arquivada."
     },
     {
       "id": "assessorias-juridicas-camara-acopiara",
@@ -34,28 +58,6 @@
       "pages": 27,
       "bytes": 1459114,
       "sha256": "2c657c610cc341c1cb8e1b448fadab701e1bb5c6c58c8eb2f660bc220e1cb0f4",
-      "exported": "2026-12-23"
-    },
-    {
-      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
-      "kind": "noticia",
-      "title": "Quatro escritórios, R$ 681,9 mil e regras que limitam a fiscalização: o que a Câmara de Acopiara contratou?",
-      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223.pdf",
-      "pages": 11,
-      "bytes": 420185,
-      "sha256": "4e37c44ef2827ed7295261c1c053a250bbc179523a2065c8c04d47c57d9623c1",
-      "exported": "2026-12-23"
-    },
-    {
-      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
-      "kind": "noticia",
-      "title": "Câmara pagou R$ 92 mil à Imperius em 2026: contratos de planejamento, vídeo e governança exigem explicações",
-      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
-      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223.pdf",
-      "pages": 14,
-      "bytes": 183571,
-      "sha256": "428306601d551500453259faba096bba7fd2995bea399aadff6d7c9a5df82f2b",
       "exported": "2026-12-23"
     },
     {
@@ -1210,6 +1212,46 @@
       },
       "archived": "2026-12-15",
       "reason": "PDF anterior preservado."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à inclusão de fotografias — Câmara pagou R$ 92 mil à Imperius em 2026: contratos de planejamento, vídeo e governança exigem explicações",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223.pdf",
+      "pages": 14,
+      "bytes": 183571,
+      "sha256": "428306601d551500453259faba096bba7fd2995bea399aadff6d7c9a5df82f2b",
+      "exported": "2026-12-23",
+      "archived": "2026-12-23",
+      "reason": "Edição anterior à inclusão de fotografias e respectivos créditos; preservação documental."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à inclusão de fotografias — Quatro escritórios, R$ 681,9 mil e regras que limitam a fiscalização: o que a Câmara de Acopiara contratou?",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223.pdf",
+      "pages": 11,
+      "bytes": 420185,
+      "sha256": "4e37c44ef2827ed7295261c1c053a250bbc179523a2065c8c04d47c57d9623c1",
+      "exported": "2026-12-23",
+      "archived": "2026-12-23",
+      "reason": "Edição anterior à inclusão de fotografias e respectivos créditos; preservação documental."
+    },
+    {
+      "id": "consultorias-camara-acopiara",
+      "kind": "caso",
+      "title": "Edição anterior ao levantamento ampliado — Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
+      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223.pdf",
+      "pages": 9,
+      "bytes": 79601,
+      "sha256": "771d27c4dc5188558d0ab5921edeaccc9644b43c607224cc16b1c4e001b92d49",
+      "exported": "2026-12-23",
+      "editionNote": "PDF editorial atualizado em 23/12/2026. Os documentos e as fontes anteriores permanecem disponíveis.",
+      "archived": "2026-12-23",
+      "reason": "Preservação da edição anterior à atualização do levantamento."
     }
   ]
 }
