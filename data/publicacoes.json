@@ -190,12 +190,12 @@
       "kind": "noticia",
       "title": "Acopiara contrata R$ 126 mil em decoração, mas agenda Papai Noel nos distritos para depois do Natal",
       "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
-      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-20261224.pdf",
-      "pages": 15,
-      "bytes": 2888582,
-      "sha256": "e68161779837c7db42df42edf2db90aaeeb81bcc1337dbe44197218da98436b1",
+      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-20261224-comparativo.pdf",
+      "pages": 19,
+      "bytes": 3970219,
+      "sha256": "467a9f57cf49612c1a1c603eafaead08c6e1730d823f3ebd1e281adaca949efe",
       "exported": "2026-12-24",
-      "editionNote": "Edição ampliada em 24/12/2026; preservada a data original de publicação. Veja o caderno de evidências entre os documentos."
+      "editionNote": "Edição ampliada com comparativo regional, registros das prefeituras e acendimento oficial de 23/12."
     },
     {
       "id": "sessao-camara-36a-dezembro-2026",
@@ -1343,6 +1343,20 @@
       "sha256": "3025eea641f22d240afc8508dcea5e6c0629e0ed1e91b6635b84f6e5d7320527",
       "exported": "2026-12-13",
       "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
+    },
+    {
+      "id": "natal-de-luz-acopiara-2026",
+      "kind": "noticia",
+      "title": "Acopiara contrata R$ 126 mil em decoração, mas agenda Papai Noel nos distritos para depois do Natal",
+      "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
+      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-20261224.pdf",
+      "pages": 15,
+      "bytes": 2888582,
+      "sha256": "e68161779837c7db42df42edf2db90aaeeb81bcc1337dbe44197218da98436b1",
+      "exported": "2026-12-24",
+      "editionNote": "Edição ampliada em 24/12/2026; preservada a data original de publicação. Veja o caderno de evidências entre os documentos.",
+      "archived": "2026-12-24",
+      "reason": "Edição anterior à ampliação regional."
     }
   ]
 }

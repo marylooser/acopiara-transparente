@@ -2220,7 +2220,7 @@
     },
     "noticia/natal-de-luz-acopiara-2026": {
       "registeredAt": "2026-12-08T09:46:00Z",
-      "updatedAt": "2026-12-24T11:23:30-03:00",
+      "updatedAt": "2026-12-24T11:40:31-03:00",
       "events": [
         {
           "at": "2026-12-08T09:46:00Z",
@@ -2249,9 +2249,17 @@
             "tipo": "documento",
             "texto": "Contratos da Cultura assinados em 7/12 com a mesma empresa somam R$ 126.424,17. Calendário oficial anuncia acendimento dia 23, Trussu dia 26 e São Paulinho dia 29; contrato de R$ 30 mil do Natal Social indica dotação PROCAD-SUAS. Incluídos documentos, análise do limite da dispensa e perguntas de fiscalização. Valores nominais, sem comprovação de pagamento."
           }
+        },
+        {
+          "at": "2026-12-24T11:40:31-03:00",
+          "description": "Apuração regional: Jucás abriu em 08/12, com contrato de R$ 65.100; outros municípios publicaram registros antes de 23/12. Acrescentamos comparações de objetos e fases, calendário e fontes, além de ilustrações dia/noite com a mesma composição.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Apuração regional: Jucás abriu em 08/12, com contrato de R$ 65.100; outros municípios publicaram registros antes de 23/12. Acrescentamos comparações de objetos e fases, calendário e fontes, além de ilustrações dia/noite com a mesma composição."
+          }
         }
       ],
-      "contentHash": "639984461a9e426aef804bbbca2483b9473f4062a5c954f7a2cec0da904c38b6"
+      "contentHash": "e9b3f3043b3ff4780416ae8bd2201eb44c345419283171f94078e3fc123d4684"
     },
     "noticia/sessao-camara-36a-dezembro-2026": {
       "registeredAt": "2026-12-08T21:07:38-03:00",

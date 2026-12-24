@@ -578,11 +578,11 @@ window.EDITORIAL_IMAGES = {
     "natal-de-luz-acopiara-2026": {
       "src": "img/editorial/natal-acopiara-2026.webp",
       "nightSrc": "img/editorial/night/natal-acopiara-2026.webp",
-      "width": 1200,
-      "height": 600,
-      "alt": "Ilustração editorial gerada por IA de praça sem enfeites natalinos; não é fotografia de Acopiara.",
-      "sha256": "53c4de8db97a820ffaf9ec5a18fe2fb55880331e18bdaf089bc86d3dbbb1b2ec",
-      "nightSha256": "b6b435a0c958293c687154deeb687911dc3f62ce65b5b4233541f7b6b5494075"
+      "width": 1774,
+      "height": 887,
+      "alt": "Ilustração editorial gerada por IA inspirada nos registros da decoração do Polo de Lazer de Acopiara; calendário mostra 23 de dezembro. Não é fotografia.",
+      "sha256": "ff388df9d37c4f78283e9ff800d78680f47d330398d7923a6ce9436d80283237",
+      "nightSha256": "2edfa4ec06a302f0af755393e4964c7f07d725f31e6193568a5db90d4737bfd1"
     },
     "mcmv-acopiara-entrevistas-renda-dezembro-2026": {
       "src": "img/editorial/caso-mcmv-40-familias.webp",

@@ -5397,10 +5397,10 @@
       "Natal"
     ],
     "titulo": "Acopiara contrata R$ 126 mil em decoração, mas agenda Papai Noel nos distritos para depois do Natal",
-    "subtitulo": "O acendimento no Polo foi marcado para 23/12. Trussu recebe Papai Noel dia 26 e São Paulinho dia 29. A mesma empresa recebeu dois contratos da Cultura por dispensa, assinados em 7/12.",
-    "fato": "A Prefeitura de Acopiara anunciou em 20 de dezembro que o acendimento das luzes aconteceria às 19h de 23/12, no Polo de Lazer, e reservou o Papai Noel para 26/12 no Trussu e 29/12 em São Paulinho. A festa foi instituída em abril, com início preferencial em 1º de dezembro. A Cultura assinou, em 7/12, dois contratos por dispensa com a Golden Energia Ltda., somando R$ 126.424,17. São valores contratados, não desembolsos confirmados.",
+    "subtitulo": "As luzes do Polo foram acesas em 23/12. Trussu recebe Papai Noel dia 26 e São Paulinho dia 29. A mesma empresa recebeu dois contratos da Cultura por dispensa, assinados em 7/12.",
+    "fato": "A Prefeitura de Acopiara anunciou em 20 de dezembro o acendimento das luzes, realizado em 23/12 (anunciado para as 19h), no Polo de Lazer, e reservou o Papai Noel para 26/12 no Trussu e 29/12 em São Paulinho. A festa foi instituída em abril, com início preferencial em 1º de dezembro. A Cultura assinou, em 7/12, dois contratos por dispensa com a Golden Energia Ltda., somando R$ 126.424,17. São valores contratados, não desembolsos confirmados.",
     "contexto": [
-      "A decoração foi tema da sessão da Câmara de 7 de dezembro (30:56–32:30). A reportagem original, de 8 de dezembro, registrou relato local sobre a falta de enfeites naquela manhã. Em 20/12, a própria Prefeitura publicou no Instagram, em colaboração com a Secretaria da Cultura, o calendário com o acendimento das luzes marcado para quarta-feira, 23/12, às 19h, no Polo de Lazer. Dois reels de 23/12 reiteraram a programação naquele dia. Os vídeos da festa mostram luzes acesas no espaço do evento. São 22 dias de diferença em relação ao início preferencial de 01/12, a dois dias do Natal. Não é prova da data de instalação de todos os enfeites da cidade, nem de que a reportagem de 8/12 causou a execução."
+      "A decoração foi tema da sessão da Câmara de 7 de dezembro (30:56–32:30). A reportagem original, de 8 de dezembro, registrou relato local sobre a ausência de enfeites naquela manhã. Em 20/12, a Prefeitura anunciou a abertura da programação e o acendimento das luzes para quarta-feira, 23/12, às 19h, no Polo de Lazer. Dois reels de 23/12 reiteraram o convite. O acendimento oficial ocorreu em 23 de dezembro, conforme a apuração local e os registros da festa, em consonância com a programação da Prefeitura: 22 dias depois do início preferencial e a dois dias do Natal. A data de instalação de cada peça em outros espaços é uma questão distinta."
     ],
     "numeros": [
       {
@@ -5466,7 +5466,7 @@
           ],
           [
             "23/12",
-            "Acendimento oficial no Polo de Lazer, às 19h, anunciado pela Prefeitura em 20/12"
+            "Acendimento oficial no Polo de Lazer — programação oficial de 20/12 e registros da festa"
           ]
         ]
       },
@@ -5557,27 +5557,87 @@
         ]
       },
       {
-        "titulo": "Comparação regional — escopos e fases distintos",
+        "titulo": "Valores nominais documentados — contratos/dispensas, objetos distintos",
         "linhas": [
           [
             "Município",
-            "Data e fase",
-            "Valor"
+            "Objeto e fase",
+            "Valor nominal"
           ],
           [
-            "Jucás",
-            "17/11 — resultado homologado de decoração com materiais",
+            "Jucás (17/11)",
+            "Contrato, locação + materiais + montagem/manutenção/desmontagem",
             "R$ 65.100,00"
           ],
           [
-            "Iguatu",
-            "26/11 — lei autoriza parceria cultural mais ampla",
+            "Piquet Carneiro (23/11)",
+            "Contrato, compra de material",
+            "R$ 61.581,35"
+          ],
+          [
+            "Senador Pompeu (19/11)",
+            "Dispensa, serviço com materiais e montagem",
+            "R$ 120.104,65"
+          ],
+          [
+            "Saboeiro (01/12)",
+            "Contrato, adequação elétrica e montagem/integração",
+            "R$ 128.327,07"
+          ],
+          [
+            "Acopiara (07/12)",
+            "Dois contratos da Cultura, aquisição e serviços",
+            "R$ 126.424,17"
+          ],
+          [
+            "Iguatu (26/11)",
+            "Lei autorizativa de parceria para programa mais amplo",
             "R$ 249.045,00"
+          ]
+        ]
+      },
+      {
+        "titulo": "Datas registradas publicamente — programação ou decoração já visível",
+        "linhas": [
+          [
+            "Município",
+            "Marco documentado",
+            "Fonte e limite"
+          ],
+          [
+            "Iguatu",
+            "06/12, início relatado",
+            "Diário do Nordeste, publicação 16/12"
+          ],
+          [
+            "Jucás",
+            "08/12, abertura",
+            "Card oficial e reel de 09/12"
+          ],
+          [
+            "Catarina",
+            "14/12, iluminação demonstrada",
+            "Instagram municipal, não data de abertura"
+          ],
+          [
+            "Quixelô",
+            "15/12, decoração demonstrada",
+            "Reel municipal, não data de abertura"
+          ],
+          [
+            "Icó",
+            "20/12, registro de show; 21/12, Natal com Poesia",
+            "Reels municipais, festividades"
+          ],
+          [
+            "Senador Pompeu",
+            "21/12, chegada do Papai Noel",
+            "Anúncio 18/12 e reel de 22/12"
           ],
           [
             "Acopiara",
-            "07/12 — dois contratos Cultura",
-            "R$ 126.424,17"
+            "23/12, acendimento oficial",
+            "Calendário municipal e registro da realização"
           ]
         ]
       }
@@ -5737,8 +5797,56 @@
         "u": "https://www.instagram.com/p/DhLJ9FJJIYx/?img_index=5"
       },
       {
-        "t": "Caderno de evidências, 13 páginas de recortes autênticos e calendário",
-        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/natal-acopiara-2026-recortes.pdf"
+        "t": "Caderno ampliado de evidências — registros e comparativo regional",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/natal-acopiara-2026-recortes-comparativo.pdf"
+      },
+      {
+        "t": "Jucás, contrato PNCP 202611170001",
+        "u": "https://pncp.gov.br/app/contratos/07541279000160/2026/70"
+      },
+      {
+        "t": "Piquet Carneiro, contrato PNCP 20260313",
+        "u": "https://pncp.gov.br/app/contratos/07738057000131/2026/183"
+      },
+      {
+        "t": "Senador Pompeu, extrato DOM 27/11, p.94",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/8A44C8AD#page=94"
+      },
+      {
+        "t": "Senador Pompeu, anúncio de 18/12 para dia 21",
+        "u": "https://www.instagram.com/prefeituradesenadorpompeu_/p/DhGY2eeR4lp/"
+      },
+      {
+        "t": "Senador Pompeu, registro 22/12",
+        "u": "https://www.instagram.com/prefeituradesenadorpompeu_/reel/DhQQMgQBxF9/"
+      },
+      {
+        "t": "Saboeiro, contrato PNCP 0112.01",
+        "u": "https://pncp.gov.br/app/contratos/07811946000187/2026/163"
+      },
+      {
+        "t": "Catarina, decoração publicada 14/12",
+        "u": "https://www.instagram.com/prefeituracatarina/p/Dg8bqVnoGc8/?img_index=2"
+      },
+      {
+        "t": "Quixelô, decoração publicada 15/12",
+        "u": "https://www.instagram.com/quixelo.prefeitura/reel/Dg_BnjPBOSI/"
+      },
+      {
+        "t": "Icó, reel de 20/12",
+        "u": "https://www.instagram.com/prefeituradeico/reel/DhMlr_Th3Wu/"
+      },
+      {
+        "t": "Icó, Natal com Poesia, publicação de 22/12",
+        "u": "https://www.instagram.com/cultura.ico/reel/DhQNDYnxS6z/"
+      },
+      {
+        "t": "Jucás, programação oficial da abertura de 08/12",
+        "u": "https://www.instagram.com/prefeituradejucas/p/DgsLMRrBKEw/"
+      },
+      {
+        "t": "Jucás, registro oficial publicado em 09/12",
+        "u": "https://www.instagram.com/prefeituradejucas/reel/DguZFSeBDLB/"
       }
     ],
     "recortes": [
@@ -5825,6 +5933,34 @@
         "legenda": "Cartão comemorativo com perfil institucional identificado, sem data original de postagem na cópia.",
         "url": "https://www.instagram.com/prefeituraacopiara/",
         "apos": 14
+      },
+      {
+        "img": "/img/recortes/natal-2026/jucas-abertura.webp",
+        "doc": "Prefeitura de Jucás, anúncio da abertura",
+        "legenda": "Programação oficial anuncia início em 08/12, às 19h, na Praça Getúlio Vargas; registro posterior confirma a realização.",
+        "url": "https://www.instagram.com/prefeituradejucas/p/DgsLMRrBKEw/",
+        "apos": 16
+      },
+      {
+        "img": "/img/recortes/natal-2026/senador-21dez.webp",
+        "doc": "Prefeitura de Senador Pompeu, card de 18/12",
+        "legenda": "Chegada do Papai Noel marcada para 21/12, Praça Marcone Borges; reel de 22/12 registra a festa.",
+        "url": "https://www.instagram.com/prefeituradesenadorpompeu_/p/DhGY2eeR4lp/",
+        "apos": 18
+      },
+      {
+        "img": "/img/recortes/natal-2026/catarina-14dez.webp",
+        "doc": "Prefeitura de Catarina, Instagram, publicação de 14/12/2026",
+        "legenda": "Registro oficial de árvore, estrelas e presépio luminosos, nove dias antes do acendimento de Acopiara; não estabelece data inicial de instalação.",
+        "url": "https://www.instagram.com/prefeituracatarina/p/Dg8bqVnoGc8/?img_index=2",
+        "apos": 21
+      },
+      {
+        "img": "/img/recortes/natal-2026/quixelo-15dez.webp",
+        "doc": "Prefeitura de Quixelô, reel de 15/12",
+        "legenda": "Capa do registro institucional apresenta árvore, estrelas e arcos iluminados nas vias em 15/12; não é prova da data inicial de montagem.",
+        "url": "https://www.instagram.com/quixelo.prefeitura/reel/Dg_BnjPBOSI/",
+        "apos": 21
       }
     ],
     "formato_editorial": "explicativo",
@@ -5870,41 +6006,42 @@
           "id": "comparacao",
           "titulo": "Como o calendário de outros municípios ajuda a entender o problema",
           "de": 16,
-          "ate": 18,
+          "ate": 23,
           "quadros": [
-            4
+            4,
+            5
           ]
         },
         {
           "id": "quem",
           "titulo": "Quem está envolvido",
-          "de": 19,
-          "ate": 21,
+          "de": 24,
+          "ate": 26,
           "quadros": []
         },
         {
           "id": "destino",
           "titulo": "Para onde deveria ir o dinheiro?",
-          "de": 22,
-          "ate": 24,
+          "de": 27,
+          "ate": 29,
           "quadros": []
         },
         {
           "id": "cobrar",
           "titulo": "O que a população precisa saber",
-          "de": 25,
-          "ate": 28,
+          "de": 30,
+          "ate": 33,
           "quadros": []
         }
       ]
     },
     "materia": {
-      "intro": "A Prefeitura de Acopiara anunciou em 20 de dezembro que o acendimento das luzes aconteceria às 19h de 23/12, no Polo de Lazer, e reservou o Papai Noel para 26/12 no Trussu e 29/12 em São Paulinho. A festa foi instituída em abril, com início preferencial em 1º de dezembro. A Cultura assinou, em 7/12, dois contratos por dispensa com a Golden Energia Ltda., somando R$ 126.424,17. São valores contratados, não desembolsos confirmados.",
-      "problema": "O acendimento no Polo foi marcado para 23/12. Trussu recebe Papai Noel dia 26 e São Paulinho dia 29. A mesma empresa recebeu dois contratos da Cultura por dispensa, assinados em 7/12.",
+      "intro": "A Prefeitura de Acopiara anunciou em 20 de dezembro o acendimento das luzes, realizado em 23/12 (anunciado para as 19h), no Polo de Lazer, e reservou o Papai Noel para 26/12 no Trussu e 29/12 em São Paulinho. A festa foi instituída em abril, com início preferencial em 1º de dezembro. A Cultura assinou, em 7/12, dois contratos por dispensa com a Golden Energia Ltda., somando R$ 126.424,17. São valores contratados, não desembolsos confirmados.",
+      "problema": "As luzes do Polo foram acesas em 23/12. Trussu recebe Papai Noel dia 26 e São Paulinho dia 29. A mesma empresa recebeu dois contratos da Cultura por dispensa, assinados em 7/12.",
       "fatos_editoriais": [
         "Em 20 de abril, o prefeito Francisco Vilmar Félix Martins sancionou a Lei Municipal nº 2.296/2026, publicada no Diário Oficial de 22 de abril, p. 4. A lei instituiu o Natal de Luz no calendário anual e indicou de 1º de dezembro a 6 de janeiro como período preferencial, ajustável por ato do Executivo. Iluminar espaços públicos é uma das atividades previstas, não uma obrigação de instalar todos os enfeites no primeiro dia.",
         "Entre a sanção e 1º de dezembro havia mais de sete meses para organizar as compras, definir os espaços, a montagem, a divulgação e o cronograma. A Prefeitura anunciou a DE-028 em 30/11 e a DE-029 em 02/12, conforme fichas do Tribunal de Contas do Estado do Ceará (TCE-CE). Os dois instrumentos foram assinados em 07/12, com vigência até 07/03/2027, e publicados no Portal Nacional de Contratações Públicas (PNCP) em 09/12.",
-        "A decoração foi tema da sessão da Câmara de 7 de dezembro (30:56–32:30). A reportagem original, de 8 de dezembro, registrou relato local sobre a falta de enfeites naquela manhã. Em 20/12, a própria Prefeitura publicou no Instagram, em colaboração com a Secretaria da Cultura, o calendário com o acendimento das luzes marcado para quarta-feira, 23/12, às 19h, no Polo de Lazer. Dois reels de 23/12 reiteraram a programação naquele dia. Os vídeos da festa mostram luzes acesas no espaço do evento. São 22 dias de diferença em relação ao início preferencial de 01/12, a dois dias do Natal. Não é prova da data de instalação de todos os enfeites da cidade, nem de que a reportagem de 8/12 causou a execução.",
+        "A decoração foi tema da sessão da Câmara de 7 de dezembro (30:56–32:30). A reportagem original, de 8 de dezembro, registrou relato local sobre a ausência de enfeites naquela manhã. Em 20/12, a Prefeitura anunciou a abertura da programação e o acendimento das luzes para quarta-feira, 23/12, às 19h, no Polo de Lazer. Dois reels de 23/12 reiteraram o convite. O acendimento oficial ocorreu em 23 de dezembro, conforme a apuração local e os registros da festa, em consonância com a programação da Prefeitura: 22 dias depois do início preferencial e a dois dias do Natal. A data de instalação de cada peça em outros espaços é uma questão distinta.",
         "Por mais valioso e simbólico que seja receber Papai Noel, a programação da Prefeitura reserva o Trussu para 26/12 e São Paulinho para 29/12, depois do Natal. A administração teve mais de sete meses para se preparar e dispõe de contratos cuja dotação expressa a previsão dos recursos. Por que as crianças dos distritos precisam esperar a passagem do Natal para receber a atividade? Na nossa leitura, organizar dessa forma um evento anual tão previsível demonstra, no mínimo, desleixo de planejamento. A lei comporta ajuste do calendário, mas a escolha administrativa precisa ser justificada. Não há dados para quantificar prejuízo econômico, nem se confunde o calendário com a prova de ilícito.",
         "O contrato nº 2026.12.07.001, DE-028/2026-SECULT, tem valor de R$ 63.448,54 para adquirir enfeites e elementos decorativos com iluminação em LED. Prevê 14 rolos de mangueira luminosa de 100 metros (R$ 9.913,54) e 1.500 cordões de aproximadamente dez metros, a R$ 35,69 cada (R$ 53.535). O termo de referência estipula dois dias de entrega após a ordem de compra, prazo para o material, não necessariamente para a montagem.",
         "O contrato nº 2026.12.07.002, DE-029/2026-SECULT, tem valor de R$ 62.975,63 para execução de serviços de ornamentação, decoração e iluminação natalina. O projeto básico prevê início imediato a contar do recebimento da nota de empenho, contrato ou equivalente. A discriminação contratual descreve um serviço global; faltam elementos para determinar o que foi fornecido, o que foi montado e se as entregas se sobrepõem.",
@@ -5915,12 +6052,17 @@
         "A cláusula 1.3 do contrato do Natal Social abrange materiais de decoração e ambientação, figurinos, acessórios para personagens, materiais de oficinas, apresentação musical, som, iluminação, montagem e apoio operacional. Na mesma página 2, a cláusula 4.1 indica a ação 08.122.0402.2.039, PROCAD SUAS, fonte 1.660.0000.00, transferências do Fundo Nacional de Assistência Social (FNAS). Essa destinação orçamentária consta do instrumento, não é confirmação de qual conta bancária foi debitada.",
         "O Programa de Fortalecimento do Cadastro Único no Sistema Único de Assistência Social (PROCAD-SUAS) recebe recursos federais vinculados à finalidade do programa. O Informe Cadastro Único nº 94/2026, do Ministério do Desenvolvimento e Assistência Social, explica que o financiamento de 2026 busca estruturar o atendimento às famílias, a atualização dos cadastros e ações específicas, inclusive entrevistas em domicílio. A Resolução CNAS/MDS nº 233/2026 disciplina a partilha. A orientação de 2026 requer ação orçamentária própria do Cadastro Único, distinta das despesas de serviços socioassistenciais.",
         "Uma festa para famílias em vulnerabilidade pode ter valor social. Isso não torna automaticamente qualquer rubrica federal apta a pagar decoração e apresentações. É preciso demonstrar o nexo entre as atividades financiadas e o objetivo do programa, eventual reprogramação autorizada, o plano de trabalho, a dotação efetivamente utilizada, notas fiscais e a conta de pagamento. A indicação do PROCAD-SUAS no contrato é uma questão concreta de conformidade, não prova de desvio consumado. O contribuinte deve poder conferir também se a rede de atendimento e de busca ativa recebeu os recursos destinados a ela.",
-        "A programação oficial de 20/12 previa acendimento das luzes, distribuição de brinquedos e Auto de Natal no Polo de Lazer em 23/12, às 19h. Os dois reels publicados pela Prefeitura naquele dia confirmam o convite. Vídeos da celebração, com identidade visual do Município, mostram luzes acesas, personagens natalinos, oficinas de pintura facial e brinquedos. Um vídeo anuncia mais de mil brinquedos entregues: é afirmação da comunicação municipal, não contagem independente.",
-        "Não se pode afirmar que nada aconteceu antes de 23/12. A Secretaria do Trabalho e Desenvolvimento Social publicou em 21/12 o registro de um Natal Social dos CRAS I, II e III ocorrido em 17/12. A programação de 20/12 também anuncia atividades no Centro Social entre 24 e 31/12, Trussu em 26/12 e São Paulinho em 29/12. A questão do calendário diz respeito ao acendimento oficial, não à inexistência de toda atividade natalina.",
-        "É importante reconhecer o trabalho que aparece nas gravações. As imagens não substituem a nota fiscal, a ordem de serviço, o relatório do fiscal ou o inventário dos enfeites. Não demonstram qual contrato custeou cada item nem a data em que toda a cidade recebeu decoração. Cópias dos vídeos encaminhados à reportagem não preservam a data original dos stories; o calendário datado foi obtido na própria publicação institucional. Os registros foram selecionados sem expor rostos de crianças e familiares.",
-        "Em Jucás, o PNCP informa resultado homologado em 17/11/2026 de R$ 65.100 para locação, montagem, instalação, manutenção e desmontagem da decoração, com materiais. A compra foi cadastrada no PNCP em 23/11. São datas de contratação, não de inauguração.",
-        "Em Iguatu, a Lei nº 3.379, de 26/11/2026, autorizou parceria de R$ 249.045 com o Instituto Iguatu, para programação cultural mais ampla, de novembro a janeiro. Reportagem do Diário do Nordeste publicada em 16/12 relata início da programação em 06/12. Não é o mesmo escopo dos contratos de Acopiara.",
-        "Os recortes não permitem comparar preços unitários nem presumir sobrepreço. Servem para perguntar por que Acopiara, com calendário instituído em abril, formalizou as duas contratações da Cultura em 7 de dezembro. O parâmetro de análise é antecedência do planejamento e qualidade da entrega, não uma competição de cifras.",
+        "O acendimento oficial das luzes no Polo de Lazer ocorreu em 23/12, como confirma a apuração local, a programação oficial de 20/12 e o material audiovisual da celebração. No mesmo evento houve distribuição de brinquedos, Auto de Natal, personagens e pintura facial. Um vídeo anuncia mais de mil brinquedos entregues: é afirmação da comunicação municipal, não contagem independente.",
+        "O Natal Social dos CRAS I, II e III, registrado pela Secretaria do Trabalho e Desenvolvimento Social em postagem de 21/12, ocorreu em 17/12. Trata-se de uma ação distinta do acendimento das luzes, que ocorreu em 23/12. A programação da Cultura inclui ainda o Centro Social entre 24 e 31/12, Trussu em 26/12 e São Paulinho em 29/12.",
+        "A realização da festa está documentada. As imagens não substituem a nota fiscal, a ordem de serviço, o relatório do fiscal ou o inventário dos enfeites, nem demonstram qual contrato custeou cada item. Cópias dos vídeos encaminhados à reportagem não preservam a data original dos stories; a programação datada foi obtida na publicação institucional. Selecionamos registros sem expor rostos de crianças e familiares.",
+        "Jucás assinou em 17/11/2026 o contrato nº 202611170001 com Cícero Benício de Oliveira, por R$ 65.100. O objeto inclui locação, fornecimento de materiais, montagem, instalação, manutenção e desmontagem. A contratação foi formalizada 20 dias antes dos dois contratos da Cultura de Acopiara. Os R$ 65.100 representam 51,5% dos R$ 126.424,17 de Acopiara, mas a locação não equivale à aquisição de bens que podem permanecer no patrimônio municipal; não se pode inferir sobrepreço nessa comparação isolada. A Prefeitura de Jucás anunciou a abertura para 8/12, a partir das 19h na Praça Getúlio Vargas, e publicou o registro da realização em 9/12. O calendário de Jucás, portanto, começou 15 dias antes do acendimento de Acopiara, com contratação nominal R$ 61.324,17 inferior, consideradas as diferenças de objeto.",
+        "Piquet Carneiro assinou em 23/11 o contrato nº 20260313, por R$ 61.581,35, para aquisição de material natalino, 14 dias antes de Acopiara. É a comparação mais próxima em fase e natureza do objeto da compra DE-028, de R$ 63.448,54: a diferença nominal é R$ 1.867,19, ou 3,03%, sem cotejo quantitativo de itens, especificações e durabilidade. Não somar serviços à aquisição para produzir uma diferença artificial.",
+        "Senador Pompeu formalizou dispensa em 19/11, com extrato publicado em 27/11, de R$ 120.104,65 para decoração com materiais, montagem, manutenção e desmontagem (SECULT-DE004/2026). A Prefeitura anunciou a chegada do Papai Noel para 21/12 às 18h30, na Praça Marcone Borges, em card de 18/12; reel de 22/12 registra a realização. É uma festividade comprovada, não necessariamente o primeiro acendimento de toda decoração. Acopiara contratou R$ 6.319,52 a mais em valor nominal, com objetos distintos.",
+        "Saboeiro assinou em 01/12 o contrato nº 0112.01 com Égide Soluções Integradas, R$ 128.327,07, incluindo adequação temporária da infraestrutura elétrica e instalação, montagem e integração dos enfeites. É R$ 1.902,90 acima do total da Cultura em Acopiara, exemplo de que os preços regionais não vão todos na mesma direção. O escopo elétrico de Saboeiro é mais amplo; a data de início da decoração não foi confirmada neste levantamento.",
+        "Em Iguatu, a Lei nº 3.379, de 26/11/2026, autorizou parceria de R$ 249.045 para programação mais ampla, de novembro a janeiro, inclusive decoração de duas praças e apresentações. O Diário do Nordeste publicou em 16/12 registro que situa o início da programação em 06/12, 17 dias antes do acendimento de Acopiara. O valor é autorização de parceria, não pagamento nem contratação isolada de decoração.",
+        "Em Catarina, publicação oficial da Prefeitura de 14/12 mostra árvore vermelha com estrelas douradas, presépio em estrutura luminosa e outros enfeites em espaços públicos. Em Quixelô, reel oficial de 15/12 mostra Casa do Papai Noel, árvore verde iluminada, presépio e iluminação das vias. Essas imagens constituem evidência de que a decoração estava visível pelo menos em 14 e 15/12, respectivamente nove e oito dias antes do acendimento oficial em Acopiara. São marcos documentados, não a afirmação de que a inauguração ocorreu nessas datas.",
+        "Em Icó, reel da Prefeitura de 20/12 registra apresentação natalina já realizada e a Secretaria de Cultura divulgou a atividade Natal com Poesia realizada em 21/12, publicação de 22/12. O contraste é de programação natalina, e não de inauguração das luzes. Para Catarina, Quixelô e Icó, não incluímos cifras sem identificação de objeto realmente comparável.",
+        "O comparativo evidencia antecedência de compras e programação em vários municípios, com valores nominais heterogêneos. Nenhum valor foi tratado como pago. Não são equivalentes aquisição permanente, locação, infraestrutura elétrica, montagem ou parcerias com espetáculos. É precisamente por isso que a administração de Acopiara deveria publicar o planejamento, o mapa de montagem e a demonstração de vantajosidade. O atraso do acendimento e a chegada de Papai Noel aos distritos após o Natal, diante da previsibilidade da festa, merecem cobrança objetiva.",
         "Francisco Vilmar Félix Martins, prefeito, sancionou a lei que instituiu o calendário. Gleirton Dias Figueredo, secretário de Cultura nomeado pela Portaria nº 0286, de 07/07/2026, é identificado como representante da contratante nos dois instrumentos da Golden Energia.",
         "Golden Energia Ltda. (CNPJ 55.427.425/0001-73), de Fortaleza, é a contratada nos dois processos. Os contratos identificam José Ricardo Oliveira Cavalcante Silva como sócio-administrador e representante legal. Os registros do TCE-CE identificam José Willian Pereira da Silva como responsável pela dispensa e Gleirton como ordenador. Isso identifica papéis documentados, não responsabilidade pessoal automaticamente atribuída por falha ou ilícito.",
         "Antônio Leandro Florentino Brito representa a Secretaria do Trabalho e Desenvolvimento Social no contrato do Natal Social. T A França Serviços e Empreendimentos Ltda. (CNPJ 24.964.064/0001-70), de Ipaumirim, é representada pelo sócio-administrador Tiago Alves França. As designações dos fiscais, os termos de recebimento e os atestes são os documentos necessários para individualizar a fiscalização e o cumprimento.",
@@ -5942,7 +6084,7 @@
           "d": "Resolução CNAS/MDS nº 233/2026 e Informe Cadastro Único nº 94/2026; verificar a dotação efetiva e a prestação de contas do PROCAD-SUAS."
         }
       ],
-      "conclusao": "Atualização de 24/12/2026. Os três contratos foram localizados e lidos. O anúncio oficial confirma o acendimento programado para 23/12 no Polo de Lazer, e as gravações mostram luzes no local. A data de instalação em outros espaços e os desembolsos continuam em verificação. O possível fracionamento depende do enquadramento por natureza e ramo; a destinação FNAS depende da execução financeira comprovada."
+      "conclusao": "Atualização de 24/12/2026. O acendimento das luzes ocorreu em 23/12 no Polo de Lazer. Os três instrumentos contratuais foram conferidos; os desembolsos permanecem em verificação. O possível fracionamento depende do enquadramento por natureza e ramo; a destinação FNAS depende da execução financeira comprovada."
     },
     "leitura_editorial": {
       "titulo": "A festa não dispensa o controle",
