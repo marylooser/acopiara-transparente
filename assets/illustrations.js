@@ -381,10 +381,10 @@ window.EDITORIAL_IMAGES = {
       "src": "img/editorial/fracionamento-dispensas-camara-acopiara.webp",
       "width": 1774,
       "height": 887,
-      "alt": "Ilustração editorial de dossiê aberto com gráficos, pranchetas, régua e lupa, simbolizando investigação documental",
-      "sha256": "9aedcbfe3775fdb3152f30f7903ab975d41b450fe5563980bcd622678761713a",
+      "alt": "Ilustração editorial da nova sede da Câmara, dossiê de contratos, planilhas, lupa e régua",
+      "sha256": "b8cb132739d3a2cf82bea99f9993c540fef36e0eeca0edb11ecbd52a99f76073",
       "nightSrc": "img/editorial/night/fracionamento-dispensas-camara-acopiara.webp",
-      "nightSha256": "4f1cc3cc2019d6ef56bcd22d98433017e59501a0db8b99ae5ba331b6f97799f6"
+      "nightSha256": "db2d9d5c93281eb4912915a537945e78dcff3cfb12c4b8714fff5cc4984f5ba9"
     }
   },
   "noticias": {
@@ -642,28 +642,28 @@ window.EDITORIAL_IMAGES = {
       "src": "img/editorial/imperius-camara-acopiara-contratos-planejamento-2026.webp",
       "width": 1774,
       "height": 887,
-      "alt": "Ilustração editorial de monitor com tabela vazia, pasta, carimbo e bandeja de documentos",
-      "sha256": "fc2ac5156ff53cacefc626921a72aa4929777a42d1bcbefbfef3026ac95108a2",
+      "alt": "Ilustração editorial da nova sede da Câmara, pasta de planejamento e portal com tabela vazia",
+      "sha256": "66e9ffc07e1e55a64ed4201a7194dead7f5031885813218469177bf5725903c8",
       "nightSrc": "img/editorial/night/imperius-camara-acopiara-contratos-planejamento-2026.webp",
-      "nightSha256": "cb47ed5b1f1ebecd57b1b5dfd53c933a3118eaa46467a0f93364602ce86b0c55"
+      "nightSha256": "1c4f329be296bddcf900fed05c58f6d6e752c31748675210f81894f376ef6fb2"
     },
     "assessorias-camara-acopiara-pagamentos-2025-2026": {
       "src": "img/editorial/assessorias-camara-acopiara-pagamentos-2025-2026.webp",
       "width": 1774,
       "height": 887,
-      "alt": "Ilustração editorial de pastas, livro de registros, lupa e calculadora",
-      "sha256": "0e5c119a835e3808a68b75d8feb34856f1e2a74ff3aad3d22f23c8a2b1364e23",
+      "alt": "Ilustração editorial da nova sede da Câmara, registros contábeis, lupa e calculadora",
+      "sha256": "21fb1062cbe557390c848c982afd09a4b280e7b1c5657f4ef60b52981d26abd2",
       "nightSrc": "img/editorial/night/assessorias-camara-acopiara-pagamentos-2025-2026.webp",
-      "nightSha256": "2de1179647eb9c8106cd4450ef8013f37a4438c40c4dcf8143fcb67401a58b3a"
+      "nightSha256": "1e46000c7f2849603464af38ed2e3588e2a63f2a661525033d307af12c5df1e6"
     },
     "dispensas-camara-acopiara-fracionamento-2025-2026": {
       "src": "img/editorial/dispensas-camara-acopiara-fracionamento-2025-2026.webp",
       "width": 1774,
       "height": 887,
-      "alt": "Ilustração editorial de três grupos de pastas sob uma régua, simbolizando a comparação dos limites de contratação",
-      "sha256": "c93260f54e068bed652895adef2e673aef208e81524dc01476a51675162ff930",
+      "alt": "Ilustração editorial da nova sede da Câmara, régua e três pares de pastas de contratos",
+      "sha256": "048e4c2275bf6263489eec5d544c3552c2d8e1633223f109e2331ed81658b241",
       "nightSrc": "img/editorial/night/dispensas-camara-acopiara-fracionamento-2025-2026.webp",
-      "nightSha256": "2c43b37a19e3f116114c1299cbaf6d04ddce9ee340157ad764ea9063e8887c48"
+      "nightSha256": "ca8fb59ef918db8af72033f7fcf95dc54ad50962e9e3f0f46ad42ce659d7765e"
     }
   },
   "categories": {
