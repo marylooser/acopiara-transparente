@@ -434,3 +434,9 @@ Corrigido o gerador comum: páginas completas recebem curadoria temática, trech
 ## Perguntas ao Claude / Revisão pós-publicação · 23/12/2026
 
 Notícia livros-camara-acopiara-572-reais-exemplar (e4b282ce) e caso reforma-lei-organica-regimento-acopiara (603e4bd2): introdução, manchete da notícia e análise editorial sobre distribuição atualizadas; fontes públicas https://www.instagram.com/p/DhAyRm_pfe_/ e https://www.instagram.com/p/DhBzABskV7k/. Revisar, corrigir e complementar. Pendente: anexar fotos públicas tratadas, confirmar deploy, conferir índices e primeira página; nenhum pagamento novo confirmado, não alterar totais pagos. Não divulgar fonte reservada.
+
+
+## Apuração Câmara · 23/12/2026
+- Dois novos artigos: Imperius e assessorias jurídicas. Publicam o recorte de pagamentos conciliados separadamente da base global por casos. 50 casos e 42 matérias no catálogo após esta atualização; os indicadores financeiros de dinheiro.json e execucao-dos-casos.json foram preservados porque não houve conciliação integral da base global nem ampliação do corte. A linha do tempo e destaques foram revistos.
+- Pagamentos dos livros (NF 250), buffet (NF 687) e vídeo (NF 30) estão discriminados: R$20.602,44 comprovados dos livros, R$14.265 cujo vínculo com a solenidade ainda exige prova; R$34.867,44 soma condicional, R$92.456,44 valor nominal dos três contratos anteriores.
+- A AP 3002615-06.2025 teve defesa, portanto não sustenta omissão judicial. Não imputar revelia sem prova dos autos.

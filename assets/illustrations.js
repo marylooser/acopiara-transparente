@@ -628,6 +628,24 @@ window.EDITORIAL_IMAGES = {
       "sha256": "b974bcf29b7925ab1859b491fa242b0d709be0d95836b27737cc00f9bc6945a4",
       "nightSrc": "img/editorial/reforma/lei-organica-regimento-escuro.webp",
       "nightSha256": "2f0e228827628487fdf8c9086f4e3c62ac84c2da537cf4cc1b11100d7d13fed3"
+    },
+    "imperius-camara-acopiara-contratos-planejamento-2026": {
+      "src": "img/editorial/camara-apuracao.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
+      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+      "nightSrc": "img/editorial/night/camara-apuracao.webp",
+      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
+    },
+    "assessorias-camara-acopiara-pagamentos-2025-2026": {
+      "src": "img/editorial/camara-apuracao.webp",
+      "width": 1254,
+      "height": 627,
+      "alt": "Ilustração editorial de um plenário municipal com documentos, gráfico e planta de obra",
+      "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+      "nightSrc": "img/editorial/night/camara-apuracao.webp",
+      "nightSha256": "08b909af4fc3a6a756d6b385a009c0201a95d92e8986d0f43f915de92f2e26e2"
     }
   },
   "categories": {

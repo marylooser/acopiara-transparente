@@ -4032,19 +4032,19 @@
     "cena": "Câmara Municipal",
     "periodo": {
       "inicio": "2024-01-01",
-      "fim": "2026-11-30"
+      "fim": "2026-12-23"
     },
-    "titulo": "Câmara de Acopiara pagou R$ 273 mil por assessoria jurídica. O que foi entregue?",
-    "subtitulo": "O escritório recebeu R$ 273 mil pela assessoria geral no recorte de 2025 a outubro de 2026. Há registros da atuação nas reformas da Lei Orgânica e do Regimento Interno.",
-    "resumo": "O Diário Oficial e as sessões registram a atuação de Jonathas Pinho nas duas reformas. Quatro fichas do TCE também o apontam como responsável pela análise jurídica. Os pagamentos do contrato geral somaram R$ 273 mil até outubro de 2026. O custo específico das duas reformas segue sem discriminação.",
+    "titulo": "Câmara de Acopiara pagou R$ 286 mil por assessoria jurídica. O que foi entregue?",
+    "subtitulo": "O escritório recebeu R$ 286 mil pela assessoria geral no recorte de 2025 a 23/12/2026. Há registros da atuação nas reformas da Lei Orgânica e do Regimento Interno.",
+    "resumo": "O Diário Oficial e as sessões registram a atuação de Jonathas Pinho nas duas reformas. Quatro fichas do TCE também o apontam como responsável pela análise jurídica. Os pagamentos do contrato geral somaram R$ 286 mil até 23/12/2026. O custo específico das duas reformas segue sem discriminação.",
     "status": "indício a apurar",
-    "valor": 273000,
-    "valor_rotulo": "pagamentos da Câmara ao escritório de Jonathas em 2025 e até outubro de 2026",
+    "valor": 286000,
+    "valor_rotulo": "pagamentos da Câmara ao escritório de Jonathas em 2025 e no recorte de 2026 até 23/12",
     "pessoas": [],
     "o_que_aconteceu": [
       "a) A Câmara contratou o escritório de Jonathas para quê?",
       "O contrato 02.03.2025-01, da inexigibilidade 001/2025-INX, tem valor de R$ 156 mil por 12 meses para assessoria jurídica da Câmara. O escritório tem CNPJ 48.899.230/0001-60. O instrumento prevê pareceres requisitados pela Procuradoria ou Assessoria Jurídica da Câmara, com assinatura do representante da contratada. O objeto autoriza esse tipo de entrega. A autoria de cada parecer precisa ser verificada no processo respectivo.",
-      "O SIM registra 11 pagamentos de R$ 13 mil em 2025, total de R$ 143 mil. Entre janeiro e outubro de 2026, identificamos R$ 130 mil em 10 parcelas de R$ 13 mil, sem marca de estorno. Uma parcela de janeiro saiu pelo contrato original; nove saíram pelo primeiro aditivo. Os empenhos de 2026 somam R$ 156 mil, incluindo R$ 143 mil vinculados ao aditivo e R$ 13 mil ao contrato original. A pesquisa alcança outubro, último mês com dados disponíveis na consulta.",
+      "O SIM registra R$ 143 mil pagos em 2025. No recorte de 2026, a conciliação entre os pagamentos do SIM/TCE-CE e do Portal da Câmara identificou mais R$ 143 mil, totalizando R$ 286 mil até a consulta de 23/12/2026. Os empenhos de 2026 são de R$ 156 mil (R$ 143 mil vinculados ao aditivo e R$ 13 mil ao contrato original); não se somam aos pagamentos.",
       "Quanto outras câmaras contrataram por mês. Em Acopiara, a assessoria jurídica geral foi contratada por R$ 13 mil mensais. Massapê assinou em 2025 contrato de assessoria e consultoria em direito público por R$ 12.800 ao mês, R$ 200 a menos. Em Forquilha, a prorrogação de setembro de 2025 a junho de 2026 fixou R$ 8.200 mensais por assessoria e consultoria jurídica, R$ 4.800 a menos. A comparação usa o preço mensal pactuado. As frequências de atendimento, as entregas e as despesas previstas em cada contrato podem explicar parte das diferenças.",
       "b) Onde a apuração encontrou o nome do advogado",
       "Em quatro licitações de 2025, a ficha do Tribunal de Contas indica expressamente Jonathas Pinho Cavalcante no campo de responsável pelo parecer técnico jurídico. As mesmas fichas identificam separadamente quem adjudicou e homologou. O registro cadastral comprova a atribuição informada ao TCE. A conclusão jurídica e as ressalvas exigem o parecer assinado, com data e referência de página.",
@@ -4128,9 +4128,9 @@
           "R$ 13 mil no contrato original e R$ 143 mil no primeiro aditivo"
         ],
         [
-          "Janeiro a outubro de 2026",
-          "R$ 130.000,00",
-          "10 pagamentos da assessoria"
+          "2026 — recorte até 23/12",
+          "R$ 143.000,00",
+          "11 pagamentos de R$ 13 mil da assessoria"
         ],
         [
           "Lei Orgânica e Regimento Interno",
@@ -4372,6 +4372,16 @@
         "tipo": "Documento público",
         "titulo": "Câmara de Forquilha · prorrogação da assessoria jurídica e valor mensal",
         "url": "https://www.camaraforquilha.ce.gov.br/contrato/1356"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "Câmara + SIM/TCE-CE: planilha de 76 pagamentos conciliados de cinco credores",
+        "url": "https://acopiaratransparente.com.br/data/pagamentos-juridicos-conciliados-2025-2026.csv"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "PNCP: contrato original 02.03.2025-01",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/1/arquivos/2"
       }
     ],
     "relacionados": [
@@ -4379,7 +4389,7 @@
       "consultorias-camara-acopiara"
     ],
     "materia": {
-      "intro": "Na Câmara presidida por Simone Félix, Jonathas Pinho assessorou as reformas da Lei Orgânica e do Regimento Interno e aparece como responsável jurídico nas fichas de quatro licitações. Seu escritório recebeu R$ 273 mil pela assessoria geral em 2025 e até outubro de 2026. Enquanto isso, Carlos Eduardo Maciel Pereira, que havia atendido a Câmara, foi contratado para quatro secretarias da Prefeitura de Dr. Vilmar.",
+      "intro": "Na Câmara presidida por Simone Félix, Jonathas Pinho assessorou as reformas da Lei Orgânica e do Regimento Interno e aparece como responsável jurídico nas fichas de quatro licitações. Seu escritório recebeu R$ 286 mil pela assessoria geral em 2025 e no recorte de 2026 até 23/12. Enquanto isso, Carlos Eduardo Maciel Pereira, que havia atendido a Câmara, foi contratado para quatro secretarias da Prefeitura de Dr. Vilmar.",
       "problema": "Os pagamentos do Legislativo identificam a assessoria geral. Para saber quanto custaram as duas reformas, é preciso localizar eventual cobrança própria e os atestes mensais. Na Prefeitura, o contrato de Carlos Eduardo abrange atos administrativos de secretarias já atendidas por uma Procuradoria. A justificativa da contratação e os relatórios devem indicar como o trabalho foi dividido.",
       "destino_recursos": {
         "previsto": "Na Câmara, o contrato de assessoria usa recursos de impostos para a manutenção do Legislativo e inclui manifestações jurídicas. Na Prefeitura, o objeto publicado prevê assessoria em direito público e atuação junto a tribunais para quatro secretarias. Os R$ 667 mil são empenhos, compromissos de despesa antes da conferência da execução e do pagamento.",
@@ -4407,7 +4417,7 @@
       ],
       "impactos_editoriais": {
         "populacao": "A orientação jurídica pode definir se o edital permite competição e se o contrato protege o dinheiro público. Publicar quem analisou o processo e as ressalvas feitas ajuda a Câmara a prestar contas de suas próprias compras.",
-        "patrimonio": "O Legislativo pode publicar o que recebeu mês a mês pelos R$ 273 mil pagos ao escritório de Jonathas. A Prefeitura pode abrir os produtos e o aceite das quatro pastas abrangidas pelos R$ 667 mil empenhados ao escritório de Carlos Eduardo e explicar a necessidade da contratação externa."
+        "patrimonio": "O Legislativo pode publicar o que recebeu mês a mês pelos R$ 286 mil pagos ao escritório de Jonathas. A Prefeitura pode abrir os produtos e o aceite das quatro pastas abrangidas pelos R$ 667 mil empenhados ao escritório de Carlos Eduardo e explicar a necessidade da contratação externa."
       },
       "consequencias": "A inexigibilidade é uma forma prevista em lei quando a competição é inviável e os requisitos aplicáveis estão demonstrados. A análise de cada contratação exige a razão da escolha, a justificativa de preço, a prova da especialização e a delimitação do serviço.",
       "tomadas": [
@@ -4497,7 +4507,11 @@
       "f) A folha por grupo e o reajuste dos assessores",
       "Na base do SIM, o total de itens orçamentários da folha foi de R$ 3.238.844,16 em 2024 e R$ 3.245.692,63 em 2025. O Anexo 1 do Relatório de Gestão Fiscal de 2025 confirma os R$ 3.245.692,63 como vencimentos, vantagens e outras despesas variáveis e informa R$ 439.974,41 em obrigações patronais em outra linha. O total dos itens de folha permaneceu quase estável, enquanto os empenhos de assessores parlamentares subiram R$ 126.060,05, cerca de 17,5%.",
       "No recorte do SIM de janeiro a outubro de 2026, os itens orçamentários da folha somaram R$ 2.875.589,13. Esse valor parcial serve para acompanhar o ano. A folha de setembro de 2026 usada para projetar o reajuste tinha 39 assessores parlamentares. A alta de R$ 2.200 para R$ 3.300 acrescentaria R$ 514.800 a 12 salários-base se os 39 cargos permanecessem ocupados durante os 12 meses. A projeção tem vigência a partir de 2027 e é anterior à inclusão de encargos e reflexos.",
-      "Se o repasse de R$ 6,84 milhões for usado como base, os itens de folha identificados em 2025 equivalem a 47,45%, frente ao teto constitucional de 70%. É uma comparação do recorte disponível. O cálculo oficial deve divulgar a composição da folha, o tratamento dos subsídios, o denominador e a memória de cálculo. O indicador de pessoal da Lei de Responsabilidade Fiscal usa uma base diferente."
+      "Se o repasse de R$ 6,84 milhões for usado como base, os itens de folha identificados em 2025 equivalem a 47,45%, frente ao teto constitucional de 70%. É uma comparação do recorte disponível. O cálculo oficial deve divulgar a composição da folha, o tratamento dos subsídios, o denominador e a memória de cálculo. O indicador de pessoal da Lei de Responsabilidade Fiscal usa uma base diferente.",
+      "Atualização de 23/12/2026 — pagamentos conciliados em recortes próprios",
+      "A nova apuração identificou R$ 92.010 pagos pela Câmara à Imperius em 2026 (PCA, planejamento estratégico e vídeo institucional). A mesma empresa recebeu R$ 68.800 da AcopiaraPrev em 2025–2026 por EFD-Reinf. Esses são recortes de pagamentos, não acréscimos automáticos aos empenhos históricos da matéria.",
+      "Em recorte independente, F.O. Santos recebeu R$ 306 mil da Câmara em 2025 e R$ 280.500 em 2026. O SIM identificou ainda R$ 75 mil pagos pela Prefeitura em 2026, em 15 notas sem estorno entre julho e setembro; o mínimo identificado nos recortes é R$ 661.500. O objeto dos cinco contratos da Prefeitura não é comunicação. A consulta mensal apresentou falhas pontuais e a soma não é exaustiva.",
+      "Os quatro escritórios jurídicos receberam R$ 681.900 em 2025–2026 e a consultoria de gestão Amplius R$ 195.840. A reportagem própria identifica objetos, normas e limites das provas. Esses dados podem se sobrepor às notas já contempladas no levantamento de empenhos de 2024–2025, que continua delimitado ao recorte original."
     ],
     "tabelas": [
       [
@@ -4700,6 +4714,43 @@
           "Várzea Alegre",
           "Direito digital e monitoramento em proteção de dados",
           "R$ 10.000 por mês · R$ 120.000"
+        ]
+      ],
+      [
+        [
+          "Recorte pago",
+          "Valor",
+          "Período"
+        ],
+        [
+          "Imperius Câmara",
+          "R$ 92.010",
+          "2026"
+        ],
+        [
+          "Imperius AcopiaraPrev",
+          "R$ 68.800",
+          "2025–2026"
+        ],
+        [
+          "F.O. Santos Câmara",
+          "R$ 586.500",
+          "2025–2026"
+        ],
+        [
+          "F.O. Santos Prefeitura (mínimo)",
+          "R$ 75.000",
+          "2026 até registros consultados"
+        ],
+        [
+          "Quatro sociedades de advocacia",
+          "R$ 681.900",
+          "2025–2026"
+        ],
+        [
+          "Amplius (consultoria)",
+          "R$ 195.840",
+          "2025–2026"
         ]
       ]
     ],
@@ -4908,6 +4959,26 @@
         "tipo": "Documento público",
         "titulo": "Câmara de Várzea Alegre · contrato 001-03.02.2026, preço e quantidade na pág. 2",
         "url": "https://www.camaravarzeaalegre.ce.gov.br/contratos/166/00103.02.2026_2026_0000001.PDF#page=2"
+      },
+      {
+        "tipo": "Reportagem",
+        "titulo": "Nova apuração Imperius e F.O. Santos, pagamentos e objetos",
+        "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/"
+      },
+      {
+        "tipo": "Reportagem",
+        "titulo": "Nova apuração assessorias jurídicas, pagamentos e normas",
+        "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "F.O. Santos: planilha de pagamentos 2025 na Câmara",
+        "url": "https://acopiaratransparente.com.br/data/fo-camara-pagamentos-2025.csv"
+      },
+      {
+        "tipo": "Documento público",
+        "titulo": "F.O. Santos: planilha dos pagamentos da Prefeitura em 2026",
+        "url": "https://acopiaratransparente.com.br/data/fo-prefeitura-pagamentos-2026.csv"
       }
     ],
     "relacionados": [

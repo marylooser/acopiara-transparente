@@ -1,5 +1,1000 @@
 [
   {
+    "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+    "data": "2026-12-23",
+    "titulo": "Câmara pagou R$ 92 mil à Imperius em 2026: contratos de planejamento, vídeo e governança exigem explicações",
+    "subtitulo": "R$ 160.810 em pagamentos à empresa em 2025–2026 na Câmara e AcopiaraPrev. Contratos de planejamento e vídeo exigem comprovação das entregas.",
+    "veiculo": "Câmara Municipal, PNCP, Diário Oficial e TCE-CE",
+    "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&credor_cpf_cnpj=45895498000136&export_parts=1&format=json",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara Municipal",
+      "Licitações",
+      "Transparência",
+      "Fiscalização"
+    ],
+    "fato": "O cruzamento entre os portais de despesas do Legislativo e do Tribunal de Contas identifica R$ 160.810,00 em pagamentos à Imperius pela Câmara e pela previdência municipal em 2025–2026. A contratação, por dispensa, de serviços administrativos próximos e um vídeo de R$ 11.900,00 pago depois da solenidade de dezembro suscitam perguntas sobre planejamento, economicidade, execução e transparência. Os documentos não permitem atribuir todo esse dinheiro à festa.",
+    "numeros": [],
+    "casos": [
+      "consultorias-camara-acopiara",
+      "assessorias-juridicas-camara-acopiara",
+      "reforma-lei-organica-regimento-acopiara"
+    ],
+    "formato_editorial": "reportagem-investigativa",
+    "estrutura_editorial": {
+      "rotulo": "Reportagem investigativa",
+      "grupos": [
+        {
+          "id": "cap-1",
+          "titulo": "O dinheiro público tem destinatário e finalidade",
+          "de": 0,
+          "ate": 2,
+          "quadros": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "cap-2",
+          "titulo": "Contratar planejamento exige planejamento: R$ 162 mil em quatro dispensas simultâneas",
+          "de": 3,
+          "ate": 5,
+          "quadros": [
+            1
+          ]
+        },
+        {
+          "id": "cap-3",
+          "titulo": "O PCA de um mês dobrou no portal",
+          "de": 6,
+          "ate": 8,
+          "quadros": []
+        },
+        {
+          "id": "cap-4",
+          "titulo": "R$ 54.100,00 pagos por planejamento estratégico: cadê o resultado visível?",
+          "de": 9,
+          "ate": 11,
+          "quadros": []
+        },
+        {
+          "id": "cap-5",
+          "titulo": "A Câmara já tinha assessorias contratadas",
+          "de": 12,
+          "ate": 14,
+          "quadros": []
+        },
+        {
+          "id": "cap-6",
+          "titulo": "O vídeo de R$ 11.900,00: comunicação já remunerada",
+          "de": 15,
+          "ate": 17,
+          "quadros": []
+        },
+        {
+          "id": "cap-7",
+          "titulo": "Quem são os fornecedores e o que se sabe de seus vínculos",
+          "de": 18,
+          "ate": 20,
+          "quadros": []
+        },
+        {
+          "id": "cap-8",
+          "titulo": "Prestadores em ambos os Poderes e coincidências comerciais",
+          "de": 21,
+          "ate": 23,
+          "quadros": [
+            3
+          ]
+        },
+        {
+          "id": "cap-9",
+          "titulo": "A previdência municipal também pagou",
+          "de": 24,
+          "ate": 26,
+          "quadros": []
+        },
+        {
+          "id": "cap-10",
+          "titulo": "O que mudou na estimativa da solenidade de 14 de dezembro",
+          "de": 27,
+          "ate": 29,
+          "quadros": [
+            2
+          ]
+        },
+        {
+          "id": "cap-11",
+          "titulo": "Conclusão: documentos, resultados e prestação de contas",
+          "de": 30,
+          "ate": 32,
+          "quadros": []
+        },
+        {
+          "id": "destino-recursos",
+          "titulo": "Para onde deveria ir o dinheiro?",
+          "de": 33,
+          "ate": 35,
+          "quadros": []
+        }
+      ]
+    },
+    "documentos": [
+      {
+        "t": "exportação anual Câmara",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&credor_cpf_cnpj=45895498000136&export_parts=1&format=json"
+      },
+      {
+        "t": "TCE, pagamentos do empenho PCA",
+        "u": "https://api.tce.ce.gov.br/index.php/sim/1_0/notas_pagamentos.json?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&numero_empenho=02060004"
+      },
+      {
+        "t": "TCE, contratos/credor",
+        "u": "https://api.tce.ce.gov.br/index.php/sim/1_0/contratados.json?codigo_municipio=005&numero_documento_negociante=45895498000136"
+      },
+      {
+        "t": "logística",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/32444133-690d-4489-8efa-93d3b753c6aa/detalhe/"
+      },
+      {
+        "t": "riscos",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/98f4eb76-f362-4d5a-ad3c-791483d50f69/detalhe/"
+      },
+      {
+        "t": "governança",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/736ef2cd-33e9-48cb-9030-3760fe353528/detalhe/"
+      },
+      {
+        "t": "PCA",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/80/resumo/"
+      },
+      {
+        "t": "Lei nº 14.133/2021",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "t": "Decreto nº 12.807/2025",
+        "u": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12807.htm"
+      },
+      {
+        "t": "projeto básico PCA",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/anexo-i-projeto-basico_OD4z8VH.pdf"
+      },
+      {
+        "t": "projeto básico",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/ANEXO_I_-_PROJETO_B%C3%81SICO_wv7ICqd.pdf"
+      },
+      {
+        "t": "ficha do contrato",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/88/resumo/"
+      },
+      {
+        "t": "seção oficial",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/transparencia-planos-estrategicos/"
+      },
+      {
+        "t": "exportação",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/transparencia-planos-estrategicos/export/?export_parts=1&format=json"
+      },
+      {
+        "t": "projeto básico Yuri",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/anexo-i-projeto-basico_qeCOt8M.pdf"
+      },
+      {
+        "t": "contrato LAI",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/92/resumo/"
+      },
+      {
+        "t": "liquidações da Câmara, agosto",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2026&mes=08&ocpage=2&ocsspage=2&tab=liquidacoes"
+      },
+      {
+        "t": "exportação F.O. Santos",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&credor_cpf_cnpj=21623908000121&export_parts=1&format=json"
+      },
+      {
+        "t": "TCE comunicação 2023",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/209373/licit/154316"
+      },
+      {
+        "t": "TCE pagamentos da comunicação",
+        "u": "https://api.tce.ce.gov.br/index.php/sim/1_0/notas_pagamentos.json?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&numero_empenho=02030004"
+      },
+      {
+        "t": "sessão oficial",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w"
+      },
+      {
+        "t": "folha ALECE 06/2020",
+        "u": "https://transparencialegado.al.ce.gov.br/arquivos/folha/2020/anexo01.php?mes=junho"
+      },
+      {
+        "t": "Prefeitura de Horizonte",
+        "u": "https://www.horizonte.ce.gov.br/institucional"
+      },
+      {
+        "t": "DOM Horizonte, 27/12/2023, p. 2",
+        "u": "https://horizonte.aexecutivo.com.br/arquivos_download.php?id=344&pg=diariooficial#page=2"
+      },
+      {
+        "t": "DOM Acopiara, 14/06/2024, p. 3",
+        "u": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_102380_2024-06-13_d5e57b9198824f5a77fa151c3efbba53.pdf&m=sigpub.publicacao#page=3"
+      },
+      {
+        "t": "TCE licitação G&T",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/232595/licit/168937"
+      },
+      {
+        "t": "Diário Oficial de 11/06/2026, pp. 1–3",
+        "u": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116846_2026-06-10_20e6505656887498efe6681fdfc519d8.pdf&m=sigpub.publicacao#page=2"
+      },
+      {
+        "t": "TCE, CE-003/2026",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/266237/licit/185704"
+      },
+      {
+        "t": "TCE, pregão Itaitinga",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/263838/licit/184473"
+      },
+      {
+        "t": "fornecedores Russas",
+        "u": "https://camararussas.ce.gov.br/contratos-licitacoes/"
+      },
+      {
+        "t": "contrato livros",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/94/resumo/"
+      },
+      {
+        "t": "matéria original",
+        "u": "https://acopiaratransparente.com.br/noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro/"
+      },
+      {
+        "t": "Exportação anual de despesas da Câmara 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&export_parts=1&format=json"
+      },
+      {
+        "t": "F.O. Santos — planilha dos 36 pagamentos de 2025 na Câmara",
+        "u": "https://acopiaratransparente.com.br/data/fo-camara-pagamentos-2025.csv"
+      },
+      {
+        "t": "F.O. Santos — planilha dos 15 pagamentos do Executivo em 2026",
+        "u": "https://acopiaratransparente.com.br/data/fo-prefeitura-pagamentos-2026.csv"
+      },
+      {
+        "t": "TCE-CE — contratos e alterações locais desde 2015, CNPJ F.O. Santos",
+        "u": "https://api.tce.ce.gov.br/index.php/sim/1_0/contratados.json?codigo_municipio=005&numero_documento_negociante=21623908000121"
+      },
+      {
+        "t": "TCE — pagamentos Câmara 2025, empenho 03030001",
+        "u": "https://api.tce.ce.gov.br/index.php/sim/1_0/notas_pagamentos.json?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&numero_empenho=03030001"
+      },
+      {
+        "t": "TCE — pagamentos Prefeitura 2026, Administração e Finanças",
+        "u": "https://api.tce.ce.gov.br/index.php/sim/1_0/notas_pagamentos.json?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=05&numero_empenho=01060030"
+      },
+      {
+        "t": "TCE — F.O. Santos, marketing audiovisual em Deputado Irapuan Pinheiro, 2023",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/225385/licit/164790"
+      },
+      {
+        "t": "TCE-CE: F.O. Santos, Câmara de Baturité, 2025 — serviços audiovisuais",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/257274/licit/50584"
+      }
+    ],
+    "materia": {
+      "intro": "O cruzamento entre os portais de despesas do Legislativo e do Tribunal de Contas identifica R$ 160.810,00 em pagamentos à Imperius pela Câmara e pela previdência municipal em 2025–2026. A contratação, por dispensa, de serviços administrativos próximos e um vídeo de R$ 11.900,00 pago depois da solenidade de dezembro suscitam perguntas sobre planejamento, economicidade, execução e transparência. Os documentos não permitem atribuir todo esse dinheiro à festa.",
+      "fatos_editoriais": [
+        "A Imperius Assessoria e Consultoria Ltda (CNPJ 45.895.498/0001-36) recebeu pagamentos referente a três objetos no Legislativo de Acopiara em 2026. Não se trata de uma única despesa nem de três pagamentos indistintos: são planejamento de contratações, planejamento estratégico e produção de um vídeo institucional de retrospectiva anual. A distinção é essencial para compreender o destino do dinheiro.",
+        "A exportação de despesas da Câmara registra quatro pagamentos, totalizando R$ 79.010,00. O cruzamento com o TCE acrescenta o pagamento de R$ 13.000,00 realizado em 01/07, associado ao mesmo empenho do plano anual de contratações cujo pagamento de R$ 13.010,00 aparece em agosto. Sem contar o mesmo lançamento duas vezes, são R$ 92.010,00.",
+        "A lacuna entre os dois portais importa: o cidadão que consulta somente a Câmara pode não enxergar toda a despesa efetivamente registrada em outra base oficial. O controle social depende da conciliação entre empenho, liquidação e pagamento; somar as três fases como se fossem despesas independentes inflaria artificialmente o custo.",
+        "Em 18 de maio, a Câmara abriu quatro processos distintos, homologados em 1º e 2 de junho. A logística sustentável custaria R$ 41.000,00; a política de gestão de riscos, R$ 44.000,00; a governança técnico-jurídica, R$ 51.000,00; e o plano anual de contratações, R$ 26.010,00. Os contratos originais somam R$ 162.010,00, valor nominal, não total de pagamentos.",
+        "A Lei nº 14.133/2021 exige, no art. 75, § 1º, a consideração das despesas no exercício da unidade gestora e dos objetos de mesma natureza, entendidos como aqueles do mesmo ramo de atividade. O limite atualizado para serviços e compras em 2026 era R$ 65.492,11 (Decreto nº 12.807/2025). Abertura simultânea não prova fraude; demonstra que as necessidades foram contemporaneamente identificadas. Se os objetos pertenciam ao mesmo ramo e estavam sujeitos ao mesmo limite, separá-los artificialmente para evitar licitação seria ilegal.",
+        "É precisamente por isso que não basta defender cada contrato isoladamente. Os projetos devem mostrar por que os trabalhos são tecnicamente autônomos, por que não era viável uma contratação integrada ou dividida em lotes concorrenciais e como se evitou a remuneração de atividades repetidas. Três contratações administrativas, apartada a assessoria jurídica, alcançam R$ 111.010,00; a classificação jurídica e econômica de seus objetos é decisiva.",
+        "O projeto básico de junho descrevia um serviço específico, com prazo de execução de um mês: diagnosticar a situação, modelar procedimentos, compatibilizar as compras com as necessidades orçamentárias e promover a aprovação e publicidade do plano. O contrato 202606020004 foi assinado em 02/06 por R$ 26.010,00.",
+        "A ficha pública do contrato registra aditivo em 02/07 pelo mesmo valor original, passando a R$ 52.020,00. A remessa ao TCE ainda contém um segundo registro de prorrogação em 03/08. Nenhum desses registros, isoladamente, comprova que os valores adicionais tenham sido efetivamente pagos. A contratação original usa uma regra de prorrogação própria de serviços contínuos, embora o projeto básico descreva uma entrega de escopo e prazo.",
+        "Se o que houve foi simples dilação de prazo para finalizar o mesmo trabalho, isso não justificaria automaticamente duplicar a remuneração; se o que houve foi acréscimo quantitativo unilateral, deve-se examinar o limite do art. 125 da Lei nº 14.133/2021 e a justificativa do novo objeto. O instrumento de aditamento e a entrega do PCA são os dados necessários para determinar qual hipótese corresponde ao ocorrido. Não há base para transformar registros de prazo em acusação conclusiva.",
+        "O contrato 202610080002 de 08/10/2026 prevê diagnóstico institucional, missão, visão, valores, objetivos, mapa estratégico, plano de ações, indicadores e metas, além de apresentação aos servidores e vereadores. A vigência prevista era de três meses. Os registros demonstram pagamentos de R$ 26.450,00 em 19/11 e R$ 27.650,00 em 04/12, completando R$ 54.100,00.",
+        "O problema de transparência é objetivo: a seção própria de planos estratégicos da Câmara e sua exportação sem filtros não apresentavam registros na consulta de 23/12. A ausência de publicação naquele local não prova que o plano não tenha sido entregue. Contudo, torna impossível ao cidadão examinar, naquele canal destinado a isso, as metas e o produto pelo qual se pagou integralmente.",
+        "As duas dispensas originais da Imperius em junho e outubro somam R$ 80.110,00, R$ 14.617,89 acima do limite anual de dispensa aplicável a objetos da mesma natureza. É necessário demonstrar que os campos de planejamento de contratações e gestão estratégica foram classificados corretamente. A questão não é a mera repetição da empresa, mas a possível proximidade material das tarefas, sua previsibilidade e o dever de justificar a modalidade adotada.",
+        "O Legislativo possuía prestadores para atividades jurídicas e para consultoria em gestão pública. Jonathas Pinho Sociedade Individual de Advocacia aparece em pagamentos de R$ 13 mil mensais, enquanto a Amplius Assessoria e Consultoria é identificada em registros de serviços técnicos de assessoria e consultoria em gestão pública. A existência desses contratos não demonstra, por si só, a abrangência de cada atividade.",
+        "O projeto básico de governança de Yuri Oliveira previu diagnóstico dos instrumentos administrativos, orçamentários e de controle, elaboração de minuta de política de governança, capacitação e direção/monitoramento de estratégias e planos. Em outubro, outro contrato jurídico de R$ 54 mil foi celebrado para regulamentação da Lei de Acesso à Informação. Os dois valores nominais somam R$ 105 mil, e não devem ser confundidos com o efetivamente pago.",
+        "A Câmara precisa distinguir a necessidade específica daquilo que já podia exigir de prestadores vigentes ou de sua própria estrutura. O art. 72 da Lei de Licitações exige instrução da contratação direta, inclusive estimativa de despesa, justificativa do preço e razão da escolha. A decisão de mobilizar recursos adicionais não é mera formalidade: deve demonstrar benefício público concreto e ausência de sobreposição onerosa. A análise definitiva requer a comparação integral dos instrumentos.",
+        "O registro de dezembro indica pagamento de R$ 11.900,00 à Imperius por roteiro, captação e edição de vídeo retrospectivo institucional, com depoimentos de vereadores e imagens da nova sede. Empenho e liquidação são de 11/12; o pagamento ocorreu em 21/12. A solenidade ocorreu em 14/12. A proximidade temporal justifica verificar uma possível relação, mas não basta para contabilizar o vídeo como despesa comprovada da cerimônia.",
+        "Durante o mesmo exercício, a F.O. Santos Serviços e Assessoria recebeu R$ 171.600,00 em onze parcelas de R$ 15.600,00 pela assessoria, coordenação e organização de comunicação e imprensa da Câmara. Recebeu ainda R$ 66.000,00 por digitalização e R$ 42.900,00 pela locação de computadores e impressoras. Total identificado em pagamentos de 2026: R$ 280.500,00. Os valores de 2026 não correspondem ao custo da solenidade. Em 2025, o mesmo fornecedor recebeu R$ 306.000 (R$ 187.200 pela comunicação, R$ 72.000 pela digitalização e R$ 46.800 pela locação). No biênio, foram R$ 586.500 pagos pelo Legislativo, segundo a conciliação de 36 notas de pagamento de 2025 e 33 notas de 2026 sem estorno. A atuação comercial no poder público local antecede a atual gestão: o CNPJ aparece no TCE em 33 registros de contratos e alterações desde 2015.",
+        "A pergunta é se produzir um vídeo com captação, edição e depoimentos era obrigação abrangida no contrato de comunicação ou uma necessidade tecnicamente distinta. Sem o termo de referência integral, a conclusão de duplicidade seria prematura. A liquidação concomitante ao empenho também merece exame documental, pois o art. 63 da Lei nº 4.320/1964 pressupõe comprovação do direito do credor, inclusive a efetiva prestação. Publicidade institucional deve ainda respeitar o art. 37, §1º, da Constituição: informar e orientar a sociedade, sem promoção pessoal de autoridades. Como elemento comparativo, em Baturité, em 2025, o TCE identifica contratação da mesma F.O. Santos por R$ 58.800 para gravação audiovisual, tratamento, transmissão e sessões ordinárias, solenes e eventos. Os objetos não são automaticamente iguais e esse registro não prova que a comunicação de Acopiara já incluía a edição do vídeo.",
+        "Wildson Sampaio de Souza assina documentos comerciais da Imperius como representante; registros cadastrais consultados apontam-no como sócio-administrador. A empresa atua em apoio administrativo e atividades secundárias variadas, inclusive gestão e publicidade. A ausência de um CNAE específico de produção audiovisual no cadastro consultado não demonstra, isoladamente, incapacidade técnica; é pertinente examinar o objeto social e os documentos de habilitação e execução.",
+        "Francisco Yuri Silva de Oliveira é o advogado que representa o escritório contratado pela Câmara. A folha histórica oficial da Alece de junho de 2020 registra sua lotação no gabinete do então deputado estadual Nezinho Farias. Nezinho foi eleito prefeito de Horizonte em 2020. Em dezembro de 2023, o escritório de Yuri celebrou contrato de R$ 17 mil com o Gabinete do Prefeito de Horizonte, para apoio jurídico na dissolução/liquidação de empresas municipais. Esses são fatos da trajetória funcional e contratual, não prova de ligação com a atual gestão de Acopiara.",
+        "Os registros históricos de lotação na Alece e contratação em Horizonte documentam a trajetória institucional do profissional. Eles não estabelecem vínculo atual com agentes de Acopiara nem demonstram participação em outros procedimentos locais. O exame da contratação atual deve permanecer nos documentos e nos serviços efetivamente identificados.",
+        "A atual Prefeitura celebrou cinco contratos de R$ 60 mil cada com a F.O. Santos, somando R$ 300 mil contratados. Os extratos 2026.06.01.02 a 2026.06.01.06, publicados em 11/06, identificam as secretarias de Administração e Finanças, Educação, Saúde, Trabalho e Desenvolvimento Social e Infraestrutura. Cada um remunera atividades voltadas à gestão, acompanhamento e fiscalização de contratos. Não são valores pagos nem despesas do Legislativo. O SIM/TCE-CE também registra cinco empenhos de R$ 35 mil cada em 01/06/2026 (R$ 175 mil) e 15 pagamentos de R$ 5 mil, entre julho e setembro, sem estorno, totalizando R$ 75 mil pagos no recorte (R$ 15 mil por secretaria). Somados aos pagamentos da Câmara, os valores identificados chegam a R$ 661.500 no biênio. Não se somam os R$ 300 mil contratados aos R$ 75 mil pagos. A consulta mensal apresentou falhas pontuais; trata-se de mínimo confirmado, não de prova de inexistência de outros pagamentos.",
+        "O processo concorrencial CE-003/2026 abrange seis lotes: os registros do TCE incluem a mesma F.O. Santos (lote III, R$ 300 mil) e Amplius (lote IV, R$ 564 mil), entre outros fornecedores. A Amplius é também prestadora de gestão pública da Câmara. Dois Poderes podem legalmente contratar um mesmo fornecedor. O cruzamento chama atenção para a especialização contratada, os produtos efetivos e a capacidade de fiscalização e autonomia de cada órgão, não para um favorecimento presumido.",
+        "Em Itaitinga, a Imperius e a D.S. Serviços aparecem no mesmo pregão de fevereiro de 2026 para apoio operacional e monitoramento de indicadores de gestão pública: lotes V e VI, R$ 300 mil e R$ 96 mil respectivamente. Em Russas, o cadastro oficial de fornecedores também inclui Imperius, D.S., YML e Amplius. Estar no mesmo mercado ou licitação de lotes diferentes não comprova acordo, amizade, sociedade comum ou irregularidade. A relevância é comparativa: outras instituições agrupam consultorias em licitações por lotes, enquanto Acopiara adotou dispensas contemporâneas cujos escopos precisam ser examinados.",
+        "Em 2024, ainda na gestão anterior, a Imperius recebeu R$ 57.606,50 pela recuperação, expurgo e higienização de acervo documental da AcopiaraPrev. Esse valor não compõe o subtotal de 2025–2026. No ano seguinte, o contrato 2506260001 previu R$ 51.600,00 anuais pela Escrituração Fiscal Digital de Retenções e Outras Informações Fiscais (EFD-Reinf).",
+        "O cruzamento encontrou seis parcelas de R$ 4.300,00 pagas em 2025 e dez em 2026, que totalizam R$ 68.800,00. O serviço é ligado a obrigações fiscais e não à solenidade. Com o pagamento de 2024, o total identificado nos três exercícios, incluindo a Câmara, chega a R$ 218.416,50.",
+        "Em 13/07/2026, aparecem dois empenhos originais de R$ 25.800,00 cada, de números 13070009 e 13070011, vinculados ao mesmo contrato. Os pagamentos observados são de meses diferentes; não há prova de pagamento duplicado. A coincidência contábil exige conciliação das notas, eventuais anulações e competências, pois empenhar duas vezes o mesmo compromisso poderia distorcer a execução orçamentária. A entrega de obrigações fiscais não pode ser deduzida apenas de registros de desembolso.",
+        "A impressão de 18 exemplares da Lei Orgânica e 18 do Regimento Interno custou R$ 20.602,44, ou R$ 10.301,22 por tiragem. A E.T. de Medeiros Ltda, representada por Emanuel Torres de Medeiros, é a contratada. A entrega de ambos os livros a vereadores foi anunciada na transmissão oficial, mas a lista de distribuição integral não se extrai da filmagem.",
+        "O portal registra R$ 2.365,00 em buffet da Y.M.L. Serviços Ltda (Yzallon Martins Lopes), em 09/12, e R$ 11.900,00 em vídeo institucional da Imperius, pago em 21/12. A proximidade da sessão e a finalidade dos serviços justificam examinar sua vinculação com a ocasião. Os dois pagamentos estão confirmados, mas sua imputação à noite não. A Câmara já tinha contratação geral de buffet de R$ 16.354,00 e de equipamentos de som de R$ 55.500,00; não há base para atribuir o valor anual inteiro desses contratos à solenidade.",
+        "A crítica não depende de inflar números. A questão é que as despesas foram pagas com dinheiro público, devem ter finalidade demonstrável, e o cidadão precisa separar o que foi efetivamente entregue e relacionado à solenidade daquilo que foi contratado para a rotina institucional. O contrato anual de som e buffet pode representar estrutura previamente disponível; só a execução específica permite avaliar se era necessário gastar algo adicional.",
+        "A sucessão de contratos de gestão, governança e planejamento revela a necessidade de avaliar a coerência da contratação de assessorias, antes de se pronunciar sobre o mérito de cada fornecedor. Em especial, exige análise do possível fracionamento das demandas previsíveis, da natureza jurídica dos aditivos e da justificativa para pagar novos serviços paralelos aos existentes.",
+        "A legalidade das dispensas depende do enquadramento real e da soma de objetos da mesma natureza no exercício, não dos títulos dados a cada contrato. O fato de uma despesa ser formalmente empenhada e liquidada também não substitui a verificação do objeto. Sobre o vídeo, o conteúdo e o destino devem ser examinados, inclusive para distinguir informação institucional de eventual promoção pessoal.",
+        "O compromisso do controle social é com a prova. O cruzamento de histórico profissional, contratações em diferentes órgãos e coincidências empresariais é um instrumento para identificar perguntas objetivas, não um meio de converter relações institucionais lícitas em imputação de culpa. Os cidadãos têm direito a compreender o custo real, a utilidade e os produtos dos serviços que financiam.",
+        "O orçamento do Legislativo é destinado a custear sua atividade legislativa e administrativa. Os valores constantes desta matéria foram classificados em registros de pagamentos de serviços, sem presumir que todo desembolso represente prejuízo.",
+        "A população é beneficiária do resultado esperado: planejamento das compras, instrumentos efetivos de gestão, assessoria jurídica e fiscalização funcional; no caso do vídeo, informação institucional de interesse público. Cada serviço deve corresponder ao objeto e às condições do instrumento que o contratou.",
+        "Os resultados devem ser avaliados à luz da necessidade, do produto, da documentação de recebimento e do preço. A substituição de um gasto por outra finalidade dependeria da dotação e das regras do orçamento; esta reportagem não transforma valores contratuais ou pagos em recursos livres para outra destinação."
+      ]
+    },
+    "quadros_dados": [
+      {
+        "titulo": "O dinheiro público tem destinatário e finalidade",
+        "linhas": [
+          [
+            "Órgão",
+            "Ano",
+            "Serviço",
+            "Pagamentos identificados"
+          ],
+          [
+            "Câmara",
+            "2026",
+            "Plano de Contratações Anual (PCA)",
+            "R$ 26.010,00"
+          ],
+          [
+            "Câmara",
+            "2026",
+            "Planejamento estratégico",
+            "R$ 54.100,00"
+          ],
+          [
+            "Câmara",
+            "2026",
+            "Vídeo institucional",
+            "R$ 11.900,00"
+          ],
+          [
+            "Subtotal Câmara",
+            "—",
+            "—",
+            "R$ 92.010,00"
+          ],
+          [
+            "AcopiaraPrev",
+            "2025",
+            "EFD-Reinf",
+            "R$ 25.800,00"
+          ],
+          [
+            "AcopiaraPrev",
+            "2026",
+            "EFD-Reinf",
+            "R$ 43.000,00"
+          ],
+          [
+            "Subtotal AcopiaraPrev",
+            "—",
+            "—",
+            "R$ 68.800,00"
+          ],
+          [
+            "Total identificado (2025–2026)",
+            "—",
+            "—",
+            "R$ 160.810,00"
+          ]
+        ]
+      },
+      {
+        "titulo": "Contratar planejamento exige planejamento: R$ 162 mil em quatro dispensas simultâneas",
+        "linhas": [
+          [
+            "Dispensa",
+            "Contratado",
+            "Objeto",
+            "Valor original"
+          ],
+          [
+            "05.26.2026-06",
+            "E.F. de Carvalho",
+            "Logística sustentável",
+            "R$ 41.000,00"
+          ],
+          [
+            "05.26.2026-07",
+            "D.S. Serviços e Assessoria",
+            "Gestão de riscos",
+            "R$ 44.000,00"
+          ],
+          [
+            "05.26.2026-08",
+            "Yuri Oliveira Sociedade Unipessoal de Advocacia",
+            "Governança técnico-jurídica",
+            "R$ 51.000,00"
+          ],
+          [
+            "05.26.2026-09",
+            "Imperius",
+            "PCA",
+            "R$ 26.010,00"
+          ],
+          [
+            "Total",
+            "—",
+            "—",
+            "R$ 162.010,00"
+          ]
+        ]
+      },
+      {
+        "titulo": "O que mudou na estimativa da solenidade de 14 de dezembro",
+        "linhas": [
+          [
+            "Item",
+            "Empresa",
+            "Confirmado para a entrega celebrada",
+            "Valor com associação ao evento a confirmar"
+          ],
+          [
+            "18 livros Lei Orgânica",
+            "E.T. de Medeiros",
+            "R$ 10.301,22",
+            "—"
+          ],
+          [
+            "18 livros Regimento Interno",
+            "E.T. de Medeiros",
+            "R$ 10.301,22",
+            "—"
+          ],
+          [
+            "Buffet registrado em 09/12",
+            "Y.M.L. Serviços",
+            "—",
+            "R$ 2.365,00"
+          ],
+          [
+            "Vídeo institucional, pago em 21/12",
+            "Imperius",
+            "—",
+            "R$ 11.900,00"
+          ],
+          [
+            "Subtotais",
+            "—",
+            "R$ 20.602,44",
+            "R$ 14.265,00"
+          ],
+          [
+            "Soma dos pagamentos selecionados",
+            "—",
+            "R$ 34.867,44",
+            "Não é total comprovado do evento"
+          ]
+        ]
+      },
+      {
+        "titulo": "F.O. Santos — pagamentos identificados; não correspondem à solenidade",
+        "linhas": [
+          [
+            "Recorte / objeto",
+            "2025",
+            "2026",
+            "Total"
+          ],
+          [
+            "Câmara — comunicação",
+            "R$ 187.200",
+            "R$ 171.600",
+            "R$ 358.800"
+          ],
+          [
+            "Câmara — digitalização",
+            "R$ 72.000",
+            "R$ 66.000",
+            "R$ 138.000"
+          ],
+          [
+            "Câmara — locação",
+            "R$ 46.800",
+            "R$ 42.900",
+            "R$ 89.700"
+          ],
+          [
+            "Câmara — subtotal",
+            "R$ 306.000",
+            "R$ 280.500",
+            "R$ 586.500"
+          ],
+          [
+            "Prefeitura — cinco secretarias",
+            "Não apurado",
+            "R$ 75.000",
+            "R$ 75.000 mínimo"
+          ],
+          [
+            "Total mínimo dos recortes",
+            "",
+            "",
+            "R$ 661.500"
+          ]
+        ]
+      },
+      {
+        "titulo": "Quem está envolvido",
+        "linhas": [
+          [
+            "Papel identificado",
+            "Pessoa, empresa ou órgão"
+          ],
+          [
+            "Órgão contratante",
+            "Câmara Municipal de Acopiara"
+          ],
+          [
+            "Presidente da Câmara",
+            "Maria Simone Félix Gurgel Vieira"
+          ],
+          [
+            "Fornecedor de PCA, planejamento e vídeo",
+            "Imperius Assessoria e Consultoria Ltda."
+          ],
+          [
+            "Representante da Imperius em documentos comerciais",
+            "Wildson Sampaio de Souza"
+          ],
+          [
+            "Consultoria jurídica e governança",
+            "Yuri Oliveira Sociedade Unipessoal de Advocacia"
+          ],
+          [
+            "Comunicação e outros serviços",
+            "F.O. Santos Serviços e Assessoria"
+          ],
+          [
+            "Previdência municipal",
+            "AcopiaraPrev"
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/camara-dez2026/imperius-pagamento-21120002.webp",
+        "doc": "Exportação anual da Câmara — campos selecionados",
+        "legenda": "Nota de pagamento nº 21120002, 21/12/2026; NF 30, R$ 11.900.",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&export_parts=1&format=json",
+        "apos": 15
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/simone-felix-perfil.webp",
+        "doc": "Portal oficial da Câmara — galeria parlamentar",
+        "legenda": "Simone Félix, presidente da Câmara no período da apuração. Retrato institucional; não constitui por si prova de irregularidade.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/sigg/public/parlamentar/12/simone_felix.jpg.jpeg.800x800_q85.jpg",
+        "apos": 0
+      }
+    ]
+  },
+  {
+    "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+    "data": "2026-12-23",
+    "titulo": "Quatro escritórios, R$ 681,9 mil e regras que limitam a fiscalização: o que a Câmara de Acopiara contratou?",
+    "subtitulo": "Quatro escritórios receberam R$ 681.900. Com a consultoria Amplius, são R$ 877.740 em pagamentos identificados em 2025–2026. O que consta dos contratos e das normas?",
+    "veiculo": "Câmara Municipal, PNCP, Diário Oficial e TCE-CE",
+    "url": "https://pje-consultapublica-1g.tjce.jus.br/documento?x=25012211232314200000130241725",
+    "cena": "Câmara Municipal",
+    "tags": [
+      "Câmara Municipal",
+      "Licitações",
+      "Transparência",
+      "Fiscalização"
+    ],
+    "fato": "Em 2025 e 2026, a Câmara pagou R$ 681.900 a quatro sociedades de advocacia; somada uma consultoria de gestão pública, o valor chega a R$ 877.740. A reforma que deveria aprimorar as normas internas trouxe dispositivos que restringem a fiscalização e as garantias de defesa e suscitam dúvida de compatibilidade com as normas superiores.",
+    "numeros": [],
+    "casos": [
+      "assessorias-juridicas-camara-acopiara",
+      "consultorias-camara-acopiara",
+      "reforma-lei-organica-regimento-acopiara"
+    ],
+    "formato_editorial": "reportagem-investigativa",
+    "estrutura_editorial": {
+      "rotulo": "Reportagem investigativa",
+      "grupos": [
+        {
+          "id": "cap-1",
+          "titulo": "O tamanho da conta",
+          "de": 0,
+          "ate": 2,
+          "quadros": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "cap-2",
+          "titulo": "Quem foi contratado, quando e para quê",
+          "de": 3,
+          "ate": 5,
+          "quadros": [
+            1
+          ]
+        },
+        {
+          "id": "cap-3",
+          "titulo": "Dois contratos do mesmo escritório no mesmo dia: R$ 85 mil",
+          "de": 6,
+          "ate": 8,
+          "quadros": []
+        },
+        {
+          "id": "cap-4",
+          "titulo": "O Código de Ética custou R$ 55.900 em contratação específica",
+          "de": 9,
+          "ate": 11,
+          "quadros": []
+        },
+        {
+          "id": "cap-5",
+          "titulo": "O que aconteceu com o Regimento: cinco assinaturas viraram nove",
+          "de": 12,
+          "ate": 14,
+          "quadros": []
+        },
+        {
+          "id": "cap-6",
+          "titulo": "Menos testemunhas, menos tempo de defesa",
+          "de": 15,
+          "ate": 17,
+          "quadros": []
+        },
+        {
+          "id": "cap-7",
+          "titulo": "Um projeto básico com prazo de zero meses e uma política de governança de R$ 51 mil",
+          "de": 18,
+          "ate": 20,
+          "quadros": []
+        },
+        {
+          "id": "cap-8",
+          "titulo": "Quanto custa ter assessorias que se sobrepõem?",
+          "de": 21,
+          "ate": 23,
+          "quadros": []
+        },
+        {
+          "id": "cap-9",
+          "titulo": "O Legislativo foi intimado antes de decisão sobre o número de cadeiras",
+          "de": 24,
+          "ate": 26,
+          "quadros": []
+        },
+        {
+          "id": "destino-recursos",
+          "titulo": "Para onde deveria ir o dinheiro?",
+          "de": 27,
+          "ate": 29,
+          "quadros": []
+        }
+      ]
+    },
+    "documentos": [
+      {
+        "t": "despacho de 22/01/2025",
+        "u": "https://pje-consultapublica-1g.tjce.jus.br/documento?x=25012211232314200000130241725"
+      },
+      {
+        "t": "sentença de 22/05/2025",
+        "u": "https://pje-consultapublica-1g.tjce.jus.br/documento?x=25052214041600000000150199837"
+      },
+      {
+        "t": "Contrato original de Jonathas, páginas 1 e 2, cláusulas 3, 4 e 5",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/1/arquivos/2"
+      },
+      {
+        "t": "PNCP, contratos nº 202511180001 e 202511180002",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/10"
+      },
+      {
+        "t": "PNCP, contratos nº 202511180001 e 202511180002",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/11"
+      },
+      {
+        "t": "PNCP, contrato João nº 05.07.2025-02 (retificado em 2026)",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/1"
+      },
+      {
+        "t": "Portal da Câmara",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/"
+      },
+      {
+        "t": "TCE-CE, exemplo de pagamentos por empenho",
+        "u": "https://api.tce.ce.gov.br/index.php/sim/1_0/notas_pagamentos.json?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&numero_empenho=03020003"
+      },
+      {
+        "t": "Contrato do Código de Ética",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/87/resumo/"
+      },
+      {
+        "t": "Resolução 006/2026",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3A48B4E6"
+      },
+      {
+        "t": "Gestão por competências",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/15/arquivos/2"
+      },
+      {
+        "t": "Plano de integridade",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/16/arquivos/2"
+      },
+      {
+        "t": "Governança",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/7/arquivos/2"
+      },
+      {
+        "t": "Código de Ética",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/13/arquivos/2"
+      },
+      {
+        "t": "LAI",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/18/arquivos/2"
+      },
+      {
+        "t": "edital pregão de 2025, lote II LGPD",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/3/arquivos/1"
+      },
+      {
+        "t": "Contrato da regulamentação da LAI",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/92/resumo/"
+      },
+      {
+        "t": "Dispensas de 18/11/2025",
+        "u": "https://pncp.gov.br/app/editais/06748321000155/2025/15"
+      },
+      {
+        "t": "Dispensas de 18/11/2025",
+        "u": "https://pncp.gov.br/app/editais/06748321000155/2025/16"
+      },
+      {
+        "t": "Decreto 12.343/2024",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12343.htm"
+      },
+      {
+        "t": "Lei 14.133/2021",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "t": "Decreto-Lei 201/1967",
+        "u": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0201.htm"
+      },
+      {
+        "t": "Diário da reforma",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/8F5A963D#page=22"
+      },
+      {
+        "t": "STJ, Informativo 379",
+        "u": "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0379#page=6"
+      },
+      {
+        "t": "Consulta pública do PJe TJCE — pesquisa dos processos por CNPJ da Câmara",
+        "u": "https://pje-consultapublica-1g.tjce.jus.br/"
+      },
+      {
+        "t": "Planilha de 76 pagamentos conciliados, 2025–2026",
+        "u": "https://acopiaratransparente.com.br/data/pagamentos-juridicos-conciliados-2025-2026.csv"
+      },
+      {
+        "t": "Diário Oficial — reforma e dispositivos de CPI e defesa",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D"
+      }
+    ],
+    "materia": {
+      "intro": "Em 2025 e 2026, a Câmara pagou R$ 681.900 a quatro sociedades de advocacia; somada uma consultoria de gestão pública, o valor chega a R$ 877.740. A reforma que deveria aprimorar as normas internas trouxe dispositivos que restringem a fiscalização e as garantias de defesa e suscitam dúvida de compatibilidade com as normas superiores.",
+      "fatos_editoriais": [
+        "A Câmara Municipal de Acopiara pagou R$ 288.000 a sociedades de advocacia em 2025 e R$ 393.900 em 2026, totalizando R$ 681.900. O crescimento nominal é de R$ 105.900, ou 36,8%, entre os dois exercícios. Os números identificam quatro CNPJs distintos, não quatro assessores com atribuições necessariamente idênticas.",
+        "Uma quinta empresa, Amplius, não é contabilizada como escritório de advocacia. Ela aparece separadamente porque seu objeto é assessoria e consultoria em gestão pública e porque esse tipo de serviço dialoga com as contratações de governança realizadas pela Câmara. Os cinco CNPJs somados receberam R$ 877.740 nos dois anos.",
+        "Para reproduzir o levantamento, o leitor deve considerar pagamentos, não empenhos e liquidações adicionados entre si. A reportagem conciliou pelo CNPJ do contratado, data e número do pagamento, verificando a correspondência do valor e excluindo registros estornados. A planilha de 76 pagamentos documenta a conta. O resultado não equivale ao custo de todo o pessoal jurídico da Câmara, porque não inclui folha salarial nem remunerações de servidores.",
+        "A contratação não ocorreu de uma única vez. Parte dos objetos vinha de contratos anteriores, parte surgiu de novas despesas em 2025, e outra parte foi acrescentada em 2026. A cronologia importa: revela quais serviços já existiam quando novas necessidades foram justificadas.",
+        "Duas conclusões são possíveis desde já. A primeira é que nem todos os serviços contratados consistiam em defesa judicial: havia trabalhos normativos e de organização administrativa. A segunda é que a sequência de consultorias e assessorias exige uma justificativa material para a contratação de novos objetos: qual era a necessidade distinta e por que os serviços anteriores não poderiam atendê-la?",
+        "A questão central é a eficiência do gasto público, não o simples número de contratados. O art. 37 da Constituição impõe legalidade, moralidade, publicidade e eficiência. Pela Lei 14.133/2021, planejamento, definição da necessidade, fiscalização e comprovação de entregas são elementos diferentes da mera emissão de uma nota fiscal. A existência dos contratos é o ponto de partida; a avaliação exige confrontar seus objetos com resultados.",
+        "Em 18 de novembro de 2025, foram firmados com o mesmo CNPJ dois contratos: R$ 36 mil para assessoria técnica na normativa de gestão por competências e R$ 49 mil para consultoria do Plano de Integridade. Juntos, somam R$ 85 mil e acrescem ao contrato de práticas de gestão firmado em maio do mesmo ano.",
+        "O limite vigente da dispensa por valor para outros serviços em 2025 era R$ 62.725,59, conforme Decreto Federal nº 12.343/2024. A contratação por dispensa deve observar, nos termos do art. 75, § 1º, da Lei 14.133/2021, a soma das despesas da unidade gestora e dos objetos de mesma natureza no exercício financeiro. A soma dos dois contratos supera aquele limite em R$ 22.274,41, caso se confirme que os objetos são de mesma natureza para fins legais.",
+        "Os projetos básicos confirmam que os processos administrativos são 00001.20251031/0001-66 e 00001.20251031/0002-66, ou seja, partem da mesma data-base e seguem numeração consecutiva. O primeiro prevê diagnóstico da estrutura de pessoal e elaboração da minuta da política de competências; o segundo, análise da estrutura, do Regimento, dos controles internos e dos riscos, com elaboração do Plano de Integridade e metas. Ambos incluem produtos normativos e diagnóstico organizacional. A proximidade temática e temporal é um sinal objetivo que justifica a análise conjunta. Não basta a separação formal em dois números de contrato para afastar o risco de fracionamento. Tampouco basta a identidade do fornecedor, isoladamente, para concluir que houve fraude. A reportagem aponta o risco jurídico concretamente e os atos que precisam ser cotejados: planejamento, classificação dos objetos, projetos básicos, justificativas da escolha do procedimento e entregáveis de cada contratação.",
+        "A Câmara contratou Renato Novais em 8 de outubro de 2026 para a elaboração e formalização de seu Código de Ética. O contrato nº 202610080001 tem valor registrado de R$ 55.900, pagos no exercício segundo a conciliação dos registros.",
+        "Em 3 de dezembro de 2026, o Diário Oficial publicou a Resolução 006/2026, instituindo o Código de Ética e Disciplina Parlamentar. A norma é um resultado institucional identificável relacionado ao objeto contratado. A publicação, por si só, não individualiza quem redigiu cada dispositivo nem constitui prova autônoma de toda a prestação do serviço.",
+        "O projeto básico inclui diagnóstico legislativo, reunião com setores, minuta de resolução, texto completo e eventual proposta de ajuste regimental. Exclui expressamente representação ou defesa em casos disciplinares concretos e não substitui parecer obrigatório ou deliberação do Plenário. O valor deve ser examinado à luz do escopo contratado, do estudo técnico, dos pareceres, da metodologia adotada e dos atos legislativos resultantes. É legítimo perguntar por que a elaboração de um código exigiu uma contratação separada de quase R$ 56 mil, quando já existiam assessoria jurídica e consultorias de gestão. A resposta documental precisa demonstrar a especialidade ou a necessidade que as diferenciava.",
+        "A reforma legislativa publicada no Diário Oficial nº 4.062, de 29 de setembro de 2026, identifica nominalmente Jonathas Pinho Cavalcante como assessor da revisão da Lei Orgânica e como assessor técnico na revisão do Regimento Interno. Essa atribuição específica está no documento oficial; não é uma responsabilidade que possa ser automaticamente transferida a todos os demais fornecedores.",
+        "O art. 79 do novo Regimento exige dois terços dos membros para constituição de uma comissão parlamentar de inquérito. Em uma Câmara de 13 vereadores, isso representa nove assinaturas. A exigência diverge do quórum de um terço, cinco vereadores, preservado em outros dispositivos da própria legislação local. Também está em tensão com o art. 58, § 3º, da Constituição, que protege o direito de investigação de uma minoria parlamentar.",
+        "O Superior Tribunal de Justiça enfrentou a questão no âmbito municipal no RMS 23.618/AM, julgado em 2 de dezembro de 2008. O entendimento protege a instalação de CPI quando satisfeitos os requisitos aplicáveis, sem transformar a vontade da maioria em condição adicional. A discrepância não é mero erro editorial: ela muda quem consegue fiscalizar o poder público. A reportagem anterior detalha a comparação: https://acopiaratransparente.com.br/noticia/cpi-acopiara-cinco-nove-assinaturas/.",
+        "Há outra mudança que merece escrutínio. O art. 230 do Regimento novo limita a defesa, no procedimento de cassação, a seis testemunhas e uma hora de sustentação oral. Já o Decreto-Lei 201/1967, art. 5º, III e V, prevê até dez testemunhas e duas horas de defesa oral.",
+        "A Câmara pode disciplinar sua organização interna, mas a competência regulamentar não autoriza a redução de garantias estabelecidas em norma federal que rege o processo de cassação de prefeito. A comparação revela divergência normativa concreta, com consequências potenciais para a validade de um futuro procedimento sancionador.",
+        "O contraste fica ainda mais relevante porque os textos de Piquet Carneiro e Deputado Irapuan Pinheiro, de 2024, apresentam formulações semelhantes nos dispositivos de CPI e cassação, mas preservam limites que foram reduzidos em Acopiara. Isso documenta uma matriz textual comparável; não demonstra, por si, quem copiou quem ou por qual motivo. A questão é o resultado normativo, que pode ser lido e comparado por qualquer cidadão.",
+        "O contrato de Yuri Oliveira, de 2 de junho de 2026, prevê governança e controle de instrumentos de gestão. O projeto básico (dispensa 05.26.2026-08) especifica diagnóstico dos instrumentos de controle e orçamento, minuta de ato que institua a política de governança, capacitação dos agentes públicos e acompanhamento das estratégias institucionais.",
+        "O item 5.1.1 do projeto básico registra literalmente prazo de execução de “00 meses”. Já o registro do contrato no PNCP informa vigência entre 02/06/2026 e 02/06/2027. Os R$ 51 mil foram pagos em duas parcelas de R$ 25.500, em 14 de julho e 5 de agosto de 2026. O prazo mal preenchido é um defeito material do documento que dificulta o controle das etapas e dos resultados; a vigência anual, por si só, não significa que os serviços deveriam ser pagos mensalmente nem implica pagamento indevido.",
+        "Em outubro, outro contrato de R$ 54 mil com o mesmo escritório previu a regulamentação da Lei de Acesso à Informação: levantamento de necessidades, minuta do ato, procedimentos de atendimento, orientação sobre o portal, suporte à implantação e relatório final. A aferição da execução deve distinguir cada item e seu prazo, em vez de considerar a publicação de qualquer ato como prova de todos os serviços.",
+        "O contrato de assessoria jurídica geral não começou com a reforma: foi celebrado em 3 de fevereiro de 2025, por inexigibilidade nº 001/2025-INX. O instrumento assinado prevê R$ 13 mil mensais, R$ 156 mil em 12 meses, e sua cláusula quarta especifica acompanhamento de processos judiciais de primeira e segunda instâncias e tribunais superiores, elaboração de defesas e recursos (inclusive administrativos), participação em audiências, sessões legislativas e reuniões, além de pareceres e relatórios. A cláusula 5.1.4 atribui responsabilidade pelo acompanhamento das causas em que o contratado seja constituído procurador. Na ação popular 3002615-06.2025.8.06.0029, em 30/06/2025, a Câmara apresentou contestação assinada por Jonathas (ID 162702560). Houve também petição posterior em 18/12/2025 (ID 187777434). A busca pública pelo CNPJ da Câmara identificou cinco processos, dois iniciados em 2025–2026; houve manifestação identificada nos dois (inclusive no mandado de segurança 3001695-32.2025.8.06.0029, informações ID 149707323). O levantamento não comprova uma omissão judicial generalizada nem atribui falta de defesa. A Câmara já dispunha, assim, de serviço especializado antes da abertura de novas contratações de gestão, integridade, governança, transparência e ética. A mera coexistência dos contratos não comprova duplicidade.",
+        "O encadeamento dos objetos evidencia uma pergunta que o controle externo precisa enfrentar com dados: que capacidade adicional foi contratada em cada momento e como o gestor demonstrou que não havia sobreposição? O art. 18 da Lei 14.133/2021 exige planejamento e justificativa da necessidade; o art. 117 prevê acompanhamento e fiscalização da execução contratual. A comprovação de um produto final não encerra a verificação do preço, do escopo ou da necessidade.",
+        "Uma Câmara que contrata serviços especializados deve ser capaz de demonstrar resultados compatíveis com os valores pagos. A crítica não decorre do fato de ter assessoria, mas do contraste entre os recursos despendidos e as incompatibilidades normativas concretamente identificadas. A conta de R$ 877.740 merece ser lida juntamente com o texto que saiu da revisão: o quórum da CPI e as garantias de defesa são exemplos em que a qualidade do resultado importa diretamente à população.",
+        "A ação civil pública 3000579-25.2024.8.06.0029 foi ajuizada em abril de 2024. Em 22/01/2025, o despacho ID 132962107 intimou pessoalmente a Câmara, pela Presidência, a informar em dez dias se a Lei Orgânica fora alterada. O mandado foi expedido em 11/02 e entregue em 17/02/2025, quando já vigorava a contratação de assessoria jurídica iniciada em 03/02.",
+        "O histórico público registra dois decursos em 06/03/2025 e depois uma petição juntada em 18/03, sem identificação pública de autoria. A sentença de 22/05/2025 (ID 153494392) consignou que Câmara e Município, citados, deixaram passar o prazo de contestação (os decursos originais da Câmara foram em 09/07 e 16/07/2024, e o do Município em 10/07/2024), e determinou a adequação de 15 para 13 cadeiras na legislatura 2025–2028, declarando inconstitucional dispositivo da antiga Lei Orgânica.",
+        "O caso documenta um problema de resposta institucional, mas não permite atribuir a ausência de contestação ao escritório atual: o ajuizamento antecede a contratação e a posterior intimação era destinada à Presidência. Já durante a contratação de 2025, o histórico também registra decurso em 01/07/2025, após sentença. O registro da petição posterior impede concluir inexistência de qualquer atuação. Nenhum desses elementos identifica pessoalmente quem deixou de agir. O processo não se inclui na contagem dos ajuizados em 2025–2026.",
+        "O orçamento do Legislativo é destinado a custear sua atividade legislativa e administrativa. Os valores constantes desta matéria foram classificados em registros de pagamentos de serviços, sem presumir que todo desembolso represente prejuízo.",
+        "A população é beneficiária do resultado esperado: planejamento das compras, instrumentos efetivos de gestão, assessoria jurídica e fiscalização funcional; no caso do vídeo, informação institucional de interesse público. Cada serviço deve corresponder ao objeto e às condições do instrumento que o contratou.",
+        "Os resultados devem ser avaliados à luz da necessidade, do produto, da documentação de recebimento e do preço. A substituição de um gasto por outra finalidade dependeria da dotação e das regras do orçamento; esta reportagem não transforma valores contratuais ou pagos em recursos livres para outra destinação."
+      ]
+    },
+    "quadros_dados": [
+      {
+        "titulo": "O tamanho da conta",
+        "linhas": [
+          [
+            "Sociedade contratada",
+            "2025",
+            "2026",
+            "Total pago"
+          ],
+          [
+            "Jonathas Pinho Sociedade Individual de Advocacia",
+            "R$ 143.000",
+            "R$ 143.000",
+            "R$ 286.000"
+          ],
+          [
+            "Rodrigues & Rocha Advogados Associados / João Orleans (mesmo CNPJ)",
+            "R$ 145.000",
+            "R$ 90.000",
+            "R$ 235.000"
+          ],
+          [
+            "Yuri Oliveira Sociedade Unipessoal de Advocacia",
+            "—",
+            "R$ 105.000",
+            "R$ 105.000"
+          ],
+          [
+            "Renato Novais Sociedade Individual de Advocacia",
+            "—",
+            "R$ 55.900",
+            "R$ 55.900"
+          ],
+          [
+            "Subtotal: sociedades de advocacia",
+            "R$ 288.000",
+            "R$ 393.900",
+            "R$ 681.900"
+          ],
+          [
+            "Amplius Assessoria e Consultoria Ltda. (gestão pública)",
+            "R$ 97.920",
+            "R$ 97.920",
+            "R$ 195.840"
+          ],
+          [
+            "Total dos cinco CNPJs",
+            "R$ 385.920",
+            "R$ 491.820",
+            "R$ 877.740"
+          ]
+        ]
+      },
+      {
+        "titulo": "Quem foi contratado, quando e para quê",
+        "linhas": [
+          [
+            "Data do contrato ou aditivo",
+            "Contratado",
+            "Objeto registrado",
+            "Identificação"
+          ],
+          [
+            "06/03/2023; aditivos de 2025 e 2026",
+            "Amplius",
+            "Consultoria técnica em gestão pública",
+            "01.26.01/2023-2"
+          ],
+          [
+            "03/02/2025; primeiro aditivo empenhado em 02/02/2026",
+            "Jonathas Pinho",
+            "Assessoria jurídica geral do Legislativo",
+            "02.03.2025-01"
+          ],
+          [
+            "07/05/2025; aditivo 07/05/2026",
+            "Rodrigues & Rocha / João Orleans",
+            "Práticas eficientes de gestão; PNCP especifica governança, compliance e proteção de dados",
+            "05.07.2025-02"
+          ],
+          [
+            "18/11/2025",
+            "Rodrigues & Rocha / João Orleans",
+            "Normatização da gestão por competências",
+            "202511180001"
+          ],
+          [
+            "18/11/2025",
+            "Rodrigues & Rocha / João Orleans",
+            "Elaboração do plano de integridade",
+            "202511180002"
+          ],
+          [
+            "02/06/2026",
+            "Yuri Oliveira",
+            "Governança e controle dos instrumentos de gestão",
+            "202606020003"
+          ],
+          [
+            "08/10/2026",
+            "Renato Novais",
+            "Elaboração e formalização do Código de Ética",
+            "202610080001"
+          ],
+          [
+            "15/10/2026",
+            "Yuri Oliveira",
+            "Regulamentação da Lei de Acesso à Informação",
+            "202610150002"
+          ]
+        ]
+      },
+      {
+        "titulo": "Quem está envolvido",
+        "linhas": [
+          [
+            "Papel identificado",
+            "Pessoa, empresa ou órgão"
+          ],
+          [
+            "Órgão contratante",
+            "Câmara Municipal de Acopiara"
+          ],
+          [
+            "Presidente da Câmara",
+            "Maria Simone Félix Gurgel Vieira"
+          ],
+          [
+            "Assessoria jurídica geral",
+            "Jonathas Pinho Sociedade Individual de Advocacia"
+          ],
+          [
+            "Normatização e Plano de Integridade",
+            "Rodrigues & Rocha / João Orleans (mesmo CNPJ)"
+          ],
+          [
+            "Governança e regulamentação da LAI",
+            "Yuri Oliveira Sociedade Unipessoal de Advocacia"
+          ],
+          [
+            "Código de Ética",
+            "Renato Novais Sociedade Individual de Advocacia"
+          ],
+          [
+            "Assessoria de gestão pública",
+            "Amplius Assessoria e Consultoria Ltda."
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/camara-dez2026/jonathas-clausulas-4.webp",
+        "doc": "PNCP — contrato original; síntese de cláusulas selecionadas",
+        "legenda": "Objeto inclui atuação judicial, pareceres e apoio às sessões. Confira a redação integral no contrato.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/1/arquivos/2",
+        "apos": 21
+      },
+      {
+        "img": "/img/recortes/reforma-camara-2026/regimento-novo.png",
+        "doc": "Regimento Interno — Diário Oficial 4.062 de 29/09/2026",
+        "legenda": "Regimento reformado: art. 79 estabelece quórum de dois terços.",
+        "url": "https://www.diariomunicipal.com.br/aprece/materia/8F5A963D",
+        "apos": 12
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/jonathas-pinho-perfil.webp",
+        "doc": "Retrato do perfil profissional público; crédito: imagem publicada pelo titular do perfil",
+        "legenda": "Jonathas Pinho Cavalcante, assessor jurídico identificado no Diário Oficial da reforma. Foto de perfil, não constitui prova de irregularidade.",
+        "url": "https://ugc.production.linktr.ee/ad13562a-b780-4424-9a38-8526f2e9418c_166-Thiago-Ferreira.jpeg?io=true&size=avatar-v3_0",
+        "apos": 12
+      }
+    ]
+  },
+  {
     "id": "equipamentos-hospitalares-compra-locacao-2026",
     "data": "2026-12-22",
     "veiculo": "PNCP, Portal de Compras e Diário Oficial",
@@ -1065,7 +2060,7 @@
     "id": "quanto-custou-solenidade-camara-acopiara-14-dezembro",
     "data": "2026-12-20",
     "titulo": "Quanto custou a solenidade de 14 de dezembro da Câmara de Acopiara?",
-    "subtitulo": "Livros (E. T. de Medeiros): R$ 20.602,44. Com buffet (Y.M.L. Serviços Ltda.) e som (R.N.L. Costa), os contratos somam R$ 92.456,44. A Câmara pagou R$ 2.365 à Y.M.L. antes da sessão. Quanto se gastou na noite das homenagens?",
+    "subtitulo": "Livros pagos em 21/12: R$ 20.602,44. Buffet (R$ 2.365) e vídeo (R$ 11.900) foram pagos, mas não há comprovação do vínculo ao evento. Soma parcial condicional de R$ 34.867,44.",
     "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
     "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w",
     "cena": "Câmara Municipal",
@@ -1074,7 +2069,7 @@
       "Solenidade",
       "Transparência"
     ],
-    "fato": "Ainda não é possível calcular o custo da solenidade. A última despesa lançada no recorte consultado é de 9 de dezembro. O valor do buffet está documentado, mas a referência à nota no portal não identifica o evento atendido.",
+    "fato": "O portal confirma R$ 20.602,44 pagos pela impressão dos livros apresentados na sessão. Dois pagamentos adicionais, R$ 14.265,00 no total, merecem apuração, mas os registros não identificam ambos como despesas específicas da solenidade. O custo integral permanece indeterminado.",
     "numeros": [],
     "casos": [
       "reforma-lei-organica-regimento-acopiara"
@@ -1089,7 +2084,8 @@
           "de": 0,
           "ate": 2,
           "quadros": [
-            0
+            0,
+            2
           ]
         },
         {
@@ -1415,22 +2411,30 @@
       {
         "t": "Contrato assinado dos livros, tabela da p. 2",
         "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/20/arquivos/2#page=2"
+      },
+      {
+        "t": "Câmara — exportação anual de despesas, pagamento dos livros 21120008 e vídeo 21120002",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&export_parts=1&format=json"
+      },
+      {
+        "t": "Apuração da Imperius e dos contratos de planejamento e audiovisual",
+        "u": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/"
       }
     ],
     "materia": {
-      "intro": "Os três contratos analisados somam R$ 92.456,44. Desse universo, R$ 20.602,44 correspondem à impressão dos livros apresentados na sessão; R$ 71.854,00 são contratos gerais de buffet e som, cuja relação específica com 14 de dezembro ainda precisa ser esclarecida.",
+      "intro": "O portal confirma R$ 20.602,44 pagos pela impressão dos livros apresentados na sessão. Dois pagamentos adicionais, R$ 14.265,00 no total, merecem apuração, mas os registros não identificam ambos como despesas específicas da solenidade. O custo integral permanece indeterminado.",
       "fatos_editoriais": [
-        "A impressão dos 36 livros apresentados na sessão foi contratada por R$ 20.602,44: 18 exemplares da Lei Orgânica e 18 do Regimento Interno, a R$ 572,29 cada. Esse é o valor contratual documentalmente associado à entrega, não um pagamento comprovado.",
+        "A impressão dos 36 livros apresentados na sessão foi contratada e paga por R$ 20.602,44: 18 exemplares da Lei Orgânica e 18 do Regimento Interno, a R$ 572,29 cada. O pagamento nº 21120008 de 21/12/2026, para E. T. de Medeiros Ltda., menciona a NF 250, competência 12/2026.",
         "Os contratos gerais de buffet (R$ 16.354) e de sonorização (R$ 55.500) somam R$ 71.854. O primeiro estava vigente no dia 14 e prevê fornecimento sob demanda; o segundo compreende equipamentos da própria Câmara e sua instalação, contratados antes da sessão. São considerados na apuração para investigar eventual utilização na solenidade, não como despesas específicas já comprovadas.",
-        "O valor nominal dos três contratos é R$ 92.456,44. A NF 687, citada em pagamento de R$ 2.365 em 9 de dezembro, refere-se ao contrato geral de buffet e não deve ser somada novamente a ele. Se todo esse pagamento for atribuído à sessão, a soma parcial da impressão com o buffet será R$ 22.967,44. Nenhuma dessas somas equivale ao custo integral comprovado da noite.",
+        "O valor nominal dos três contratos investigados inicialmente (impressão, buffet e som) é R$ 92.456,44. A NF 687, citada em pagamento de R$ 2.365 em 9 de dezembro, pertence ao contrato geral de buffet e não deve ser somada novamente ao seu valor contratual. Em 21/12 apareceu também o pagamento de R$ 11.900 à Imperius por vídeo institucional de retrospectiva. Os três pagamentos selecionados somam R$ 34.867,44. Como os vínculos do vídeo e do buffet com a solenidade não foram demonstrados, esse não é o custo comprovado da noite.",
         "A Câmara Municipal de Acopiara transmitiu em 14 de dezembro a entrega de comendas, títulos de cidadão e exemplares das duas normas que acabara de reformar. O público pode acompanhar a abertura, ouvir os hinos e localizar as homenagens. Na prestação de contas há um caminho bem menos direto. A pesquisa por despesas de dezembro devolve pagamentos de buffet, material e outras atividades da Casa. O que não aparece nos registros examinados é a ligação entre uma entrega identificada e o valor correspondente àquela noite.",
-        "Quanto custou a sessão? Ainda não é possível calcular. Essa resposta tem duas razões independentes. A última data de lançamento encontrada na exportação municipal é 9 de dezembro, cinco dias antes da solenidade. E mesmo uma despesa registrada depois do evento, se descrita apenas como serviço do mês, não resolveria a questão. É preciso saber o que foi solicitado para o dia 14, o que a Câmara recebeu, o que já estava à disposição da Casa e quanto custou o fornecimento efetivamente associado à sessão.",
+        "Quanto custou a sessão? Ainda não é possível calcular. Essa resposta tem duas razões independentes. Na consulta inicial de 20/12, a última data de lançamento encontrada na exportação municipal era 9 de dezembro. A atualização de 23/12 confirmou pagamentos de livros e do vídeo em 21/12. E mesmo uma despesa registrada depois do evento, se descrita apenas como serviço do mês, não resolveria a questão. É preciso saber o que foi solicitado para o dia 14, o que a Câmara recebeu, o que já estava à disposição da Casa e quanto custou o fornecimento efetivamente associado à sessão.",
         "Aos quatro minutos da transmissão, o cerimonial anuncia as comendas e os títulos. Aos 13 minutos, a presidência declara aberta a sessão solene. Aos 18min33, o anúncio passa para a entrega da Lei Orgânica e do Regimento Interno. Esses três momentos fixam o objeto da apuração. A edição dos livros tem contrato próprio. As honrarias podem ter sido produzidas em outro momento. A operação da sessão pode combinar trabalho de servidores com algum fornecimento externo. Será necessário identificar cada atividade antes de lhe atribuir um preço.",
         "Há interesse público tanto na realização de uma cerimônia de reconhecimento quanto na possibilidade de conhecer seu custo. A própria Câmara disponibilizou o registro que permite rever o que aconteceu. Uma prestação de contas de alcance semelhante permitiria ao leitor seguir uma segunda sequência: quem requisitou, com que finalidade, por qual instrumento, em que quantidade e com qual atesto. Sem essa ligação, qualquer total preciso seria mais categórico que os documentos que o sustentam.",
         "A primeira pista setorial antecede dezembro em três meses. Em 9 de setembro foi assinado o contrato 202609090001 para buffet conforme a demanda da Câmara. O registro federal informa vigência até 7 de janeiro de 2027. O dia 14 está dentro desse período. Isso torna pertinente examinar as requisições do contrato, mas não permite concluir que houve buffet na sessão. Entre um serviço disponível e um serviço prestado há pelo menos uma decisão de pedir e uma entrega a demonstrar.",
         "Em 14 de outubro, a Câmara assinou o contrato 202610140002 para equipamentos e materiais de sonorização. Em 7 de dezembro, assinou a compra dos 36 exemplares da Lei Orgânica e do Regimento. No mesmo dia 7 consta uma liquidação de R$ 2.365 relativa ao serviço de buffet; no dia 9 aparece um pagamento desse valor ao mesmo credor. O que aproxima essas duas últimas linhas entre si é mais forte que o que aproxima qualquer delas da sessão: fornecedor, objeto geral, valor e sequência financeira. Nenhuma traz o dia 14 como data de realização do serviço.",
         "O ato público ocorreu no dia 14. A postagem institucional que reúne imagens das homenagens é do dia 17. Uma data serve para procurar ordens de execução, escalas, montagem e recebimento. A outra identifica a publicação de um produto de comunicação. Quem pesquisar apenas pagamentos do dia 17 pode perder uma produção feita antes, uma despesa faturada no fim do mês ou trabalho realizado internamente. Quem pesquisar apenas o dia 14 também pode perder uma encomenda de placas feita com antecedência.",
-        "A consulta de 20 de dezembro fornece a data em que se fez o exame, não a promessa de que todos os registros até o dia 20 estavam publicados. O arquivo deve ser lido pelo seu próprio conteúdo. A maior data encontrada nele era 9 de dezembro. Repetida a exportação filtrada, os pagamentos continuaram em 18 linhas, e a exportação conjunta voltou a mostrar 36 entradas. A diferença entre essas duas contagens decorre da seleção das etapas. Não surgiram, nessa nova leitura, lançamentos posteriores que alterassem a conclusão.",
+        "A consulta de 20 de dezembro fornece a data em que se fez o exame, não a promessa de que todos os registros até o dia 20 estavam publicados. O arquivo deve ser lido pelo seu próprio conteúdo. A maior data encontrada nele era 9 de dezembro. Repetida a exportação filtrada, os pagamentos continuaram em 18 linhas, e a exportação conjunta voltou a mostrar 36 entradas. A diferença entre essas duas contagens decorre da seleção das etapas. Na atualização de 23/12, foram identificados os pagamentos de 21/12 dos livros e do vídeo, com as referências indicadas no quadro inicial.",
         "O portal de transparência da Câmara oferece abas e exportações. Para repetir o levantamento, procure as despesas do Legislativo, selecione exercício de 2026 e mês de dezembro, exporte o JSON e guarde a URL, os filtros e a data da consulta. No arquivo conjunto, conte o campo Etapa. A composição encontrada foi de dois empenhos, três registros identificados como EXT, 13 liquidações e 18 pagamentos. Confira separadamente o maior valor do campo Data. Abrir a aba de pagamentos e encontrar apenas 18 linhas é compatível com esse resultado.",
         "Existe um teste simples para saber por que a lista não pode ser somada: o identificador 04120001 aparece mais de uma vez. Em uma linha é um empenho de R$ 2.056,70 para material de expediente. Em outra, é um pagamento de R$ 24.950 com referência a uma nota fiscal. O número isolado não identifica de maneira única uma operação em todas as etapas. É preciso conservar pelo menos etapa, unidade, data, credor e identificador. Para uma conciliação conclusiva, deve-se ainda procurar a referência cruzada ao empenho e à nota correspondentes.",
         "O arquivo contém, entre outros objetos, tarifas de água e esgoto dos prédios do Legislativo, obrigações patronais e retenções de folha. A liquidação 202612102, em 9 de dezembro, registra R$ 287,48 de tarifas. O histórico descreve os prédios e o exercício financeiro. Mesmo admitindo que uma cerimônia utilize água, esse registro anterior não mede o consumo do encontro. O exemplo ajuda a perceber o problema de procurar a conta de uma noite em um arquivo que cobre toda a operação da instituição.",
@@ -1492,10 +2496,10 @@
         "Ao setor de compras e à unidade que organizou a sessão cabem perguntas delimitadas. Quais requisições identificam a solenidade de 14 de dezembro? Houve ordem de buffet para esse dia? Se houve, quais itens foram pedidos, qual foi o local de entrega, qual documento atesta a quantidade e qual nota os faturou? A NF 687 refere-se a qual data de serviço? Uma resposta acompanhada da ordem e do atesto esclareceria a pista de R$ 2.365 com muito mais precisão que uma declaração genérica sobre os serviços prestados em dezembro.",
         "À administração do prédio e à comunicação interessa perguntar quais recursos próprios foram utilizados e quais serviços extraordinários foram autorizados. O som empregado era da Câmara, alugado ou composto pelos dois? Quem foi designado para operar e transmitir? A edição da postagem do dia 17 foi feita pela equipe interna ou entregue por prestador? Para as homenagens, quais atos autorizam cada modalidade de distinção e de que estoque ou contratação vieram os objetos entregues? As informações podem ser acompanhadas de relação por item, sem exposição de dados pessoais de convidados ou homenageados.",
         "À contabilidade cabe indicar empenho, liquidação, pagamento ou saldo a pagar para as entregas identificadas pela unidade organizadora. Se a resposta for que nenhuma contratação foi aberta exclusivamente para o evento, ainda importa esclarecer eventual consumo de contratos gerais. Se a Câmara informar que a estrutura foi integralmente interna, o leitor poderá verificar a afirmação pelas requisições, escalas e saídas de material. A existência de um compromisso com o buffet, de equipamento no patrimônio ou de um contrato de livros nunca substitui essa conciliação.",
-        "Por enquanto, a resposta à pergunta do título continua aberta. O registro oficial confirma a solenidade, identifica as homenagens e permite localizar o anúncio dos livros. O portal financeiro confirma os lançamentos consultados até 9 de dezembro. Os contratos confirmam condições de fornecimento para finalidades distintas. Nenhuma dessas provas, isoladamente ou somada às outras pelo valor de capa, demonstra quanto custou o dia 14. O documento que mudaria a conclusão é uma relação de entregas com vínculo demonstrado à sessão e seus respectivos valores, com indicação separada do que foi realizado com recursos já disponíveis.",
-        "A planilha no início da matéria consolida os três contratos em R$ 92.456,44, com R$ 20.602,44 documentados para a impressão e R$ 71.854 relativos a dois contratos gerais. A parcela efetivamente ligada à solenidade permanece a confirmar. Essa soma nominal não é um total pago pelo evento.",
+        "Por enquanto, a resposta à pergunta do título continua aberta. O registro oficial confirma a solenidade, identifica as homenagens e permite localizar o anúncio dos livros. A primeira consulta alcançava 9 de dezembro. A consulta atualizada confirma os pagamentos de 21/12 dos livros e do vídeo. Os contratos confirmam condições de fornecimento para finalidades distintas. Nenhuma dessas provas, isoladamente ou somada às outras pelo valor de capa, demonstra quanto custou o dia 14. O documento que mudaria a conclusão é uma relação de entregas com vínculo demonstrado à sessão e seus respectivos valores, com indicação separada do que foi realizado com recursos já disponíveis.",
+        "A planilha no início da matéria separa os R$ 20.602,44 comprovadamente pagos pelos livros e os R$ 14.265 de pagamentos cuja relação específica com a solenidade depende de prova. A soma contratual dos três instrumentos originalmente analisados permanece R$ 92.456,44 (inclui os objetos gerais de buffet e som, sem imputação integral à noite).",
         "O portal da Câmara registra R$ 2.365 pagos em 9 de dezembro, com referência à nota fiscal 687 e à dispensa do contrato geral da Y.M.L. Serviços. Esse pagamento não se soma aos R$ 16.354 contratados como se fosse outra contratação. A despesa é real, mas os registros públicos consultados não identificam qual evento recebeu o buffet. Na página da dispensa no PNCP aparecem o aviso, o projeto básico e a minuta do contrato. Esses anexos não atestam o fornecimento no dia 14.",
-        "Em uma conta que reúne itens de naturezas diferentes, há R$ 20.602,44 contratados para os 36 volumes da Lei Orgânica e do Regimento, apresentados na sessão, e mais R$ 2.365 já pagos por buffet, cujo vínculo com a sessão ainda precisa ser demonstrado. Se o vínculo for confirmado, a soma desses dois registros será de R$ 22.967,44. É um cenário parcial, não o total da solenidade nem o valor total pago: o pagamento dos livros não foi localizado no recorte consultado, e som, cerimonial, recepção e outros serviços seguem sem valor individualizado para aquela data.",
+        "Na atualização de 23/12, há R$ 20.602,44 pagos pelos 36 volumes apresentados na sessão, mais R$ 2.365 pagos por buffet e R$ 11.900 por vídeo institucional, cujas vinculações específicas com a solenidade precisam ser verificadas. Se ambos os vínculos se confirmarem, a soma parcial desses pagamentos será R$ 34.867,44. O custo integral da sessão continua indeterminado.",
         "Três empresas aparecem nos contratos examinados a partir da cerimônia, cada uma por um objeto diferente. Y.M.L. Serviços foi contratada para buffet sob demanda; R.N.L. Costa para equipamentos de sonorização da Câmara; E. T. de Medeiros para os livros. A tabela identifica representantes com fonte primária e não classifica as três como prestadoras da noite de 14 de dezembro. Até aqui não foi identificado fornecedor inequivocamente contratado para executar a solenidade inteira ou serviço avulso nela.",
         "Os contratos assinados da Y.M.L. e da E. T. identificam Yzallon Martins Lopes e Emanuel Torres de Medeiros como representantes. Raimundo Nonato Lourenço Costa aparece representando a R.N.L. em ato oficial estadual de 2022. Os espelhos públicos do CNPJ indicam os mesmos três nomes como sócios-administradores, desde dezembro de 2024, setembro de 2025 e fevereiro de 2025, respectivamente. A apuração apresenta essa qualificação como informação dos espelhos indicados, não como certidão oficial atualizada da composição societária completa.",
         "A pesquisa no portal da Prefeitura de Acopiara usou o CNPJ de cada uma, sem restringir o exercício, no cadastro do Poder Executivo que indicava atualização geral em 18 de dezembro. As três consultas não retornaram contratos. É resultado daquele portal, não certidão de inexistência de contrato. As buscas públicas pelos nomes também não identificaram vínculo funcional inequívoco com a Prefeitura de Acopiara. Um nome parecido não basta para atribuir cargo, emprego ou conflito de interesses."
@@ -1571,51 +2575,65 @@
         "legenda": "Recorte da página 1 do projeto básico da Câmara de Acopiara: a especificação descreve o acabamento editorial de luxo.",
         "doc": "Câmara de Acopiara",
         "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/26d01899-ab54-4c3d-9fec-d3b9378835f1/detalhe/"
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/livros-pagamento-21120008.webp",
+        "doc": "Exportação anual da Câmara — campos selecionados",
+        "legenda": "Pagamento nº 21120008, em 21/12, de R$ 20.602,44 pela NF 250 dos livros.",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&export_parts=1&format=json",
+        "apos": 0
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/imperius-pagamento-21120002.webp",
+        "doc": "Exportação anual da Câmara — campos selecionados",
+        "legenda": "Pagamento nº 21120002, em 21/12, de R$ 11.900 à Imperius; o registro não demonstra associação ao evento.",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&export_parts=1&format=json",
+        "apos": 2
       }
     ],
     "quadros_dados": [
       {
-        "titulo": "Soma dos contratos considerados na apuração",
+        "titulo": "Pagamentos identificados e associação à solenidade",
         "linhas": [
           [
             "Despesa / fornecedor",
-            "Valor",
+            "Valor pago",
             "Vínculo com 14/12"
           ],
           [
-            "Lei Orgânica — E. T. de Medeiros (18 exemplares)",
+            "Livros: Lei Orgânica (18) — E. T. de Medeiros",
             "R$ 10.301,22",
-            "Impressão contratada; livros apresentados na sessão."
+            "Livros apresentados na sessão; pagamento de 21/12 (NF 250)."
           ],
           [
-            "Regimento Interno — E. T. de Medeiros (18 exemplares)",
+            "Livros: Regimento Interno (18) — E. T. de Medeiros",
             "R$ 10.301,22",
-            "Impressão contratada; livros apresentados na sessão."
+            "Mesmo pagamento de 21/12 (NF 250)."
           ],
           [
-            "SUBTOTAL CONFIRMADO — impressão",
+            "SUBTOTAL CONFIRMADO — livros",
             "R$ 20.602,44",
-            "Valor contratado, não pagamento comprovado."
+            "Pagamento registrado."
           ],
           [
             "Buffet — Y.M.L. Serviços",
-            "R$ 16.354,00",
-            "A confirmar: contrato em vigor na data; fornecimento sob demanda. Parcela utilizada na solenidade não demonstrada."
+            "R$ 2.365,00",
+            "Pago em 09/12; vínculo com 14/12 a confirmar."
           ],
           [
-            "Sistema de som — R.N.L. Costa",
-            "R$ 55.500,00",
-            "A confirmar: aquisição para sonorização da Câmara antes da sessão; eventual utilização na noite não demonstrada."
+            "Vídeo retrospectivo — Imperius",
+            "R$ 11.900,00",
+            "Pago em 21/12; vínculo com a sessão a confirmar."
           ],
           [
-            "SUBTOTAL DE CONTRATOS A CONFERIR",
-            "R$ 71.854,00",
-            "Valor integral dos contratos gerais; parcela da solenidade a confirmar."
+            "SUBTOTAL A CONFIRMAR (vínculo com o evento)",
+            "R$ 14.265,00",
+            "Pagamentos comprovados; associação à solenidade não comprovada."
           ],
           [
-            "TOTAL DOS TRÊS CONTRATOS ANALISADOS",
-            "R$ 92.456,44",
-            "Soma contratual; não é o custo da noite nem o total pago."
+            "SOMA PARCIAL CONDICIONAL",
+            "R$ 34.867,44",
+            "Não corresponde ao total comprovado da noite."
           ]
         ]
       },
@@ -1641,6 +2659,36 @@
             "E. T. de Medeiros Ltda. — 59.268.240/0001-14",
             "Emanuel Torres de Medeiros, representante no contrato da gráfica e sócio-administrador no espelho do CNPJ consultado. O objeto é produzir livros.",
             "Consulta por CNPJ não retornou contratos no cadastro do Executivo."
+          ]
+        ]
+      },
+      {
+        "titulo": "Valores nominais dos três contratos originalmente correlacionados",
+        "linhas": [
+          [
+            "Contrato",
+            "Valor nominal",
+            "Limite do dado"
+          ],
+          [
+            "36 livros",
+            "R$ 20.602,44",
+            "Pagamento identificado em 21/12."
+          ],
+          [
+            "Buffet — Y.M.L.",
+            "R$ 16.354,00",
+            "Contrato geral sob demanda; o pagamento de R$ 2.365 não deve ser somado integralmente a esse teto."
+          ],
+          [
+            "Som — R.N.L.",
+            "R$ 55.500,00",
+            "Equipamentos de sonorização da Câmara; não prova gasto daquela noite."
+          ],
+          [
+            "SOMA DOS TRÊS INSTRUMENTOS",
+            "R$ 92.456,44",
+            "Valor nominal; não corresponde à soma de pagamentos nem ao custo do evento."
           ]
         ]
       }

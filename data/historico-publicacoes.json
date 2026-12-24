@@ -1667,8 +1667,8 @@
     },
     "caso/assessorias-juridicas-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-12-01T11:47:34-03:00",
-      "contentHash": "431964e54c7b83058292d48f123f851c23b5b127889d1ef1acbe61d29466dda0",
+      "updatedAt": "2026-12-23T23:41:10-03:00",
+      "contentHash": "ce2ee2dcf9d4e109bf14c18075496feabcc81cb4ddb106e216db7ecabb926e70",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1701,13 +1701,21 @@
             "tipo": "novidade",
             "texto": "A reportagem compara o preço mensal da assessoria jurídica geral de Acopiara com os valores contratados em Massapê e Forquilha."
           }
+        },
+        {
+          "at": "2026-12-23T23:41:10-03:00",
+          "description": "Conciliação de 2025–2026 atualizou o pagamento identificado de Jonathas Pinho para R$ 286 mil até 23/12.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Conciliação de 2025–2026 atualizou o pagamento identificado de Jonathas Pinho para R$ 286 mil até 23/12."
+          }
         }
       ]
     },
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
-      "updatedAt": "2026-12-01T11:47:34-03:00",
-      "contentHash": "c0f87999445012661c1590c9f94082474a7d7caf0b4138da9feb5a037c39d492",
+      "updatedAt": "2026-12-23T23:41:10-03:00",
+      "contentHash": "0e688ce5198aaa67f281de8d099be26e865e966b727ff2ffad3e8922227a44c5",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
@@ -1727,6 +1735,14 @@
           "nota": {
             "tipo": "novidade",
             "texto": "Incluímos a comparação entre os valores contratados por Acopiara e Várzea Alegre para assessoria jurídica em proteção de dados."
+          }
+        },
+        {
+          "at": "2026-12-23T23:41:10-03:00",
+          "description": "Novas reportagens discriminam pagamentos à Imperius, F.O. Santos e quatro sociedades de advocacia em 2025–2026; preservado o recorte histórico de empenhos 2024–2025.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Novas reportagens discriminam pagamentos à Imperius, F.O. Santos e quatro sociedades de advocacia em 2025–2026; preservado o recorte histórico de empenhos 2024–2025."
           }
         }
       ]
@@ -2418,8 +2434,8 @@
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T21:57:15-03:00",
-      "contentHash": "f2ab189ac237f20e99bea0a46017d423459859e9e315099c008d91a04b9d46e5",
+      "updatedAt": "2026-12-23T23:41:10-03:00",
+      "contentHash": "d523229d41e960b6d0f78fbdcc85ef40f5babc9f46af8d7096e5d8f34f6a621f",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2496,6 +2512,14 @@
             "tipo": "documento",
             "texto": "Identificamos no subtítulo os fornecedores dos livros, do buffet e do sistema de som."
           }
+        },
+        {
+          "at": "2026-12-23T23:41:10-03:00",
+          "description": "Confirmamos pagamento de R$ 20.602,44 pelos livros em 21/12. Buffet de R$ 2.365 e vídeo de R$ 11.900 têm vínculo com a sessão a verificar; soma parcial condicional de R$ 34.867,44.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Confirmamos pagamento de R$ 20.602,44 pelos livros em 21/12. Buffet de R$ 2.365 e vídeo de R$ 11.900 têm vínculo com a sessão a verificar; soma parcial condicional de R$ 34.867,44."
+          }
         }
       ]
     },
@@ -2533,6 +2557,28 @@
             "tipo": "documento",
             "texto": "PE-042/2026-SMS é registro de preços para locação com manutenção; não confundir com PE-036/2026, nem somar estimativas a pagamentos."
           }
+        }
+      ]
+    },
+    "noticia/imperius-camara-acopiara-contratos-planejamento-2026": {
+      "registeredAt": "2026-12-23T23:41:10-03:00",
+      "updatedAt": "2026-12-23T23:41:10-03:00",
+      "contentHash": "d41256dc9c9f2a2d362bcdb910e3855126b87323c7a82616e99cd057e09f6670",
+      "events": [
+        {
+          "at": "2026-12-23T23:41:10-03:00",
+          "description": "Publicação de cruzamento documental Imperius, F.O. Santos e contratações de planejamento."
+        }
+      ]
+    },
+    "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
+      "registeredAt": "2026-12-23T23:41:10-03:00",
+      "updatedAt": "2026-12-23T23:41:10-03:00",
+      "contentHash": "518b46f6d1a96f801f636a40951457963a9517cf9b083510a1d990b31d83d7cb",
+      "events": [
+        {
+          "at": "2026-12-23T23:41:10-03:00",
+          "description": "Publicação dos pagamentos conciliados, objetos e produtos dos quatro escritórios e Amplius."
         }
       ]
     }
