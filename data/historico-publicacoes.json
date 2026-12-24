@@ -1064,8 +1064,8 @@
     },
     "noticia/oncologia-cariri-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-12-22T14:25:00-03:00",
-      "contentHash": "9377e27395cf6f4701f3938cf1e50eb6a3fc9bf0b90ebf7405ad029e9446b35d",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "dea371216091684bf087162d5a13f35239feae6958a7ed615521a3d2d3f914b7",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -1094,6 +1094,10 @@
             "tipo": "documento",
             "texto": "Contrato 2026.12.01.001 assinado em 01/12/2026 por R$ 119.880,00; valor por 12 meses, sem pagamentos atestados nesta revisão."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara assina contrato de R$ 119,9 mil para apoiar pacientes com câncer no Cariri. Como conseguir o serviço?; título atual: Acopiara contratou casa de apoio a pacientes com câncer, mas capacidade e acesso ao serviço não foram esclarecidos."
         }
       ]
     },
@@ -1157,8 +1161,8 @@
     },
     "noticia/estado-saude-1-2mi-2026": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "33b1341a643705508e7b8f403d11a0c11ff30f3df15bcb752f352076af258851",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "295feee4a68552dcd24bdf1086846b9df85f877598d66ae8bb6f1dc607730320",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -1191,6 +1195,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara registrou a entrada de R$ 1,2 milhão para a saúde. Onde a verba foi gasta?; título atual: Acopiara recebeu R$ 1,2 milhão para saúde, mas registros não ligam a verba aos atendimentos financiados."
         }
       ]
     },
@@ -1377,8 +1385,8 @@
     },
     "noticia/ce-166-ebron-contrato-2026": {
       "registeredAt": "2026-11-28T17:34:45-03:00",
-      "updatedAt": "2026-12-01T03:41:37-03:00",
-      "contentHash": "cff8262c8835128b3be016baaf21eb39be751371bf064186d2f1a05734d0bd45",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "5e3940ab00b12279e5153774f902dde93dd1025e9a17537136b1094cc3c7bdff",
       "events": [
         {
           "at": "2026-11-28T17:34:45-03:00",
@@ -1403,13 +1411,17 @@
             "tipo": "novidade",
             "texto": "O texto identifica as duas empresas do Consórcio Acopiara e quem assinou o contrato estadual para o trecho da CE-166 até o Ebron."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Quase 19 km de asfalto até o Ebron por R$ 21,46 milhões. Quando começa a contar o prazo?; título atual: Estado contrata quase 19 km de asfalto até o Ebron, mas início do prazo de execução ainda não foi comprovado."
         }
       ]
     },
     "noticia/contratos-acopiara-445-milhoes": {
       "registeredAt": "2026-11-28T23:25:06-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "12b0d90cc79ee07e57d558132f95617e3bee3c7c134a09073a5b06e5e90d2da6",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "2ed7acdf23451973a9835d363a69fddc3cdea4ce6f30e64aefaaa9b21f4dbd2f",
       "events": [
         {
           "at": "2026-11-28T23:25:06-03:00",
@@ -1426,13 +1438,17 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara pagou R$ 30,8 mil num contrato de manutenção de ruas e estradas. Onde foi o serviço?; título atual: Acopiara pagou R$ 30,8 mil pela manutenção viária, mas registro de medição não identifica os trechos atendidos."
         }
       ]
     },
     "noticia/aumento-assessores-camara-acopiara-2027": {
       "registeredAt": "2026-11-29T12:29:31-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "585d795d7ecde83cb03e1c2f188293ca0e77ae0ba80065f5dcc4156c279ffb2b",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "d37191539417b2a30191d2acb363c720507e06839519e0d469ced79d85b004b2",
       "events": [
         {
           "at": "2026-11-29T12:29:31-03:00",
@@ -1445,13 +1461,17 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Câmara de Acopiara dá 50% de aumento a assessores. A conta passa de meio milhão por ano com 39 cargos; título atual: Câmara aumenta salários de assessores em 50%; acréscimo pode superar R$ 500 mil anuais com 39 cargos."
         }
       ]
     },
     "noticia/eleicao-mesa-camara-acopiara-2027-2028": {
       "registeredAt": "2026-11-29T13:35:39-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "997c6dae94aa1f5f66a08553b729f806e6de39e7e99bc7e702196cf14fb1319e",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "e38b6f030f3ff53a462d8911cb416c352ac586d56c5833eb88400dc2ab71f470",
       "events": [
         {
           "at": "2026-11-29T13:35:39-03:00",
@@ -1460,6 +1480,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Câmara de Acopiara mudou a regra. Oito dias depois, Maninho foi eleito presidente; título atual: Câmara mudou regra da eleição da Mesa e, oito dias depois, elegeu Maninho em chapa única."
         }
       ]
     },
@@ -1545,8 +1569,8 @@
     },
     "noticia/diarias-sana-festival-animes-acopiara": {
       "registeredAt": "2026-11-29T21:13:39-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "bf35413256f5a97b9a984067a6aa6756bb11bbc87600816ac69437b2fa2dda1a",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "e5422e25d9787bfd38ce465d961b039c6eeab36f3ea2d06fd902e2b2ffecb648",
       "events": [
         {
           "at": "2026-11-29T21:13:39-03:00",
@@ -1567,6 +1591,10 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara pagou R$ 4 mil em diárias para servidores irem a festival de anime e cultura geek em Fortaleza; título atual: Acopiara pagou R$ 4 mil em diárias para festival de anime, mas registros não identificam projeto cultural local."
         }
       ]
     },
@@ -1595,10 +1623,14 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara lançou R$ 1,41 milhão para estradas vicinais. Quais trechos receberam serviço?; título atual: Verba para estradas vicinais de Acopiara inclui relançamento de R$ 50 mil; quais trechos foram recuperados?."
         }
       ],
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "e8ca872d804eaca55ad529e0d51a5a215de618a7c28f5c93577c12858f7c1ca7"
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "62ea81a4a1a2da9fb0a526109948834bd224a5c0b09412ef21c67c50e0073dbe"
     },
     "noticia/repasses-hospital-suzana-gurgel-2026": {
       "registeredAt": "2026-11-30T11:47:29-03:00",
@@ -1614,10 +1646,14 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara registrou R$ 3,27 milhões para o Hospital Padre Crisares. O que a verba pagou?; título atual: Hospital de Acopiara: R$ 3,27 milhões registrados com nome antigo, sem detalhar os serviços custeados."
         }
       ],
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "c600ed3b899db880d3b1f7c7aa3d58a47256bb7e7b082d25ca80cfca2ce2657d"
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "a3c3b6c85e9fce319d15396e1c9790d96b55ea46eebe54e5158796d168f05b98"
     },
     "noticia/repasse-estadual-cultura-acopiara-2026": {
       "registeredAt": "2026-11-30T11:47:29-03:00",
@@ -1629,10 +1665,14 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara registrou R$ 90,7 mil para a cultura. Quem recebeu o dinheiro?; título atual: Acopiara registra R$ 90,7 mil para cultura, mas não é possível ligar a verba aos projetos beneficiados."
         }
       ],
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "f955b5ca114ea54ede6940d0841b91fffe51b3d0c800b0882491e1aad669aaf3"
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "05ce11a361677dd219fba83af51e62ceb31f5f09893b747672c93090ff13edd7"
     },
     "caso/sede-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
@@ -1757,8 +1797,8 @@
     },
     "noticia/camara-acopiara-repasses-folha-contratos": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-12-01T03:41:37-03:00",
-      "contentHash": "d61fcd403f8f759632a06182953ec5195c332936ade293d591e3fe7811ea9016",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "6caef323a4896994353de85654f662e56dab101999450eaa87a5acce11df3080",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1775,6 +1815,10 @@
         {
           "at": "2026-12-01T03:41:37-03:00",
           "description": "Alinha os indicadores de abertura à comparação de repasses e folha."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Repasses à Câmara de Acopiara subiram 23% em 2025, e a folha total pouco mudou; título atual: Repasses à Câmara cresceram R$ 1,28 milhão, mas folha pouco mudou: para onde foi o dinheiro?."
         }
       ]
     },
@@ -1894,33 +1938,48 @@
     },
     "noticia/eficiencia-energetica-ata-r2a-2026": {
       "registeredAt": "2026-12-03",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-03",
           "description": "Primeira notícia documental. Registro de data; hora não aferida."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara registra R$ 28,3 milhões em ata para eficiência energética de sete órgãos; título atual: Ata de R$ 28,3 milhões para eficiência energética: registros não demonstram quanto Acopiara economizará."
         }
-      ]
+      ],
+      "contentHash": "0e2b61ea20cf5fa3288a5e252a82300934f2fc710d51b5bc62a20c51d6e6ad3c"
     },
     "noticia/reforma-praca-cultura-ellevar-2026": {
       "registeredAt": "2026-12-03",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-03",
           "description": "Primeira notícia documental. Registro de data; hora não aferida."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Prefeitura contrata reforma da Praça da Cultura por R$ 226 mil, com três meses de execução; título atual: Reforma da Praça da Cultura tem prazo de três meses, mas início autorizado ainda não foi comprovado."
         }
-      ]
+      ],
+      "contentHash": "a9ed9b9f8408d884947eade67ac051b6b5097f927c12fbae9d5662fe527051cd"
     },
     "noticia/plataforma-licitacoes-xgov-2026": {
       "registeredAt": "2026-12-03",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-03",
           "description": "Primeira notícia documental. Registro de data; hora não aferida."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara registra dispensa de R$ 60 mil para plataforma de gestão de contratações; título atual: Acopiara contrata mais uma plataforma de compras por R$ 60 mil. O que a distingue dos sistemas já usados?."
         }
-      ]
+      ],
+      "contentHash": "6a8e5a90173561aa02c4ad22a44b659fdb83485dea9bfc80f780ded3f1e28c02"
     },
     "noticia/diarias-cultura-acopiara-2025-2026": {
       "registeredAt": "2026-12-07T22:19:01.795Z",
@@ -2048,23 +2107,33 @@
     },
     "noticia/execucao-orcamentaria-acopiara-2025-2026": {
       "registeredAt": "2026-12-07T22:37:02.173Z",
-      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-07T22:37:02.173Z",
           "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara registrou R$ 213 milhões em despesas pagas até outubro de 2026, ante R$ 158 milhões em 2025; título atual: Pagamentos de Acopiara crescem 27,3% até outubro, sem operações internas. Quais serviços explicam a alta?."
         }
-      ]
+      ],
+      "contentHash": "534960870272388b57a0d94e1aeb5ee442e15aea0d03b1cecf3652a670500f25"
     },
     "noticia/orcamento-acopiara-2027": {
       "registeredAt": "2026-12-07T22:37:02.173Z",
-      "updatedAt": "2026-12-07T22:37:02.173Z",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-07T22:37:02.173Z",
           "description": "Primeira edição documental; PDF editorial e validação pública pendentes."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Anexo do orçamento de Acopiara para 2027 prevê R$ 333 milhões, com R$ 10 milhões em operações de crédito; título atual: Orçamento de R$ 333 milhões de Acopiara para 2027 aparece com duas numerações de lei."
         }
-      ]
+      ],
+      "contentHash": "aa3d66c4244aded1559dacbcf8f66753692b7303993f6164c28f2d660baba769"
     },
     "noticia/oxigenio-medicinal-acopiara-2026": {
       "registeredAt": "2026-12-07T22:37:02.173Z",
@@ -2084,7 +2153,7 @@
     },
     "noticia/codigo-etica-parlamentar-acopiara-2026": {
       "registeredAt": "2026-12-07T22:37:02.173Z",
-      "updatedAt": "2026-12-07T20:07:00-03:00",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-07T22:37:02.173Z",
@@ -2101,8 +2170,13 @@
         {
           "at": "2026-12-07",
           "description": "Reformatação como reportagem explicativa: sumário, oito capítulos temáticos, artigos e incisos, quadros no contexto e provas preservadas; sem alteração factual."
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Código de Ética de Acopiara: o eleitor pode denunciar vereadores e a Câmara pode aplicar sanções; título atual: Eleitores podem denunciar vereadores em Acopiara, mas funcionamento do Conselho de Ética ainda precisa ser comprovado."
         }
-      ]
+      ],
+      "contentHash": "c50c44d904bb036cce148172cd0a516681754e9943f33102494bcdbcd43f41c6"
     },
     "noticia/creche-nova-acopiara-aditivo-2026": {
       "registeredAt": "2026-12-07T22:37:02.173Z",
@@ -2146,7 +2220,7 @@
     },
     "noticia/natal-de-luz-acopiara-2026": {
       "registeredAt": "2026-12-08T09:46:00Z",
-      "updatedAt": "2026-12-13T17:05:30-03:00",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-08T09:46:00Z",
@@ -2163,14 +2237,18 @@
             "tipo": "documento",
             "texto": "O Natal Social e a compra de enfeites da Cultura somam R$ 93.448,54 em valores homologados. Incluímos os resultados, os itens e os prazos de entrega de cada processo."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Duas contratações de Natal em Acopiara somam R$ 93.448,54 em valores homologados; título atual: Prefeitura homologa R$ 93,4 mil em contratações de Natal, mas ainda não é possível conferir as entregas."
         }
       ],
-      "contentHash": "17167dc708c331af2996c2b37fbd67188d79db9964d8bd88c9ec503947ffb9e9"
+      "contentHash": "6bc771fcf100e0ab5e2fd1afb54d4f3c42eb24a05fdff0571c35479e745dc7fb"
     },
     "noticia/sessao-camara-36a-dezembro-2026": {
       "registeredAt": "2026-12-08T21:07:38-03:00",
-      "updatedAt": "2026-12-23T09:54:58-03:00",
-      "contentHash": "d525b0f921e99db51156feb03f58131cf873c316bf695cc92c64d65343de792e",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "3ce09c94262321c92365fee0d8f9e27f23c5cd81ba43ae49bc9c7e77e89b2294",
       "events": [
         {
           "at": "2026-12-08T21:07:38-03:00",
@@ -2191,6 +2269,10 @@
             "tipo": "documento",
             "texto": "Lei municipal publicada em 16 de dezembro. Ata estadual de 17 de dezembro registra a aprovação com Acopiara na descrição."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara; título atual: Câmara aprova pedido de terrenos para famílias fora das 40 casas, mas não identifica os lotes."
         }
       ]
     },
@@ -2295,7 +2377,7 @@
     },
     "noticia/servidores-efetivos-folha-acopiara-2025-2026": {
       "registeredAt": "2026-12-14T22:30:55-03:00",
-      "updatedAt": "2026-12-15T11:36:00-03:00",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-14T22:30:55-03:00",
@@ -2356,8 +2438,13 @@
             "tipo": "correcao",
             "texto": "Revisão de linguagem e manchete: esclarece os quatro históricos, explica os meses sem registro de matrícula e diferencia as lacunas cadastrais de ausência de trabalho. Atualiza a sequência e a legenda sem acrescentar acusações."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Servidores efetivos voltam à folha da gestão Vilmar após até 9 anos e 5 meses sem registro, mas faltam documentos para esclarecer a legalidade dos vínculos; título atual: Servidores voltam à folha de Acopiara após até 9 anos e 5 meses sem registro; documentos não esclarecem os vínculos."
         }
-      ]
+      ],
+      "contentHash": "02b3cf53d63af7cda06c8c3baf483eeff7fbe622e7f2e7e51c48cd44d4e874b1"
     },
     "caso/reforma-lei-organica-regimento-acopiara": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
@@ -2407,8 +2494,8 @@
     },
     "noticia/livros-camara-acopiara-572-reais-exemplar": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T14:40:50-03:00",
-      "contentHash": "ddd398ff4a6c37727879d8a9cbd4aed6aac7fbe42c0b92fbebeceaddcbffb618",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "118c18a3f532e941600283bf96f754d4008dcca8a7c8b480c8d23b7f2a400f9e",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2437,13 +2524,17 @@
             "tipo": "documento",
             "texto": "Incluímos a exigência de atestado técnico, a vedação de subcontratação e o resultado da consulta aos anexos públicos. O atestado não foi localizado nesses anexos; isso não comprova irregularidade."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Câmara contratou livros a R$ 572,29 cada. Quem recebeu os exemplares?; título atual: Câmara contratou livros de R$ 572,29 cada, mas entrega às escolas prevista na Lei Orgânica ainda não está comprovada."
         }
       ]
     },
     "noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-23T23:41:10-03:00",
-      "contentHash": "d523229d41e960b6d0f78fbdcc85ef40f5babc9f46af8d7096e5d8f34f6a621f",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "1ee89a730c5edc52f5d93eb5403b7801705c431e259817571e89ae483068a92b",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2528,13 +2619,17 @@
             "tipo": "documento",
             "texto": "Confirmamos pagamento de R$ 20.602,44 pelos livros em 21/12. Buffet de R$ 2.365 e vídeo de R$ 11.900 têm vínculo com a sessão a verificar; soma parcial condicional de R$ 34.867,44."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Quanto custou a solenidade de 14 de dezembro da Câmara de Acopiara?; título atual: Câmara pagou R$ 20,6 mil pelos livros da solenidade, mas custo total da noite ainda não é demonstrado."
         }
       ]
     },
     "noticia/reforma-acopiara-lei-organica-regimento-o-que-mudou": {
       "registeredAt": "2026-12-20T00:53:10-03:00",
-      "updatedAt": "2026-12-20T13:44:00-03:00",
-      "contentHash": "0d32cdd721550eff6d8842f19ae8da90399a7ae1bc0fad9c65137a6034b91b23",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
+      "contentHash": "0081be9aa19091bb59ebab7e59371ec2541bfd07384313ea5548206a20d3c089",
       "events": [
         {
           "at": "2026-12-20T00:53:10-03:00",
@@ -2547,12 +2642,16 @@
             "tipo": "documento",
             "texto": "Comparamos votação, regras da CPI, cassação, audiências e efeitos administrativos com os documentos de origem."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: O que mudou na Lei Orgânica e no Regimento de Acopiara; título atual: Novo Regimento de Acopiara dificulta abertura de CPI e reduz garantias de defesa nas cassações."
         }
       ]
     },
     "noticia/equipamentos-hospitalares-compra-locacao-2026": {
       "registeredAt": "2026-12-22T14:25:00-03:00",
-      "updatedAt": "2026-12-22T15:30:00-03:00",
+      "updatedAt": "2026-12-23T23:52:11-03:00",
       "events": [
         {
           "at": "2026-12-22T14:25:00-03:00",
@@ -2565,13 +2664,18 @@
             "tipo": "documento",
             "texto": "PE-042/2026-SMS é registro de preços para locação com manutenção; não confundir com PE-036/2026, nem somar estimativas a pagamentos."
           }
+        },
+        {
+          "at": "2026-12-23T23:52:11-03:00",
+          "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Acopiara compra aparelhos hospitalares por R$ 226 mil e prevê locação de R$ 112 mil. O que será alugado?; título atual: Acopiara compra equipamentos hospitalares e abre duas licitações de locação sem esclarecer quais aparelhos serão alugados."
         }
-      ]
+      ],
+      "contentHash": "2397aef4b35e37f47d3491bcebd2961b3684c480f8e432919d211f98092a0002"
     },
     "noticia/imperius-camara-acopiara-contratos-planejamento-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2026-12-23T23:45:42-03:00",
-      "contentHash": "bd8785c05b6930802be5f4cc5857c678fe1e7edfe361da5500eeadde73bc6c5d",
+      "updatedAt": "2026-12-23T23:53:06-03:00",
+      "contentHash": "3f8c2d2476471ca361fc52ca4ac36358437d25c426434f5ab658090cf669be9b",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2584,13 +2688,21 @@
             "tipo": "documento",
             "texto": "Inclusão do retrato de Francisco Yuri Silva de Oliveira com crédito à Revista Jurídica OAB/ESA-CE, agosto de 2023; título passa a destacar quatro dispensas simultâneas durante contratos preexistentes e o problema documentado de transparência."
           }
+        },
+        {
+          "at": "2026-12-23T23:53:06-03:00",
+          "description": "Inclusão de páginas profissionais e institucionais com identificação documental, fontes oficiais dos demais prestadores e cruzamento da representação comum em dois CNPJs, sem atribuição de fraude.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Inclusão de páginas profissionais e institucionais com identificação documental, fontes oficiais dos demais prestadores e cruzamento da representação comum em dois CNPJs, sem atribuição de fraude."
+          }
         }
       ]
     },
     "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2026-12-23T23:48:21-03:00",
-      "contentHash": "28ddd60c5e3fe33bf8cdb5b1e59fce75f2cbe458509fa30a5cc6154eae62d0c1",
+      "updatedAt": "2026-12-23T23:54:22-03:00",
+      "contentHash": "4a923a1c64b21b751869b2d995c9de79df8eb52954321acc2bff237a00667361",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2603,6 +2715,18 @@
             "tipo": "documento",
             "texto": "Ampliação do levantamento de pagamentos de assessoria e consultoria especializada a 14 CNPJs, com planilha por credor/objeto, subtotal jurídico preservado e inclusão de imagens de contexto identificadas. Novo mínimo: R$ 2.579.440,00."
           }
+        },
+        {
+          "at": "2026-12-23T23:53:06-03:00",
+          "description": "Inclusão de páginas profissionais e institucionais com identificação documental, fontes oficiais dos demais prestadores e cruzamento da representação comum em dois CNPJs, sem atribuição de fraude.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Inclusão de páginas profissionais e institucionais com identificação documental, fontes oficiais dos demais prestadores e cruzamento da representação comum em dois CNPJs, sem atribuição de fraude."
+          }
+        },
+        {
+          "at": "2026-12-23T23:54:22-03:00",
+          "description": "Revisão editorial da manchete, sem alteração do conteúdo, valores ou fontes."
         }
       ]
     }

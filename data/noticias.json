@@ -116,6 +116,16 @@
           "de": 33,
           "ate": 35,
           "quadros": []
+        },
+        {
+          "id": "perfis-profissionais",
+          "titulo": "Representação comum e referências profissionais verificáveis",
+          "de": 36,
+          "ate": 38,
+          "quadros": [
+            5,
+            6
+          ]
         }
       ]
     },
@@ -283,6 +293,82 @@
       {
         "t": "Revista Jurídica OAB/ESA-CE — agosto de 2023, p. 37",
         "u": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37"
+      },
+      {
+        "t": "Millenium — Site institucional",
+        "u": "https://milleniumassessoria.com/"
+      },
+      {
+        "t": "Millenium — comprovação documental da identificação",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/258976/licit/182159"
+      },
+      {
+        "t": "Merithus — Site institucional",
+        "u": "https://www.meritusconsultoria.com.br/main.php?a=home"
+      },
+      {
+        "t": "Solutions — Site institucional e histórico",
+        "u": "https://www.solutionscontabilidade.net.br/site/empresa"
+      },
+      {
+        "t": "Solutions — comprovação documental da identificação",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/102612/licit/80154"
+      },
+      {
+        "t": "Jonathas Pinho — Página profissional do escritório",
+        "u": "https://linktr.ee/jonathaspinhoadvogado"
+      },
+      {
+        "t": "Jonathas Pinho — comprovação documental da identificação",
+        "u": "https://s3.amazonaws.com/el.com.br/portal/uploads/1884/documentos/422/61d5ebf8b9bddacad9909fa78927852a.pdf#page=69"
+      },
+      {
+        "t": "A3 Soluções / Eric Ferreira Lima — Perfil profissional de contador (autodeclarado)",
+        "u": "https://br.linkedin.com/in/eric-ferreira-lima-13b7a582"
+      },
+      {
+        "t": "A3 Soluções / Eric Ferreira Lima — comprovação documental da identificação",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/90/resumo/"
+      },
+      {
+        "t": "Yuri Oliveira — Artigo de autoria identificada",
+        "u": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37"
+      },
+      {
+        "t": "Yuri Oliveira — comprovação documental da identificação",
+        "u": "https://horizonte.aexecutivo.com.br/arquivos_download.php?id=344&pg=diariooficial#page=2"
+      },
+      {
+        "t": "F.O. Santos — Proposta oficial de Arneiroz, identidade visual FS Serviços & Assessoria",
+        "u": "https://www.camaraarneiroz.ce.gov.br/multimidia/licitacao/file-0e7f0ebba9ccc49b39a7a9bc923df6c0.pdf#page=5"
+      },
+      {
+        "t": "Amplius — Contrato da Câmara de Milhã, representante João Orleans Alves Rodrigues Júnior",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_b8DWvNx.pdf#page=1"
+      },
+      {
+        "t": "Rodrigues & Rocha — Diário Oficial Crato, 20/01/2026, representante João Orleans Alves Rodrigues Júnior",
+        "u": "https://mail.crato.ce.gov.br/site/conteudo/2/1768940009_1.pdf#page=15"
+      },
+      {
+        "t": "Imperius — Contrato da Câmara de Crato, representante Wildson Sampaio de Souza",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_eNeJdJf.pdf#page=1"
+      },
+      {
+        "t": "E.J. — Proposta formal da Câmara de São Gonçalo do Amarante, razão social e identidade visual",
+        "u": "https://cmsga.ce.gov.br/wp-content/uploads/2024/02/PROPOSTA-E-J-CONTROLADORIA.pdf#page=2"
+      },
+      {
+        "t": "D.S. — Contrato da Câmara de Catarina, representante Dario Saldanha de Araújo Neto",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_pWhoz3I.pdf#page=1"
+      },
+      {
+        "t": "E.F. de Carvalho — Contrato de Acopiara, representante Emanuel Ferreira de Carvalho",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_CzC6tEt.pdf#page=1"
+      },
+      {
+        "t": "Renato Novais — Listagem de contratos da Câmara de Acopiara",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/"
       }
     ],
     "materia": {
@@ -323,7 +409,10 @@
         "O compromisso do controle social é com a prova. O cruzamento de histórico profissional, contratações em diferentes órgãos e coincidências empresariais é um instrumento para identificar perguntas objetivas, não um meio de converter relações institucionais lícitas em imputação de culpa. Os cidadãos têm direito a compreender o custo real, a utilidade e os produtos dos serviços que financiam.",
         "O orçamento do Legislativo é destinado a custear sua atividade legislativa e administrativa. Os valores constantes desta matéria foram classificados em registros de pagamentos de serviços, sem presumir que todo desembolso represente prejuízo.",
         "A população é beneficiária do resultado esperado: planejamento das compras, instrumentos efetivos de gestão, assessoria jurídica e fiscalização funcional; no caso do vídeo, informação institucional de interesse público. Cada serviço deve corresponder ao objeto e às condições do instrumento que o contratou.",
-        "Os resultados devem ser avaliados à luz da necessidade, do produto, da documentação de recebimento e do preço. A substituição de um gasto por outra finalidade dependeria da dotação e das regras do orçamento; esta reportagem não transforma valores contratuais ou pagos em recursos livres para outra destinação."
+        "Os resultados devem ser avaliados à luz da necessidade, do produto, da documentação de recebimento e do preço. A substituição de um gasto por outra finalidade dependeria da dotação e das regras do orçamento; esta reportagem não transforma valores contratuais ou pagos em recursos livres para outra destinação.",
+        "O cruzamento dos documentos oficiais localizou João Orleans Alves Rodrigues Júnior representando duas pessoas jurídicas diferentes: Amplius Assessoria e Consultoria Ltda. em contrato da Câmara de Milhã, de 2025, e Rodrigues & Rocha, em ato publicado pelo Diário Oficial do Crato em 20/01/2026. São CNPJs diferentes. O fato documentado é a representação comercial comum, e não a identidade societária das duas empresas.",
+        "No recorte de Acopiara, a Amplius foi remunerada por consultoria de gestão pública e Rodrigues & Rocha por governança, compliance, competências e integridade. Os pagamentos identificados às duas pessoas jurídicas somam R$ 430.840 (R$ 195.840 e R$ 235 mil, respectivamente) em 2025–2026. Trata-se de um subtotal já incluído no levantamento amplo de assessorias, não de um novo desembolso. A coincidência documentada justifica examinar escopos, entregas, habilitação e independência na contratação, sem tomar a representação comum como prova de conluio, fraude ou identidade de sócios.",
+        "Além dos instrumentos oficiais, as fontes abaixo registram páginas institucionais ou profissionais confirmadas por identificador ou correspondência documental. Uma página autodeclarada só comprova o que foi publicado no perfil; não comprova amizade, influência política, participação em eventual irregularidade ou execução contratual. Para as empresas sem página profissional confirmada, indicamos exclusivamente documentos oficiais que identificam a pessoa jurídica ou seu representante."
       ]
     },
     "quadros_dados": [
@@ -557,6 +646,87 @@
             "AcopiaraPrev"
           ]
         ]
+      },
+      {
+        "titulo": "Páginas profissionais e institucionais verificadas em 23/12/2026",
+        "linhas": [
+          [
+            "Prestador",
+            "Página profissional identificada",
+            "Chave de verificação"
+          ],
+          [
+            "Millenium",
+            "Site institucional",
+            "Correspondência de nome, município e área de atuação; cadastro oficial identifica a empresa pelo CNPJ."
+          ],
+          [
+            "Merithus",
+            "Site institucional",
+            "O CNPJ da contratada aparece no rodapé do site."
+          ],
+          [
+            "Solutions",
+            "Site institucional e histórico",
+            "Histórico profissional associado a Guilherme Campelo; registro TCE confirma CNPJ e nome do empresário."
+          ],
+          [
+            "Jonathas Pinho",
+            "Página profissional do escritório",
+            "Inscrição OAB/CE publicada na página coincide com contrato oficial de Acopiara."
+          ],
+          [
+            "A3 Soluções / Eric Ferreira Lima",
+            "Perfil profissional de contador (autodeclarado)",
+            "O perfil informa a razão social da A3 e trabalho profissional; contrato oficial confirma a pessoa jurídica, não aporta comprovação independente da atuação declarada pelo perfil."
+          ],
+          [
+            "Yuri Oliveira",
+            "Artigo de autoria identificada",
+            "Publicação profissional, não rede social. O Diário Oficial de Horizonte relaciona o nome completo ao escritório."
+          ]
+        ]
+      },
+      {
+        "titulo": "Identificação documental oficial de outros prestadores",
+        "linhas": [
+          [
+            "Prestador",
+            "Documento oficial de identificação (veja os links nas fontes)"
+          ],
+          [
+            "F.O. Santos",
+            "Proposta oficial de Arneiroz, identidade visual FS Serviços & Assessoria"
+          ],
+          [
+            "Amplius",
+            "Contrato da Câmara de Milhã, representante João Orleans Alves Rodrigues Júnior"
+          ],
+          [
+            "Rodrigues & Rocha",
+            "Diário Oficial Crato, 20/01/2026, representante João Orleans Alves Rodrigues Júnior"
+          ],
+          [
+            "Imperius",
+            "Contrato da Câmara de Crato, representante Wildson Sampaio de Souza"
+          ],
+          [
+            "E.J.",
+            "Proposta formal da Câmara de São Gonçalo do Amarante, razão social e identidade visual"
+          ],
+          [
+            "D.S.",
+            "Contrato da Câmara de Catarina, representante Dario Saldanha de Araújo Neto"
+          ],
+          [
+            "E.F. de Carvalho",
+            "Contrato de Acopiara, representante Emanuel Ferreira de Carvalho"
+          ],
+          [
+            "Renato Novais",
+            "Listagem de contratos da Câmara de Acopiara"
+          ]
+        ]
       }
     ],
     "recortes": [
@@ -580,13 +750,20 @@
         "legenda": "Francisco Yuri Silva de Oliveira, identificado como autor na edição de agosto de 2023. Retrato editorial do advogado; a fotografia não comprova vínculo político ou irregularidade.",
         "url": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37",
         "apos": 19
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/representacao-amplius-rodrigues.webp",
+        "doc": "Síntese de campos selecionados: contrato Câmara Milhã e Diário Oficial Crato",
+        "legenda": "Documentos oficiais identificam a mesma pessoa como representante de dois CNPJs distintos. A imagem foi diagramada a partir dos campos identificados; confira os documentos originais nas fontes.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_b8DWvNx.pdf#page=1",
+        "apos": 36
       }
     ]
   },
   {
     "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
     "data": "2026-12-23",
-    "titulo": "Câmara gasta mais de R$ 2,5 milhões com assessorias e aprova regra que dificulta abrir CPI",
+    "titulo": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
     "subtitulo": "Levantamento mínimo de R$ 2.579.440 pagos em 2025–2026 a 14 CNPJs, dos quais R$ 681.900 a quatro escritórios jurídicos. Regimento passou de cinco para nove assinaturas para abrir CPI.",
     "veiculo": "Câmara Municipal, PNCP, Diário Oficial e TCE-CE",
     "url": "https://pje-consultapublica-1g.tjce.jus.br/documento?x=25012211232314200000130241725",
@@ -683,6 +860,16 @@
           "de": 27,
           "ate": 29,
           "quadros": []
+        },
+        {
+          "id": "perfis-profissionais",
+          "titulo": "Representação comum e referências profissionais verificáveis",
+          "de": 30,
+          "ate": 32,
+          "quadros": [
+            4,
+            5
+          ]
         }
       ]
     },
@@ -818,6 +1005,82 @@
       {
         "t": "Memória da conciliação, critérios, exclusões e fontes",
         "u": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-metodo-2025-2026.md"
+      },
+      {
+        "t": "Millenium — Site institucional",
+        "u": "https://milleniumassessoria.com/"
+      },
+      {
+        "t": "Millenium — comprovação documental da identificação",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/258976/licit/182159"
+      },
+      {
+        "t": "Merithus — Site institucional",
+        "u": "https://www.meritusconsultoria.com.br/main.php?a=home"
+      },
+      {
+        "t": "Solutions — Site institucional e histórico",
+        "u": "https://www.solutionscontabilidade.net.br/site/empresa"
+      },
+      {
+        "t": "Solutions — comprovação documental da identificação",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/102612/licit/80154"
+      },
+      {
+        "t": "Jonathas Pinho — Página profissional do escritório",
+        "u": "https://linktr.ee/jonathaspinhoadvogado"
+      },
+      {
+        "t": "Jonathas Pinho — comprovação documental da identificação",
+        "u": "https://s3.amazonaws.com/el.com.br/portal/uploads/1884/documentos/422/61d5ebf8b9bddacad9909fa78927852a.pdf#page=69"
+      },
+      {
+        "t": "A3 Soluções / Eric Ferreira Lima — Perfil profissional de contador (autodeclarado)",
+        "u": "https://br.linkedin.com/in/eric-ferreira-lima-13b7a582"
+      },
+      {
+        "t": "A3 Soluções / Eric Ferreira Lima — comprovação documental da identificação",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/90/resumo/"
+      },
+      {
+        "t": "Yuri Oliveira — Artigo de autoria identificada",
+        "u": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37"
+      },
+      {
+        "t": "Yuri Oliveira — comprovação documental da identificação",
+        "u": "https://horizonte.aexecutivo.com.br/arquivos_download.php?id=344&pg=diariooficial#page=2"
+      },
+      {
+        "t": "F.O. Santos — Proposta oficial de Arneiroz, identidade visual FS Serviços & Assessoria",
+        "u": "https://www.camaraarneiroz.ce.gov.br/multimidia/licitacao/file-0e7f0ebba9ccc49b39a7a9bc923df6c0.pdf#page=5"
+      },
+      {
+        "t": "Amplius — Contrato da Câmara de Milhã, representante João Orleans Alves Rodrigues Júnior",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_b8DWvNx.pdf#page=1"
+      },
+      {
+        "t": "Rodrigues & Rocha — Diário Oficial Crato, 20/01/2026, representante João Orleans Alves Rodrigues Júnior",
+        "u": "https://mail.crato.ce.gov.br/site/conteudo/2/1768940009_1.pdf#page=15"
+      },
+      {
+        "t": "Imperius — Contrato da Câmara de Crato, representante Wildson Sampaio de Souza",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_eNeJdJf.pdf#page=1"
+      },
+      {
+        "t": "E.J. — Proposta formal da Câmara de São Gonçalo do Amarante, razão social e identidade visual",
+        "u": "https://cmsga.ce.gov.br/wp-content/uploads/2024/02/PROPOSTA-E-J-CONTROLADORIA.pdf#page=2"
+      },
+      {
+        "t": "D.S. — Contrato da Câmara de Catarina, representante Dario Saldanha de Araújo Neto",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_pWhoz3I.pdf#page=1"
+      },
+      {
+        "t": "E.F. de Carvalho — Contrato de Acopiara, representante Emanuel Ferreira de Carvalho",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_CzC6tEt.pdf#page=1"
+      },
+      {
+        "t": "Renato Novais — Listagem de contratos da Câmara de Acopiara",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/"
       }
     ],
     "materia": {
@@ -852,7 +1115,10 @@
         "O caso documenta um problema de resposta institucional, mas não permite atribuir a ausência de contestação ao escritório atual: o ajuizamento antecede a contratação e a posterior intimação era destinada à Presidência. Já durante a contratação de 2025, o histórico também registra decurso em 01/07/2025, após sentença. O registro da petição posterior impede concluir inexistência de qualquer atuação. Nenhum desses elementos identifica pessoalmente quem deixou de agir. O processo não se inclui na contagem dos ajuizados em 2025–2026.",
         "O orçamento do Legislativo é destinado a custear sua atividade legislativa e administrativa. Os valores constantes desta matéria foram classificados em registros de pagamentos de serviços, sem presumir que todo desembolso represente prejuízo.",
         "A população é beneficiária do resultado esperado: planejamento das compras, instrumentos efetivos de gestão, assessoria jurídica e fiscalização funcional; no caso do vídeo, informação institucional de interesse público. Cada serviço deve corresponder ao objeto e às condições do instrumento que o contratou.",
-        "Os resultados devem ser avaliados à luz da necessidade, do produto, da documentação de recebimento e do preço. A substituição de um gasto por outra finalidade dependeria da dotação e das regras do orçamento; esta reportagem não transforma valores contratuais ou pagos em recursos livres para outra destinação."
+        "Os resultados devem ser avaliados à luz da necessidade, do produto, da documentação de recebimento e do preço. A substituição de um gasto por outra finalidade dependeria da dotação e das regras do orçamento; esta reportagem não transforma valores contratuais ou pagos em recursos livres para outra destinação.",
+        "O cruzamento dos documentos oficiais localizou João Orleans Alves Rodrigues Júnior representando duas pessoas jurídicas diferentes: Amplius Assessoria e Consultoria Ltda. em contrato da Câmara de Milhã, de 2025, e Rodrigues & Rocha, em ato publicado pelo Diário Oficial do Crato em 20/01/2026. São CNPJs diferentes. O fato documentado é a representação comercial comum, e não a identidade societária das duas empresas.",
+        "No recorte de Acopiara, a Amplius foi remunerada por consultoria de gestão pública e Rodrigues & Rocha por governança, compliance, competências e integridade. Os pagamentos identificados às duas pessoas jurídicas somam R$ 430.840 (R$ 195.840 e R$ 235 mil, respectivamente) em 2025–2026. Trata-se de um subtotal já incluído no levantamento amplo de assessorias, não de um novo desembolso. A coincidência documentada justifica examinar escopos, entregas, habilitação e independência na contratação, sem tomar a representação comum como prova de conluio, fraude ou identidade de sócios.",
+        "Além dos instrumentos oficiais, as fontes abaixo registram páginas institucionais ou profissionais confirmadas por identificador ou correspondência documental. Uma página autodeclarada só comprova o que foi publicado no perfil; não comprova amizade, influência política, participação em eventual irregularidade ou execução contratual. Para as empresas sem página profissional confirmada, indicamos exclusivamente documentos oficiais que identificam a pessoa jurídica ou seu representante."
       ]
     },
     "quadros_dados": [
@@ -1105,6 +1371,87 @@
             "R$ 2.579.440"
           ]
         ]
+      },
+      {
+        "titulo": "Páginas profissionais e institucionais verificadas em 23/12/2026",
+        "linhas": [
+          [
+            "Prestador",
+            "Página profissional identificada",
+            "Chave de verificação"
+          ],
+          [
+            "Millenium",
+            "Site institucional",
+            "Correspondência de nome, município e área de atuação; cadastro oficial identifica a empresa pelo CNPJ."
+          ],
+          [
+            "Merithus",
+            "Site institucional",
+            "O CNPJ da contratada aparece no rodapé do site."
+          ],
+          [
+            "Solutions",
+            "Site institucional e histórico",
+            "Histórico profissional associado a Guilherme Campelo; registro TCE confirma CNPJ e nome do empresário."
+          ],
+          [
+            "Jonathas Pinho",
+            "Página profissional do escritório",
+            "Inscrição OAB/CE publicada na página coincide com contrato oficial de Acopiara."
+          ],
+          [
+            "A3 Soluções / Eric Ferreira Lima",
+            "Perfil profissional de contador (autodeclarado)",
+            "O perfil informa a razão social da A3 e trabalho profissional; contrato oficial confirma a pessoa jurídica, não aporta comprovação independente da atuação declarada pelo perfil."
+          ],
+          [
+            "Yuri Oliveira",
+            "Artigo de autoria identificada",
+            "Publicação profissional, não rede social. O Diário Oficial de Horizonte relaciona o nome completo ao escritório."
+          ]
+        ]
+      },
+      {
+        "titulo": "Identificação documental oficial de outros prestadores",
+        "linhas": [
+          [
+            "Prestador",
+            "Documento oficial de identificação (veja os links nas fontes)"
+          ],
+          [
+            "F.O. Santos",
+            "Proposta oficial de Arneiroz, identidade visual FS Serviços & Assessoria"
+          ],
+          [
+            "Amplius",
+            "Contrato da Câmara de Milhã, representante João Orleans Alves Rodrigues Júnior"
+          ],
+          [
+            "Rodrigues & Rocha",
+            "Diário Oficial Crato, 20/01/2026, representante João Orleans Alves Rodrigues Júnior"
+          ],
+          [
+            "Imperius",
+            "Contrato da Câmara de Crato, representante Wildson Sampaio de Souza"
+          ],
+          [
+            "E.J.",
+            "Proposta formal da Câmara de São Gonçalo do Amarante, razão social e identidade visual"
+          ],
+          [
+            "D.S.",
+            "Contrato da Câmara de Catarina, representante Dario Saldanha de Araújo Neto"
+          ],
+          [
+            "E.F. de Carvalho",
+            "Contrato de Acopiara, representante Emanuel Ferreira de Carvalho"
+          ],
+          [
+            "Renato Novais",
+            "Listagem de contratos da Câmara de Acopiara"
+          ]
+        ]
       }
     ],
     "recortes": [
@@ -1149,6 +1496,13 @@
         "legenda": "Francisco Yuri Silva de Oliveira, identificado como autor na edição de agosto de 2023. Retrato editorial do advogado; a fotografia não comprova vínculo político ou irregularidade.",
         "url": "https://esace.org.br/wp-content/uploads/2023/08/revista-juridica-da-OAB_ESA-N2.pdf#page=37",
         "apos": 18
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/representacao-amplius-rodrigues.webp",
+        "doc": "Síntese de campos selecionados: contrato Câmara Milhã e Diário Oficial Crato",
+        "legenda": "Documentos oficiais identificam a mesma pessoa como representante de dois CNPJs distintos. A imagem foi diagramada a partir dos campos identificados; confira os documentos originais nas fontes.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_b8DWvNx.pdf#page=1",
+        "apos": 30
       }
     ]
   },
@@ -1163,7 +1517,7 @@
       "Equipamentos",
       "Licitações"
     ],
-    "titulo": "Acopiara compra aparelhos hospitalares por R$ 226 mil e prevê locação de R$ 112 mil. O que será alugado?",
+    "titulo": "Acopiara compra equipamentos hospitalares e abre duas licitações de locação sem esclarecer quais aparelhos serão alugados",
     "subtitulo": "Compra inclui anestesia, bombas de infusão e bisturi; há duas licitações distintas de locação, e a relação entre elas ainda não foi explicada.",
     "fato": "A Secretaria de Saúde homologou R$ 226.300,00 na compra de quatro aparelhos hospitalares distribuídos por três itens do Pregão 035/2026. Outro procedimento, Pregão 036/2026-SMS, foi publicado para locação e instalação eventual de equipamentos médico-hospitalares, com estimativa de R$ 112.337,88. A documentação resumida consultada da locação exibe um lote único, não uma lista dos equipamentos; por isso ainda não é possível concluir sobre sobreposição.",
     "numeros": [
@@ -1786,7 +2140,7 @@
   {
     "id": "livros-camara-acopiara-572-reais-exemplar",
     "data": "2026-12-20",
-    "titulo": "Câmara contratou livros a R$ 572,29 cada. Quem recebeu os exemplares?",
+    "titulo": "Câmara contratou livros de R$ 572,29 cada, mas entrega às escolas prevista na Lei Orgânica ainda não está comprovada",
     "subtitulo": "Registros públicos apontam entregas aos vereadores e à ex-vice-prefeita. A remessa a escolas e entidades ainda precisa ser documentada.",
     "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
     "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Compras_DE_iRp9uH0.pdf",
@@ -2217,7 +2571,7 @@
   {
     "id": "quanto-custou-solenidade-camara-acopiara-14-dezembro",
     "data": "2026-12-20",
-    "titulo": "Quanto custou a solenidade de 14 de dezembro da Câmara de Acopiara?",
+    "titulo": "Câmara pagou R$ 20,6 mil pelos livros da solenidade, mas custo total da noite ainda não é demonstrado",
     "subtitulo": "Livros pagos em 21/12: R$ 20.602,44. Buffet (R$ 2.365) e vídeo (R$ 11.900) foram pagos, mas não há comprovação do vínculo ao evento. Soma parcial condicional de R$ 34.867,44.",
     "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
     "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w",
@@ -2855,7 +3209,7 @@
   {
     "id": "reforma-acopiara-lei-organica-regimento-o-que-mudou",
     "data": "2026-12-20",
-    "titulo": "O que mudou na Lei Orgânica e no Regimento de Acopiara",
+    "titulo": "Novo Regimento de Acopiara dificulta abertura de CPI e reduz garantias de defesa nas cassações",
     "subtitulo": "A nova regra da CPI, os limites à defesa em cassações e as dúvidas sobre o segundo turno da Lei Orgânica. O que entrou no texto e o que ainda exige resposta.",
     "veiculo": "Câmara Municipal, Diário Oficial e registros públicos",
     "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CC21E7EC#page=33",
@@ -3309,7 +3663,7 @@
   {
     "id": "servidores-efetivos-folha-acopiara-2025-2026",
     "data": "2026-12-14",
-    "titulo": "Servidores efetivos voltam à folha da gestão Vilmar após até 9 anos e 5 meses sem registro, mas faltam documentos para esclarecer a legalidade dos vínculos",
+    "titulo": "Servidores voltam à folha de Acopiara após até 9 anos e 5 meses sem registro; documentos não esclarecem os vínculos",
     "subtitulo": "Em três casos, matrículas ficaram mais de oito anos sem aparecer nas folhas consultadas. No quarto, há uma exoneração informada em 2014 e novo registro em 2025. Os documentos ainda não esclarecem todos os vínculos e pagamentos.",
     "veiculo": "Portal da folha de Acopiara, TCE-CE e MPCE",
     "url": "https://www.acopiara.ce.gov.br/folhadepagamento.php?ANO=2026",
@@ -4229,7 +4583,7 @@
     "id": "sessao-camara-36a-dezembro-2026",
     "data": "2026-12-08",
     "fonte_data": "2026-12-07",
-    "titulo": "Câmara aprova pedido de terrenos para famílias que ficaram fora das 40 casas de Acopiara",
+    "titulo": "Câmara aprova pedido de terrenos para famílias fora das 40 casas, mas não identifica os lotes",
     "subtitulo": "O pedido verbal aparece na gravação de 7 de dezembro. A identificação dos lotes e a resposta da Prefeitura seguem pendentes.",
     "veiculo": "Câmara Municipal de Acopiara",
     "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/309/resumo/",
@@ -4613,7 +4967,7 @@
       "Planejamento",
       "Natal"
     ],
-    "titulo": "Duas contratações de Natal em Acopiara somam R$ 93.448,54 em valores homologados",
+    "titulo": "Prefeitura homologa R$ 93,4 mil em contratações de Natal, mas ainda não é possível conferir as entregas",
     "subtitulo": "O Natal Social teve resultado de R$ 30 mil. A Cultura homologou R$ 63.448,54 para enfeites de LED. Quais espaços receberam o material?",
     "fato": "A Prefeitura de Acopiara homologou R$ 30 mil para o Natal Social e R$ 63.448,54 para a compra de enfeites de LED da Cultura. A soma de R$ 93.448,54 reúne os dois resultados disponíveis no Portal Nacional de Contratações Públicas. Para confirmar entregas e pagamentos, faltam as ordens de compra, os recibos e os registros financeiros.",
     "contexto": [
@@ -4902,7 +5256,7 @@
       "Finanças",
       "Fiscalização"
     ],
-    "titulo": "Acopiara registrou R$ 213 milhões em despesas pagas até outubro de 2026, ante R$ 158 milhões em 2025",
+    "titulo": "Pagamentos de Acopiara crescem 27,3% até outubro, sem operações internas. Quais serviços explicam a alta?",
     "subtitulo": "Sem operações internas do orçamento, os pagamentos passaram de R$ 158,48 milhões para R$ 201,70 milhões.",
     "fato": "Os relatórios fiscais dos dez primeiros meses de 2025 e 2026 registram aumento dos pagamentos totais de R$ 158.481.929,78 para R$ 213.058.180,27, incluindo operações intraorçamentárias.",
     "contexto": [
@@ -5032,7 +5386,7 @@
       "Finanças",
       "Fiscalização"
     ],
-    "titulo": "Anexo do orçamento de Acopiara para 2027 prevê R$ 333 milhões, com R$ 10 milhões em operações de crédito",
+    "titulo": "Orçamento de R$ 333 milhões de Acopiara para 2027 aparece com duas numerações de lei",
     "subtitulo": "Educação tem R$ 122,09 milhões previstos; Fundo de Saúde, R$ 69,97 milhões. Numeração da lei nos anexos publicados ainda deve ser esclarecida.",
     "fato": "O anexo orçamentário municipal publicado no Diário Oficial de 25 de novembro prevê R$ 333.133.600,00 para 2027. A previsão de operações de crédito é de R$ 10 milhões.",
     "contexto": [
@@ -5164,7 +5518,7 @@
       "Câmara",
       "Fiscalização"
     ],
-    "titulo": "Código de Ética de Acopiara: o eleitor pode denunciar vereadores e a Câmara pode aplicar sanções",
+    "titulo": "Eleitores podem denunciar vereadores em Acopiara, mas funcionamento do Conselho de Ética ainda precisa ser comprovado",
     "subtitulo": "Aprovado por 11 votos em 1º de dezembro, o Código tem 24 artigos. Entenda os deveres, as infrações, as punições e como acompanhar a instalação do Conselho.",
     "fato": "Um eleitor de Acopiara não precisa esperar a eleição seguinte para levar à Câmara uma denúncia fundamentada de infração ética de um vereador. O novo Código de Ética e Disciplina Parlamentar, instituído pela Resolução 006/2026, permite a representação por eleitor do município devidamente identificado e estabelece sanções que vão da advertência à perda do mandato. A norma foi promulgada em 2 de dezembro e publicada no dia 3. Para que o rito ordinário funcione, a Mesa Diretora deve indicar os membros do Conselho Permanente de Ética. Até esta apuração, não localizamos o ato de composição nem o canal específico de protocolo.",
     "contexto": [
@@ -6465,7 +6819,7 @@
       "Licitações",
       "Tecnologia"
     ],
-    "titulo": "Acopiara registra dispensa de R$ 60 mil para plataforma de gestão de contratações",
+    "titulo": "Acopiara contrata mais uma plataforma de compras por R$ 60 mil. O que a distingue dos sistemas já usados?",
     "subtitulo": "A Xgov Soluções, de Caxias (MA), aparece como fornecedora no TCE-CE. O processo prevê licença, implantação, treinamento, suporte e manutenção.",
     "fato": "A ficha DE-025/2026 do TCE-CE identifica a Xgov Soluções Ltda. como fornecedora de uma plataforma de gerenciamento de contratações públicas da Prefeitura de Acopiara, pelo valor de R$ 60 mil. O aviso foi publicado em 19 de outubro de 2026.",
     "contexto": [
@@ -6595,7 +6949,7 @@
       "Obras",
       "Licitações"
     ],
-    "titulo": "Prefeitura contrata reforma da Praça da Cultura por R$ 226 mil, com três meses de execução",
+    "titulo": "Reforma da Praça da Cultura tem prazo de três meses, mas início autorizado ainda não foi comprovado",
     "subtitulo": "A Ellevar, sediada em Acopiara, assinou o contrato de R$ 226.178,27. Acompanhe o cronograma, as medições e a entrega da praça.",
     "fato": "A Secretaria Municipal da Cultura, Esporte e Juventude contratou a Ellevar Empreendimentos Construções e Serviços Ltda. por R$ 226.178,27 para reformar a Praça da Cultura, na Nova Acopiara. O contrato 2026.11.23.001 foi assinado em 23 de novembro e publicado no dia seguinte.",
     "contexto": [
@@ -6741,7 +7095,7 @@
       "Licitações",
       "Infraestrutura"
     ],
-    "titulo": "Acopiara registra R$ 28,3 milhões em ata para eficiência energética de sete órgãos",
+    "titulo": "Ata de R$ 28,3 milhões para eficiência energética: registros não demonstram quanto Acopiara economizará",
     "subtitulo": "A R2A Construções venceu o lote único. A ata prevê serviços de geração distribuída e redução de consumo; a economia efetiva e os contratos derivados precisam ser demonstrados.",
     "fato": "A Prefeitura de Acopiara registrou R$ 28.334.733,91 em uma ata de preços para futura contratação de soluções energéticas. O instrumento foi assinado em 6 de novembro de 2026 e publicado em 9 de novembro. A Secretaria de Infraestrutura administra a ata, que tem vigência inicial de um ano.",
     "contexto": [
@@ -8283,7 +8637,7 @@
   {
     "id": "camara-acopiara-repasses-folha-contratos",
     "data": "2026-11-30",
-    "titulo": "Repasses à Câmara de Acopiara subiram 23% em 2025, e a folha total pouco mudou",
+    "titulo": "Repasses à Câmara cresceram R$ 1,28 milhão, mas folha pouco mudou: para onde foi o dinheiro?",
     "subtitulo": "O Legislativo recebeu R$ 6,84 milhões. A folha ficou perto de R$ 3,25 milhões, enquanto os gastos empenhados com assessores parlamentares subiram 17,5%.",
     "veiculo": "Câmara de Acopiara, TCE-CE e PNCP",
     "url": "https://www.diariomunicipal.com.br/aprece/materia/75638322",
@@ -8495,7 +8849,7 @@
   {
     "id": "repasse-estadual-cultura-acopiara-2026",
     "data": "2026-11-30",
-    "titulo": "Acopiara registrou R$ 90,7 mil para a cultura. Quem recebeu o dinheiro?",
+    "titulo": "Acopiara registra R$ 90,7 mil para cultura, mas não é possível ligar a verba aos projetos beneficiados",
     "subtitulo": "O crédito estadual aparece no talão de julho. A apuração busca os projetos financiados e a aplicação da verba.",
     "veiculo": "Portal da Prefeitura de Acopiara",
     "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=03070007&org=11&uni=02",
@@ -8633,7 +8987,7 @@
   {
     "id": "repasses-hospital-suzana-gurgel-2026",
     "data": "2026-11-30",
-    "titulo": "Acopiara registrou R$ 3,27 milhões para o Hospital Padre Crisares. O que a verba pagou?",
+    "titulo": "Hospital de Acopiara: R$ 3,27 milhões registrados com nome antigo, sem detalhar os serviços custeados",
     "subtitulo": "Dez talões de 2026 ainda usam o nome Suzana Gurgel. A lei municipal mudou a denominação do hospital em 2022.",
     "veiculo": "Portal da Prefeitura de Acopiara",
     "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=04030013&org=06&uni=02",
@@ -8873,7 +9227,7 @@
   {
     "id": "repasses-estradas-vicinais-2026",
     "data": "2026-11-30",
-    "titulo": "Acopiara lançou R$ 1,41 milhão para estradas vicinais. Quais trechos receberam serviço?",
+    "titulo": "Verba para estradas vicinais de Acopiara inclui relançamento de R$ 50 mil; quais trechos foram recuperados?",
     "subtitulo": "Quatro talões registram a verba da SOP. Um deles, de R$ 50 mil, é descrito como relançamento.",
     "veiculo": "Portal da Prefeitura de Acopiara",
     "url": "https://www.acopiara.ce.gov.br/lcreceitalista.php?exe=2026&emp=02020023&org=09&uni=01",
@@ -9052,7 +9406,7 @@
   {
     "id": "diarias-sana-festival-animes-acopiara",
     "data": "2026-11-29",
-    "titulo": "Acopiara pagou R$ 4 mil em diárias para servidores irem a festival de anime e cultura geek em Fortaleza",
+    "titulo": "Acopiara pagou R$ 4 mil em diárias para festival de anime, mas registros não identificam projeto cultural local",
     "subtitulo": "Por que custear essas viagens se os registros públicos não mostram qual projeto cultural de Acopiara seria beneficiado nem o que a cidade ganhou com a participação?",
     "veiculo": "Portal da Prefeitura de Acopiara",
     "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?ANO=2026&historico=SANA&elemento=33901400",
@@ -9406,7 +9760,7 @@
     "id": "aumento-assessores-camara-acopiara-2027",
     "data": "2026-11-29",
     "fonte_data": "2026-11-10",
-    "titulo": "Câmara de Acopiara dá 50% de aumento a assessores. A conta passa de meio milhão por ano com 39 cargos",
+    "titulo": "Câmara aumenta salários de assessores em 50%; acréscimo pode superar R$ 500 mil anuais com 39 cargos",
     "subtitulo": "Vencimento passa de R$ 2.200 para R$ 3.300 em janeiro. A Câmara votou o aumento e mudou a regra eleitoral na mesma sessão, oito dias antes da eleição da Mesa.",
     "veiculo": "Câmara Municipal de Acopiara",
     "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/304/resultados/pdf/?tipo=ordem&id=1432",
@@ -9741,7 +10095,7 @@
     "id": "eleicao-mesa-camara-acopiara-2027-2028",
     "data": "2026-11-29",
     "fonte_data": "2026-11-18",
-    "titulo": "Câmara de Acopiara mudou a regra. Oito dias depois, Maninho foi eleito presidente",
+    "titulo": "Câmara mudou regra da eleição da Mesa e, oito dias depois, elegeu Maninho em chapa única",
     "subtitulo": "A chapa única teve 12 votos. Simone Félix vai para a vice-presidência, Sheila Diniz para a primeira secretaria e Zé Estênio para a segunda.",
     "cena": "Administração",
     "veiculo": "Câmara Municipal de Acopiara",
@@ -9951,7 +10305,7 @@
   {
     "id": "contratos-acopiara-445-milhoes",
     "data": "2026-11-28",
-    "titulo": "Acopiara pagou R$ 30,8 mil num contrato de manutenção de ruas e estradas. Onde foi o serviço?",
+    "titulo": "Acopiara pagou R$ 30,8 mil pela manutenção viária, mas registro de medição não identifica os trechos atendidos",
     "cena": "Dinheiro",
     "veiculo": "Acopiara Transparente · Diário Oficial e TCE-CE",
     "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/51B7C58B#page=2",
@@ -10327,7 +10681,7 @@
       "Saúde",
       "Licitações"
     ],
-    "titulo": "Acopiara assina contrato de R$ 119,9 mil para apoiar pacientes com câncer no Cariri. Como conseguir o serviço?",
+    "titulo": "Acopiara contratou casa de apoio a pacientes com câncer, mas capacidade e acesso ao serviço não foram esclarecidos",
     "fato": "A Secretaria Municipal de Saúde assinou em 1º de dezembro de 2026 o contrato 2026.12.01.001 com a Casa de Apoio Acolhendo com Amor Ltda., por R$ 119.880,00 em 12 meses, para hospedagem, alimentação, transporte e apoio logístico a moradores de Acopiara em tratamento oncológico na região do Cariri. O extrato saiu no Diário Oficial em 2 de dezembro. Não há comprovação nesta apuração de quantos pacientes efetivamente utilizaram o serviço ou quanto já foi pago.",
     "analise": [
       "A assinatura responde a uma demanda concreta de pacientes, mas o valor global contratado não informa a oferta disponível. A Prefeitura deve publicar capacidade, encaminhamentos e meios de contato, sem identificar pessoas com câncer.",
@@ -10850,7 +11204,7 @@
   {
     "id": "ce-166-ebron-contrato-2026",
     "data": "2026-09-15",
-    "titulo": "Quase 19 km de asfalto até o Ebron por R$ 21,46 milhões. Quando começa a contar o prazo?",
+    "titulo": "Estado contrata quase 19 km de asfalto até o Ebron, mas início do prazo de execução ainda não foi comprovado",
     "cena": "Obras e infraestrutura",
     "veiculo": "Diário Oficial do Estado do Ceará",
     "url": "https://imagens.seplag.ce.gov.br/PDF/20260915/do20260915p01.pdf#page=20",
@@ -11232,7 +11586,7 @@
       "Saúde",
       "Dinheiro"
     ],
-    "titulo": "Acopiara registrou a entrada de R$ 1,2 milhão para a saúde. Onde a verba foi gasta?",
+    "titulo": "Acopiara recebeu R$ 1,2 milhão para saúde, mas registros não ligam a verba aos atendimentos financiados",
     "fato": "A Prefeitura registrou R$ 1,2 milhão do convênio estadual 107/2026 para a rede de saúde. Foram R$ 400 mil em 1º de julho e R$ 800 mil em 11 de setembro. O Tribunal de Contas reproduz as duas parcelas informadas pelo Município. Falta mostrar as despesas ligadas à verba.",
     "numeros": [
       {

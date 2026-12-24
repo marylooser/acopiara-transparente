@@ -2,6 +2,30 @@
   "updated": "2026-12-23",
   "publications": [
     {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-perfis.pdf",
+      "pages": 18,
+      "bytes": 726047,
+      "sha256": "55e6da60da8848f4158596923d2f2f947218c39acfca84e6bfd6529b321dbc77",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-perfis.pdf",
+      "pages": 18,
+      "bytes": 276546,
+      "sha256": "d7b7a9fc71e9d95f74e619bfefdda15182c9f7c5d4799e27aec13513c7003c12",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores."
+    },
+    {
       "id": "consultorias-camara-acopiara",
       "kind": "caso",
       "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
@@ -12,30 +36,6 @@
       "sha256": "cc86d5e0af16b7d4314a473ff80e29b4880d69e6ecae0f9f77e1fd7d882944f9",
       "exported": "2026-12-23",
       "editionNote": "Edição ampliada com levantamento por credor e objeto; versão anterior arquivada."
-    },
-    {
-      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
-      "kind": "noticia",
-      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias e aprova regra que dificulta abrir CPI",
-      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-fotos.pdf",
-      "pages": 14,
-      "bytes": 638407,
-      "sha256": "0c7cf69f20507e1ffc7d7fb3c1506e04e0fced6e7a70d07c61cfa475e0864ff0",
-      "exported": "2026-12-23",
-      "editionNote": "Edição ampliada com levantamento por credor e objeto e fotografias de contexto identificadas; versão anterior arquivada."
-    },
-    {
-      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
-      "kind": "noticia",
-      "title": "Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
-      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
-      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-fotos.pdf",
-      "pages": 15,
-      "bytes": 189482,
-      "sha256": "3d77f64bac75412b1fb8bdd8f6ddcafb48c8ca66420da7d8f63cf27eb6c33bb2",
-      "exported": "2026-12-23",
-      "editionNote": "Edição com fotografias de contexto identificadas, respectivas fontes e título ajustado para destacar as dispensas simultâneas; versão anterior arquivada."
     },
     {
       "id": "assessorias-juridicas-camara-acopiara",
@@ -58,7 +58,8 @@
       "pages": 27,
       "bytes": 1459114,
       "sha256": "2c657c610cc341c1cb8e1b448fadab701e1bb5c6c58c8eb2f660bc220e1cb0f4",
-      "exported": "2026-12-23"
+      "exported": "2026-12-23",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "messias-pinheiro-retorno-folha",
@@ -160,7 +161,7 @@
         ],
         "editionNote": "Edição histórica e documentos probatórios (14/12/2026)."
       },
-      "editionNote": "PDF editorial revisado em 15/12/2026. O pacote de fontes mantém a edição histórica de 14/12/2026."
+      "editionNote": "PDF editorial revisado em 15/12/2026. O pacote de fontes mantém a edição histórica de 14/12/2026. O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "natal-de-luz-acopiara-2026",
@@ -171,7 +172,8 @@
       "pages": 5,
       "bytes": 577620,
       "sha256": "3025eea641f22d240afc8508dcea5e6c0629e0ed1e91b6635b84f6e5d7320527",
-      "exported": "2026-12-13"
+      "exported": "2026-12-13",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "sessao-camara-36a-dezembro-2026",
@@ -182,7 +184,8 @@
       "pages": 10,
       "bytes": 1913984,
       "sha256": "ce730b1742ba47f2ea88ddebb75fa62c25649298421fd7fe940334cb8f7ec836",
-      "exported": "2026-12-23"
+      "exported": "2026-12-23",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "mcmv-40-familias",
@@ -259,7 +262,8 @@
       "pages": 5,
       "bytes": 683718,
       "sha256": "0e9e02d64c098e96bafa640a7e372f65462a729eecc720c725b4163a415701eb",
-      "exported": "2026-12-01"
+      "exported": "2026-12-01",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "sede-camara-acopiara",
@@ -858,8 +862,10 @@
             "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/105/arquivos/1",
             "pages": 48
           }
-        ]
-      }
+        ],
+        "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
+      },
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "diesel-acima-da-bomba",
@@ -881,7 +887,8 @@
       "pages": 3,
       "bytes": 50099,
       "sha256": "cc91dbaed7130431e7c415e7c24e196b0115b9113b6bf434fbcf2bec454b17ce",
-      "exported": "2026-12-01"
+      "exported": "2026-12-01",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "mcmv-agendamento-2026",
@@ -903,7 +910,8 @@
       "pages": 6,
       "bytes": 1813524,
       "sha256": "48d7d547e9174e92b4c3832abdb494f6b8fbf2727ecaaa7f55612c7ba6086d74",
-      "exported": "2026-11-30"
+      "exported": "2026-11-30",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "agora-tem-especialistas-2026",
@@ -997,7 +1005,8 @@
       "pages": 7,
       "bytes": 3005347,
       "sha256": "67e0e574fe1a1586a246eb8437f67de1fd13b722c3e293e2827423062cb65dfc",
-      "exported": "2026-11-30"
+      "exported": "2026-11-30",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "aumento-assessores-camara-acopiara-2027",
@@ -1008,7 +1017,8 @@
       "pages": 11,
       "bytes": 3922426,
       "sha256": "26afaf7e7f5350b8d3daa0b53afb3619cf259f340d866c47458a79afe80ad5ef",
-      "exported": "2026-11-30"
+      "exported": "2026-11-30",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "eleicao-mesa-camara-acopiara-2027-2028",
@@ -1019,7 +1029,8 @@
       "pages": 7,
       "bytes": 1781213,
       "sha256": "ffbe38f92f69617811243a5b48df23d58f74e0f59859817abd5ef5b4a0e27414",
-      "exported": "2026-11-30"
+      "exported": "2026-11-30",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "diarias-camara-acopiara",
@@ -1063,7 +1074,8 @@
       "pages": 9,
       "bytes": 1759365,
       "sha256": "d36924e74d088cf5b1add81ce0e2379198e4e66ddced229bd5dfc9603e038fb6",
-      "exported": "2026-11-30"
+      "exported": "2026-11-30",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "repasses-obra-russas-acopiara",
@@ -1085,7 +1097,8 @@
       "pages": 5,
       "bytes": 471321,
       "sha256": "89f1844a9cd2669a0b88752d6233087e38665931cf8c1e870aaf7e707b94f8d5",
-      "exported": "2026-11-30"
+      "exported": "2026-11-30",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "repasses-hospital-suzana-gurgel-2026",
@@ -1096,7 +1109,8 @@
       "pages": 6,
       "bytes": 2201746,
       "sha256": "c210fbadbbf5fbc6ca5690eda315ab46a35ebf8a6c4df607b044ee524f9e317e",
-      "exported": "2026-11-30"
+      "exported": "2026-11-30",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     },
     {
       "id": "repasses-estradas-vicinais-2026",
@@ -1107,7 +1121,8 @@
       "pages": 5,
       "bytes": 2221167,
       "sha256": "1136dc5f7b585966ebd202398461b005530dc71a0ec41412f8c0c3bacf8ab591",
-      "exported": "2026-11-30"
+      "exported": "2026-11-30",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
     }
   ],
   "archivedPublications": [
@@ -1252,6 +1267,34 @@
       "editionNote": "PDF editorial atualizado em 23/12/2026. Os documentos e as fontes anteriores permanecem disponíveis.",
       "archived": "2026-12-23",
       "reason": "Preservação da edição anterior à atualização do levantamento."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à inclusão de referências profissionais — Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-fotos.pdf",
+      "pages": 15,
+      "bytes": 189482,
+      "sha256": "3d77f64bac75412b1fb8bdd8f6ddcafb48c8ca66420da7d8f63cf27eb6c33bb2",
+      "exported": "2026-12-23",
+      "editionNote": "Edição com fotografias de contexto identificadas, respectivas fontes e título ajustado para destacar as dispensas simultâneas; versão anterior arquivada.",
+      "archived": "2026-12-23",
+      "reason": "Preservação da edição anterior à inclusão de referências profissionais."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à inclusão de referências profissionais — Câmara gasta mais de R$ 2,5 milhões com assessorias e aprova regra que dificulta abrir CPI",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-fotos.pdf",
+      "pages": 14,
+      "bytes": 638407,
+      "sha256": "0c7cf69f20507e1ffc7d7fb3c1506e04e0fced6e7a70d07c61cfa475e0864ff0",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com levantamento por credor e objeto e fotografias de contexto identificadas; versão anterior arquivada.",
+      "archived": "2026-12-23",
+      "reason": "Preservação da edição anterior à inclusão de referências profissionais."
     }
   ]
 }
