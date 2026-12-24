@@ -69,6 +69,11 @@ button.chip{cursor:pointer}
 .st-indicio{background:#FFF4D1;color:#7A5B00;border-color:#EBD58C}
 .st-juizo{background:#E2E9F3;color:#123B6E;border-color:#BCCBE0}
 .chips{display:flex;gap:var(--s1);flex-wrap:wrap;align-items:center}
+.news-tag-filters{margin:var(--s3) 0}
+.news-tag-filters #ntag-extra[hidden],.news-tag-filters .news-tag-toggle[hidden]{display:none!important}
+.news-tag-filters .news-tag-toggle{margin-top:var(--s1);border-color:var(--verde);color:var(--verde)}
+.news-tag-filters #ntag-extra:not([hidden]){margin-top:var(--s1)}
+.news-tag-filters .news-tag-toggle:focus-visible,.news-tag-filters button.chip:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
 .tag{font:600 11px/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-right:6px}
 
 /* ---------- cabeçalho ---------- */

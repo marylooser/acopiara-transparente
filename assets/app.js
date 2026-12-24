@@ -110,6 +110,7 @@
     $$('.tabbar [data-r]').forEach(n => n.classList.toggle('on', n.dataset.r === p || (p === 'caso' && n.dataset.r === 'casos') || (p === 'noticia' && n.dataset.r === 'noticias')));
     closeLayer($('#sheet'), false); closeLayer($('#modal'), false); document.body.classList.remove('has-mbar');
     const v = { '': home, casos, caso: () => caso(a, qs), noticias, noticia: () => noticia(a, qs), atualizacoes: () => updates?.page(qs) || '<div class="wrap block"><h1>Atualizações</h1><p>Recarregue a página para consultar as notas.</p></div>', 'linha-do-tempo': tempo, dinheiro, pessoas, diarias: () => DIARIAS.render(DIARIAS_PAGAS), pessoa: () => pessoa(a), fiscalize, direitos, denuncie, sobre, processos, editorial, acervo, busca: () => { setTimeout(() => openSearch(new URLSearchParams(qs || '').get('q') || ''), 0); return home(); } }[p] || home;
+    if (p === 'noticias' && main.dataset.page !== 'noticias') newsTagsExpanded = false;
     main.dataset.page = p || 'inicio';
     // Nunca conservar a matéria anterior quando o renderizador falha.
     try {
@@ -705,13 +706,63 @@
   function chunk(p) { p = String(p); if (p.length < 520) return [p]; const ss = p.split(/(?<=[.!?:])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ"(])/); const out = []; let cur = ''; ss.forEach(x => { if ((cur + ' ' + x).length > 420 && cur) { out.push(cur.trim()); cur = x; } else cur += ' ' + x; }); if (cur.trim()) out.push(cur.trim()); return out; }
 
   /* ---------- NOTÍCIAS ---------- */
+  const NEWS_TAG_LIMIT = 6; // Todas + cinco temas inicialmente.
+  let newsTag = '', newsTagsExpanded = false;
   function noticias() {
     const tags = [...new Set(NOT.flatMap(n => n.tags || []))].sort();
     return `<section class="block"><div class="wrap"><div class="kicker">Notícias e análises</div><h1>O que foi noticiado, e o que os documentos mostram</h1>
       <p class="lead">Reunimos o que a imprensa, os órgãos públicos e a própria Prefeitura publicaram sobre Acopiara e cruzamos cada notícia com o dossiê. Primeiro, o fato, com a fonte; depois, a nossa leitura, como oposição que fiscaliza.</p>
       <p><a href="#/atualizacoes?tipo=noticia">Ver notícias atualizadas →</a></p>
-      <div class="chips" id="ntag" style="margin:var(--s3) 0"><button class="chip on" data-t="">Todas</button>${tags.map(t => `<button class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>
-      <div id="nl">${list(NOT, cardNot)}</div></div></section>`;
+      <div class="news-tag-filters" id="ntag" role="group" aria-label="Filtrar notícias por assunto">
+        <div class="chips" id="ntag-primary"><button type="button" class="chip" data-t="" aria-pressed="false">Todas</button>${tags.map(t => `<button type="button" class="chip" data-t="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>
+        <button type="button" class="chip news-tag-toggle" id="ntag-toggle" aria-expanded="false" aria-controls="ntag-extra" hidden>Ver mais</button>
+        <div class="chips" id="ntag-extra" hidden></div>
+      </div>
+      <div id="nl">${list(NOT.filter(n => !newsTag || (n.tags || []).includes(newsTag)), cardNot)}</div></div></section>`;
+  }
+
+  function bindNewsTags() {
+    const group = $('#ntag'), primary = $('#ntag-primary'), extra = $('#ntag-extra'), toggle = $('#ntag-toggle');
+    if (!group || !primary || !extra || !toggle) return;
+    const buttons = $$('button[data-t]', group); // Preserve a ordenação original do catálogo.
+    if (!buttons.some(button => button.dataset.t === newsTag)) newsTag = '';
+    const sync = () => {
+      const selected = buttons.find(button => button.dataset.t === newsTag);
+      const overflow = M && buttons.length > NEWS_TAG_LIMIT;
+      const first = new Set(buttons.slice(0, NEWS_TAG_LIMIT));
+      // Ao recolher, o tema selecionado nunca desaparece: ocupa a última vaga.
+      if (overflow && !newsTagsExpanded && selected && !first.has(selected)) {
+        first.delete(buttons[NEWS_TAG_LIMIT - 1]);
+        first.add(selected);
+      }
+      buttons.forEach(button => {
+        const active = button === selected;
+        const target = !overflow || first.has(button) ? primary : extra;
+        if (button.parentElement !== target) target.appendChild(button);
+        button.classList.toggle('on', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+      toggle.hidden = !overflow;
+      toggle.setAttribute('aria-expanded', String(overflow && newsTagsExpanded));
+      toggle.textContent = newsTagsExpanded ? 'Ver menos' : `Ver mais (${buttons.length - NEWS_TAG_LIMIT})`;
+      extra.hidden = !overflow || !newsTagsExpanded;
+      // Reordenar apenas o necessário preserva a ordem alfabética dentro de cada grupo.
+      [primary, extra].forEach(container => {
+        const ordered = buttons.filter(button => button.parentElement === container);
+        ordered.forEach((button, index) => {
+          if (container.children[index] !== button) container.insertBefore(button, container.children[index] || null);
+        });
+      });
+    };
+    buttons.forEach(button => button.onclick = () => {
+      newsTag = button.dataset.t;
+      sync();
+      $('#nl').innerHTML = list(NOT.filter(n => !newsTag || (n.tags || []).includes(newsTag)), cardNot);
+      animate($('#nl'));
+      button.focus({ preventScroll: true });
+    });
+    toggle.onclick = () => { newsTagsExpanded = !newsTagsExpanded; sync(); };
+    sync();
   }
 
   // Estrutura opt-in: reportagem explicativa, serviço ou outro formato temático.
@@ -1559,7 +1610,7 @@
       const run = () => { const t = norm($('#pq').value), m = $('#pc').value; $$('#pt [data-t]').forEach(r => r.hidden = !((!t || r.dataset.t.includes(t)) && (!m || +r.dataset.qtd > 1))); }; $('#pq').oninput = run; $('#pc').oninput = run;
       $('#sq').oninput = () => { const t = norm($('#sq').value); $$('#stb tbody tr, #stb .rec').forEach(r => { r.hidden = !!t && !(r.dataset.t || '').includes(t); }); };
     }
-    if (p === 'noticias') $$('#ntag button').forEach(b => b.onclick = () => { $$('#ntag button').forEach(x => x.classList.toggle('on', x === b)); const t = b.dataset.t; $('#nl').innerHTML = list(NOT.filter(n => !t || (n.tags || []).includes(t)), cardNot); animate($('#nl')); });
+    if (p === 'noticias') bindNewsTags();
     if (p === 'denuncie') bindDen();
     if (p === 'processos') { const run = () => { const t = norm($('#prq').value), s = $('#prs').value; $$('#prl .proc').forEach(e => e.hidden = !((!t || e.dataset.t.includes(t)) && (!s || e.dataset.s === s))); }; $('#prq').oninput = run; $('#prs').oninput = run; }
     if (p === 'dinheiro') bindDin();
