@@ -1,5 +1,5 @@
 {
-  "totalPrepared": 118,
+  "totalPrepared": 119,
   "files": [
     {
       "title": "Convenios Acopiara",
@@ -458,6 +458,15 @@
       "url": "https://acopiaratransparente.com.br/publicacoes/fontes/DE030.pdf",
       "pages": 39,
       "sha256": "28cad71f148b3e0454c18e625ac99524072fead82725a7398ceca3ae46c2e6c9"
+    },
+    {
+      "title": "Natal de Luz 2026 — caderno de evidências",
+      "group": "Documentos oficiais e recortes",
+      "format": "PDF",
+      "bytes": 3887705,
+      "url": "https://acopiaratransparente.com.br/publicacoes/fontes/natal-acopiara-2026-recortes.pdf",
+      "pages": 13,
+      "sha256": "27f20bcae61877df6323272cc4be545a029ce731c16aa4a10372bf5890af7570"
     }
   ]
 }
