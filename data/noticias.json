@@ -1299,6 +1299,13 @@
             4,
             5
           ]
+        },
+        {
+          "id": "entregas-documentadas-2025-2026",
+          "titulo": "O que a documentação já comprova sobre a atuação das assessorias",
+          "de": 33,
+          "ate": 36,
+          "quadros": []
         }
       ]
     },
@@ -1510,6 +1517,22 @@
       {
         "t": "Renato Novais — Listagem de contratos da Câmara de Acopiara",
         "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/"
+      },
+      {
+        "t": "Prestação de contas de gestão, exercício 2025 (PDF oficial)",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf"
+      },
+      {
+        "t": "Portal de contas de gestão",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contas-gestao/"
+      },
+      {
+        "t": "Recortes de comprovação da atividade contábil, páginas 1 e 10",
+        "u": "https://acopiaratransparente.com.br/publicacoes/fontes/camara-contas-2025-meritus-recortes-20261225.pdf"
+      },
+      {
+        "t": "Exportação de fiscais dos contratos",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/fiscais/export/?export_parts=1&format=json"
       }
     ],
     "materia": {
@@ -1547,7 +1570,11 @@
         "Os resultados devem ser avaliados à luz da necessidade, do produto, da documentação de recebimento e do preço. A substituição de um gasto por outra finalidade dependeria da dotação e das regras do orçamento; esta reportagem não transforma valores contratuais ou pagos em recursos livres para outra destinação.",
         "O cruzamento dos documentos oficiais localizou João Orleans Alves Rodrigues Júnior representando duas pessoas jurídicas diferentes: Amplius Assessoria e Consultoria Ltda. em contrato da Câmara de Milhã, de 2025, e Rodrigues & Rocha, em ato publicado pelo Diário Oficial do Crato em 20/01/2026. São CNPJs diferentes. O fato documentado é a representação comercial comum, e não a identidade societária das duas empresas.",
         "No recorte de Acopiara, a Amplius foi remunerada por consultoria de gestão pública e Rodrigues & Rocha por governança, compliance, competências e integridade. Os pagamentos identificados às duas pessoas jurídicas somam R$ 430.840 (R$ 195.840 e R$ 235 mil, respectivamente) em 2025–2026. Trata-se de um subtotal já incluído no levantamento amplo de assessorias, não de um novo desembolso. A coincidência documentada justifica examinar escopos, entregas, habilitação e independência na contratação, sem tomar a representação comum como prova de conluio, fraude ou identidade de sócios.",
-        "Além dos instrumentos oficiais, as fontes abaixo registram páginas institucionais ou profissionais confirmadas por identificador ou correspondência documental. Uma página autodeclarada só comprova o que foi publicado no perfil; não comprova amizade, influência política, participação em eventual irregularidade ou execução contratual. Para as empresas sem página profissional confirmada, indicamos exclusivamente documentos oficiais que identificam a pessoa jurídica ou seu representante."
+        "Além dos instrumentos oficiais, as fontes abaixo registram páginas institucionais ou profissionais confirmadas por identificador ou correspondência documental. Uma página autodeclarada só comprova o que foi publicado no perfil; não comprova amizade, influência política, participação em eventual irregularidade ou execução contratual. Para as empresas sem página profissional confirmada, indicamos exclusivamente documentos oficiais que identificam a pessoa jurídica ou seu representante.",
+        "A prestação de contas de gestão da Câmara, referente ao exercício de 2025, identifica Meritus Consultoria e Controladoria Governamental como contadora responsável de 1º de janeiro a 31 de dezembro (páginas 1 e 2 do PDF); os balanços orçamentário, financeiro e patrimonial contêm indicação gráfica de assinatura da empresa (páginas 10, 37 e 40). O alvará de organização contábil de sociedade, na página 91 confirma o CNPJ 05.282.559/0001-75. É evidência documental de atividade contábil em 2025, não apenas da existência do contrato.",
+        "O PDF compilado disponível no portal não contém assinatura criptográfica verificável pelo utilitário de validação usado na consulta. A indicação gráfica de assinatura e a designação de contador responsável permanecem verificáveis no documento publicado. Isso não demonstra, isoladamente, todas as entregas mensais, o atesto de cada pagamento, nem a execução no exercício de 2026. A revisão não modifica os valores já conciliados.",
+        "A exportação oficial de fiscais consultada em 24/12 identifica Madini Leite de Quadros como fiscal de nove contratos de consultoria de junho e outubro de 2026, entre eles os dois de Yuri Oliveira e os dois da Imperius. A designação indica a responsabilidade pela fiscalização, não comprova que a entrega foi recebida, que o fiscal assinou o atesto ou que os produtos foram publicados. A comprovação exige confrontar cada objeto com o produto final e o respectivo recebimento.",
+        "O relatório de acesso à informação de 2025 identifica responsável interno e antecede o contrato de Yuri Oliveira de outubro de 2026. Não é prova de execução desse contrato. Na consulta de 24/12, as exportações de plano estratégico, relatório anual de controle interno, plano de auditoria e recomendações não retornaram registros; são lacunas das fontes públicas consultadas, não demonstração de inexistência de trabalho."
       ]
     },
     "quadros_dados": [
@@ -1932,6 +1959,20 @@
         "legenda": "Documentos oficiais identificam a mesma pessoa como representante de dois CNPJs distintos. A imagem foi diagramada a partir dos campos identificados; confira os documentos originais nas fontes.",
         "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_b8DWvNx.pdf#page=1",
         "apos": 30
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/meritus-contas-2025-rol.webp",
+        "doc": "Prestação de contas de gestão 2025, página 1 (recorte)",
+        "legenda": "Rol de responsáveis identifica a Meritus como contadora responsável pelo exercício de 2025.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf#page=1",
+        "apos": 33
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/meritus-contas-2025-balanco.webp",
+        "doc": "Prestação de contas de gestão 2025, página 10 (recorte)",
+        "legenda": "Balanço orçamentário com indicação gráfica de assinatura da empresa contábil. Identificadores pessoais do outro responsável foram ocultados neste recorte.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf#page=10",
+        "apos": 34
       }
     ]
   },

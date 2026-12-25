@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "publications": [
     {
       "id": "imperius-camara-acopiara-contratos-planejamento-2026",
@@ -40,24 +40,24 @@
       "kind": "noticia",
       "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
       "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-perfis.pdf",
-      "pages": 18,
-      "bytes": 726047,
-      "sha256": "55e6da60da8848f4158596923d2f2f947218c39acfca84e6bfd6529b321dbc77",
-      "exported": "2026-12-23",
-      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores."
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261225-execucao.pdf",
+      "pages": 21,
+      "bytes": 1185733,
+      "sha256": "810e53d086a16432addb8f312e1b7b76ee262397f7c3cc12fc3a803ce7a641cd",
+      "exported": "2026-12-25",
+      "editionNote": "Edição anterior preservada, com complemento documental e recortes de contas de gestão de 2025 em 25/12/2026."
     },
     {
       "id": "consultorias-camara-acopiara",
       "kind": "caso",
       "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
       "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
-      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223-ampliado.pdf",
-      "pages": 10,
-      "bytes": 81781,
-      "sha256": "cc86d5e0af16b7d4314a473ff80e29b4880d69e6ecae0f9f77e1fd7d882944f9",
-      "exported": "2026-12-23",
-      "editionNote": "Edição ampliada com levantamento por credor e objeto; versão anterior arquivada."
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261225-execucao.pdf",
+      "pages": 13,
+      "bytes": 541861,
+      "sha256": "4a5d9078c2138eac4a98fbb6df49f76e5a40e2813dec1d022a29358ac7d41741",
+      "exported": "2026-12-25",
+      "editionNote": "Edição anterior preservada, com complemento documental e recortes de contas de gestão de 2025 em 25/12/2026."
     },
     {
       "id": "assessorias-juridicas-camara-acopiara",
@@ -511,11 +511,12 @@
       "kind": "caso",
       "title": "Uma empresa faz a contabilidade da Prefeitura e da Câmara que julga as contas do prefeito",
       "url": "https://acopiaratransparente.com.br/caso/contabilidade-meritus-metodo/",
-      "pdf": "publicacoes/caso-contabilidade-meritus-metodo.pdf",
-      "pages": 24,
-      "bytes": 1447980,
-      "sha256": "31fa9ae814dbeb2308b3762f044238316f2193f58ea55d509e15be27ccffd31a",
-      "exported": "2026-11-30"
+      "pdf": "publicacoes/caso-contabilidade-meritus-metodo-20261225-execucao.pdf",
+      "pages": 26,
+      "bytes": 1908543,
+      "sha256": "7659c01e6c0514a35e047f1583de143e0d736f483a6ef6a7a0b612915e3f3d7e",
+      "exported": "2026-12-25",
+      "editionNote": "Edição anterior preservada, com complemento documental e recortes de contas de gestão de 2025 em 25/12/2026."
     },
     {
       "id": "dispensas-fracionadas",
@@ -1357,6 +1358,47 @@
       "editionNote": "Edição ampliada em 24/12/2026; preservada a data original de publicação. Veja o caderno de evidências entre os documentos.",
       "archived": "2026-12-24",
       "reason": "Edição anterior à ampliação regional."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-perfis.pdf",
+      "pages": 18,
+      "bytes": 726047,
+      "sha256": "55e6da60da8848f4158596923d2f2f947218c39acfca84e6bfd6529b321dbc77",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores.",
+      "archived": "2026-12-25",
+      "reason": "Edição anterior ao complemento documental."
+    },
+    {
+      "id": "consultorias-camara-acopiara",
+      "kind": "caso",
+      "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
+      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223-ampliado.pdf",
+      "pages": 10,
+      "bytes": 81781,
+      "sha256": "cc86d5e0af16b7d4314a473ff80e29b4880d69e6ecae0f9f77e1fd7d882944f9",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com levantamento por credor e objeto; versão anterior arquivada.",
+      "archived": "2026-12-25",
+      "reason": "Edição anterior ao complemento documental."
+    },
+    {
+      "id": "contabilidade-meritus-metodo",
+      "kind": "caso",
+      "title": "Uma empresa faz a contabilidade da Prefeitura e da Câmara que julga as contas do prefeito",
+      "url": "https://acopiaratransparente.com.br/caso/contabilidade-meritus-metodo/",
+      "pdf": "publicacoes/caso-contabilidade-meritus-metodo.pdf",
+      "pages": 24,
+      "bytes": 1447980,
+      "sha256": "31fa9ae814dbeb2308b3762f044238316f2193f58ea55d509e15be27ccffd31a",
+      "exported": "2026-11-30",
+      "archived": "2026-12-25",
+      "reason": "Edição anterior ao complemento documental."
     }
   ]
 }

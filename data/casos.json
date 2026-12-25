@@ -5583,7 +5583,12 @@
       "Em recorte independente, F.O. Santos recebeu R$ 306 mil da Câmara em 2025 e R$ 280.500 em 2026. O SIM identificou ainda R$ 75 mil pagos pela Prefeitura em 2026, em 15 notas sem estorno entre julho e setembro; o mínimo identificado nos recortes é R$ 661.500. O objeto dos cinco contratos da Prefeitura não é comunicação. A consulta mensal apresentou falhas pontuais e a soma não é exaustiva.",
       "Os quatro escritórios jurídicos receberam R$ 681.900 em 2025–2026 e a consultoria de gestão Amplius R$ 195.840. A reportagem própria identifica objetos, normas e limites das provas. Esses dados podem se sobrepor às notas já contempladas no levantamento de empenhos de 2024–2025, que continua delimitado ao recorte original.",
       "A conciliação ampliada de assessorias e consultorias especializadas da Câmara, no recorte de pagamentos líquidos identificado até a consulta de 23/12/2026, alcançou R$ 2.579.440 para 14 CNPJs: R$ 1.114.440 em 2025 e R$ 1.465.000 em 2026. Foram classificados 232 registros, incluindo estornos negativos compensados. É um mínimo identificado, não um total exaustivo de todos os gastos da Câmara.",
-      "O recorte ampliado inclui R$ 681.900 dos quatro escritórios de advocacia, R$ 195.840 de Amplius, R$ 358.800 de F.O. Santos apenas pela assessoria de imprensa, R$ 80.110 de Imperius por PCA e planejamento estratégico, e outros serviços de consultoria técnica especificados na reportagem. Não inclui vídeo, digitalização, locação, capacitação, inventário, obras, fornecimentos e serviços autônomos. Não deve ser somado aos recortes anteriores, aos empenhos do histórico 2024–2025 ou aos totais globais do portal."
+      "O recorte ampliado inclui R$ 681.900 dos quatro escritórios de advocacia, R$ 195.840 de Amplius, R$ 358.800 de F.O. Santos apenas pela assessoria de imprensa, R$ 80.110 de Imperius por PCA e planejamento estratégico, e outros serviços de consultoria técnica especificados na reportagem. Não inclui vídeo, digitalização, locação, capacitação, inventário, obras, fornecimentos e serviços autônomos. Não deve ser somado aos recortes anteriores, aos empenhos do histórico 2024–2025 ou aos totais globais do portal.",
+      "Atualização documental de 25/12/2026",
+      "A prestação de contas de gestão da Câmara, referente ao exercício de 2025, identifica Meritus Consultoria e Controladoria Governamental como contadora responsável de 1º de janeiro a 31 de dezembro (páginas 1 e 2 do PDF); os balanços orçamentário, financeiro e patrimonial contêm indicação gráfica de assinatura da empresa (páginas 10, 37 e 40). O alvará de organização contábil de sociedade, na página 91 confirma o CNPJ 05.282.559/0001-75. É evidência documental de atividade contábil em 2025, não apenas da existência do contrato.",
+      "O PDF compilado disponível no portal não contém assinatura criptográfica verificável pelo utilitário de validação usado na consulta. A indicação gráfica de assinatura e a designação de contador responsável permanecem verificáveis no documento publicado. Isso não demonstra, isoladamente, todas as entregas mensais, o atesto de cada pagamento, nem a execução no exercício de 2026. A revisão não modifica os valores já conciliados.",
+      "A exportação oficial de fiscais consultada em 24/12 identifica Madini Leite de Quadros como fiscal de nove contratos de consultoria de junho e outubro de 2026, entre eles os dois de Yuri Oliveira e os dois da Imperius. A designação indica a responsabilidade pela fiscalização, não comprova que a entrega foi recebida, que o fiscal assinou o atesto ou que os produtos foram publicados. A comprovação exige confrontar cada objeto com o produto final e o respectivo recebimento.",
+      "O relatório de acesso à informação de 2025 identifica responsável interno e antecede o contrato de Yuri Oliveira de outubro de 2026. Não é prova de execução desse contrato. Na consulta de 24/12, as exportações de plano estratégico, relatório anual de controle interno, plano de auditoria e recomendações não retornaram registros; são lacunas das fontes públicas consultadas, não demonstração de inexistência de trabalho."
     ],
     "tabelas": [
       [
@@ -6092,6 +6097,26 @@
         "tipo": "Documento público",
         "titulo": "Memória da conciliação, critérios, exclusões e fontes",
         "url": "https://acopiaratransparente.com.br/data/assessorias-e-consultorias-metodo-2025-2026.md"
+      },
+      {
+        "titulo": "Prestação de contas de gestão de 2025 (PDF oficial)",
+        "tipo": "documento oficial",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf"
+      },
+      {
+        "titulo": "Recortes documentais de atuação contábil",
+        "tipo": "recortes da fonte oficial",
+        "url": "https://acopiaratransparente.com.br/publicacoes/fontes/camara-contas-2025-meritus-recortes-20261225.pdf"
+      },
+      {
+        "titulo": "Portal de contas de gestão",
+        "tipo": "documento oficial",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contas-gestao/"
+      },
+      {
+        "titulo": "Exportação de fiscais de contratos",
+        "tipo": "registro oficial",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/fiscais/export/?export_parts=1&format=json"
       }
     ],
     "relacionados": [
@@ -6160,6 +6185,20 @@
         "doc": "SIM/TCE-CE · campos selecionados do registro original",
         "url": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202505",
         "apos": 1
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/meritus-contas-2025-rol.webp",
+        "doc": "Prestação de contas de gestão 2025, página 1 (recorte)",
+        "legenda": "Rol de responsáveis identifica a Meritus como contadora responsável pelo exercício de 2025.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf#page=1",
+        "apos": 29
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/meritus-contas-2025-balanco.webp",
+        "doc": "Prestação de contas de gestão 2025, página 10 (recorte)",
+        "legenda": "Balanço orçamentário com indicação gráfica de assinatura da empresa contábil. Identificadores pessoais do outro responsável foram ocultados neste recorte.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf#page=10",
+        "apos": 30
       }
     ],
     "entenda_regra": {
@@ -11907,7 +11946,11 @@
     "resumo": "A Meritus foi contratada sem licitação e a Método por concorrência com um só participante. As duas têm a mesma sócia. A Meritus também faz a contabilidade da Câmara, que julga as contas do Prefeito. A conciliação inclui também a Câmara: 44 notas dos dois poderes somam R$ 2,758 milhões brutos, R$ 295 mil de anulações e R$ 1,937 milhão pagos.",
     "o_que_aconteceu": [
       "Em janeiro de 2025, a Prefeitura contratou a Meritus Consultoria e Controladoria Governamental (CNPJ 05.282.559/0001-75) por inexigibilidade (2025.01.08.01), com 14 contratos, um por unidade, e a Método Contabilidade e Consultoria (CNPJ 21.982.044/0001-34) por concorrência com licitante único (2025.02.21.01). As duas têm em comum a sócia Fernanda Lobo de Pinho Morais, e as duas foram homologadas pela Secretária de Administração e Finanças, Maria Simone da Silva. Foram empenhados R$ 1,58 milhão à Meritus e R$ 890 mil à Método. A razão da escolha declarada ao TCE-CE para a Meritus é que \"a Contratada deverá prestar os serviços de acordo com o que prescreve as especificações no Projeto Básico\", o que não é razão de escolha. A inexigibilidade não foi localizada no PNCP.",
-      "A mesma Meritus, com o mesmo CNPJ (grafada \"Merithus\" no SIM), presta contabilidade à Câmara Municipal, que recebeu R$ 288 mil em 2025 e 2026. A Câmara julga as contas do Prefeito, com parecer prévio do Tribunal de Contas (CF, art. 31, § 2º)."
+      "A mesma Meritus, com o mesmo CNPJ (grafada \"Merithus\" no SIM), presta contabilidade à Câmara Municipal e recebeu R$ 288 mil do Legislativo em 2025 e 2026. A Câmara julga as contas do Prefeito, com parecer prévio do Tribunal de Contas (CF, art. 31, § 2º).",
+      "Atualização documental de 25/12/2026",
+      "A prestação de contas de gestão da Câmara, referente ao exercício de 2025, identifica Meritus Consultoria e Controladoria Governamental como contadora responsável de 1º de janeiro a 31 de dezembro (páginas 1 e 2 do PDF); os balanços orçamentário, financeiro e patrimonial contêm indicação gráfica de assinatura da empresa (páginas 10, 37 e 40). O alvará de organização contábil de sociedade, na página 91 confirma o CNPJ 05.282.559/0001-75. É evidência documental de atividade contábil em 2025, não apenas da existência do contrato.",
+      "O PDF compilado disponível no portal não contém assinatura criptográfica verificável pelo utilitário de validação usado na consulta. A indicação gráfica de assinatura e a designação de contador responsável permanecem verificáveis no documento publicado. Isso não demonstra, isoladamente, todas as entregas mensais, o atesto de cada pagamento, nem a execução no exercício de 2026. A revisão não modifica os valores já conciliados.",
+      "A atuação simultânea nos dois Poderes exige atenção à independência e às salvaguardas de fiscalização, mas não constitui, isoladamente, proibição de contratação ou prova de irregularidade nas contas."
     ],
     "tabelas": [],
     "por_que_importa": [],
@@ -11928,6 +11971,21 @@
         "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
         "tipo": "norma",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      },
+      {
+        "titulo": "Prestação de contas de gestão de 2025 (PDF oficial)",
+        "tipo": "documento oficial",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf"
+      },
+      {
+        "titulo": "Recortes documentais de atuação contábil",
+        "tipo": "recortes da fonte oficial",
+        "url": "https://acopiaratransparente.com.br/publicacoes/fontes/camara-contas-2025-meritus-recortes-20261225.pdf"
+      },
+      {
+        "titulo": "Portal de contas de gestão",
+        "tipo": "documento oficial",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contas-gestao/"
       }
     ],
     "recortes": [
@@ -11935,6 +11993,20 @@
         "img": "img/recortes/contabilidade-meritus-metodo-10.jpg",
         "legenda": "Razão da escolha declarada ao TCE-CE: repete o objeto em vez de justificar a escolha",
         "doc": "Anexo 10 · Justificativas declaradas ao TCE-CE, p. 2"
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/meritus-contas-2025-rol.webp",
+        "doc": "Prestação de contas de gestão 2025, página 1 (recorte)",
+        "legenda": "Rol de responsáveis identifica a Meritus como contadora responsável pelo exercício de 2025.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf#page=1",
+        "apos": 3
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/meritus-contas-2025-balanco.webp",
+        "doc": "Prestação de contas de gestão 2025, página 10 (recorte)",
+        "legenda": "Balanço orçamentário com indicação gráfica de assinatura da empresa contábil. Identificadores pessoais do outro responsável foram ocultados neste recorte.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf#page=10",
+        "apos": 4
       }
     ],
     "na_pratica": [],
