@@ -430,7 +430,7 @@
     "id": "imperius-camara-acopiara-contratos-planejamento-2026",
     "data": "2026-12-23",
     "titulo": "Câmara paga R$ 54,1 mil por plano estratégico que não aparece no portal",
-    "subtitulo": "Pagamento integral à Imperius, mas exportação da seção oficial de planos estratégicos continuava vazia na consulta de 24/12. Outras quatro dispensas simultâneas somaram R$ 162.010, apesar de assessorias preexistentes.",
+    "subtitulo": "Pagamento integral à Imperius, mas exportação da seção oficial de planos estratégicos continuava vazia na consulta de 26/12. Outras quatro dispensas simultâneas somaram R$ 162.010, apesar de assessorias preexistentes.",
     "veiculo": "Câmara Municipal, PNCP, Diário Oficial e TCE-CE",
     "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&credor_cpf_cnpj=45895498000136&export_parts=1&format=json",
     "cena": "Câmara Municipal",
@@ -797,6 +797,14 @@
       {
         "t": "Renato Novais — Listagem de contratos da Câmara de Acopiara",
         "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/"
+      },
+      {
+        "t": "Instrumento original PCA - cláusulas de vigência e preço, p. 2",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/contrato-servicos-de_KbWcsK4.pdf#page=2"
+      },
+      {
+        "t": "Exportação oficial de contratos - divergência no número 202606020004",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/export/?export_parts=1&format=json"
       }
     ],
     "materia": {
@@ -809,10 +817,10 @@
         "A Lei nº 14.133/2021 exige, no art. 75, § 1º, a consideração das despesas no exercício da unidade gestora e dos objetos de mesma natureza, entendidos como aqueles do mesmo ramo de atividade. O limite atualizado para serviços e compras em 2026 era R$ 65.492,11 (Decreto nº 12.807/2025). Abertura simultânea não prova fraude; demonstra que as necessidades foram contemporaneamente identificadas. Se os objetos pertenciam ao mesmo ramo e estavam sujeitos ao mesmo limite, separá-los artificialmente para evitar licitação seria ilegal.",
         "É precisamente por isso que não basta defender cada contrato isoladamente. Os projetos devem mostrar por que os trabalhos são tecnicamente autônomos, por que não era viável uma contratação integrada ou dividida em lotes concorrenciais e como se evitou a remuneração de atividades repetidas. Três contratações administrativas, apartada a assessoria jurídica, alcançam R$ 111.010,00; a classificação jurídica e econômica de seus objetos é decisiva.",
         "O projeto básico de junho descrevia um serviço específico, com prazo de execução de um mês: diagnosticar a situação, modelar procedimentos, compatibilizar as compras com as necessidades orçamentárias e promover a aprovação e publicidade do plano. O contrato 202606020004 foi assinado em 02/06 por R$ 26.010,00.",
-        "A ficha pública do contrato registra aditivo em 02/07 pelo mesmo valor original, passando a R$ 52.020,00. A remessa ao TCE ainda contém um segundo registro de prorrogação em 03/08. Nenhum desses registros, isoladamente, comprova que os valores adicionais tenham sido efetivamente pagos. A contratação original usa uma regra de prorrogação própria de serviços contínuos, embora o projeto básico descreva uma entrega de escopo e prazo.",
-        "Se o que houve foi simples dilação de prazo para finalizar o mesmo trabalho, isso não justificaria automaticamente duplicar a remuneração; se o que houve foi acréscimo quantitativo unilateral, deve-se examinar o limite do art. 125 da Lei nº 14.133/2021 e a justificativa do novo objeto. O instrumento de aditamento e a entrega do PCA são os dados necessários para determinar qual hipótese corresponde ao ocorrido. Não há base para transformar registros de prazo em acusação conclusiva.",
+        "A ficha pública do contrato registra um aditivo em 02/07 pelo mesmo valor original, chegando a R$ 52.020,00, mas o campo de documento está vazio. Em 26/12, a exportação oficial de contratos apresentou o mesmo número com “valor original” de R$ 52.020,00, “valor atualizado” de R$ 78.030,00 e quantidade de aditivos igual a um. A diferença de R$ 26.010,00 entre a ficha e a exportação sugere possível duplicidade de incorporação, não comprova uma nova contratação. Há ainda registro de prorrogação de 03/08 no TCE. O instrumento do aditivo é necessário para reconciliar vigência, escopo e preço.",
+        "O contrato original cita a regra de prorrogação de serviços contínuos do art. 107 da Lei nº 14.133/2021, embora o projeto descreva uma entrega específica com prazo de um mês. Se ocorreu apenas dilação de prazo para finalizar o mesmo trabalho, não se pode pressupor novo pagamento; se houve acréscimo quantitativo unilateral, é necessário examinar o art. 125 e a justificativa. Os dois pagamentos do PCA identificados no cruzamento Câmara/TCE totalizam R$ 26.010,00; nenhum dos três valores nominais em conflito é evidência de novo pagamento. A entrega do fluxograma e o aditamento continuam sendo documentos decisivos.",
         "O contrato 202610080002 de 08/10/2026 prevê diagnóstico institucional, missão, visão, valores, objetivos, mapa estratégico, plano de ações, indicadores e metas, além de apresentação aos servidores e vereadores. A vigência prevista era de três meses. Os registros demonstram pagamentos de R$ 26.450,00 em 19/11 e R$ 27.650,00 em 04/12, completando R$ 54.100,00.",
-        "O problema de transparência é objetivo: a seção própria de planos estratégicos da Câmara e sua exportação sem filtros não apresentavam registros na consulta de 23/12; a exportação oficial sem filtros foi consultada novamente em 24/12/2026 às 00h23 e retornou uma lista vazia ([]). A ausência de publicação naquele local não prova que o plano não tenha sido entregue. Contudo, torna impossível ao cidadão examinar, naquele canal destinado a isso, as metas e o produto pelo qual se pagou integralmente.",
+        "O problema de transparência é objetivo: a seção própria de planos estratégicos da Câmara e sua exportação sem filtros não apresentavam registros na consulta de 23/12; a exportação oficial sem filtros foi consultada novamente em 24/12/2026 às 00h23 e retornou uma lista vazia ([]). Em 26/12/2026, a mesma exportação retornou novamente []. A ausência de publicação naquele local não prova que o plano não tenha sido entregue. Contudo, torna impossível ao cidadão examinar, naquele canal destinado a isso, as metas e o produto pelo qual se pagou integralmente.",
         "As duas dispensas originais da Imperius em junho e outubro somam R$ 80.110,00, R$ 14.617,89 acima do limite anual de dispensa aplicável a objetos da mesma natureza. É necessário demonstrar que os campos de planejamento de contratações e gestão estratégica foram classificados corretamente. A questão não é a mera repetição da empresa, mas a possível proximidade material das tarefas, sua previsibilidade e o dever de justificar a modalidade adotada.",
         "O Legislativo possuía prestadores para atividades jurídicas e para consultoria em gestão pública. Jonathas Pinho Sociedade Individual de Advocacia aparece em pagamentos de R$ 13 mil mensais, enquanto a Amplius Assessoria e Consultoria é identificada em registros de serviços técnicos de assessoria e consultoria em gestão pública. A existência desses contratos não demonstra, por si só, a abrangência de cada atividade.",
         "O projeto básico de governança de Yuri Oliveira previu diagnóstico dos instrumentos administrativos, orçamentários e de controle, elaboração de minuta de política de governança, capacitação e direção/monitoramento de estratégias e planos. Em outubro, outro contrato jurídico de R$ 54 mil foi celebrado para regulamentação da Lei de Acesso à Informação. Os dois valores nominais somam R$ 105 mil, e não devem ser confundidos com o efetivamente pago.",
@@ -1185,6 +1193,20 @@
         "legenda": "Documentos oficiais identificam a mesma pessoa como representante de dois CNPJs distintos. A imagem foi diagramada a partir dos campos identificados; confira os documentos originais nas fontes.",
         "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/CONTRATO_-_Servi%C3%A7os_DE_b8DWvNx.pdf#page=1",
         "apos": 36
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/imperius-pca-contrato-p2-20261226.webp",
+        "doc": "Contrato 202606020004 - p. 2 (recorte)",
+        "legenda": "Cláusulas de vigência e preço confirmam período inicialmente de um mês e valor R$ 26.010,00.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/contrato-servicos-de_KbWcsK4.pdf#page=2",
+        "apos": 6
+      },
+      {
+        "img": "/img/recortes/camara-dez2026/imperius-pca-campos-divergentes-20261226.webp",
+        "doc": "Ficha do contrato e exportação oficial - campos selecionados",
+        "legenda": "Consulta 26/12/2026: o mesmo registro tem valores diferentes; não equivale a despesa paga.",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/export/?export_parts=1&format=json",
+        "apos": 7
       }
     ]
   },

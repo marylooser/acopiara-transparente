@@ -2706,8 +2706,8 @@
     },
     "noticia/imperius-camara-acopiara-contratos-planejamento-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2026-12-24T00:23:58-03:00",
-      "contentHash": "70cdb74bac0bdf4fcba0aa8def029d4b2231eca576735eb6554d0947f7f2ba5f",
+      "updatedAt": "2026-12-26T08:49:51-03:00",
+      "contentHash": "680b648fe3c35ede02947e7b2067e834890c718d34f3f19edff54103737b48f0",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2735,6 +2735,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Nova consulta em 24/12/2026, às 00h23, confirmou resposta vazia na exportação oficial sem filtros da seção de planos estratégicos. A manchete destaca o pagamento integral e a ausência de publicação nesse canal, sem afirmar inexecução."
+          }
+        },
+        {
+          "at": "2026-12-26T08:49:51-03:00",
+          "description": "O contrato do PCA prevê R$ 26.010; a ficha informa R$ 52.020 e a exportação R$ 78.030. A divergência foi documentada e os pagamentos conciliados não sofreram alteração.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "O contrato do PCA prevê R$ 26.010; a ficha informa R$ 52.020 e a exportação R$ 78.030. A divergência foi documentada e os pagamentos conciliados não sofreram alteração."
           }
         }
       ]

@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "publications": [
     {
       "id": "imperius-camara-acopiara-contratos-planejamento-2026",
       "kind": "noticia",
       "title": "Câmara paga R$ 54,1 mil por plano estratégico que não aparece no portal",
       "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
-      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261224-manchete.pdf",
-      "pages": 18,
-      "bytes": 276985,
-      "sha256": "aebb6a31ef1ba76851545f4816fab64765810160c770f1f27f11b0dcadf98416",
-      "exported": "2026-12-24",
-      "editionNote": "Edição revista em 24/12/2026; a data original de publicação permanece preservada."
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261226-documental.pdf",
+      "pages": 19,
+      "bytes": 510319,
+      "sha256": "0ff29822375aa7e3ec95774878f5999809d6e8b63eddfd72e4186a82de814c3c",
+      "exported": "2026-12-26",
+      "editionNote": "Edição anterior preservada, com complemento documental de 26/12/2026 e atualização da seção PCA; sem alteração dos pagamentos conciliados."
     },
     {
       "id": "dispensas-camara-acopiara-fracionamento-2025-2026",
@@ -1399,6 +1399,20 @@
       "exported": "2026-11-30",
       "archived": "2026-12-25",
       "reason": "Edição anterior ao complemento documental."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Câmara paga R$ 54,1 mil por plano estratégico que não aparece no portal",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261224-manchete.pdf",
+      "pages": 18,
+      "bytes": 276985,
+      "sha256": "aebb6a31ef1ba76851545f4816fab64765810160c770f1f27f11b0dcadf98416",
+      "exported": "2026-12-24",
+      "editionNote": "Edição revista em 24/12/2026; a data original de publicação permanece preservada.",
+      "archived": "2026-12-26",
+      "reason": "Edição anterior ao complemento documental sobre divergência cadastral."
     }
   ]
 }
