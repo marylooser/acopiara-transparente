@@ -512,6 +512,27 @@
           "de": 18,
           "ate": 20,
           "quadros": []
+        },
+        {
+          "id": "doutrina-competicao",
+          "titulo": "Por que fracionar para dispensar é juridicamente errado",
+          "de": 21,
+          "ate": 24,
+          "quadros": []
+        },
+        {
+          "id": "jurisprudencia-controle",
+          "titulo": "O que o Tribunal de Contas e o Supremo ensinam",
+          "de": 25,
+          "ate": 28,
+          "quadros": []
+        },
+        {
+          "id": "efeitos-juridicos",
+          "titulo": "Se confirmado o fracionamento indevido, quais seriam as consequências?",
+          "de": 29,
+          "ate": 34,
+          "quadros": []
         }
       ]
     },
@@ -687,6 +708,22 @@
       {
         "t": "Folha oficial da Câmara — cargos e remunerações",
         "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-recursos-humanos/?page=7"
+      },
+      {
+        "t": "TCU — Licitações e Contratos, seção 5.10.2.1, quadros 319–320 (Acórdãos 2195/2008, 2726/2012, 2157/2011)",
+        "u": "https://licitacoesecontratos.tcu.gov.br/5-10-2-1-dispensa-em-razao-do-valor-incisos-i-e-ii-2/"
+      },
+      {
+        "t": "STF — Tema 1199, ARE 843989, tese sobre dolo em improbidade",
+        "u": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=ARE&incidente=4652910&numeroTema=1199"
+      },
+      {
+        "t": "Lei 4.717/1965 — ação popular",
+        "u": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+      },
+      {
+        "t": "Constituição Federal, arts. 5º LXXIII e 37 XXI",
+        "u": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
     "materia": {
@@ -712,7 +749,21 @@
         "A apuração não propõe retirar serviços essenciais ou presume que todo contrato representa desperdício. O controle exige conferir se a modalidade de contratação cumpriu a lei e se cada produto foi entregue; eventual devolução, correção de rota ou mudança orçamentária depende dos fatos e das regras aplicáveis.",
         "A Portaria 006/2025, de 04/01/2025, publicada em 15/01, designou Roberlandia Vieira Martins Teixeira e Vilária Batista de Lemos para a equipe de apoio às contratações, e Cícera Patrícia Florentino Leite como agente de contratação. O art. 5º estabeleceu permanência até modificação. É uma designação histórica; não se presume que não tenha havido ato modificador posterior.",
         "Nas folhas públicas de maio e setembro de 2026, Roberlandia aparece como tesoureira comissionada, remuneração bruta de R$ 4.848. A documentação anterior já a identifica como responsável formal pela elaboração dos termos de referência. Os registros mostram as funções declaradas nesses momentos, mas não demonstram que ela executou pagamento específico, tenha exercido simultaneamente todas as tarefas ou praticado ato incompatível.",
-        "A Lei 14.133/2021, art. 7º, § 1º, determina observar segregação de funções e evitar a atuação simultânea do mesmo agente em funções mais suscetíveis a riscos. É pertinente recuperar as designações e atribuições efetivas, as assinaturas dos empenhos e pagamentos e os controles de aprovação, sem presumir que o cargo de tesoureiro ou a participação na equipe de apoio sejam, isoladamente, ilegais. A apuração deve distinguir competência, exercício efetivo e ato atribuído."
+        "A Lei 14.133/2021, art. 7º, § 1º, determina observar segregação de funções e evitar a atuação simultânea do mesmo agente em funções mais suscetíveis a riscos. É pertinente recuperar as designações e atribuições efetivas, as assinaturas dos empenhos e pagamentos e os controles de aprovação, sem presumir que o cargo de tesoureiro ou a participação na equipe de apoio sejam, isoladamente, ilegais. A apuração deve distinguir competência, exercício efetivo e ato atribuído.",
+        "A licitação não existe apenas para preencher formulários: é uma garantia republicana de impessoalidade, igualdade de acesso ao mercado público e comparação de propostas. A Constituição (art. 37, XXI) estabelece a regra competitiva; a Lei 14.133/2021 (arts. 5º e 11) acrescenta planejamento, transparência, julgamento objetivo e busca do resultado mais vantajoso, inclusive ao longo do ciclo de vida do objeto. Quando uma necessidade previsível é partida artificialmente para dispensar o certame, não se elimina apenas uma etapa burocrática: restringe-se o universo de interessados que poderiam disputar a contratação.",
+        "Alexandre Mazza, no Manual de Direito Administrativo (13ª ed., SaraivaJur, 2023, capítulo extra sobre a Lei 14.133/2021, seção Dispensa), distingue a dispensa da inexigibilidade: na primeira, a competição é viável, mas há uma exceção legal à obrigatoriedade de realizá-la; na segunda, a competição é inviável. A escolha administrativa de dispensar pressupõe, portanto, enquadramento em hipótese legal. O próprio autor, ao estudar o regime da Lei 8.666/1993 no capítulo sobre licitações e valores das modalidades, explica a finalidade da vedação de dividir o objeto para escapar ao procedimento cabível ao conjunto. Esse entendimento doutrinário histórico ajuda a compreender a finalidade da regra atual, mas os limites e modalidades antigos não regem os contratos de 2025 e 2026.",
+        "O parcelamento lícito tem finalidade oposta: distribuir o objeto em itens ou lotes tecnicamente viáveis pode permitir a participação de especialistas, reduzir barreiras econômicas e ampliar a disputa. Os arts. 18, § 1º, VIII, 40 e 47 da Lei 14.133/2021 exigem que a decisão de parcelar ou não seja tecnicamente justificável e considere economia de escala. Não é obrigatório contratar tudo com uma empresa, nem dividir tudo em contratos pequenos. A escolha deve responder à estrutura do mercado, à necessidade administrativa e à vantagem pública. O limite anual da dispensa continua aplicável conforme o art. 75, § 1º.",
+        "Exemplo hipotético: uma unidade prevê duas consultorias de uma mesma natureza por R$ 35 mil cada durante 2026. Isoladamente, ambas ficam abaixo de R$ 65.492,11, mas, se computáveis no mesmo exercício e ramo, o total de R$ 70 mil não comporta a dispensa por valor. Poderia haver licitação por itens, com vencedores diferentes, ou outra hipótese de contratação direta efetivamente demonstrada. A troca de fornecedor não reinicia a contagem do limite. Já dois serviços efetivamente pertencentes a mercados distintos não devem ser agrupados só porque ambos são chamados de consultoria.",
+        "O manual Licitações e Contratos: Orientações e Jurisprudência do TCU, seção 5.10.2.1, quadro 320, reúne precedentes que explicam a relação entre planejamento e dispensa. O Acórdão 2195/2008, Primeira Câmara, orienta a previsão antecipada e o agrupamento de necessidades por natureza. O Acórdão 2726/2012, Segunda Câmara, examina o limite anual para compras e serviços semelhantes. O Acórdão 2157/2011, Plenário, rechaça a divisão indevida de despesas de mesma natureza para desvirtuar a dispensa. Todos são precedentes sob a Lei 8.666/1993, citados pelo próprio TCU no manual atual, e não decisões sobre Acopiara.",
+        "A Lei 14.133/2021 passou a enunciar expressamente no art. 75, § 1º, o recorte da unidade gestora, exercício financeiro e ramo de atividade. O manual do TCU, atualizado em 14/12/2026, interpreta esses critérios conjuntamente. A conveniência de uma contratação isolada e o resultado abaixo da estimativa não resolvem o enquadramento: a memória das despesas da mesma natureza é relevante. Para serviços contínuos plurianuais, há particularidades de aferição temporal que devem ser analisadas conforme a natureza do contrato e orientações pertinentes; não se pode transpor mecanicamente o valor total plurianual para um único exercício.",
+        "Aplicando essa orientação ao recorte local, os R$ 85 mil de Rodrigues & Rocha, os R$ 105 mil de Yuri Oliveira e os R$ 80.110 originais da Imperius não são três condenações. A simultaneidade ou repetição, os objetos parcialmente próximos e os seis projetos básicos que justificam a dispensa pelo valor individual formam indicadores convergentes. Para demonstrar uma infração, será preciso confrontar a classificação efetivamente usada, as necessidades conhecidas à época, a imputação anual, a unidade gestora e os fundamentos que permitiram separar cada objeto. Se forem de natureza distinta, a soma comparativa não define ilegalidade. O erro cadastral de classificar serviços como material no PNCP prejudica a verificabilidade, mas não demonstra, sozinho, fraude.",
+        "O STF fixou no Tema 1199 (ARE 843.989, rel. ministro Alexandre de Moraes, julgamento em 18/08/2022, publicação em 12/12/2022) que a improbidade nos arts. 9º, 10 e 11 pressupõe dolo. Esse precedente impede confundir um erro constatado pelo controle com a prática automática de improbidade. A aplicação às contratações de Acopiara exige, além da identificação da hipótese típica, prova individual do elemento subjetivo e, para o art. 10, efetiva perda patrimonial. Não há nesse precedente qualquer pronunciamento sobre os contratos locais.",
+        "Controle e correção administrativa: confirmada a escolha ilegal do rito, a Administração deve avaliar saneamento e medidas de controle, corrigir a programação, impedir novas dispensas incompatíveis e motivar a solução. Os órgãos de controle podem apurar a legalidade e eventual responsabilidade, respeitado o contraditório. Pelos arts. 147 e 148 da Lei 14.133/2021, suspensão ou declaração de nulidade não é resposta automática; a decisão exige ponderação do interesse público, inclusive continuidade, custos de nova contratação e efeitos já produzidos. Mazza (obra citada, capítulo extra, seção Modulação de efeitos da anulação contratual) examina o mecanismo do art. 148, § 2º: em determinadas condições, a eficácia da invalidação pode ser postergada enquanto se providencia nova contratação.",
+        "Responsabilidade civil e ressarcimento: o art. 73 prevê solidariedade do agente público responsável e do contratado na contratação direta indevida marcada por dolo, fraude ou erro grosseiro, pelo dano causado ao erário. É necessário demonstrar o prejuízo e o nexo entre o dano e a conduta individual. O art. 149 também protege a remuneração pelo que tiver sido executado quando a nulidade não for imputável ao contratado, nos termos legais. Por isso, nem o preço contratado nem a diferença aritmética entre a soma e o teto equivalem automaticamente a valor restituível. Sobrepreço demonstrado, pagamento sem execução ou duplicação efetiva de produtos devem ser apurados de modo específico.",
+        "Improbidade administrativa: a dispensa indevida com dolo e perda patrimonial comprovada pode, satisfeitos os demais requisitos, configurar a hipótese do art. 10, VIII, da Lei 8.429/1992. A frustração do caráter concorrencial por ofensa à imparcialidade, orientada a benefício próprio ou de terceiro, pode demandar exame do art. 11, V. Eventual condenação judicial pode resultar nas sanções do art. 12, conforme o tipo, a gravidade e a individualização, como multa civil, proibição de contratar e, nas hipóteses legalmente previstas, perda da função ou suspensão de direitos políticos. A mera irregularidade administrativa não basta.",
+        "Responsabilidade penal: o Código Penal, art. 337-E, prevê reclusão de quatro a oito anos e multa para contratação direta ilegal. O tipo penal não transforma todo equívoco de classificação em crime; exige prova da conduta típica e do dolo, com individualização de cada participante. O art. 337-F, por sua vez, incide sobre frustração ou fraude à competição com finalidade específica de obter vantagem decorrente da adjudicação. A proximidade dos valores ao teto, a designação formal de servidores e a identidade do fornecedor não demonstram esses elementos isoladamente. Não se afirma que os citados tenham cometido crime.",
+        "Ação popular e fiscalização: o cidadão eleitor pode, nos termos do art. 5º, LXXIII, da Constituição e da Lei 4.717/1965, pedir ao Judiciário a invalidação de ato lesivo ao patrimônio público ou à moralidade administrativa, observadas legitimidade, prova e os requisitos legais. Também cabe levar elementos documentais aos canais de controle competentes. A atuação de controle pode corrigir o processo e proteger recursos públicos mesmo quando não se demonstrem todos os requisitos de uma infração penal ou de improbidade.",
+        "Na vida prática, a redução indevida de competição diminui a oportunidade de que outras empresas apresentem preços, métodos e equipes melhores. Também dificulta saber se a Câmara comprou resultados complementares ou pagou duas vezes por etapas equivalentes. A eventual economia não pode ser estimada pela diferença entre o teto e os contratos: precisa de comparação de mercado, entregas e pagamentos. O que se exige aqui é demonstrar o cálculo usado antes da contratação, a identidade ou distinção do ramo e a utilidade independente de cada produto. Essa documentação interessa ao cidadão, que financia a estrutura e tem o direito de avaliar seu resultado."
       ]
     },
     "quadros_dados": [

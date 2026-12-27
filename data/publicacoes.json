@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "publications": [
     {
       "id": "selecao-educacao-acopiara-entrevistas-2026",
@@ -58,24 +58,24 @@
       "kind": "noticia",
       "title": "Três grupos de dispensas da Câmara sob suspeita de fracionamento indevido",
       "url": "https://acopiaratransparente.com.br/noticia/dispensas-camara-acopiara-fracionamento-2025-2026/",
-      "pdf": "publicacoes/noticia-dispensas-camara-acopiara-fracionamento-2025-2026-modelo-editorial.pdf",
-      "pages": 10,
-      "bytes": 1784998,
-      "sha256": "a3be36deaa8b801fd14821b87aadf74ddf2497af41eb1469dd39e4ca7019ba05",
-      "exported": "2026-12-26",
-      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+      "pdf": "publicacoes/noticia-dispensas-camara-acopiara-fracionamento-2025-2026-juridica-20261227.pdf",
+      "pages": 13,
+      "bytes": 1797967,
+      "sha256": "a529650a9af0767a670904b5d59c7a819049a6823e04410fe33b2f04365992b5",
+      "exported": "2026-12-27",
+      "editionNote": "Edição ampliada com doutrina, jurisprudência, consequências jurídicas e práticas e parágrafos justificados; preservadas as versões anteriores."
     },
     {
       "id": "fracionamento-dispensas-camara-acopiara",
       "kind": "caso",
       "title": "Dispensas de licitação da Câmara levantam suspeita de fracionamento indevido",
       "url": "https://acopiaratransparente.com.br/caso/fracionamento-dispensas-camara-acopiara/",
-      "pdf": "publicacoes/caso-fracionamento-dispensas-camara-acopiara-modelo-editorial.pdf",
-      "pages": 25,
-      "bytes": 2905995,
-      "sha256": "af9d1e2aa7b4883071cc46667bfcd5994287fae1045a6faa7f99b96ed5d0dd96",
-      "exported": "2026-12-26",
-      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+      "pdf": "publicacoes/caso-fracionamento-dispensas-camara-acopiara-juridica-20261227.pdf",
+      "pages": 28,
+      "bytes": 2920787,
+      "sha256": "7055a5f47a31f23a63f7e754376c10a8f299d1c37e49dae4f19114461ed903a3",
+      "exported": "2026-12-27",
+      "editionNote": "Edição ampliada com doutrina, jurisprudência, consequências jurídicas e práticas e parágrafos justificados; preservadas as versões anteriores."
     },
     {
       "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
@@ -2939,6 +2939,30 @@
       "sha256": "1136dc5f7b585966ebd202398461b005530dc71a0ec41412f8c0c3bacf8ab591",
       "exported": "2026-11-30",
       "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
+    },
+    {
+      "id": "dispensas-camara-acopiara-fracionamento-2025-2026",
+      "kind": "noticia",
+      "title": "Três grupos de dispensas da Câmara sob suspeita de fracionamento indevido",
+      "url": "https://acopiaratransparente.com.br/noticia/dispensas-camara-acopiara-fracionamento-2025-2026/",
+      "pdf": "publicacoes/noticia-dispensas-camara-acopiara-fracionamento-2025-2026-modelo-editorial.pdf",
+      "pages": 10,
+      "bytes": 1784998,
+      "sha256": "a3be36deaa8b801fd14821b87aadf74ddf2497af41eb1469dd39e4ca7019ba05",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "fracionamento-dispensas-camara-acopiara",
+      "kind": "caso",
+      "title": "Dispensas de licitação da Câmara levantam suspeita de fracionamento indevido",
+      "url": "https://acopiaratransparente.com.br/caso/fracionamento-dispensas-camara-acopiara/",
+      "pdf": "publicacoes/caso-fracionamento-dispensas-camara-acopiara-modelo-editorial.pdf",
+      "pages": 25,
+      "bytes": 2905995,
+      "sha256": "af9d1e2aa7b4883071cc46667bfcd5994287fae1045a6faa7f99b96ed5d0dd96",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
     }
   ]
 }

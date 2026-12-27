@@ -12,6 +12,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Image, Tabl
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
+from reportlab.lib.enums import TA_JUSTIFY
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from PIL import Image as PIL
@@ -28,7 +29,7 @@ pdfmetrics.registerFontFamily('I',normal='I',bold='IB',italic='I',boldItalic='IB
 STYLE={}
 def sty(n,f='I',size=10.8,lead=15.5,c=INK,**kw):
  STYLE[n]=ParagraphStyle(n,fontName=f,fontSize=size,leading=lead,textColor=c,spaceAfter=8,allowWidows=0,allowOrphans=0,splitLongWords=True,**kw)
-sty('body');sty('h1','FI',29,34,spaceBefore=7,keepWithNext=True);sty('h2','FI',19,23,GREEN,spaceBefore=12,keepWithNext=True)
+sty('body',alignment=TA_JUSTIFY);sty('h1','FI',29,34,spaceBefore=7,keepWithNext=True);sty('h2','FI',19,23,GREEN,spaceBefore=12,keepWithNext=True)
 sty('h3','IB',12.2,16,BLUE,spaceBefore=9,keepWithNext=True);sty('lead','I',13,19,MUTED);sty('tag','IB',9,12,GREEN);sty('small','I',9.2,13,MUTED);sty('source','I',9.6,13.4,BLUE)
 sty('th','IB',9,12,colors.white);sty('td','I',9.7,13,INK);sty('number','FI',23,28,GREEN)
 def norm(v):return ''.join(c.lower() for c in unicodedata.normalize('NFKC',str(v)).replace('\u00ad','') if c.isalnum())

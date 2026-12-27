@@ -2788,23 +2788,39 @@
     },
     "caso/fracionamento-dispensas-camara-acopiara": {
       "registeredAt": "2026-12-24T00:11:28-03:00",
-      "updatedAt": "2026-12-24T00:11:28-03:00",
-      "contentHash": "6ad44b78bf180268267596c6639ed52e536c8204d33b598a270fecaaf04d4585",
+      "updatedAt": "2026-12-27T00:47:43-03:00",
+      "contentHash": "54762c70f2b067914561ba47401b96c967d199608d5e31a0f29ae6165dcc732b",
       "events": [
         {
           "at": "2026-12-24T00:11:28-03:00",
           "description": "Primeiro registro do dossiê específico sobre hipótese de fracionamento de dispensas da Câmara; sem atribuição de dano ou dupla contagem."
+        },
+        {
+          "at": "2026-12-27T00:47:43-03:00",
+          "description": "Aprofundamento jurídico e nova edição editorial.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Acrescentados capítulos sobre a doutrina administrativa, precedentes do TCU e do STF, distinção de parcelamento lícito, responsabilidades e consequências práticas. O cruzamento permanece como hipótese documental a apurar, sem imputação automática de fraude, dano ou crime."
+          }
         }
       ]
     },
     "noticia/dispensas-camara-acopiara-fracionamento-2025-2026": {
       "registeredAt": "2026-12-24T00:13:19-03:00",
-      "updatedAt": "2026-12-24T00:13:19-03:00",
-      "contentHash": "a72d7b71cc08705d3ae40a06a3a68f96c45d5d8f4a50c5180b37ec7c820cd568",
+      "updatedAt": "2026-12-27T00:47:43-03:00",
+      "contentHash": "2f786b3462103658181eeeceac97f0a58d3a861c64650af0fae181d3429883ca",
       "events": [
         {
           "at": "2026-12-24T00:13:19-03:00",
           "description": "Publicação da reportagem específica sobre três grupos de dispensas e inconsistência de classificação dos serviços no PNCP."
+        },
+        {
+          "at": "2026-12-27T00:47:43-03:00",
+          "description": "Aprofundamento jurídico e nova edição editorial.",
+          "nota": {
+            "tipo": "novidade",
+            "texto": "Acrescentados capítulos sobre a doutrina administrativa, precedentes do TCU e do STF, distinção de parcelamento lícito, responsabilidades e consequências práticas. O cruzamento permanece como hipótese documental a apurar, sem imputação automática de fraude, dano ou crime."
+          }
         }
       ]
     },
