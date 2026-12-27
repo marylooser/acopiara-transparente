@@ -1817,6 +1817,20 @@
           "de": 33,
           "ate": 36,
           "quadros": []
+        },
+        {
+          "id": "yuri-execucao",
+          "titulo": "R$ 105 mil pagos: o documento assinado diverge do extrato e o atesto precisa corresponder aos produtos",
+          "de": 37,
+          "ate": 41,
+          "quadros": []
+        },
+        {
+          "id": "fiscalizacao-liq",
+          "titulo": "A lei exige prova de entrega antes de pagar: o que deve constar de cada processo",
+          "de": 42,
+          "ate": 46,
+          "quadros": []
         }
       ]
     },
@@ -2044,6 +2058,70 @@
       {
         "t": "Exportação de fiscais dos contratos",
         "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/fiscais/export/?export_parts=1&format=json"
+      },
+      {
+        "t": "Contrato 202606020003 de governança — cláusulas 2, 3 e 5",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/contrato-servicos-de_IaIpuoY.pdf"
+      },
+      {
+        "t": "Extrato do contrato 202606020003 — vigência de 0 meses",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/extrato-de-contrato_8V1DQXT.pdf"
+      },
+      {
+        "t": "Ficha oficial do contrato de governança",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/82/resumo/"
+      },
+      {
+        "t": "Exportação das despesas da Câmara, exercício 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&export_parts=1&format=json"
+      },
+      {
+        "t": "Quadro público de empenhos, liquidações e pagamentos de Yuri Oliveira",
+        "u": "https://acopiaratransparente.com.br/data/yuri-liquidacoes-pagamentos-20261227.csv"
+      },
+      {
+        "t": "Consulta municipal de legislação LAI, sem registros em 27/12",
+        "u": "https://camaraacopiara.ce.gov.br/institucional/legislacao/export/?esfera_federacao=M&identificador=14&export_parts=1&format=json"
+      },
+      {
+        "t": "Consulta de manuais LAI, sem registros em 27/12",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-lei-acesso-informacao/manuais/export/?export_parts=1&format=json"
+      },
+      {
+        "t": "Resolução 001/2026, criação da CADA, Diário Oficial de 29/05/2026, p. 2",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/070DCB51#page=2"
+      },
+      {
+        "t": "ERRATA integral da Resolução de LGPD 004/2025",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/3334ACEE"
+      },
+      {
+        "t": "Lei 4.320/1964, arts. 62 e 63",
+        "u": "https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm"
+      },
+      {
+        "t": "Lei de Acesso à Informação, arts. 7, 8, 9 e 11",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+      },
+      {
+        "t": "TCU, Licitações e Contratos, seção 6.1.7, Acórdão 2250/2013-Plenário",
+        "u": "https://licitacoesecontratos.tcu.gov.br/6-1-7-pagamento/"
+      },
+      {
+        "t": "TCU, Licitações e Contratos, seção 6.1.6, recebimento definitivo",
+        "u": "https://licitacoesecontratos.tcu.gov.br/6-1-6-gestao-do-contrato-e-recebimento-definitivo-2/"
+      },
+      {
+        "t": "TCE-CE, SIM, pagamentos da Câmara, 2026/07",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202607"
+      },
+      {
+        "t": "TCE-CE, SIM, pagamentos da Câmara, 2026/08",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202608"
+      },
+      {
+        "t": "TCE-CE, SIM, pagamentos da Câmara, 2026/11",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202611"
       }
     ],
     "materia": {
@@ -2085,7 +2163,17 @@
         "A prestação de contas de gestão da Câmara, referente ao exercício de 2025, identifica Meritus Consultoria e Controladoria Governamental como contadora responsável de 1º de janeiro a 31 de dezembro (páginas 1 e 2 do PDF); os balanços orçamentário, financeiro e patrimonial contêm indicação gráfica de assinatura da empresa (páginas 10, 37 e 40). O alvará de organização contábil de sociedade, na página 91 confirma o CNPJ 05.282.559/0001-75. É evidência documental de atividade contábil em 2025, não apenas da existência do contrato.",
         "O PDF compilado disponível no portal não contém assinatura criptográfica verificável pelo utilitário de validação usado na consulta. A indicação gráfica de assinatura e a designação de contador responsável permanecem verificáveis no documento publicado. Isso não demonstra, isoladamente, todas as entregas mensais, o atesto de cada pagamento, nem a execução no exercício de 2026. A revisão não modifica os valores já conciliados.",
         "A exportação oficial de fiscais consultada em 24/12 identifica Madini Leite de Quadros como fiscal de nove contratos de consultoria de junho e outubro de 2026, entre eles os dois de Yuri Oliveira e os dois da Imperius. A designação indica a responsabilidade pela fiscalização, não comprova que a entrega foi recebida, que o fiscal assinou o atesto ou que os produtos foram publicados. A comprovação exige confrontar cada objeto com o produto final e o respectivo recebimento.",
-        "O relatório de acesso à informação de 2025 identifica responsável interno e antecede o contrato de Yuri Oliveira de outubro de 2026. Não é prova de execução desse contrato. Na consulta de 24/12, as exportações de plano estratégico, relatório anual de controle interno, plano de auditoria e recomendações não retornaram registros; são lacunas das fontes públicas consultadas, não demonstração de inexistência de trabalho."
+        "O relatório de acesso à informação de 2025 identifica responsável interno e antecede o contrato de Yuri Oliveira de outubro de 2026. Não é prova de execução desse contrato. Na consulta de 24/12, as exportações de plano estratégico, relatório anual de controle interno, plano de auditoria e recomendações não retornaram registros; são lacunas das fontes públicas consultadas, não demonstração de inexistência de trabalho.",
+        "O cruzamento de 27/12/2026 dos instrumentos e das despesas individualizadas permite separar as duas contratações da sociedade Yuri Oliveira, CNPJ 51.744.434/0001-37, sem somar valores novamente ao levantamento de R$ 2.579.440. O contrato de governança 202606020003, assinado em 02/06/2026, estabelece na cláusula 2.1 vigência de 02/06/2026 a 02/06/2027 e na 3.1 o preço de R$ 51 mil. O contrato remete as condições de pagamento ao projeto básico. Porém, seu extrato publicado informa vigência de zero meses, e o item 5.1.1 do projeto básico também preenche o prazo de execução como zero meses. O documento assinado resolve a dúvida sobre as datas de vigência, mas não elimina a incongruência do extrato nem define, sozinho, o calendário de execução dos produtos.",
+        "A exportação de despesas da Câmara identifica o empenho 02060005, de 02/06, de R$ 51 mil, duas liquidações de R$ 25.500 (20265520 de 01/07 e 20266621 de 31/07) e pagamentos 14070001, em 14/07, e 05080004, em 05/08, no mesmo valor. A descrição dos pagamentos menciona, respectivamente, a NF 418 e a NF 444, esta última como segunda etapa dos serviços. O SIM/TCE-CE confirma as duas notas pagas sem estorno. O desembolso integral ocorreu antes do fim da vigência anual; isso não prova antecipação irregular, pois é possível que as etapas tenham sido cumpridas antes do término do contrato. A questão é identificar, em cada etapa, quais diagnósticos, minuta, capacitações e registros de monitoramento foram recebidos.",
+        "Na regulamentação da LAI, a ficha oficial do contrato 202610150002 registra R$ 54 mil e vigência de 15/10 a 31/12/2026, sem aditivos cadastrados. O projeto básico 10.09.2026-18, p. 1, exige levantamento de necessidades, minuta de ato regulamentador, procedimentos de resposta, orientação de publicações no portal, suporte à implantação e relatório final. Na p. 3 consta prazo de execução de dois meses a partir do recebimento da nota de empenho, contrato ou instrumento equivalente. A data de recebimento não deve ser presumida. Em duas consultas, inclusive recarga sem cache, o anexo rotulado contrato na ficha não pôde ser lido por dois leitores de PDF (arquivo obtido com o mesmo hash e sem páginas legíveis), enquanto o arquivo rotulado extrato é idêntico, byte a byte, ao projeto básico do PNCP. Assim, a ficha e o projeto básico são verificáveis; as cláusulas do contrato assinado da LAI não foram confirmadas nessa consulta. Isso é uma falha concreta de acesso documental, não prova de inexistência do instrumento.",
+        "A mesma exportação aponta empenho 15100001 de 15/10 no total de R$ 54 mil, liquidação 202611257 de 19/11 por R$ 27.200 e liquidação 202611730 de 02/12 por R$ 26.800. O pagamento 23110002 de 23/11 menciona NF 12 (R$ 27.200); o pagamento 07120001 de 07/12 menciona NF 25 e a segunda etapa (R$ 26.800). A nota de novembro também foi confirmada no SIM; a consulta mensal do TCE para dezembro retornou zero registros, razão pela qual a nota de dezembro é comprovada pelo portal da própria Câmara. As duas liquidações e os dois pagamentos totalizam R$ 54 mil cada; não são somas adicionais. O quadro disponibilizado nas fontes identifica as dez linhas das duas contratações, por fase.",
+        "Antes dessa contratação, a Câmara já havia criado a Comissão de Avaliação de Documentos e Acesso (Resolução 001/2026, de 26/05, publicada em 29/05) e editado norma de proteção de dados em 2025 (Resolução 004/2025, corrigida por errata integral). São providências institucionais anteriores, não produtos atribuíveis ao prestador posterior. A consulta de 27/12 à seção municipal de legislação LAI e à seção de manuais do portal retornou listas vazias nas exportações oficiais. O e-SIC está acessível, e o relatório de 2025 já citado identifica atividade anterior. Não se conclui que a regulamentação ou o relatório final contratado não existam; esses resultados apenas delimitam o que se consegue verificar nas seções públicas relevantes. A divulgação posterior de um ato normativo tampouco demonstraria sozinha todas as entregas contratadas.",
+        "O pagamento regular não depende apenas de haver dinheiro reservado. Os arts. 62 e 63 da Lei 4.320/1964 condicionam o desembolso à liquidação da despesa, na qual se verifica o direito do credor a partir dos documentos comprobatórios, do valor devido e do serviço efetivamente prestado. Nos contratos regidos pela Lei 14.133/2021, o art. 117 prevê acompanhamento por fiscal designado e registro das ocorrências; o art. 140 exige recebimento dos serviços por termos de verificação, observados os prazos, métodos e condições contratuais. O art. 119 impõe ao contratado a correção de vícios, defeitos e incorreções de sua execução. Nos dois projetos básicos de Yuri, os itens 5.1.2 e 11.2 preveem recebimentos e condicionam pagamento ao atesto de conformidade dos serviços.",
+        "Alexandre Mazza, Manual de Direito Administrativo, 13ª edição, SaraivaJur, 2023, capítulo extra sobre a nova lei de licitações, ao tratar das três linhas de defesa do art. 169, apresenta a fiscalização como sistema que envolve quem atua na gestão e contratação, assessoria jurídica e controle interno, e órgãos de controle central e tribunais de contas. Essa distribuição não permite atribuir automaticamente toda decisão a um fiscal nominal. Cada agente deve responder por sua conduta e competência efetiva. As duas nomeações de fiscalização já registradas no portal identificam a pessoa designada; não substituem o termo circunstanciado ou a verificação do produto.",
+        "O Acórdão 2250/2013 do Plenário do TCU, registrado na seção 6.1.7 do manual Licitações e Contratos, recomendou o detalhamento documental do aceite ou atesto em objetos complexos, de modo a demonstrar a correspondência entre o que foi recebido, seus requisitos e o valor pago. É um precedente de controle do regime anterior que ajuda a interpretar a finalidade do atesto, não julgamento sobre Acopiara; o fundamento vigente aqui são os arts. 117 e 140 e as cláusulas específicas dos projetos. Uma nota de pagamento que cita uma NF comprova o registro do desembolso e aponta a trilha probatória, mas não revela por si o conteúdo da nota, o parecer de conformidade nem o produto entregue.",
+        "Se a apuração identificar inexecução parcial, pagamento indevido ou dano individualizado, poderão caber correção, glosa, restituição e sanções contratuais, conforme os arts. 119, 140 e 155–156 da Lei 14.133/2021 e o instrumento, com devido processo e proporcionalidade. Improbidade exige os requisitos próprios, inclusive dolo e, na hipótese de lesão ao erário do art. 10 da Lei 8.429/1992, perda patrimonial efetiva. Não se presume dano nem autoria a partir da indisponibilidade pública de arquivos. A transparência ativa de licitações, contratos e despesas prevista no art. 8 da LAI e o direito de acesso aos registros existentes permitem ao cidadão conferir a relação entre o que foi adquirido, o que a Administração aceitou e as mudanças institucionais que recebeu. Informações legalmente protegidas devem ser resguardadas; a publicação de um resumo útil do resultado não exige expor dados pessoais.",
+        "Em termos concretos, a verificação ainda depende de ligar as notas 418, 444, 12 e 25 aos respectivos termos de recebimento e a uma descrição verificável de cada etapa: diagnóstico e minuta de política de governança, registros de reuniões/capacitação ou monitoramento; levantamento de necessidades da LAI, minuta, fluxos, suporte e relatório final. A vigência, o valor e as fases financeiras foram identificados; a autoria e o aceite de cada entrega continuam como diligência documental, não como acusação de falta de trabalho."
       ]
     },
     "quadros_dados": [
@@ -2484,6 +2572,34 @@
         "legenda": "Balanço orçamentário com indicação gráfica de assinatura da empresa contábil. Identificadores pessoais do outro responsável foram ocultados neste recorte.",
         "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/portal/PCS_C%C3%82MARA_DE_ACOPIARA_2025_1.pdf#page=10",
         "apos": 34
+      },
+      {
+        "img": "/img/recortes/yuri-20261227/governanca-contrato-p2.webp",
+        "doc": "Contrato de governança, p. 2",
+        "legenda": "Cláusula 2.1 fixa um ano de vigência; cláusula 3.1 identifica o preço.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/contrato-servicos-de_IaIpuoY.pdf#page=2",
+        "apos": 37
+      },
+      {
+        "img": "/img/recortes/yuri-20261227/governanca-extrato-p1.webp",
+        "doc": "Extrato do contrato de governança, p. 1",
+        "legenda": "O resumo publicado registra vigência de zero meses.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/extrato-de-contrato_8V1DQXT.pdf#page=1",
+        "apos": 37
+      },
+      {
+        "img": "/img/recortes/yuri-20261227/lai-projeto-p1.webp",
+        "doc": "Projeto básico LAI, p. 1",
+        "legenda": "O objeto inclui minuta, fluxos de resposta, suporte e relatório final.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/18/arquivos/2#page=1",
+        "apos": 39
+      },
+      {
+        "img": "/img/recortes/yuri-20261227/lai-atesto-p8.webp",
+        "doc": "Projeto básico LAI, p. 8",
+        "legenda": "Itens 11.1 e 11.2 vinculam pagamento à nota atestada e conformidade.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/18/arquivos/2#page=8",
+        "apos": 39
       }
     ]
   },

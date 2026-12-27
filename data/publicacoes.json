@@ -83,36 +83,36 @@
       "kind": "noticia",
       "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
       "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-justificado-20261227.pdf",
-      "pages": 20,
-      "bytes": 1710747,
-      "sha256": "aaf00bab24d6b85774c23e27ec14e05a636d1aee22aa1599982e99f044ec0eac",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-execucao-20261227.pdf",
+      "pages": 24,
+      "bytes": 2200267,
+      "sha256": "de0b3509d7ddc75bd2dab92314b81317360a488048cf152b99d998851735cf7a",
       "exported": "2026-12-27",
-      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+      "editionNote": "Edição aprofundada: contratos de governança e LAI, etapas de despesa, falha documental, requisitos de fiscalização, doutrina e precedente do TCU."
     },
     {
       "id": "consultorias-camara-acopiara",
       "kind": "caso",
-      "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
+      "title": "Câmara de Acopiara empenhou R$ 1,97 milhão em assessorias. Como verificar as entregas?",
       "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
-      "pdf": "publicacoes/caso-consultorias-camara-acopiara-justificado-20261227.pdf",
-      "pages": 14,
-      "bytes": 608391,
-      "sha256": "16b8bec12532dc3f30245cc7045fe413fa7c36690ccd89e9d207dccecd98a89a",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-execucao-20261227.pdf",
+      "pages": 18,
+      "bytes": 1098791,
+      "sha256": "da730f7849424e6fac1d948c34bae685d6eb1ab98510c6595bd703a7b55f664f",
       "exported": "2026-12-27",
-      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+      "editionNote": "Edição aprofundada: contratos de governança e LAI, etapas de despesa, falha documental, requisitos de fiscalização, doutrina e precedente do TCU."
     },
     {
       "id": "assessorias-juridicas-camara-acopiara",
       "kind": "caso",
       "title": "Câmara de Acopiara pagou R$ 286 mil por assessoria jurídica. O que foi entregue?",
       "url": "https://acopiaratransparente.com.br/caso/assessorias-juridicas-camara-acopiara/",
-      "pdf": "publicacoes/caso-assessorias-juridicas-camara-acopiara-justificado-20261227.pdf",
-      "pages": 10,
-      "bytes": 504478,
-      "sha256": "62444833d8836d2bffccb010b4abf4875012b091e8e495dfe423fe47a47f0863",
+      "pdf": "publicacoes/caso-assessorias-juridicas-camara-acopiara-execucao-20261227.pdf",
+      "pages": 13,
+      "bytes": 993945,
+      "sha256": "d3c1a6dad91c7ad0c61cbb9751e6e3c2f14fe90ad22d110d543fdfd12800edf5",
       "exported": "2026-12-27",
-      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+      "editionNote": "Edição aprofundada: contratos de governança e LAI, etapas de despesa, falha documental, requisitos de fiscalização, doutrina e precedente do TCU."
     },
     {
       "id": "quanto-custou-solenidade-camara-acopiara-14-dezembro",
@@ -4466,6 +4466,42 @@
       "sha256": "276bea7553f274ad8022f6ba8eff9cd9a14b1cb8ca74be922155e5fa968927be",
       "exported": "2026-12-26",
       "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-justificado-20261227.pdf",
+      "pages": 20,
+      "bytes": 1710747,
+      "sha256": "aaf00bab24d6b85774c23e27ec14e05a636d1aee22aa1599982e99f044ec0eac",
+      "exported": "2026-12-27",
+      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+    },
+    {
+      "id": "consultorias-camara-acopiara",
+      "kind": "caso",
+      "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
+      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-justificado-20261227.pdf",
+      "pages": 14,
+      "bytes": 608391,
+      "sha256": "16b8bec12532dc3f30245cc7045fe413fa7c36690ccd89e9d207dccecd98a89a",
+      "exported": "2026-12-27",
+      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+    },
+    {
+      "id": "assessorias-juridicas-camara-acopiara",
+      "kind": "caso",
+      "title": "Câmara de Acopiara pagou R$ 286 mil por assessoria jurídica. O que foi entregue?",
+      "url": "https://acopiaratransparente.com.br/caso/assessorias-juridicas-camara-acopiara/",
+      "pdf": "publicacoes/caso-assessorias-juridicas-camara-acopiara-justificado-20261227.pdf",
+      "pages": 10,
+      "bytes": 504478,
+      "sha256": "62444833d8836d2bffccb010b4abf4875012b091e8e495dfe423fe47a47f0863",
+      "exported": "2026-12-27",
+      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
     }
   ]
 }

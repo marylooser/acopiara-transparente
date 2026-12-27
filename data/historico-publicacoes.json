@@ -1715,8 +1715,8 @@
     },
     "caso/assessorias-juridicas-camara-acopiara": {
       "registeredAt": "2026-11-30T23:27:13-03:00",
-      "updatedAt": "2026-12-23T23:41:10-03:00",
-      "contentHash": "a3270f577204eaa77edfe223e7e545f605a066df02437b6082bf6e820cacb8d7",
+      "updatedAt": "2026-12-27T08:48:58-03:00",
+      "contentHash": "a0c982feb270b5da75a62f33027dff0626a6a466b978752b9851a840cf688efa",
       "events": [
         {
           "at": "2026-11-30T23:27:13-03:00",
@@ -1757,13 +1757,21 @@
             "tipo": "documento",
             "texto": "Conciliação de 2025–2026 atualizou o pagamento identificado de Jonathas Pinho para R$ 286 mil até 23/12."
           }
+        },
+        {
+          "at": "2026-12-27T08:48:58-03:00",
+          "description": "Conferência de execução e documentação dos dois contratos de Yuri Oliveira.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Instrumento de governança fixa vigência anual, embora o extrato registre zero meses. Individualizadas quatro liquidações e quatro pagamentos de R$ 105 mil; identificada inconsistência nos anexos da LAI. Acrescentada análise de fiscalização e atesto com referências legais, doutrinárias e do TCU. Sem alteração do total conciliado ou conclusão de inexecução."
+          }
         }
       ]
     },
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
-      "updatedAt": "2026-12-25T08:51:27-03:00",
-      "contentHash": "8612f08c0c79f1d6499dacf74aa6e08f36541b6b3a49de50b07fd43ee6516bf1",
+      "updatedAt": "2026-12-27T08:48:58-03:00",
+      "contentHash": "cf607b6516a45f66a6b4e3bb62b7caa914f77a170104f8224ae15123416aa1f8",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
@@ -1807,6 +1815,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "A prestação de contas de 2025 identifica a Meritus como contadora responsável e traz balanços com indicação gráfica de sua assinatura. Isso comprova atividade documental específica, sem atestar todas as entregas ou alterar os totais conciliados."
+          }
+        },
+        {
+          "at": "2026-12-27T08:48:58-03:00",
+          "description": "Conferência de execução e documentação dos dois contratos de Yuri Oliveira.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Instrumento de governança fixa vigência anual, embora o extrato registre zero meses. Individualizadas quatro liquidações e quatro pagamentos de R$ 105 mil; identificada inconsistência nos anexos da LAI. Acrescentada análise de fiscalização e atesto com referências legais, doutrinárias e do TCU. Sem alteração do total conciliado ou conclusão de inexecução."
           }
         }
       ]
@@ -2749,8 +2765,8 @@
     },
     "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2026-12-25T08:51:27-03:00",
-      "contentHash": "1c37ecc2e21f6f308c403cb8d5b618151ebd4604e2db6a8b1ef0003a8ceda6fd",
+      "updatedAt": "2026-12-27T08:48:58-03:00",
+      "contentHash": "75c867bd3ef579d268d86cc41cf3bf3aad766877e8814f81c96eb5311a84184a",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2782,6 +2798,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "A prestação de contas de 2025 identifica a Meritus como contadora responsável e traz balanços com indicação gráfica de sua assinatura. Isso comprova atividade documental específica, sem atestar todas as entregas ou alterar os totais conciliados."
+          }
+        },
+        {
+          "at": "2026-12-27T08:48:58-03:00",
+          "description": "Conferência de execução e documentação dos dois contratos de Yuri Oliveira.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Instrumento de governança fixa vigência anual, embora o extrato registre zero meses. Individualizadas quatro liquidações e quatro pagamentos de R$ 105 mil; identificada inconsistência nos anexos da LAI. Acrescentada análise de fiscalização e atesto com referências legais, doutrinárias e do TCU. Sem alteração do total conciliado ou conclusão de inexecução."
           }
         }
       ]
