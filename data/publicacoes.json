@@ -46,6 +46,1759 @@
       "kind": "noticia",
       "title": "Câmara paga R$ 54,1 mil por plano estratégico que não aparece no portal",
       "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-modelo-editorial.pdf",
+      "pages": 18,
+      "bytes": 539717,
+      "sha256": "bc794be1f8ae1c9784bfb40f9ed75d898395eaaea9d0add8c7ae77a90e51afa3",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "dispensas-camara-acopiara-fracionamento-2025-2026",
+      "kind": "noticia",
+      "title": "Três grupos de dispensas da Câmara sob suspeita de fracionamento indevido",
+      "url": "https://acopiaratransparente.com.br/noticia/dispensas-camara-acopiara-fracionamento-2025-2026/",
+      "pdf": "publicacoes/noticia-dispensas-camara-acopiara-fracionamento-2025-2026-modelo-editorial.pdf",
+      "pages": 10,
+      "bytes": 1784998,
+      "sha256": "a3be36deaa8b801fd14821b87aadf74ddf2497af41eb1469dd39e4ca7019ba05",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "fracionamento-dispensas-camara-acopiara",
+      "kind": "caso",
+      "title": "Dispensas de licitação da Câmara levantam suspeita de fracionamento indevido",
+      "url": "https://acopiaratransparente.com.br/caso/fracionamento-dispensas-camara-acopiara/",
+      "pdf": "publicacoes/caso-fracionamento-dispensas-camara-acopiara-modelo-editorial.pdf",
+      "pages": 25,
+      "bytes": 2905995,
+      "sha256": "af9d1e2aa7b4883071cc46667bfcd5994287fae1045a6faa7f99b96ed5d0dd96",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-modelo-editorial.pdf",
+      "pages": 20,
+      "bytes": 1709187,
+      "sha256": "04a4d3d930e09d1494dcc02602535c5af6253a6b7f3deb255db610b49cb10f8c",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "consultorias-camara-acopiara",
+      "kind": "caso",
+      "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
+      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-modelo-editorial.pdf",
+      "pages": 14,
+      "bytes": 607291,
+      "sha256": "8214e638fd85e3a672e47abde0f0f5bae7e8a0c89843fbda31e3653cbeedb927",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "assessorias-juridicas-camara-acopiara",
+      "kind": "caso",
+      "title": "Câmara de Acopiara pagou R$ 286 mil por assessoria jurídica. O que foi entregue?",
+      "url": "https://acopiaratransparente.com.br/caso/assessorias-juridicas-camara-acopiara/",
+      "pdf": "publicacoes/caso-assessorias-juridicas-camara-acopiara-modelo-editorial.pdf",
+      "pages": 10,
+      "bytes": 503580,
+      "sha256": "1a77790820630aa8625b7dfb023a70ddfc2b73112dc52fa01d6af72ca7a6bf1a",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "quanto-custou-solenidade-camara-acopiara-14-dezembro",
+      "kind": "noticia",
+      "title": "Câmara pagou R$ 20,6 mil pelos livros da solenidade, mas custo total da noite ainda não é demonstrado",
+      "url": "https://acopiaratransparente.com.br/noticia/quanto-custou-solenidade-camara-acopiara-14-dezembro/",
+      "pdf": "publicacoes/noticia-quanto-custou-solenidade-camara-acopiara-14-dezembro-modelo-editorial.pdf",
+      "pages": 25,
+      "bytes": 2534030,
+      "sha256": "f88494f25fa8c8734d7f72a8f6bea0d28ff6e050d0b3950b788434bccba81024",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "messias-pinheiro-retorno-folha",
+      "kind": "caso",
+      "title": "Gestão Vilmar recoloca servidor concursado na folha após 15 competências sem registro, sem novo concurso identificado e sem esclarecer possível abandono de cargo",
+      "url": "https://acopiaratransparente.com.br/caso/messias-pinheiro-retorno-folha/",
+      "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha-modelo-editorial.pdf",
+      "pages": 11,
+      "bytes": 655509,
+      "sha256": "5eacd00b9332f1e9dc80b333e02e075377a5c1d395e17b5066fbbcf5ce90427d",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha-com-fontes.pdf",
+        "pages": 10,
+        "bytes": 1572356,
+        "sha256": "2d7cc67d93b0ebad83354f7a028680b19b9001a1e7ebb298c7780f7e13029fc8",
+        "documents": [
+          {
+            "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 030/2025 de Acopiara. Nomeação para gerência em comissão",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/DAA576C2",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0031/2026 de Acopiara. Exoneração a pedido do cargo efetivo",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/4C74E7E4",
+            "pages": 1
+          }
+        ],
+        "editionNote": "Edição histórica e documentos probatórios (14/12/2026)."
+      }
+    },
+    {
+      "id": "servidores-efetivos-folha-acopiara-2025-2026",
+      "kind": "noticia",
+      "title": "Servidores voltam à folha de Acopiara após até 9 anos e 5 meses sem registro; documentos não esclarecem os vínculos",
+      "url": "https://acopiaratransparente.com.br/noticia/servidores-efetivos-folha-acopiara-2025-2026/",
+      "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-modelo-editorial.pdf",
+      "pages": 18,
+      "bytes": 1244659,
+      "sha256": "f951639a92ef42d3afc18e4c0be9677b6283b55a27aa4cabee5175fd4fd5a466",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-com-fontes.pdf",
+        "pages": 39,
+        "bytes": 3056504,
+        "sha256": "63356b808d8d48c9dbf0565ee4edccab812df930b67459761df29220fdb9f1ba",
+        "documents": [
+          {
+            "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 030/2025 de Acopiara. Nomeação para gerência em comissão",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/DAA576C2",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0031/2026 de Acopiara. Exoneração a pedido do cargo efetivo",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/4C74E7E4",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0472/2016. Lotação de Elaine na Educação",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/F2A931C4#page=21",
+            "pages": 2
+          },
+          {
+            "title": "Portaria 0423/2016. Unificação de matrículas da Educação",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/047F7D5F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0072/2026. Cessão de Ana Paula a Cascavel",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/A1412BA4",
+            "pages": 1
+          },
+          {
+            "title": "Certidão do MPCE 0710/2026. Recorte da folha 115 do procedimento",
+            "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0440/2025. Exoneração a pedido de Camylla do cargo de auxiliar de farmácia",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/1855B2E4",
+            "pages": 1
+          },
+          {
+            "title": "Sentença da ação 0280002-09.2021.8.06.0029. Cópia pública da decisão de primeiro grau",
+            "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=25090309054742800000167058794",
+            "pages": 13
+          }
+        ],
+        "editionNote": "Edição histórica e documentos probatórios (14/12/2026)."
+      }
+    },
+    {
+      "id": "natal-de-luz-acopiara-2026",
+      "kind": "noticia",
+      "title": "Acopiara contrata R$ 126 mil em decoração, mas agenda Papai Noel nos distritos para depois do Natal",
+      "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
+      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-modelo-editorial.pdf",
+      "pages": 25,
+      "bytes": 5520784,
+      "sha256": "90975ebd763a61263267b993b3c54d069b8a8a075a273c44865e45c2698eaf69",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "sessao-camara-36a-dezembro-2026",
+      "kind": "noticia",
+      "title": "Câmara aprova pedido de terrenos para famílias fora das 40 casas, mas não identifica os lotes",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-36a-dezembro-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-36a-dezembro-2026-modelo-editorial.pdf",
+      "pages": 10,
+      "bytes": 876482,
+      "sha256": "68a14b8878c12b961a51f683930c0d8c683695899f626ee8688c7d2703424816",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "mcmv-40-familias",
+      "kind": "caso",
+      "title": "Edital das 40 casas de Acopiara pode ter barrado famílias por renda que o programa federal aceitava",
+      "url": "https://acopiaratransparente.com.br/caso/mcmv-40-familias/",
+      "pdf": "publicacoes/caso-mcmv-40-familias-modelo-editorial.pdf",
+      "pages": 25,
+      "bytes": 3357665,
+      "sha256": "a187a673837e0b003551195fb19306ad964882f948864d4fdad9ef27638cd76f",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "sessao-camara-mcmv-01-12-2026",
+      "kind": "noticia",
+      "title": "Famílias das 40 casas voltam à Câmara e ouvem de um vereador: \"vocês estão num lugar de pouca iniciativa\"",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-01-12-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-mcmv-01-12-2026-modelo-editorial.pdf",
+      "pages": 13,
+      "bytes": 2089276,
+      "sha256": "4e06c91e2d500949680cccebfc234ef65d43af4ff1f8c7f17dd3a14ad3c7b24a",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "mcmv-acopiara-entrevistas-renda-dezembro-2026",
+      "kind": "noticia",
+      "title": "Acopiara publicou a convocação das 40 famílias no dia em que as entrevistas começaram",
+      "url": "https://acopiaratransparente.com.br/noticia/mcmv-acopiara-entrevistas-renda-dezembro-2026/",
+      "pdf": "publicacoes/noticia-mcmv-acopiara-entrevistas-renda-dezembro-2026-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 274566,
+      "sha256": "0cbdab1a368308b7ebb7b0f102c5e0560b36b22310300f22d0da6fc70502d1a0",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "vaquejada-acopiara-aracoiaba-projeto-665-2026",
+      "kind": "noticia",
+      "title": "Assembleia aprovou a vaquejada em Acopiara. Por que a ficha ainda diz Aracoiaba?",
+      "url": "https://acopiaratransparente.com.br/noticia/vaquejada-acopiara-aracoiaba-projeto-665-2026/",
+      "pdf": "publicacoes/noticia-vaquejada-acopiara-aracoiaba-projeto-665-2026-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 862948,
+      "sha256": "5939e7d188e5d2a3108de5acdc882c9c3aae8ca37d6d4e67c512a5c08db0a52a",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "iluminacao-publica-acopiara-aditivo-2026",
+      "kind": "caso",
+      "title": "Aditivo de R$ 1,07 milhão elevou contrato de iluminação de Acopiara a R$ 4,53 milhões",
+      "url": "https://acopiaratransparente.com.br/caso/iluminacao-publica-acopiara-aditivo-2026/",
+      "pdf": "publicacoes/caso-iluminacao-publica-acopiara-aditivo-2026-modelo-editorial.pdf",
+      "pages": 8,
+      "bytes": 561938,
+      "sha256": "17d70dc4e96a9436bef2f338f3581537e837f51abe1822399f0fa93717f45cf9",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "sessao-camara-35a-dezembro-2026",
+      "kind": "noticia",
+      "title": "Câmara aprova projeto do Código de Ética e pede conserto de quatro ladeiras. As notas das 40 casas continuam sem aparecer",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-35a-dezembro-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-35a-dezembro-2026-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 476639,
+      "sha256": "f7f67cb6c80f6f05916c086eaf1e90384fe5e6568fb838d5bba09193baeabe44",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "camara-acopiara-repasses-folha-contratos",
+      "kind": "noticia",
+      "title": "Repasses à Câmara cresceram R$ 1,28 milhão, mas folha pouco mudou: para onde foi o dinheiro?",
+      "url": "https://acopiaratransparente.com.br/noticia/camara-acopiara-repasses-folha-contratos/",
+      "pdf": "publicacoes/noticia-camara-acopiara-repasses-folha-contratos-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 440014,
+      "sha256": "9c6e937f4ae5cb4afc9db6e4056f1122875b1c56c99a9da817187a12a2a173b6",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "sede-camara-acopiara",
+      "kind": "caso",
+      "title": "Sede da Câmara de Acopiara abriu quase 17 meses após o previsto. A conta chega a R$ 1,92 milhão",
+      "url": "https://acopiaratransparente.com.br/caso/sede-camara-acopiara/",
+      "pdf": "publicacoes/caso-sede-camara-acopiara-modelo-editorial.pdf",
+      "pages": 10,
+      "bytes": 434186,
+      "sha256": "10fb633b4d8cd26c6024b738e81d34f4770ab40c278d1ee811a0c9a3f9687d11",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "festeja-2025",
+      "kind": "caso",
+      "title": "Festeja 2025 contratou R$ 865 mil em shows sem licitação. R$ 600 mil vieram de emenda federal",
+      "url": "https://acopiaratransparente.com.br/caso/festeja-2025/",
+      "pdf": "publicacoes/caso-festeja-2025-modelo-editorial.pdf",
+      "pages": 8,
+      "bytes": 109411,
+      "sha256": "0b6332f3b783ec82cab0a0e29a503d201cd367f80c527eb4b3838e1a10775ba9",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-festeja-2025-com-fontes.pdf",
+        "pages": 143,
+        "bytes": 2953578,
+        "sha256": "296400792baf429e9c96419443a84f121685a92b3b31f4cc746cc759d7a3ca13",
+        "documents": [
+          {
+            "title": "Diário Oficial de 25/09/2025 · extratos da inexigibilidade IN-029/2025",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108956_2025-09-24_6c48cbdaf60a5b1f3f3f4af624497d76.pdf&m=sigpub.publicacao",
+            "pages": 133
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "festeja-2026-pop-som",
+      "kind": "caso",
+      "title": "Duas empresas, o mesmo sócio e shows sem licitação no Festeja 2026",
+      "url": "https://acopiaratransparente.com.br/caso/festeja-2026-pop-som/",
+      "pdf": "publicacoes/caso-festeja-2026-pop-som-modelo-editorial.pdf",
+      "pages": 9,
+      "bytes": 212253,
+      "sha256": "00e6ee9bd4c0f109d462b64906051298fc7a8513e920bd8968dc2e0783c6b952",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-festeja-2026-pop-som-com-fontes.pdf",
+        "pages": 135,
+        "bytes": 3176798,
+        "sha256": "3cc91ee9636450e0cea3ab84149834d2525230b4538019050f71d2826d4c1f68",
+        "documents": [
+          {
+            "title": "Diário Oficial de 03/07/2026 · extrato do contrato 2026.06.17.01 da Pop Som",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/71563BF5",
+            "pages": 125
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "transporte-escolar-aditivos",
+      "kind": "caso",
+      "title": "Prefeitura assinou contratos de transporte escolar depois de publicar aviso de cancelamento da licitação",
+      "url": "https://acopiaratransparente.com.br/caso/transporte-escolar-aditivos/",
+      "pdf": "publicacoes/caso-transporte-escolar-aditivos-modelo-editorial.pdf",
+      "pages": 45,
+      "bytes": 508759,
+      "sha256": "5487eba5a5690912f36f4ad3a5e6f002ed0a27ba7b45faa3965f2a567e6c0826",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-transporte-escolar-aditivos-com-fontes.pdf",
+        "pages": 289,
+        "bytes": 5049319,
+        "sha256": "9ae93d8c60eec07875a1768150fc0b6f819a235216f27ce05e43cf3e73c4fe2b",
+        "documents": [
+          {
+            "title": "Diário Oficial de 18/03/2025 · extratos dos contratos 2025.01.29.01 e 2025.01.29.02",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108822_2025-03-17_04e938756dad0de7c9f79de7e2900be0.pdf&m=sigpub.publicacao",
+            "pages": 116
+          },
+          {
+            "title": "Diário Oficial de 13/03/2026 · extrato do terceiro aditivo do contrato 2025.01.29.01",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/C462F51F",
+            "pages": 128
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "creches-pro-infancia",
+      "kind": "caso",
+      "title": "O aditivo de R$ 351,7 mil levou a creche de Moreiras a R$ 3,3 milhões",
+      "url": "https://acopiaratransparente.com.br/caso/creches-pro-infancia/",
+      "pdf": "publicacoes/caso-creches-pro-infancia-modelo-editorial.pdf",
+      "pages": 16,
+      "bytes": 696735,
+      "sha256": "5bf0af0280e4f2f5da53baa163181287c5566e6308cff2ae7e67ca1455cc44c0",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-creches-pro-infancia-com-fontes.pdf",
+        "pages": 161,
+        "bytes": 3961988,
+        "sha256": "7622033d68c86833ac5f71425bcb453b26de1721a497e0b3d9197a03330f41cf",
+        "documents": [
+          {
+            "title": "Diário Oficial 3.892 · extrato do aditivo da creche de Moreiras",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_116751_2026-01-26_5be7e518306c0992fdd7019f878a8434.pdf&m=sigpub.publicacao",
+            "pages": 144
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "agentes-comunitarios-saude",
+      "kind": "caso",
+      "title": "R$ 1,31 milhão passou pela associação dos agentes. Agora a lei manda pagar direto",
+      "url": "https://acopiaratransparente.com.br/caso/agentes-comunitarios-saude/",
+      "pdf": "publicacoes/caso-agentes-comunitarios-saude-modelo-editorial.pdf",
+      "pages": 10,
+      "bytes": 146908,
+      "sha256": "a12bd137f1bc7303e887cd47c2f118832ef426cb27940a947cc19db43a99f69b",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-agentes-comunitarios-saude-com-fontes.pdf",
+        "pages": 222,
+        "bytes": 4552287,
+        "sha256": "341f0ffc01675402e0983d9e3717ebfb355fd4ebecdad78ce0b78b675ae76dbb",
+        "documents": [
+          {
+            "title": "Diário Oficial de 04/06/2026 · Leis 2.305 e 2.306 sobre incentivos aos ACS",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/C63F7A69",
+            "pages": 140
+          },
+          {
+            "title": "Diário Oficial de 30/09/2026 · Lei 2.321 sobre o pagamento direto aos ACS",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/2D67CD43",
+            "pages": 71
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "plantoes-integra-med",
+      "kind": "caso",
+      "title": "Prefeitura fechou contrato de R$ 11,1 milhões em plantões com o credenciamento ainda aberto",
+      "url": "https://acopiaratransparente.com.br/caso/plantoes-integra-med/",
+      "pdf": "publicacoes/caso-plantoes-integra-med-modelo-editorial.pdf",
+      "pages": 31,
+      "bytes": 237451,
+      "sha256": "6b680e7b4abbd45024bb3687a648a9c0ce391c1625a91894b89309612d46dfe4",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-plantoes-integra-med-com-fontes.pdf",
+        "pages": 235,
+        "bytes": 4287232,
+        "sha256": "d2193133456d00fbe17cba5b1c5af791904e183fae3ee669725e401def217efd",
+        "documents": [
+          {
+            "title": "3003696-53.2026.8.06.0029 - CP-002-2026 Organizacao Social saude (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3003696-53.2026.8.06.0029%20-%20CP-002-2026%20Organizacao%20Social%20saude%20%28acao%20popular%29.pdf?download=1",
+            "pages": 45
+          },
+          {
+            "title": "Diário Oficial de 10/11/2025 · habilitação da COPMS",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/4CAC8C67",
+            "pages": 68
+          },
+          {
+            "title": "Diário Oficial de 17/11/2025 · habilitação da COOPBRASIL",
+            "url": "https://www-storage.voxtecnologia.com.br/?f=764&i=publicado_108993_2025-11-14_8c00726317543c22a58b575813cdb740.pdf&m=sigpub.publicacao",
+            "pages": 79
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "ex-diretor-concorrencia",
+      "kind": "caso",
+      "title": "Ele era diretor na abertura do edital. Sua empresa foi a única a disputar os projetos da Prefeitura",
+      "url": "https://acopiaratransparente.com.br/caso/ex-diretor-concorrencia/",
+      "pdf": "publicacoes/caso-ex-diretor-concorrencia-modelo-editorial.pdf",
+      "pages": 11,
+      "bytes": 94223,
+      "sha256": "aeba07c9fdb6d5ad087e69ee26477e51459f665667463a2ea74422b66eb779ec",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "servidor-credenciado-veterinaria",
+      "kind": "caso",
+      "title": "Temporário do Meio Ambiente abriu clínica. A própria secretaria credenciou a empresa para castrações",
+      "url": "https://acopiaratransparente.com.br/caso/servidor-credenciado-veterinaria/",
+      "pdf": "publicacoes/caso-servidor-credenciado-veterinaria-modelo-editorial.pdf",
+      "pages": 8,
+      "bytes": 439686,
+      "sha256": "e2eafb6a8aacf1bbacbea54d39468ccd0acc7f822030b85206faa3be6d1c6633",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "terreno-alugado-duas-vezes",
+      "kind": "caso",
+      "title": "Dois aluguéis, mesmo endereço e mesmo dono. Qual área cada secretaria alugou?",
+      "url": "https://acopiaratransparente.com.br/caso/terreno-alugado-duas-vezes/",
+      "pdf": "publicacoes/caso-terreno-alugado-duas-vezes-modelo-editorial.pdf",
+      "pages": 5,
+      "bytes": 169628,
+      "sha256": "51113bc98e93b95fb49d70ad40cc8d2bf4450816316aa3f07f87dde982c7d688",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "material-didatico-multiplus",
+      "kind": "caso",
+      "title": "Kits de alfabetização e matemática de R$ 1,8 milhão vieram com justificativa de Educação Física",
+      "url": "https://acopiaratransparente.com.br/caso/material-didatico-multiplus/",
+      "pdf": "publicacoes/caso-material-didatico-multiplus-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 122271,
+      "sha256": "0b0f3d28d0f86f5231cb6f298cd97a1f5bab3219878ff9cd81ab546797728cb2",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "contabilidade-meritus-metodo",
+      "kind": "caso",
+      "title": "Uma empresa faz a contabilidade da Prefeitura e da Câmara que julga as contas do prefeito",
+      "url": "https://acopiaratransparente.com.br/caso/contabilidade-meritus-metodo/",
+      "pdf": "publicacoes/caso-contabilidade-meritus-metodo-modelo-editorial.pdf",
+      "pages": 25,
+      "bytes": 530063,
+      "sha256": "a49cc8f65d7400304068daf3d99528bafdd8f1801fca4572642baa1285baf5aa",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "dispensas-fracionadas",
+      "kind": "caso",
+      "title": "Duas dispensas para a mesma papelaria e a mesma consultoria em quatro secretarias",
+      "url": "https://acopiaratransparente.com.br/caso/dispensas-fracionadas/",
+      "pdf": "publicacoes/caso-dispensas-fracionadas-modelo-editorial.pdf",
+      "pages": 13,
+      "bytes": 69365,
+      "sha256": "d74005106979095f9ba90df64979557ff3692f2b3b919151ec7dfa1ae920b5f9",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "limpeza-urbana",
+      "kind": "caso",
+      "title": "Tribunal de Contas barrou orçamento de R$ 13,8 milhões para limpeza. A cobrança por coleta voltou à Câmara",
+      "url": "https://acopiaratransparente.com.br/caso/limpeza-urbana/",
+      "pdf": "publicacoes/caso-limpeza-urbana-modelo-editorial.pdf",
+      "pages": 13,
+      "bytes": 331263,
+      "sha256": "ce2937a8d129a1a7ae1216f9795156819865d83f514503c6540e413ef2a901a8",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-limpeza-urbana-com-fontes.pdf",
+        "pages": 57,
+        "bytes": 3055539,
+        "sha256": "29a4e61f4e687151f0406d923c96ed3fe558ed0b73c2c2feb843721829cf67ad",
+        "documents": [
+          {
+            "title": "3002663-62.2025.8.06.0029 - Limpeza urbana - Pre-qualificacao 003-2025 e cautelar do TCE (Agro Ambiental) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002663-62.2025.8.06.0029%20-%20Limpeza%20urbana%20-%20Pre-qualificacao%20003-2025%20e%20cautelar%20do%20TCE%20%28Agro%20Ambiental%29.pdf?download=1",
+            "pages": 43
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "outros-fatos",
+      "kind": "caso",
+      "title": "Do fardamento de R$ 2 milhões ao aluguel de máquinas, que documentos faltam para conferir a entrega?",
+      "url": "https://acopiaratransparente.com.br/caso/outros-fatos/",
+      "pdf": "publicacoes/caso-outros-fatos-modelo-editorial.pdf",
+      "pages": 5,
+      "bytes": 52161,
+      "sha256": "9360f9bdedc0c44b57708290cf0fdaa7808dfeea3ee947dfd81f557494e9c422",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "so-no-papel",
+      "kind": "caso",
+      "title": "Consultoria, geradores e restauração de fotos. Objetos diferentes, projetos básicos quase iguais",
+      "url": "https://acopiaratransparente.com.br/caso/so-no-papel/",
+      "pdf": "publicacoes/caso-so-no-papel-modelo-editorial.pdf",
+      "pages": 8,
+      "bytes": 62051,
+      "sha256": "b17d0592165a64663355dd2fad7f455e87d0f1d4d63d74def9440c92aebce6af",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "pncp-publicidade",
+      "kind": "caso",
+      "title": "A busca no portal oficial de compras não encontrou os contratos de R$ 865 mil dos shows do Festeja 2025",
+      "url": "https://acopiaratransparente.com.br/caso/pncp-publicidade/",
+      "pdf": "publicacoes/caso-pncp-publicidade-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 50168,
+      "sha256": "fb639f83688cab0805250b1b0ab3d8a6edbda659b716c189c154c5a8fa6bb890",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "padroes-processos-judiciais",
+      "kind": "caso",
+      "title": "Decisões antes do estudo e documentos só após ordem judicial. O roteiro de dez processos de Acopiara",
+      "url": "https://acopiaratransparente.com.br/caso/padroes-processos-judiciais/",
+      "pdf": "publicacoes/caso-padroes-processos-judiciais-modelo-editorial.pdf",
+      "pages": 5,
+      "bytes": 53285,
+      "sha256": "57fa3d5cae15aae6da6e4711463b6d4acce8a7eac3b2f65fccfb0e32a97ed9c5",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-padroes-processos-judiciais-com-fontes.pdf",
+        "pages": 555,
+        "bytes": 14752987,
+        "sha256": "69c4a559d7f7f79479a329f18bd6735079bda83da532876fee1d4cd8325adde1",
+        "documents": [
+          {
+            "title": "3000422-81.2026.8.06.0029 - Hospital Municipal - CREMEC (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000422-81.2026.8.06.0029%20-%20Hospital%20Municipal%20-%20CREMEC%20%28MPCE%29.pdf?download=1",
+            "pages": 22
+          },
+          {
+            "title": "3000715-85.2025.8.06.0029 - Salarios de dez-2024 e FUNDEB (Sindicato) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000715-85.2025.8.06.0029%20-%20Salarios%20de%20dez-2024%20e%20FUNDEB%20%28Sindicato%29.pdf?download=1",
+            "pages": 30
+          },
+          {
+            "title": "3000907-81.2026.8.06.0029 - Capacita+ FUNCEPE (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000907-81.2026.8.06.0029%20-%20Capacita%2B%20FUNCEPE%20%28acao%20popular%29.pdf?download=1",
+            "pages": 84
+          },
+          {
+            "title": "3001048-08.2023.8.06.0029 - Professores temporarios - acao de 2023 (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3001048-08.2023.8.06.0029%20-%20Professores%20temporarios%20-%20acao%20de%202023%20%28MPCE%29.pdf?download=1",
+            "pages": 81
+          },
+          {
+            "title": "3001589-70.2025.8.06.0029 - Professores temporarios - Edital 01-2025 (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3001589-70.2025.8.06.0029%20-%20Professores%20temporarios%20-%20Edital%2001-2025%20%28MPCE%29.pdf?download=1",
+            "pages": 81
+          },
+          {
+            "title": "3002583-64.2026.8.06.0029 - Pregao 017-2026 STDS cestas basicas (GBS) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002583-64.2026.8.06.0029%20-%20Pregao%20017-2026%20STDS%20cestas%20basicas%20%28GBS%29.pdf?download=1",
+            "pages": 53
+          },
+          {
+            "title": "3002615-06.2025.8.06.0029 - CP-001-2025 OSC saude (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002615-06.2025.8.06.0029%20-%20CP-001-2025%20OSC%20saude%20%28acao%20popular%29.pdf?download=1",
+            "pages": 79
+          },
+          {
+            "title": "3002663-62.2025.8.06.0029 - Limpeza urbana - Pre-qualificacao 003-2025 e cautelar do TCE (Agro Ambiental) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002663-62.2025.8.06.0029%20-%20Limpeza%20urbana%20-%20Pre-qualificacao%20003-2025%20e%20cautelar%20do%20TCE%20%28Agro%20Ambiental%29.pdf?download=1",
+            "pages": 43
+          },
+          {
+            "title": "3003696-53.2026.8.06.0029 - CP-002-2026 Organizacao Social saude (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3003696-53.2026.8.06.0029%20-%20CP-002-2026%20Organizacao%20Social%20saude%20%28acao%20popular%29.pdf?download=1",
+            "pages": 45
+          },
+          {
+            "title": "3005876-76.2025.8.06.0029 - Psicologos e assistentes sociais nas escolas (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3005876-76.2025.8.06.0029%20-%20Psicologos%20e%20assistentes%20sociais%20nas%20escolas%20%28MPCE%29.pdf?download=1",
+            "pages": 31
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "redes-sociais-oficiais",
+      "kind": "caso",
+      "title": "Castrações, shows e 40 casas. O que o Instagram da gestão contou e o que os processos registram",
+      "url": "https://acopiaratransparente.com.br/caso/redes-sociais-oficiais/",
+      "pdf": "publicacoes/caso-redes-sociais-oficiais-modelo-editorial.pdf",
+      "pages": 13,
+      "bytes": 859495,
+      "sha256": "77b1f66672136bc7d20f19f946b725b433eb987174e0c4bf5d7ebc0581283a5f",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "afirmacoes-confrontadas",
+      "kind": "caso",
+      "title": "Do asfalto às creches, a Prefeitura fez o anúncio. O que Estado e União bancaram?",
+      "url": "https://acopiaratransparente.com.br/caso/afirmacoes-confrontadas/",
+      "pdf": "publicacoes/caso-afirmacoes-confrontadas-modelo-editorial.pdf",
+      "pages": 14,
+      "bytes": 725577,
+      "sha256": "3a0a175eca36c15314dc6fd6374ef0550c748367ef07dc50783d1b14aad3660e",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "turismo",
+      "kind": "caso",
+      "title": "Acopiara entrou no Mapa do Turismo. A apuração achou verba para shows e lacunas nas contas do Fundo",
+      "url": "https://acopiaratransparente.com.br/caso/turismo/",
+      "pdf": "publicacoes/caso-turismo-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 236351,
+      "sha256": "f2e172312734b460458b042727fa7400151edd48273068ec361ccf6976e5e101",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "familia-no-poder",
+      "kind": "caso",
+      "title": "Da Câmara à Procuradoria, o mapa dos vínculos familiares na gestão de Acopiara",
+      "url": "https://acopiaratransparente.com.br/caso/familia-no-poder/",
+      "pdf": "publicacoes/caso-familia-no-poder-modelo-editorial.pdf",
+      "pages": 14,
+      "bytes": 292354,
+      "sha256": "389041edbbfb9bcaaf80e97ecdc093492ed72af1ee830efe68c3f8bc01c34128",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-familia-no-poder-com-fontes.pdf",
+        "pages": 94,
+        "bytes": 2946884,
+        "sha256": "d803d230a45be7e533b1711336f2666cbdd1059201c86a5cfdef5784fe5f6868",
+        "documents": [
+          {
+            "title": "3002615-06.2025.8.06.0029 - CP-001-2025 OSC saude (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3002615-06.2025.8.06.0029%20-%20CP-001-2025%20OSC%20saude%20%28acao%20popular%29.pdf?download=1",
+            "pages": 79
+          },
+          {
+            "title": "ALECE · Projeto de Lei 1.025/2023 com justificativa",
+            "url": "https://www2.al.ce.gov.br/legislativo/tramit2023/pl1025_23.pdf",
+            "pages": 3
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "quanto-veio-para-onde-foi",
+      "kind": "caso",
+      "title": "Dos R$ 68,6 milhões que vieram da União, cerca de R$ 12 milhões ficaram sem conciliação",
+      "url": "https://acopiaratransparente.com.br/caso/quanto-veio-para-onde-foi/",
+      "pdf": "publicacoes/caso-quanto-veio-para-onde-foi-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 58494,
+      "sha256": "2164bbb32a91bd4e6d6492318c2e5750cfbe9c6b69fb1948fcf97d7d79139893",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "jornadas-impossiveis",
+      "kind": "caso",
+      "title": "A semana tem 168 horas. Cadastros da saúde somam 207 horas de trabalho declaradas para um profissional",
+      "url": "https://acopiaratransparente.com.br/caso/jornadas-impossiveis/",
+      "pdf": "publicacoes/caso-jornadas-impossiveis-modelo-editorial.pdf",
+      "pages": 12,
+      "bytes": 199287,
+      "sha256": "3b046a001ea85a6341d6d517315c8106456cf8bcf1b45168e44d5f3b4db9969d",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "desacato",
+      "kind": "caso",
+      "title": "Acopiara registra 13 procedimentos por desacato, desobediência ou resistência. Quando a cobrança vira ocorrência?",
+      "url": "https://acopiaratransparente.com.br/#/caso/desacato",
+      "pdf": "publicacoes/caso-desacato-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 49524,
+      "sha256": "41cf145dbf69ca3dbd0589bd3714e20935be01030b0ccdd609d5fda2b5442239",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "fantasmas-mp-sem-resposta",
+      "kind": "caso",
+      "title": "Cadê a frequência de três servidores? Educação e Infraestrutura ficaram sem responder à Promotoria",
+      "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/",
+      "pdf": "publicacoes/caso-fantasmas-mp-sem-resposta-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 277902,
+      "sha256": "dd17c1f8ff37446a62e3c462fa82fd424a753a05a1273183bce349c7481125c5",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "donos-das-clinicas",
+      "kind": "caso",
+      "title": "Acopiara contratou clínica de olhos por R$ 2,06 milhões. Sócio consta como temporário no hospital",
+      "url": "https://acopiaratransparente.com.br/caso/donos-das-clinicas/",
+      "pdf": "publicacoes/caso-donos-das-clinicas-modelo-editorial.pdf",
+      "pages": 29,
+      "bytes": 273868,
+      "sha256": "9e61cd5b564b924c448de520a365165c10d5262e707ab6db3b9254265eee12fd",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "modo-de-operar",
+      "kind": "caso",
+      "title": "Aprovados na lista, notas fora dela. O que Capacita+ e a seleção das 40 casas têm em comum",
+      "url": "https://acopiaratransparente.com.br/caso/modo-de-operar/",
+      "pdf": "publicacoes/caso-modo-de-operar-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 242241,
+      "sha256": "79c72475a4d12686276e7c2416ac1eb29bc15985463ce679b3871032755adcf1",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-modo-de-operar-com-fontes.pdf",
+        "pages": 92,
+        "bytes": 2775893,
+        "sha256": "011afc1460b2bf32fc8381fad1483c94b514fb0eb71f3ffb0cbca42437b2c3d9",
+        "documents": [
+          {
+            "title": "3000907-81.2026.8.06.0029 - Capacita+ FUNCEPE (acao popular) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3000907-81.2026.8.06.0029%20-%20Capacita%2B%20FUNCEPE%20%28acao%20popular%29.pdf?download=1",
+            "pages": 84
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "exames-do-estado",
+      "kind": "caso",
+      "title": "R$ 1,65 milhão pago ao consórcio de saúde. Quantos exames chegaram a Acopiara?",
+      "url": "https://acopiaratransparente.com.br/caso/exames-do-estado/",
+      "pdf": "publicacoes/caso-exames-do-estado-modelo-editorial.pdf",
+      "pages": 13,
+      "bytes": 82822,
+      "sha256": "06379f3dc098cec63d0eb411b034d7a1c4bb67d2f07e770cbc1aa85d994362bd",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/caso-exames-do-estado-com-fontes.pdf",
+        "pages": 27,
+        "bytes": 1460812,
+        "sha256": "1c0df763c98f695d7be9d99c12b0087a0f9935425c0c5fcc2909093422fb6247",
+        "documents": [
+          {
+            "title": "Ceará · Lei estadual 14.459/2009",
+            "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2009/lei14459msg7131.pdf",
+            "pages": 16
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "diesel-acima-do-mercado",
+      "kind": "caso",
+      "title": "R$ 4,4 milhões em registros de combustível sem item discriminado. O que foi comprado?",
+      "url": "https://acopiaratransparente.com.br/caso/diesel-acima-do-mercado/",
+      "pdf": "publicacoes/caso-diesel-acima-do-mercado-modelo-editorial.pdf",
+      "pages": 50,
+      "bytes": 143140,
+      "sha256": "e8d5619b259f9ad79507194a942e201460583570110bf2065142d26ba7933348",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "quadra-ebron",
+      "kind": "caso",
+      "title": "Quadra inacabada do Ebron ganhou contrato de R$ 450 mil. Falta comprovar a entrega",
+      "url": "https://acopiaratransparente.com.br/caso/quadra-ebron/",
+      "pdf": "publicacoes/caso-quadra-ebron-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 454603,
+      "sha256": "67d1a654fa7fce5d048e59c1b76c384cbe8e1af3c6c34510e5da6986893c5581",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "psicologia-escolas",
+      "kind": "caso",
+      "title": "Promotoria vai à Justiça por psicólogos e assistentes sociais nas escolas de Acopiara",
+      "url": "https://acopiaratransparente.com.br/caso/psicologia-escolas/",
+      "pdf": "publicacoes/caso-psicologia-escolas-modelo-editorial.pdf",
+      "pages": 5,
+      "bytes": 274746,
+      "sha256": "cd688eb54c159ea59b1971177f10d2300437ca85eb302cabb2a86aa25f44ccb9",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "conselho-habitacao-regimento-2026",
+      "kind": "noticia",
+      "title": "O Conselho de Habitação já tem regras para fiscalizar. As notas das 40 casas seguem fora da lista",
+      "url": "https://acopiaratransparente.com.br/noticia/conselho-habitacao-regimento-2026/",
+      "pdf": "publicacoes/noticia-conselho-habitacao-regimento-2026-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 703634,
+      "sha256": "d34bb061defb75ff024afa44ca1a98971defd32170ab481fb92f8ec6d64c4b58",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "oncologia-cariri-2026",
+      "kind": "noticia",
+      "title": "Acopiara contratou casa de apoio a pacientes com câncer, mas capacidade e acesso ao serviço não foram esclarecidos",
+      "url": "https://acopiaratransparente.com.br/noticia/oncologia-cariri-2026/",
+      "pdf": "publicacoes/noticia-oncologia-cariri-2026-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 59446,
+      "sha256": "c631eef6b3ac00cddd5b4f844ea1e785120874f7d43abbf85f8f3002200e4198",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/noticia-oncologia-cariri-2026-com-fontes.pdf",
+        "pages": 54,
+        "bytes": 3000738,
+        "sha256": "68847ed179e8e70179602888f20ffb506a183d9d8a60a827a9593c16a4096d57",
+        "documents": [
+          {
+            "title": "Edital 038/2026 · apoio a pacientes oncológicos no Cariri",
+            "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/105/arquivos/1",
+            "pages": 48
+          }
+        ],
+        "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
+      }
+    },
+    {
+      "id": "diesel-acima-da-bomba",
+      "kind": "noticia",
+      "title": "O diesel da Prefeitura passou o preço da bomba em Iguatu em 15 de 19 meses",
+      "url": "https://acopiaratransparente.com.br/noticia/diesel-acima-da-bomba/",
+      "pdf": "publicacoes/noticia-diesel-acima-da-bomba-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 55934,
+      "sha256": "e9b436649062c285c191e410af33162c69f8af258d7b0417d710e897dd688904",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "ce-166-ebron-contrato-2026",
+      "kind": "noticia",
+      "title": "Estado contrata quase 19 km de asfalto até o Ebron, mas início do prazo de execução ainda não foi comprovado",
+      "url": "https://acopiaratransparente.com.br/noticia/ce-166-ebron-contrato-2026/",
+      "pdf": "publicacoes/noticia-ce-166-ebron-contrato-2026-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 641504,
+      "sha256": "07e69da21fb009afd440fe639a3dde8bcc85693469a02e437c30b6665691d27d",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "mcmv-agendamento-2026",
+      "kind": "noticia",
+      "title": "As 40 casas tiveram inscrição com hora marcada e resultado em ordem alfabética, sem notas",
+      "url": "https://acopiaratransparente.com.br/noticia/mcmv-agendamento-2026/",
+      "pdf": "publicacoes/noticia-mcmv-agendamento-2026-modelo-editorial.pdf",
+      "pages": 16,
+      "bytes": 2407447,
+      "sha256": "9b2d72d935f66d2e94c7b38087ac00310f4c812c2fb613e65485e40fc6211d3c",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "estado-saude-1-2mi-2026",
+      "kind": "noticia",
+      "title": "Acopiara recebeu R$ 1,2 milhão para saúde, mas registros não ligam a verba aos atendimentos financiados",
+      "url": "https://acopiaratransparente.com.br/noticia/estado-saude-1-2mi-2026/",
+      "pdf": "publicacoes/noticia-estado-saude-1-2mi-2026-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 347499,
+      "sha256": "d954ba78d1fac8538364749320b8d3a09787c9779284b79189b9aa56b5785dce",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "agora-tem-especialistas-2026",
+      "kind": "noticia",
+      "title": "Acopiara entrou no programa federal de especialistas. Quais consultas chegaram ao SUS da cidade?",
+      "url": "https://acopiaratransparente.com.br/noticia/agora-tem-especialistas-2026/",
+      "pdf": "publicacoes/noticia-agora-tem-especialistas-2026-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 57627,
+      "sha256": "b58e822641fff5bdddbe312c1884f591dea53fb40bdfcadbeae5c894001a7517",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/noticia-agora-tem-especialistas-2026-com-fontes.pdf",
+        "pages": 24,
+        "bytes": 1770249,
+        "sha256": "491d1459146c6f5ea5393847fab3b2f1ce061824e59419167e2dd618eb593b8f",
+        "documents": [
+          {
+            "title": "Ceará · Lei estadual 14.459/2009",
+            "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2009/lei14459msg7131.pdf",
+            "pages": 16
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "vice-exonerada-2026",
+      "kind": "noticia",
+      "title": "Vice de Acopiara perde secretaria e acusa retaliação política. Prefeito nega",
+      "url": "https://acopiaratransparente.com.br/noticia/vice-exonerada-2026/",
+      "pdf": "publicacoes/noticia-vice-exonerada-2026-modelo-editorial.pdf",
+      "pages": 5,
+      "bytes": 54870,
+      "sha256": "18ed0b4d77d94a70618fea7c177dda64c5440ee43ca6d3f0186f0dcdbf52deb2",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/noticia-vice-exonerada-2026-com-fontes.pdf",
+        "pages": 138,
+        "bytes": 3292053,
+        "sha256": "26f968feaeae9d09cf4f3440cab22145f56d62e2bc2b9644617e0b9e0b0ca711",
+        "documents": [
+          {
+            "title": "Diário Oficial · Portaria 0210/2026 e exoneração da secretária",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/698964F1",
+            "pages": 131
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "mp-anula-selecao-professores-2025",
+      "kind": "noticia",
+      "title": "Uma semana após o edital, o Ministério Público recomendou derrubar a seleção de professores de Acopiara",
+      "url": "https://acopiaratransparente.com.br/noticia/mp-anula-selecao-professores-2025/",
+      "pdf": "publicacoes/noticia-mp-anula-selecao-professores-2025-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 55184,
+      "sha256": "4aa209099742d93aceac1fe5dbe91a419e0f8a9502a5d223f6047be7ffb68461",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais.",
+      "withSources": {
+        "pdf": "publicacoes/noticia-mp-anula-selecao-professores-2025-com-fontes.pdf",
+        "pages": 88,
+        "bytes": 3186955,
+        "sha256": "c76be828517ab92776f5092a99c18706aa61d79b05c869509bf41283189266f8",
+        "documents": [
+          {
+            "title": "3001589-70.2025.8.06.0029 - Professores temporarios - Edital 01-2025 (MPCE) · peças disponíveis no acervo",
+            "url": "https://archive.org/download/acopiara-transparente-acervo-documental-2026-20261127/3001589-70.2025.8.06.0029%20-%20Professores%20temporarios%20-%20Edital%2001-2025%20%28MPCE%29.pdf?download=1",
+            "pages": 81
+          }
+        ],
+        "editionNote": "Edição histórica com documentos probatórios preservados, sem alteração."
+      }
+    },
+    {
+      "id": "sessao-camara-mcmv-2026",
+      "kind": "noticia",
+      "title": "O secretário levou os números das 40 casas à Câmara. A classificação ficou de fora",
+      "url": "https://acopiaratransparente.com.br/noticia/sessao-camara-mcmv-2026/",
+      "pdf": "publicacoes/noticia-sessao-camara-mcmv-2026-modelo-editorial.pdf",
+      "pages": 13,
+      "bytes": 2261335,
+      "sha256": "23df45bcc4a3f2cfad9e0f1713db52c241b5058efa8faed8eaab1370686d1c41",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "contratos-acopiara-445-milhoes",
+      "kind": "noticia",
+      "title": "Acopiara pagou R$ 30,8 mil pela manutenção viária, mas registro de medição não identifica os trechos atendidos",
+      "url": "https://acopiaratransparente.com.br/noticia/contratos-acopiara-445-milhoes/",
+      "pdf": "publicacoes/noticia-contratos-acopiara-445-milhoes-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 1248891,
+      "sha256": "7f90c21805fb3200db128bbafe92940498b7fc1caf418271a21f9f2d0e5c78d4",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "aumento-assessores-camara-acopiara-2027",
+      "kind": "noticia",
+      "title": "Câmara aumenta salários de assessores em 50%; acréscimo pode superar R$ 500 mil anuais com 39 cargos",
+      "url": "https://acopiaratransparente.com.br/noticia/aumento-assessores-camara-acopiara-2027/",
+      "pdf": "publicacoes/noticia-aumento-assessores-camara-acopiara-2027-modelo-editorial.pdf",
+      "pages": 12,
+      "bytes": 1226381,
+      "sha256": "c114386047d31f3a0a0646de8dd7531c080596e147060657fd6389de7849f434",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "eleicao-mesa-camara-acopiara-2027-2028",
+      "kind": "noticia",
+      "title": "Câmara mudou regra da eleição da Mesa e, oito dias depois, elegeu Maninho em chapa única",
+      "url": "https://acopiaratransparente.com.br/noticia/eleicao-mesa-camara-acopiara-2027-2028/",
+      "pdf": "publicacoes/noticia-eleicao-mesa-camara-acopiara-2027-2028-modelo-editorial.pdf",
+      "pages": 8,
+      "bytes": 502539,
+      "sha256": "3f75b94e314c555e686b81fbe1b3ecd86297f2068ac639c6b64f86a72d381d2b",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "diarias-camara-acopiara",
+      "kind": "caso",
+      "title": "Câmara de Acopiara pagou R$ 9,4 mil em diárias para seminário em Fortaleza",
+      "url": "https://acopiaratransparente.com.br/caso/diarias-camara-acopiara/",
+      "pdf": "publicacoes/caso-diarias-camara-acopiara-modelo-editorial.pdf",
+      "pages": 7,
+      "bytes": 239934,
+      "sha256": "1c926b3d0feb46c50523c9e02d21b1c437f364a1f5fbf33350d792b3c65adfdf",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "rodoviaria-acopiara",
+      "kind": "caso",
+      "title": "Prometeram a rodoviária de Acopiara para 2025. Agora a previsão é inaugurar em 2027",
+      "url": "https://acopiaratransparente.com.br/caso/rodoviaria-acopiara/",
+      "pdf": "publicacoes/caso-rodoviaria-acopiara-modelo-editorial.pdf",
+      "pages": 19,
+      "bytes": 1064013,
+      "sha256": "559a1984ee812c298102899471effe7cfdca8e18020d054bd5b97c0efacc0822",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "diarias-prefeitura-acopiara",
+      "kind": "caso",
+      "title": "Gasto da Prefeitura de Acopiara com diárias subiu 34,4% até 18 de novembro de 2026",
+      "url": "https://acopiaratransparente.com.br/caso/diarias-prefeitura-acopiara/",
+      "pdf": "publicacoes/caso-diarias-prefeitura-acopiara-modelo-editorial.pdf",
+      "pages": 13,
+      "bytes": 599201,
+      "sha256": "ce0f8b8a372082edc531d2a2c1d2c744e873c6862f18b2b6f23b2dda0d467731",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "diarias-sana-festival-animes-acopiara",
+      "kind": "noticia",
+      "title": "Acopiara pagou R$ 4 mil em diárias para festival de anime, mas registros não identificam projeto cultural local",
+      "url": "https://acopiaratransparente.com.br/noticia/diarias-sana-festival-animes-acopiara/",
+      "pdf": "publicacoes/noticia-diarias-sana-festival-animes-acopiara-modelo-editorial.pdf",
+      "pages": 8,
+      "bytes": 592193,
+      "sha256": "a72d9569f1c51fe56bb352da570579b49be194811e99dcb16cdba1895ea71fa0",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "repasses-obra-russas-acopiara",
+      "kind": "caso",
+      "title": "Acopiara registrou R$ 500 mil com a descrição de uma obra em Russas",
+      "url": "https://acopiaratransparente.com.br/caso/repasses-obra-russas-acopiara/",
+      "pdf": "publicacoes/caso-repasses-obra-russas-acopiara-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 327675,
+      "sha256": "8bc3b3c37763fdf2dcd0efc3c4f88c0f494be63f8cdd5f3f9916f563cabb1f08",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "repasse-estadual-cultura-acopiara-2026",
+      "kind": "noticia",
+      "title": "Acopiara registra R$ 90,7 mil para cultura, mas não é possível ligar a verba aos projetos beneficiados",
+      "url": "https://acopiaratransparente.com.br/noticia/repasse-estadual-cultura-acopiara-2026/",
+      "pdf": "publicacoes/noticia-repasse-estadual-cultura-acopiara-2026-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 169151,
+      "sha256": "232f5f521fcab712f77f48554ac908723fa368abe710fa5857505aafd3c09a85",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "repasses-hospital-suzana-gurgel-2026",
+      "kind": "noticia",
+      "title": "Hospital de Acopiara: R$ 3,27 milhões registrados com nome antigo, sem detalhar os serviços custeados",
+      "url": "https://acopiaratransparente.com.br/noticia/repasses-hospital-suzana-gurgel-2026/",
+      "pdf": "publicacoes/noticia-repasses-hospital-suzana-gurgel-2026-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 528087,
+      "sha256": "85c7f6ef2412e5f35404adc185fe18f0b1fac4545ab30c44a29a00ccb4414549",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "repasses-estradas-vicinais-2026",
+      "kind": "noticia",
+      "title": "Verba para estradas vicinais de Acopiara inclui relançamento de R$ 50 mil; quais trechos foram recuperados?",
+      "url": "https://acopiaratransparente.com.br/noticia/repasses-estradas-vicinais-2026/",
+      "pdf": "publicacoes/noticia-repasses-estradas-vicinais-2026-modelo-editorial.pdf",
+      "pages": 5,
+      "bytes": 193290,
+      "sha256": "c5de255572f07ee370aa7da675795c15f6fe31196f9bdc80721f8a872350b858",
+      "exported": "2026-12-26",
+      "editionNote": "Edição integral do conteúdo vigente, com identidade editorial padronizada. Consulte também as versões históricas preservadas e as fontes originais."
+    },
+    {
+      "id": "reforma-lei-organica-regimento-acopiara",
+      "kind": "caso",
+      "title": "Dossiê da reforma de Acopiara: da audiência às regras que a Câmara publicou",
+      "url": "https://acopiaratransparente.com.br/caso/reforma-lei-organica-regimento-acopiara/",
+      "pdf": "publicacoes/caso-reforma-lei-organica-regimento-acopiara-modelo-editorial.pdf",
+      "pages": 28,
+      "bytes": 605545,
+      "sha256": "9fde7e2aed7fa98cab34d45e28b33ca0ba37b23c1de82f5d9f69c9904884ed9c",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "previdencia-parcelamentos-acopiara",
+      "kind": "caso",
+      "title": "Acopiara autorizou parcelar débitos previdenciários em até 25 anos; prazo de comprovação é 10 de dezembro",
+      "url": "https://acopiaratransparente.com.br/caso/previdencia-parcelamentos-acopiara/",
+      "pdf": "publicacoes/caso-previdencia-parcelamentos-acopiara-modelo-editorial.pdf",
+      "pages": 3,
+      "bytes": 173592,
+      "sha256": "4c29c486b7686495ef9b3454e3c58818d77535b240f1975301e241f3d1f153f1",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "previdencia-despesas-administrativas",
+      "kind": "caso",
+      "title": "Relatórios fiscais de Acopiara registram zero despesas administrativas da Previdência em 2025 e 2026",
+      "url": "https://acopiaratransparente.com.br/caso/previdencia-despesas-administrativas/",
+      "pdf": "publicacoes/caso-previdencia-despesas-administrativas-modelo-editorial.pdf",
+      "pages": 3,
+      "bytes": 169589,
+      "sha256": "3e9921c0e1603738bac02acf79d6529f442453c804c38151727a502fd9cd5bd9",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "oxigenio-medicinal-contrato-acopiara",
+      "kind": "caso",
+      "title": "Acopiara contrata até R$ 798 mil em oxigênio medicinal a R$ 38 por metro cúbico",
+      "url": "https://acopiaratransparente.com.br/caso/oxigenio-medicinal-contrato-acopiara/",
+      "pdf": "publicacoes/caso-oxigenio-medicinal-contrato-acopiara-modelo-editorial.pdf",
+      "pages": 3,
+      "bytes": 138492,
+      "sha256": "6cc39df696cb8454327bb65628e2f2623c7208b3fa823f58fc9493dd1289075e",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "aldir-blanc-acopiara-execucao",
+      "kind": "caso",
+      "title": "Plano cultural de Acopiara prevê R$ 10,3 mil a menos que a destinação federal à Cultura Viva",
+      "url": "https://acopiaratransparente.com.br/caso/aldir-blanc-acopiara-execucao/",
+      "pdf": "publicacoes/caso-aldir-blanc-acopiara-execucao-modelo-editorial.pdf",
+      "pages": 3,
+      "bytes": 47799,
+      "sha256": "afb28528ce575668d80be113c5d691fde638f271d395d12f4cbba2440c92b30c",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "editais-comissoes-cultura-acopiara",
+      "kind": "caso",
+      "title": "Acopiara designou nova comissão em 2026 para edital cultural com resultado final em 2025",
+      "url": "https://acopiaratransparente.com.br/caso/editais-comissoes-cultura-acopiara/",
+      "pdf": "publicacoes/caso-editais-comissoes-cultura-acopiara-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 52985,
+      "sha256": "5af77ac0ea9f4ed55533b0bd35f562a440b2725513744d431b142dac3d188578",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "pop-som-ata-regional-acopiara",
+      "kind": "caso",
+      "title": "Pop Som recebeu R$ 2,32 milhões de Acopiara até setembro de 2026",
+      "url": "https://acopiaratransparente.com.br/caso/pop-som-ata-regional-acopiara/",
+      "pdf": "publicacoes/caso-pop-som-ata-regional-acopiara-modelo-editorial.pdf",
+      "pages": 3,
+      "bytes": 47435,
+      "sha256": "ec51ca16b283f34f3fd601e9dbee48a59b34f90dc4fea0397a561e37f7ba2157",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "saude-gastos-atendimento-2024-2026",
+      "kind": "caso",
+      "title": "Saúde de Acopiara empenhou R$ 52 milhões em oito meses de 2026. O que mudou no atendimento?",
+      "url": "https://acopiaratransparente.com.br/caso/saude-gastos-atendimento-2024-2026/",
+      "pdf": "publicacoes/caso-saude-gastos-atendimento-2024-2026-modelo-editorial.pdf",
+      "pages": 9,
+      "bytes": 70976,
+      "sha256": "ccaf4ad99b377d229b790b73e0dd53be302f89a6e841a55b620a3145e545ff63",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "hospital-cremec-acao-civil",
+      "kind": "caso",
+      "title": "Ministério Público pede adequação do hospital de Acopiara após fiscalizações de 2021 a 2025",
+      "url": "https://acopiaratransparente.com.br/caso/hospital-cremec-acao-civil/",
+      "pdf": "publicacoes/caso-hospital-cremec-acao-civil-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 58273,
+      "sha256": "598d90f2dd6b4a4f23ca5d71752345f511856f8e43c85659b6f1e0f6d39f9bde",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "equipamentos-hospitalares-compra-locacao-2026",
+      "kind": "noticia",
+      "title": "Acopiara compra equipamentos hospitalares e abre duas licitações de locação sem esclarecer quais aparelhos serão alugados",
+      "url": "https://acopiaratransparente.com.br/noticia/equipamentos-hospitalares-compra-locacao-2026/",
+      "pdf": "publicacoes/noticia-equipamentos-hospitalares-compra-locacao-2026-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 50984,
+      "sha256": "82429b5df66ccda0dd522ecedbb4d461b9011e5961943668741021cae966cfd6",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "cpi-acopiara-cinco-nove-assinaturas",
+      "kind": "noticia",
+      "title": "Regimento de Acopiara exige nove assinaturas para abrir CPI. Lei Orgânica exige cinco",
+      "url": "https://acopiaratransparente.com.br/noticia/cpi-acopiara-cinco-nove-assinaturas/",
+      "pdf": "publicacoes/noticia-cpi-acopiara-cinco-nove-assinaturas-modelo-editorial.pdf",
+      "pages": 16,
+      "bytes": 299626,
+      "sha256": "f057208df81761bc6a52069aec12600a1e0b9163d1d43803360d02823312a383",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "livros-camara-acopiara-572-reais-exemplar",
+      "kind": "noticia",
+      "title": "Câmara contratou livros de R$ 572,29 cada, mas entrega às escolas prevista na Lei Orgânica ainda não está comprovada",
+      "url": "https://acopiaratransparente.com.br/noticia/livros-camara-acopiara-572-reais-exemplar/",
+      "pdf": "publicacoes/noticia-livros-camara-acopiara-572-reais-exemplar-modelo-editorial.pdf",
+      "pages": 18,
+      "bytes": 683651,
+      "sha256": "fbe15b621b3641ee27e2d6444f7a6fc2138f30ae0d24090a8e06370d6ad8e317",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "reforma-acopiara-lei-organica-regimento-o-que-mudou",
+      "kind": "noticia",
+      "title": "Novo Regimento de Acopiara dificulta abertura de CPI e reduz garantias de defesa nas cassações",
+      "url": "https://acopiaratransparente.com.br/noticia/reforma-acopiara-lei-organica-regimento-o-que-mudou/",
+      "pdf": "publicacoes/noticia-reforma-acopiara-lei-organica-regimento-o-que-mudou-modelo-editorial.pdf",
+      "pages": 16,
+      "bytes": 796851,
+      "sha256": "6e9d072acd0f3f2cdde5853858e7c8ea5749b9887e6fcbe4050641aaee2364fc",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "execucao-orcamentaria-acopiara-2025-2026",
+      "kind": "noticia",
+      "title": "Pagamentos de Acopiara crescem 27,3% até outubro, sem operações internas. Quais serviços explicam a alta?",
+      "url": "https://acopiaratransparente.com.br/noticia/execucao-orcamentaria-acopiara-2025-2026/",
+      "pdf": "publicacoes/noticia-execucao-orcamentaria-acopiara-2025-2026-modelo-editorial.pdf",
+      "pages": 3,
+      "bytes": 176642,
+      "sha256": "912d9a5e224cb95e32b76b7da66e96d781e642f4af6d05006664cd4bf75121cb",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "orcamento-acopiara-2027",
+      "kind": "noticia",
+      "title": "Orçamento de R$ 333 milhões de Acopiara para 2027 aparece com duas numerações de lei",
+      "url": "https://acopiaratransparente.com.br/noticia/orcamento-acopiara-2027/",
+      "pdf": "publicacoes/noticia-orcamento-acopiara-2027-modelo-editorial.pdf",
+      "pages": 3,
+      "bytes": 152805,
+      "sha256": "eda15727d9c4c04d1157a77f65f64fe9cb002350e10bd6659916c54e6e6c86f8",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "codigo-etica-parlamentar-acopiara-2026",
+      "kind": "noticia",
+      "title": "Eleitores podem denunciar vereadores em Acopiara, mas funcionamento do Conselho de Ética ainda precisa ser comprovado",
+      "url": "https://acopiaratransparente.com.br/noticia/codigo-etica-parlamentar-acopiara-2026/",
+      "pdf": "publicacoes/noticia-codigo-etica-parlamentar-acopiara-2026-modelo-editorial.pdf",
+      "pages": 15,
+      "bytes": 348549,
+      "sha256": "8aedece269dceb74ea238662d77433f73e7316b40a8e7b97aaabc71c953500f9",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "creche-nova-acopiara-aditivo-2026",
+      "kind": "noticia",
+      "title": "Creche da Nova Acopiara teve prazo prorrogado oito dias após divulgação da inauguração",
+      "url": "https://acopiaratransparente.com.br/noticia/creche-nova-acopiara-aditivo-2026/",
+      "pdf": "publicacoes/noticia-creche-nova-acopiara-aditivo-2026-modelo-editorial.pdf",
+      "pages": 3,
+      "bytes": 155118,
+      "sha256": "44abd2be6be8d661e80e016c0cb4c1299f6c878f8a98b26f97875632ef299b25",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "diarias-cultura-acopiara-2025-2026",
+      "kind": "noticia",
+      "title": "Cultura de Acopiara pagou R$ 31,4 mil em diárias, mas lista oficial exibe zero registros",
+      "url": "https://acopiaratransparente.com.br/noticia/diarias-cultura-acopiara-2025-2026/",
+      "pdf": "publicacoes/noticia-diarias-cultura-acopiara-2025-2026-modelo-editorial.pdf",
+      "pages": 6,
+      "bytes": 478452,
+      "sha256": "529f497ee9c154d68b2baf3505ceb95b72865c93423c6359a34537f11dd42e24",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "plataforma-licitacoes-xgov-2026",
+      "kind": "noticia",
+      "title": "Acopiara contrata mais uma plataforma de compras por R$ 60 mil. O que a distingue dos sistemas já usados?",
+      "url": "https://acopiaratransparente.com.br/noticia/plataforma-licitacoes-xgov-2026/",
+      "pdf": "publicacoes/noticia-plataforma-licitacoes-xgov-2026-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 137806,
+      "sha256": "0784c57271959eb3aecd73ce2f5fc192c1382d5f2a66724cca29f248a4c0906f",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "reforma-praca-cultura-ellevar-2026",
+      "kind": "noticia",
+      "title": "Reforma da Praça da Cultura tem prazo de três meses, mas início autorizado ainda não foi comprovado",
+      "url": "https://acopiaratransparente.com.br/noticia/reforma-praca-cultura-ellevar-2026/",
+      "pdf": "publicacoes/noticia-reforma-praca-cultura-ellevar-2026-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 149625,
+      "sha256": "165ad527d9a22fed85d53be5bb3313067a2cf415c63bf8497ce0695abc4b0d7b",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "eficiencia-energetica-ata-r2a-2026",
+      "kind": "noticia",
+      "title": "Ata de R$ 28,3 milhões para eficiência energética: registros não demonstram quanto Acopiara economizará",
+      "url": "https://acopiaratransparente.com.br/noticia/eficiencia-energetica-ata-r2a-2026/",
+      "pdf": "publicacoes/noticia-eficiencia-energetica-ata-r2a-2026-modelo-editorial.pdf",
+      "pages": 4,
+      "bytes": 165382,
+      "sha256": "33ae53fc00eafd158e51e45b66de8d1b57d1271703ad777610d9b1c61ba7e1d5",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "contratos-clinicas-exames-acopiara-2026",
+      "kind": "noticia",
+      "title": "Laboratório de irmão de vereador e clínica de médico com vínculo no hospital municipal receberam R$ 1,06 milhão da Prefeitura de Acopiara",
+      "url": "https://acopiaratransparente.com.br/noticia/contratos-clinicas-exames-acopiara-2026/",
+      "pdf": "publicacoes/noticia-contratos-clinicas-exames-acopiara-2026-modelo-editorial.pdf",
+      "pages": 18,
+      "bytes": 1012967,
+      "sha256": "bdc27d180b6846c224a8c1db14f3cca7b6dc2b9259e03a20ffa65b7c79d4565b",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    },
+    {
+      "id": "medicamentos-estoque-desatualizado",
+      "kind": "noticia",
+      "title": "Sem atualização há 1.126 dias, portal da farmácia básica de Acopiara registra zero medicamentos disponíveis em dezembro de 2026",
+      "url": "https://acopiaratransparente.com.br/noticia/medicamentos-estoque-desatualizado/",
+      "pdf": "publicacoes/noticia-medicamentos-estoque-desatualizado-modelo-editorial.pdf",
+      "pages": 5,
+      "bytes": 54962,
+      "sha256": "276bea7553f274ad8022f6ba8eff9cd9a14b1cb8ca74be922155e5fa968927be",
+      "exported": "2026-12-26",
+      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
+    }
+  ],
+  "archivedPublications": [
+    {
+      "id": "servidores-efetivos-folha-acopiara-2025-2026",
+      "kind": "noticia",
+      "title": "Edição de 14/12/2026 (anterior à correção do recorte) — 39 servidores efetivos voltam à folha de Acopiara após lacunas de até 9 anos e 5 meses",
+      "url": "https://acopiaratransparente.com.br/noticia/servidores-efetivos-folha-acopiara-2025-2026/",
+      "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026.pdf",
+      "pages": 16,
+      "bytes": 1725677,
+      "sha256": "3f55ee65243356aaf21d8a32dbe2e8a5180889c379aaa50c92146feb792a281b",
+      "exported": "2026-12-14",
+      "withSources": {
+        "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-com-fontes.pdf",
+        "pages": 39,
+        "bytes": 3056504,
+        "sha256": "63356b808d8d48c9dbf0565ee4edccab812df930b67459761df29220fdb9f1ba",
+        "documents": [
+          {
+            "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 030/2025 de Acopiara. Nomeação para gerência em comissão",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/DAA576C2",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0031/2026 de Acopiara. Exoneração a pedido do cargo efetivo",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/4C74E7E4",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0472/2016. Lotação de Elaine na Educação",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/F2A931C4#page=21",
+            "pages": 2
+          },
+          {
+            "title": "Portaria 0423/2016. Unificação de matrículas da Educação",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/047F7D5F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0072/2026. Cessão de Ana Paula a Cascavel",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/A1412BA4",
+            "pages": 1
+          },
+          {
+            "title": "Certidão do MPCE 0710/2026. Recorte da folha 115 do procedimento",
+            "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0440/2025. Exoneração a pedido de Camylla do cargo de auxiliar de farmácia",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/1855B2E4",
+            "pages": 1
+          },
+          {
+            "title": "Sentença da ação 0280002-09.2021.8.06.0029. Cópia pública da decisão de primeiro grau",
+            "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=25090309054742800000167058794",
+            "pages": 13
+          }
+        ]
+      },
+      "archived": "2026-12-15",
+      "reason": "Edição superada pela correção de escopo; preservar arquivos originais, sem download automático na versão atual."
+    },
+    {
+      "id": "messias-pinheiro-retorno-folha",
+      "kind": "caso",
+      "title": "Edição anterior (PDF de 14/12/2026) — Gestão Vilmar nomeou gerente na Cultura e deve explicar a volta da matrícula efetiva à folha",
+      "url": "https://acopiaratransparente.com.br/caso/messias-pinheiro-retorno-folha/",
+      "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha.pdf",
+      "pages": 6,
+      "bytes": 1032004,
+      "sha256": "f8eb8822dc04610a1ef9b6817d56724f03452fb4b81ca2fc507e65d38eda73d4",
+      "exported": "2026-12-14",
+      "withSources": {
+        "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha-com-fontes.pdf",
+        "pages": 10,
+        "bytes": 1572356,
+        "sha256": "2d7cc67d93b0ebad83354f7a028680b19b9001a1e7ebb298c7780f7e13029fc8",
+        "documents": [
+          {
+            "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 030/2025 de Acopiara. Nomeação para gerência em comissão",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/DAA576C2",
+            "pages": 1
+          },
+          {
+            "title": "Portaria 0031/2026 de Acopiara. Exoneração a pedido do cargo efetivo",
+            "url": "https://www.diariomunicipal.com.br/aprece/materia/4C74E7E4",
+            "pages": 1
+          }
+        ]
+      },
+      "archived": "2026-12-15",
+      "reason": "PDF anterior preservado."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à inclusão de fotografias — Câmara pagou R$ 92 mil à Imperius em 2026: contratos de planejamento, vídeo e governança exigem explicações",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223.pdf",
+      "pages": 14,
+      "bytes": 183571,
+      "sha256": "428306601d551500453259faba096bba7fd2995bea399aadff6d7c9a5df82f2b",
+      "exported": "2026-12-23",
+      "archived": "2026-12-23",
+      "reason": "Edição anterior à inclusão de fotografias e respectivos créditos; preservação documental."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à inclusão de fotografias — Quatro escritórios, R$ 681,9 mil e regras que limitam a fiscalização: o que a Câmara de Acopiara contratou?",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223.pdf",
+      "pages": 11,
+      "bytes": 420185,
+      "sha256": "4e37c44ef2827ed7295261c1c053a250bbc179523a2065c8c04d47c57d9623c1",
+      "exported": "2026-12-23",
+      "archived": "2026-12-23",
+      "reason": "Edição anterior à inclusão de fotografias e respectivos créditos; preservação documental."
+    },
+    {
+      "id": "consultorias-camara-acopiara",
+      "kind": "caso",
+      "title": "Edição anterior ao levantamento ampliado — Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
+      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223.pdf",
+      "pages": 9,
+      "bytes": 79601,
+      "sha256": "771d27c4dc5188558d0ab5921edeaccc9644b43c607224cc16b1c4e001b92d49",
+      "exported": "2026-12-23",
+      "editionNote": "PDF editorial atualizado em 23/12/2026. Os documentos e as fontes anteriores permanecem disponíveis.",
+      "archived": "2026-12-23",
+      "reason": "Preservação da edição anterior à atualização do levantamento."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à inclusão de referências profissionais — Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-fotos.pdf",
+      "pages": 15,
+      "bytes": 189482,
+      "sha256": "3d77f64bac75412b1fb8bdd8f6ddcafb48c8ca66420da7d8f63cf27eb6c33bb2",
+      "exported": "2026-12-23",
+      "editionNote": "Edição com fotografias de contexto identificadas, respectivas fontes e título ajustado para destacar as dispensas simultâneas; versão anterior arquivada.",
+      "archived": "2026-12-23",
+      "reason": "Preservação da edição anterior à inclusão de referências profissionais."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à inclusão de referências profissionais — Câmara gasta mais de R$ 2,5 milhões com assessorias e aprova regra que dificulta abrir CPI",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-fotos.pdf",
+      "pages": 14,
+      "bytes": 638407,
+      "sha256": "0c7cf69f20507e1ffc7d7fb3c1506e04e0fced6e7a70d07c61cfa475e0864ff0",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com levantamento por credor e objeto e fotografias de contexto identificadas; versão anterior arquivada.",
+      "archived": "2026-12-23",
+      "reason": "Preservação da edição anterior à inclusão de referências profissionais."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Edição anterior à reconfirmação de 24/12 — Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-perfis.pdf",
+      "pages": 18,
+      "bytes": 276546,
+      "sha256": "d7b7a9fc71e9d95f74e619bfefdda15182c9f7c5d4799e27aec13513c7003c12",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores.",
+      "archived": "2026-12-24",
+      "reason": "Preservação da edição anterior à revisão editorial e reconfirmação da exportação oficial."
+    },
+    {
+      "id": "natal-de-luz-acopiara-2026",
+      "kind": "noticia",
+      "title": "Edição de 13/12/2026 — Duas contratações de Natal em Acopiara somam R$ 93.448,54 em valores homologados",
+      "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
+      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-20261213.pdf",
+      "pages": 5,
+      "bytes": 577620,
+      "sha256": "3025eea641f22d240afc8508dcea5e6c0629e0ed1e91b6635b84f6e5d7320527",
+      "exported": "2026-12-13",
+      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
+    },
+    {
+      "id": "natal-de-luz-acopiara-2026",
+      "kind": "noticia",
+      "title": "Acopiara contrata R$ 126 mil em decoração, mas agenda Papai Noel nos distritos para depois do Natal",
+      "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
+      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-20261224.pdf",
+      "pages": 15,
+      "bytes": 2888582,
+      "sha256": "e68161779837c7db42df42edf2db90aaeeb81bcc1337dbe44197218da98436b1",
+      "exported": "2026-12-24",
+      "editionNote": "Edição ampliada em 24/12/2026; preservada a data original de publicação. Veja o caderno de evidências entre os documentos.",
+      "archived": "2026-12-24",
+      "reason": "Edição anterior à ampliação regional."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-perfis.pdf",
+      "pages": 18,
+      "bytes": 726047,
+      "sha256": "55e6da60da8848f4158596923d2f2f947218c39acfca84e6bfd6529b321dbc77",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores.",
+      "archived": "2026-12-25",
+      "reason": "Edição anterior ao complemento documental."
+    },
+    {
+      "id": "consultorias-camara-acopiara",
+      "kind": "caso",
+      "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
+      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223-ampliado.pdf",
+      "pages": 10,
+      "bytes": 81781,
+      "sha256": "cc86d5e0af16b7d4314a473ff80e29b4880d69e6ecae0f9f77e1fd7d882944f9",
+      "exported": "2026-12-23",
+      "editionNote": "Edição ampliada com levantamento por credor e objeto; versão anterior arquivada.",
+      "archived": "2026-12-25",
+      "reason": "Edição anterior ao complemento documental."
+    },
+    {
+      "id": "contabilidade-meritus-metodo",
+      "kind": "caso",
+      "title": "Uma empresa faz a contabilidade da Prefeitura e da Câmara que julga as contas do prefeito",
+      "url": "https://acopiaratransparente.com.br/caso/contabilidade-meritus-metodo/",
+      "pdf": "publicacoes/caso-contabilidade-meritus-metodo.pdf",
+      "pages": 24,
+      "bytes": 1447980,
+      "sha256": "31fa9ae814dbeb2308b3762f044238316f2193f58ea55d509e15be27ccffd31a",
+      "exported": "2026-11-30",
+      "archived": "2026-12-25",
+      "reason": "Edição anterior ao complemento documental."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Câmara paga R$ 54,1 mil por plano estratégico que não aparece no portal",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
+      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261224-manchete.pdf",
+      "pages": 18,
+      "bytes": 276985,
+      "sha256": "aebb6a31ef1ba76851545f4816fab64765810160c770f1f27f11b0dcadf98416",
+      "exported": "2026-12-24",
+      "editionNote": "Edição revista em 24/12/2026; a data original de publicação permanece preservada.",
+      "archived": "2026-12-26",
+      "reason": "Edição anterior ao complemento documental sobre divergência cadastral."
+    },
+    {
+      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
+      "kind": "noticia",
+      "title": "Câmara paga R$ 54,1 mil por plano estratégico que não aparece no portal",
+      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
       "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261226-documental.pdf",
       "pages": 19,
       "bytes": 510319,
@@ -1186,549 +2939,6 @@
       "sha256": "1136dc5f7b585966ebd202398461b005530dc71a0ec41412f8c0c3bacf8ab591",
       "exported": "2026-11-30",
       "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
-    },
-    {
-      "id": "reforma-lei-organica-regimento-acopiara",
-      "kind": "caso",
-      "title": "Dossiê da reforma de Acopiara: da audiência às regras que a Câmara publicou",
-      "url": "https://acopiaratransparente.com.br/caso/reforma-lei-organica-regimento-acopiara/",
-      "pdf": "publicacoes/caso-reforma-lei-organica-regimento-acopiara-modelo-editorial.pdf",
-      "pages": 28,
-      "bytes": 605545,
-      "sha256": "9fde7e2aed7fa98cab34d45e28b33ca0ba37b23c1de82f5d9f69c9904884ed9c",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "previdencia-parcelamentos-acopiara",
-      "kind": "caso",
-      "title": "Acopiara autorizou parcelar débitos previdenciários em até 25 anos; prazo de comprovação é 10 de dezembro",
-      "url": "https://acopiaratransparente.com.br/caso/previdencia-parcelamentos-acopiara/",
-      "pdf": "publicacoes/caso-previdencia-parcelamentos-acopiara-modelo-editorial.pdf",
-      "pages": 3,
-      "bytes": 173592,
-      "sha256": "4c29c486b7686495ef9b3454e3c58818d77535b240f1975301e241f3d1f153f1",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "previdencia-despesas-administrativas",
-      "kind": "caso",
-      "title": "Relatórios fiscais de Acopiara registram zero despesas administrativas da Previdência em 2025 e 2026",
-      "url": "https://acopiaratransparente.com.br/caso/previdencia-despesas-administrativas/",
-      "pdf": "publicacoes/caso-previdencia-despesas-administrativas-modelo-editorial.pdf",
-      "pages": 3,
-      "bytes": 169589,
-      "sha256": "3e9921c0e1603738bac02acf79d6529f442453c804c38151727a502fd9cd5bd9",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "oxigenio-medicinal-contrato-acopiara",
-      "kind": "caso",
-      "title": "Acopiara contrata até R$ 798 mil em oxigênio medicinal a R$ 38 por metro cúbico",
-      "url": "https://acopiaratransparente.com.br/caso/oxigenio-medicinal-contrato-acopiara/",
-      "pdf": "publicacoes/caso-oxigenio-medicinal-contrato-acopiara-modelo-editorial.pdf",
-      "pages": 3,
-      "bytes": 138492,
-      "sha256": "6cc39df696cb8454327bb65628e2f2623c7208b3fa823f58fc9493dd1289075e",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "aldir-blanc-acopiara-execucao",
-      "kind": "caso",
-      "title": "Plano cultural de Acopiara prevê R$ 10,3 mil a menos que a destinação federal à Cultura Viva",
-      "url": "https://acopiaratransparente.com.br/caso/aldir-blanc-acopiara-execucao/",
-      "pdf": "publicacoes/caso-aldir-blanc-acopiara-execucao-modelo-editorial.pdf",
-      "pages": 3,
-      "bytes": 47799,
-      "sha256": "afb28528ce575668d80be113c5d691fde638f271d395d12f4cbba2440c92b30c",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "editais-comissoes-cultura-acopiara",
-      "kind": "caso",
-      "title": "Acopiara designou nova comissão em 2026 para edital cultural com resultado final em 2025",
-      "url": "https://acopiaratransparente.com.br/caso/editais-comissoes-cultura-acopiara/",
-      "pdf": "publicacoes/caso-editais-comissoes-cultura-acopiara-modelo-editorial.pdf",
-      "pages": 4,
-      "bytes": 52985,
-      "sha256": "5af77ac0ea9f4ed55533b0bd35f562a440b2725513744d431b142dac3d188578",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "pop-som-ata-regional-acopiara",
-      "kind": "caso",
-      "title": "Pop Som recebeu R$ 2,32 milhões de Acopiara até setembro de 2026",
-      "url": "https://acopiaratransparente.com.br/caso/pop-som-ata-regional-acopiara/",
-      "pdf": "publicacoes/caso-pop-som-ata-regional-acopiara-modelo-editorial.pdf",
-      "pages": 3,
-      "bytes": 47435,
-      "sha256": "ec51ca16b283f34f3fd601e9dbee48a59b34f90dc4fea0397a561e37f7ba2157",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "saude-gastos-atendimento-2024-2026",
-      "kind": "caso",
-      "title": "Saúde de Acopiara empenhou R$ 52 milhões em oito meses de 2026. O que mudou no atendimento?",
-      "url": "https://acopiaratransparente.com.br/caso/saude-gastos-atendimento-2024-2026/",
-      "pdf": "publicacoes/caso-saude-gastos-atendimento-2024-2026-modelo-editorial.pdf",
-      "pages": 9,
-      "bytes": 70976,
-      "sha256": "ccaf4ad99b377d229b790b73e0dd53be302f89a6e841a55b620a3145e545ff63",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "hospital-cremec-acao-civil",
-      "kind": "caso",
-      "title": "Ministério Público pede adequação do hospital de Acopiara após fiscalizações de 2021 a 2025",
-      "url": "https://acopiaratransparente.com.br/caso/hospital-cremec-acao-civil/",
-      "pdf": "publicacoes/caso-hospital-cremec-acao-civil-modelo-editorial.pdf",
-      "pages": 6,
-      "bytes": 58273,
-      "sha256": "598d90f2dd6b4a4f23ca5d71752345f511856f8e43c85659b6f1e0f6d39f9bde",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "equipamentos-hospitalares-compra-locacao-2026",
-      "kind": "noticia",
-      "title": "Acopiara compra equipamentos hospitalares e abre duas licitações de locação sem esclarecer quais aparelhos serão alugados",
-      "url": "https://acopiaratransparente.com.br/noticia/equipamentos-hospitalares-compra-locacao-2026/",
-      "pdf": "publicacoes/noticia-equipamentos-hospitalares-compra-locacao-2026-modelo-editorial.pdf",
-      "pages": 4,
-      "bytes": 50984,
-      "sha256": "82429b5df66ccda0dd522ecedbb4d461b9011e5961943668741021cae966cfd6",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "cpi-acopiara-cinco-nove-assinaturas",
-      "kind": "noticia",
-      "title": "Regimento de Acopiara exige nove assinaturas para abrir CPI. Lei Orgânica exige cinco",
-      "url": "https://acopiaratransparente.com.br/noticia/cpi-acopiara-cinco-nove-assinaturas/",
-      "pdf": "publicacoes/noticia-cpi-acopiara-cinco-nove-assinaturas-modelo-editorial.pdf",
-      "pages": 16,
-      "bytes": 299626,
-      "sha256": "f057208df81761bc6a52069aec12600a1e0b9163d1d43803360d02823312a383",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "livros-camara-acopiara-572-reais-exemplar",
-      "kind": "noticia",
-      "title": "Câmara contratou livros de R$ 572,29 cada, mas entrega às escolas prevista na Lei Orgânica ainda não está comprovada",
-      "url": "https://acopiaratransparente.com.br/noticia/livros-camara-acopiara-572-reais-exemplar/",
-      "pdf": "publicacoes/noticia-livros-camara-acopiara-572-reais-exemplar-modelo-editorial.pdf",
-      "pages": 18,
-      "bytes": 683651,
-      "sha256": "fbe15b621b3641ee27e2d6444f7a6fc2138f30ae0d24090a8e06370d6ad8e317",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "reforma-acopiara-lei-organica-regimento-o-que-mudou",
-      "kind": "noticia",
-      "title": "Novo Regimento de Acopiara dificulta abertura de CPI e reduz garantias de defesa nas cassações",
-      "url": "https://acopiaratransparente.com.br/noticia/reforma-acopiara-lei-organica-regimento-o-que-mudou/",
-      "pdf": "publicacoes/noticia-reforma-acopiara-lei-organica-regimento-o-que-mudou-modelo-editorial.pdf",
-      "pages": 16,
-      "bytes": 796851,
-      "sha256": "6e9d072acd0f3f2cdde5853858e7c8ea5749b9887e6fcbe4050641aaee2364fc",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "execucao-orcamentaria-acopiara-2025-2026",
-      "kind": "noticia",
-      "title": "Pagamentos de Acopiara crescem 27,3% até outubro, sem operações internas. Quais serviços explicam a alta?",
-      "url": "https://acopiaratransparente.com.br/noticia/execucao-orcamentaria-acopiara-2025-2026/",
-      "pdf": "publicacoes/noticia-execucao-orcamentaria-acopiara-2025-2026-modelo-editorial.pdf",
-      "pages": 3,
-      "bytes": 176642,
-      "sha256": "912d9a5e224cb95e32b76b7da66e96d781e642f4af6d05006664cd4bf75121cb",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "orcamento-acopiara-2027",
-      "kind": "noticia",
-      "title": "Orçamento de R$ 333 milhões de Acopiara para 2027 aparece com duas numerações de lei",
-      "url": "https://acopiaratransparente.com.br/noticia/orcamento-acopiara-2027/",
-      "pdf": "publicacoes/noticia-orcamento-acopiara-2027-modelo-editorial.pdf",
-      "pages": 3,
-      "bytes": 152805,
-      "sha256": "eda15727d9c4c04d1157a77f65f64fe9cb002350e10bd6659916c54e6e6c86f8",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "codigo-etica-parlamentar-acopiara-2026",
-      "kind": "noticia",
-      "title": "Eleitores podem denunciar vereadores em Acopiara, mas funcionamento do Conselho de Ética ainda precisa ser comprovado",
-      "url": "https://acopiaratransparente.com.br/noticia/codigo-etica-parlamentar-acopiara-2026/",
-      "pdf": "publicacoes/noticia-codigo-etica-parlamentar-acopiara-2026-modelo-editorial.pdf",
-      "pages": 15,
-      "bytes": 348549,
-      "sha256": "8aedece269dceb74ea238662d77433f73e7316b40a8e7b97aaabc71c953500f9",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "creche-nova-acopiara-aditivo-2026",
-      "kind": "noticia",
-      "title": "Creche da Nova Acopiara teve prazo prorrogado oito dias após divulgação da inauguração",
-      "url": "https://acopiaratransparente.com.br/noticia/creche-nova-acopiara-aditivo-2026/",
-      "pdf": "publicacoes/noticia-creche-nova-acopiara-aditivo-2026-modelo-editorial.pdf",
-      "pages": 3,
-      "bytes": 155118,
-      "sha256": "44abd2be6be8d661e80e016c0cb4c1299f6c878f8a98b26f97875632ef299b25",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "diarias-cultura-acopiara-2025-2026",
-      "kind": "noticia",
-      "title": "Cultura de Acopiara pagou R$ 31,4 mil em diárias, mas lista oficial exibe zero registros",
-      "url": "https://acopiaratransparente.com.br/noticia/diarias-cultura-acopiara-2025-2026/",
-      "pdf": "publicacoes/noticia-diarias-cultura-acopiara-2025-2026-modelo-editorial.pdf",
-      "pages": 6,
-      "bytes": 478452,
-      "sha256": "529f497ee9c154d68b2baf3505ceb95b72865c93423c6359a34537f11dd42e24",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "plataforma-licitacoes-xgov-2026",
-      "kind": "noticia",
-      "title": "Acopiara contrata mais uma plataforma de compras por R$ 60 mil. O que a distingue dos sistemas já usados?",
-      "url": "https://acopiaratransparente.com.br/noticia/plataforma-licitacoes-xgov-2026/",
-      "pdf": "publicacoes/noticia-plataforma-licitacoes-xgov-2026-modelo-editorial.pdf",
-      "pages": 4,
-      "bytes": 137806,
-      "sha256": "0784c57271959eb3aecd73ce2f5fc192c1382d5f2a66724cca29f248a4c0906f",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "reforma-praca-cultura-ellevar-2026",
-      "kind": "noticia",
-      "title": "Reforma da Praça da Cultura tem prazo de três meses, mas início autorizado ainda não foi comprovado",
-      "url": "https://acopiaratransparente.com.br/noticia/reforma-praca-cultura-ellevar-2026/",
-      "pdf": "publicacoes/noticia-reforma-praca-cultura-ellevar-2026-modelo-editorial.pdf",
-      "pages": 4,
-      "bytes": 149625,
-      "sha256": "165ad527d9a22fed85d53be5bb3313067a2cf415c63bf8497ce0695abc4b0d7b",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "eficiencia-energetica-ata-r2a-2026",
-      "kind": "noticia",
-      "title": "Ata de R$ 28,3 milhões para eficiência energética: registros não demonstram quanto Acopiara economizará",
-      "url": "https://acopiaratransparente.com.br/noticia/eficiencia-energetica-ata-r2a-2026/",
-      "pdf": "publicacoes/noticia-eficiencia-energetica-ata-r2a-2026-modelo-editorial.pdf",
-      "pages": 4,
-      "bytes": 165382,
-      "sha256": "33ae53fc00eafd158e51e45b66de8d1b57d1271703ad777610d9b1c61ba7e1d5",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "contratos-clinicas-exames-acopiara-2026",
-      "kind": "noticia",
-      "title": "Laboratório de irmão de vereador e clínica de médico com vínculo no hospital municipal receberam R$ 1,06 milhão da Prefeitura de Acopiara",
-      "url": "https://acopiaratransparente.com.br/noticia/contratos-clinicas-exames-acopiara-2026/",
-      "pdf": "publicacoes/noticia-contratos-clinicas-exames-acopiara-2026-modelo-editorial.pdf",
-      "pages": 18,
-      "bytes": 1012967,
-      "sha256": "bdc27d180b6846c224a8c1db14f3cca7b6dc2b9259e03a20ffa65b7c79d4565b",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    },
-    {
-      "id": "medicamentos-estoque-desatualizado",
-      "kind": "noticia",
-      "title": "Sem atualização há 1.126 dias, portal da farmácia básica de Acopiara registra zero medicamentos disponíveis em dezembro de 2026",
-      "url": "https://acopiaratransparente.com.br/noticia/medicamentos-estoque-desatualizado/",
-      "pdf": "publicacoes/noticia-medicamentos-estoque-desatualizado-modelo-editorial.pdf",
-      "pages": 5,
-      "bytes": 54962,
-      "sha256": "276bea7553f274ad8022f6ba8eff9cd9a14b1cb8ca74be922155e5fa968927be",
-      "exported": "2026-12-26",
-      "editionNote": "Edição editorial do conteúdo publicado, padronizada em 26/12/2026. As referências e documentos originais permanecem no portal."
-    }
-  ],
-  "archivedPublications": [
-    {
-      "id": "servidores-efetivos-folha-acopiara-2025-2026",
-      "kind": "noticia",
-      "title": "Edição de 14/12/2026 (anterior à correção do recorte) — 39 servidores efetivos voltam à folha de Acopiara após lacunas de até 9 anos e 5 meses",
-      "url": "https://acopiaratransparente.com.br/noticia/servidores-efetivos-folha-acopiara-2025-2026/",
-      "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026.pdf",
-      "pages": 16,
-      "bytes": 1725677,
-      "sha256": "3f55ee65243356aaf21d8a32dbe2e8a5180889c379aaa50c92146feb792a281b",
-      "exported": "2026-12-14",
-      "withSources": {
-        "pdf": "publicacoes/noticia-servidores-efetivos-folha-acopiara-2025-2026-com-fontes.pdf",
-        "pages": 39,
-        "bytes": 3056504,
-        "sha256": "63356b808d8d48c9dbf0565ee4edccab812df930b67459761df29220fdb9f1ba",
-        "documents": [
-          {
-            "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F",
-            "pages": 1
-          },
-          {
-            "title": "Portaria 030/2025 de Acopiara. Nomeação para gerência em comissão",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/DAA576C2",
-            "pages": 1
-          },
-          {
-            "title": "Portaria 0031/2026 de Acopiara. Exoneração a pedido do cargo efetivo",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/4C74E7E4",
-            "pages": 1
-          },
-          {
-            "title": "Portaria 0472/2016. Lotação de Elaine na Educação",
-            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/F2A931C4#page=21",
-            "pages": 2
-          },
-          {
-            "title": "Portaria 0423/2016. Unificação de matrículas da Educação",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/047F7D5F",
-            "pages": 1
-          },
-          {
-            "title": "Portaria 0072/2026. Cessão de Ana Paula a Cascavel",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/A1412BA4",
-            "pages": 1
-          },
-          {
-            "title": "Certidão do MPCE 0710/2026. Recorte da folha 115 do procedimento",
-            "url": "https://acopiaratransparente.com.br/caso/fantasmas-mp-sem-resposta/",
-            "pages": 1
-          },
-          {
-            "title": "Portaria 0440/2025. Exoneração a pedido de Camylla do cargo de auxiliar de farmácia",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/1855B2E4",
-            "pages": 1
-          },
-          {
-            "title": "Sentença da ação 0280002-09.2021.8.06.0029. Cópia pública da decisão de primeiro grau",
-            "url": "https://pje.tjce.jus.br/pje1grau/Processo/ConsultaDocumento/listView.seam?x=25090309054742800000167058794",
-            "pages": 13
-          }
-        ]
-      },
-      "archived": "2026-12-15",
-      "reason": "Edição superada pela correção de escopo; preservar arquivos originais, sem download automático na versão atual."
-    },
-    {
-      "id": "messias-pinheiro-retorno-folha",
-      "kind": "caso",
-      "title": "Edição anterior (PDF de 14/12/2026) — Gestão Vilmar nomeou gerente na Cultura e deve explicar a volta da matrícula efetiva à folha",
-      "url": "https://acopiaratransparente.com.br/caso/messias-pinheiro-retorno-folha/",
-      "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha.pdf",
-      "pages": 6,
-      "bytes": 1032004,
-      "sha256": "f8eb8822dc04610a1ef9b6817d56724f03452fb4b81ca2fc507e65d38eda73d4",
-      "exported": "2026-12-14",
-      "withSources": {
-        "pdf": "publicacoes/caso-messias-pinheiro-retorno-folha-com-fontes.pdf",
-        "pages": 10,
-        "bytes": 1572356,
-        "sha256": "2d7cc67d93b0ebad83354f7a028680b19b9001a1e7ebb298c7780f7e13029fc8",
-        "documents": [
-          {
-            "title": "Portaria 730/2015 de Iguatu. Exoneração do cargo de agente social",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/CF41D89F",
-            "pages": 1
-          },
-          {
-            "title": "Portaria 030/2025 de Acopiara. Nomeação para gerência em comissão",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/DAA576C2",
-            "pages": 1
-          },
-          {
-            "title": "Portaria 0031/2026 de Acopiara. Exoneração a pedido do cargo efetivo",
-            "url": "https://www.diariomunicipal.com.br/aprece/materia/4C74E7E4",
-            "pages": 1
-          }
-        ]
-      },
-      "archived": "2026-12-15",
-      "reason": "PDF anterior preservado."
-    },
-    {
-      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
-      "kind": "noticia",
-      "title": "Edição anterior à inclusão de fotografias — Câmara pagou R$ 92 mil à Imperius em 2026: contratos de planejamento, vídeo e governança exigem explicações",
-      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
-      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223.pdf",
-      "pages": 14,
-      "bytes": 183571,
-      "sha256": "428306601d551500453259faba096bba7fd2995bea399aadff6d7c9a5df82f2b",
-      "exported": "2026-12-23",
-      "archived": "2026-12-23",
-      "reason": "Edição anterior à inclusão de fotografias e respectivos créditos; preservação documental."
-    },
-    {
-      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
-      "kind": "noticia",
-      "title": "Edição anterior à inclusão de fotografias — Quatro escritórios, R$ 681,9 mil e regras que limitam a fiscalização: o que a Câmara de Acopiara contratou?",
-      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223.pdf",
-      "pages": 11,
-      "bytes": 420185,
-      "sha256": "4e37c44ef2827ed7295261c1c053a250bbc179523a2065c8c04d47c57d9623c1",
-      "exported": "2026-12-23",
-      "archived": "2026-12-23",
-      "reason": "Edição anterior à inclusão de fotografias e respectivos créditos; preservação documental."
-    },
-    {
-      "id": "consultorias-camara-acopiara",
-      "kind": "caso",
-      "title": "Edição anterior ao levantamento ampliado — Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
-      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
-      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223.pdf",
-      "pages": 9,
-      "bytes": 79601,
-      "sha256": "771d27c4dc5188558d0ab5921edeaccc9644b43c607224cc16b1c4e001b92d49",
-      "exported": "2026-12-23",
-      "editionNote": "PDF editorial atualizado em 23/12/2026. Os documentos e as fontes anteriores permanecem disponíveis.",
-      "archived": "2026-12-23",
-      "reason": "Preservação da edição anterior à atualização do levantamento."
-    },
-    {
-      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
-      "kind": "noticia",
-      "title": "Edição anterior à inclusão de referências profissionais — Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
-      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
-      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-fotos.pdf",
-      "pages": 15,
-      "bytes": 189482,
-      "sha256": "3d77f64bac75412b1fb8bdd8f6ddcafb48c8ca66420da7d8f63cf27eb6c33bb2",
-      "exported": "2026-12-23",
-      "editionNote": "Edição com fotografias de contexto identificadas, respectivas fontes e título ajustado para destacar as dispensas simultâneas; versão anterior arquivada.",
-      "archived": "2026-12-23",
-      "reason": "Preservação da edição anterior à inclusão de referências profissionais."
-    },
-    {
-      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
-      "kind": "noticia",
-      "title": "Edição anterior à inclusão de referências profissionais — Câmara gasta mais de R$ 2,5 milhões com assessorias e aprova regra que dificulta abrir CPI",
-      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-fotos.pdf",
-      "pages": 14,
-      "bytes": 638407,
-      "sha256": "0c7cf69f20507e1ffc7d7fb3c1506e04e0fced6e7a70d07c61cfa475e0864ff0",
-      "exported": "2026-12-23",
-      "editionNote": "Edição ampliada com levantamento por credor e objeto e fotografias de contexto identificadas; versão anterior arquivada.",
-      "archived": "2026-12-23",
-      "reason": "Preservação da edição anterior à inclusão de referências profissionais."
-    },
-    {
-      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
-      "kind": "noticia",
-      "title": "Edição anterior à reconfirmação de 24/12 — Câmara de Acopiara já pagava assessorias de gestão e abriu mais quatro dispensas, somando R$ 162 mil",
-      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
-      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261223-perfis.pdf",
-      "pages": 18,
-      "bytes": 276546,
-      "sha256": "d7b7a9fc71e9d95f74e619bfefdda15182c9f7c5d4799e27aec13513c7003c12",
-      "exported": "2026-12-23",
-      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores.",
-      "archived": "2026-12-24",
-      "reason": "Preservação da edição anterior à revisão editorial e reconfirmação da exportação oficial."
-    },
-    {
-      "id": "natal-de-luz-acopiara-2026",
-      "kind": "noticia",
-      "title": "Edição de 13/12/2026 — Duas contratações de Natal em Acopiara somam R$ 93.448,54 em valores homologados",
-      "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
-      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-20261213.pdf",
-      "pages": 5,
-      "bytes": 577620,
-      "sha256": "3025eea641f22d240afc8508dcea5e6c0629e0ed1e91b6635b84f6e5d7320527",
-      "exported": "2026-12-13",
-      "editionNote": "O PDF preserva a edição documental da manchete anterior; título da página atualizado sem alteração do conteúdo da matéria."
-    },
-    {
-      "id": "natal-de-luz-acopiara-2026",
-      "kind": "noticia",
-      "title": "Acopiara contrata R$ 126 mil em decoração, mas agenda Papai Noel nos distritos para depois do Natal",
-      "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
-      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-20261224.pdf",
-      "pages": 15,
-      "bytes": 2888582,
-      "sha256": "e68161779837c7db42df42edf2db90aaeeb81bcc1337dbe44197218da98436b1",
-      "exported": "2026-12-24",
-      "editionNote": "Edição ampliada em 24/12/2026; preservada a data original de publicação. Veja o caderno de evidências entre os documentos.",
-      "archived": "2026-12-24",
-      "reason": "Edição anterior à ampliação regional."
-    },
-    {
-      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
-      "kind": "noticia",
-      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
-      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-20261223-perfis.pdf",
-      "pages": 18,
-      "bytes": 726047,
-      "sha256": "55e6da60da8848f4158596923d2f2f947218c39acfca84e6bfd6529b321dbc77",
-      "exported": "2026-12-23",
-      "editionNote": "Edição ampliada com referências profissionais documentadas; preservados os arquivos das edições anteriores.",
-      "archived": "2026-12-25",
-      "reason": "Edição anterior ao complemento documental."
-    },
-    {
-      "id": "consultorias-camara-acopiara",
-      "kind": "caso",
-      "title": "Câmara de Acopiara empenhou R$ 1,97 milhão com oito fornecedores de assessoria",
-      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
-      "pdf": "publicacoes/caso-consultorias-camara-acopiara-20261223-ampliado.pdf",
-      "pages": 10,
-      "bytes": 81781,
-      "sha256": "cc86d5e0af16b7d4314a473ff80e29b4880d69e6ecae0f9f77e1fd7d882944f9",
-      "exported": "2026-12-23",
-      "editionNote": "Edição ampliada com levantamento por credor e objeto; versão anterior arquivada.",
-      "archived": "2026-12-25",
-      "reason": "Edição anterior ao complemento documental."
-    },
-    {
-      "id": "contabilidade-meritus-metodo",
-      "kind": "caso",
-      "title": "Uma empresa faz a contabilidade da Prefeitura e da Câmara que julga as contas do prefeito",
-      "url": "https://acopiaratransparente.com.br/caso/contabilidade-meritus-metodo/",
-      "pdf": "publicacoes/caso-contabilidade-meritus-metodo.pdf",
-      "pages": 24,
-      "bytes": 1447980,
-      "sha256": "31fa9ae814dbeb2308b3762f044238316f2193f58ea55d509e15be27ccffd31a",
-      "exported": "2026-11-30",
-      "archived": "2026-12-25",
-      "reason": "Edição anterior ao complemento documental."
-    },
-    {
-      "id": "imperius-camara-acopiara-contratos-planejamento-2026",
-      "kind": "noticia",
-      "title": "Câmara paga R$ 54,1 mil por plano estratégico que não aparece no portal",
-      "url": "https://acopiaratransparente.com.br/noticia/imperius-camara-acopiara-contratos-planejamento-2026/",
-      "pdf": "publicacoes/noticia-imperius-camara-acopiara-contratos-planejamento-2026-20261224-manchete.pdf",
-      "pages": 18,
-      "bytes": 276985,
-      "sha256": "aebb6a31ef1ba76851545f4816fab64765810160c770f1f27f11b0dcadf98416",
-      "exported": "2026-12-24",
-      "editionNote": "Edição revista em 24/12/2026; a data original de publicação permanece preservada.",
-      "archived": "2026-12-26",
-      "reason": "Edição anterior ao complemento documental sobre divergência cadastral."
     }
   ]
 }
