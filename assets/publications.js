@@ -77,6 +77,26 @@ window.PUBLICATIONS = (() => {
       const note = document.createElement('p'); note.className = 'muted';
       note.textContent = 'Nesta edição, as referências estão no texto da matéria.'; box.append(note);
     }
+    // Edições novas não substituem a prova nem apagam versões históricas.
+    const previous = (data.archivedPublications || []).filter(x => x.kind === kind && x.id === id && filePath(x.pdf));
+    if (previous.length) {
+      const history = document.createElement('details');
+      const summary = document.createElement('summary'); summary.textContent = 'Edições anteriores (históricas)';
+      const warning = document.createElement('p'); warning.className='muted';
+      warning.textContent = 'Versões preservadas para transparência; podem conter informações posteriormente corrigidas. Consulte primeiro a edição atual.';
+      const list = document.createElement('ul'), seen = new Set([item.pdf, item.withSources?.pdf]);
+      for (const edition of previous) {
+        for (const [file, label] of [[edition, 'PDF editorial'], [edition.withSources, 'PDF com fontes']]) {
+          if (!file || !filePath(file.pdf) || seen.has(file.pdf)) continue;
+          seen.add(file.pdf);
+          const row = document.createElement('li');
+          row.append(editionLink(file, label + ' — ' + (edition.exported || 'edição anterior'), ''));
+          if (edition.editionNote) { const small = document.createElement('small'); small.className='muted'; small.textContent=' — '+edition.editionNote; row.append(small); }
+          list.append(row);
+        }
+      }
+      if (list.children.length) { history.append(summary, warning, list); box.append(history); }
+    }
     box.append(link('Consultar o acervo documental →', '#/acervo', 'document-catalog-link'));
     root.replaceChildren(box);
   }

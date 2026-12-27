@@ -2807,6 +2807,17 @@
           "description": "Publicação da reportagem específica sobre três grupos de dispensas e inconsistência de classificação dos serviços no PNCP."
         }
       ]
+    },
+    "noticia/selecao-educacao-acopiara-entrevistas-2026": {
+      "registeredAt": "2026-12-26T23:21:14-03:00",
+      "updatedAt": "2026-12-26T23:21:14-03:00",
+      "contentHash": "af3a2ff24563b41e8ad4fbc2ca801d8bee8e0508ec785c762a2ec9f42e29d622",
+      "events": [
+        {
+          "at": "2026-12-26T23:21:14-03:00",
+          "description": "Publicação inicial da reportagem sobre a nova seleção da Educação, com confronto do edital de 2025, contrato, notas, recurso e fontes oficiais."
+        }
+      ]
     }
   }
 }
