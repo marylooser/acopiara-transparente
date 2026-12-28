@@ -2252,7 +2252,7 @@
     },
     "noticia/natal-de-luz-acopiara-2026": {
       "registeredAt": "2026-12-08T09:46:00Z",
-      "updatedAt": "2026-12-24T11:40:31-03:00",
+      "updatedAt": "2026-12-28T08:23:32-03:00",
       "events": [
         {
           "at": "2026-12-08T09:46:00Z",
@@ -2289,9 +2289,17 @@
             "tipo": "documento",
             "texto": "Apuração regional: Jucás abriu em 08/12, com contrato de R$ 65.100; outros municípios publicaram registros antes de 23/12. Acrescentamos comparações de objetos e fases, calendário e fontes, além de ilustrações dia/noite com a mesma composição."
           }
+        },
+        {
+          "at": "2026-12-28T08:23:32-03:00",
+          "description": "Os dois contratos assinados invocam o art. 75, II. O aviso do serviço obriga o fornecedor a disponibilizar materiais, mas o projeto também prevê recursos da Prefeitura e repete cláusula genérica do termo de compra. A nova análise compara os documentos, identifica divergência na indicação do órgão recebedor e explica os requisitos jurídicos da dispensa e da fiscalização.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Os dois contratos assinados invocam o art. 75, II. O aviso do serviço obriga o fornecedor a disponibilizar materiais, mas o projeto também prevê recursos da Prefeitura e repete cláusula genérica do termo de compra. A nova análise compara os documentos, identifica divergência na indicação do órgão recebedor e explica os requisitos jurídicos da dispensa e da fiscalização."
+          }
         }
       ],
-      "contentHash": "e9b3f3043b3ff4780416ae8bd2201eb44c345419283171f94078e3fc123d4684"
+      "contentHash": "4297f87616d87eb7420e5c1d6d2ae79e224cc0c5ef0b8a959d6ea014ac18ca1c"
     },
     "noticia/sessao-camara-36a-dezembro-2026": {
       "registeredAt": "2026-12-08T21:07:38-03:00",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "publications": [
     {
       "id": "selecao-educacao-acopiara-entrevistas-2026",
@@ -233,12 +233,12 @@
       "kind": "noticia",
       "title": "Acopiara contrata R$ 126 mil em decoração, mas agenda Papai Noel nos distritos para depois do Natal",
       "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
-      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-justificado-20261227.pdf",
-      "pages": 25,
-      "bytes": 5522275,
-      "sha256": "0a8452fa7cb2685ddf404ec275f8b477493ea0837d0be1e37572b868cf5ce4f8",
-      "exported": "2026-12-27",
-      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-escopo-20261228.pdf",
+      "pages": 29,
+      "bytes": 6229166,
+      "sha256": "104f605ac6eab03f57deebbd57cbb498a5148e50e09aad1c5baa638460b1945b",
+      "exported": "2026-12-28",
+      "editionNote": "Edição integral: comparação dos instrumentos, obrigações de materiais, fiscalização e aprofundamento jurídico; parágrafos justificados."
     },
     {
       "id": "sessao-camara-36a-dezembro-2026",
@@ -4502,6 +4502,19 @@
       "sha256": "62444833d8836d2bffccb010b4abf4875012b091e8e495dfe423fe47a47f0863",
       "exported": "2026-12-27",
       "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+    },
+    {
+      "id": "natal-de-luz-acopiara-2026",
+      "kind": "noticia",
+      "title": "Acopiara contrata R$ 126 mil em decoração, mas agenda Papai Noel nos distritos para depois do Natal",
+      "url": "https://acopiaratransparente.com.br/noticia/natal-de-luz-acopiara-2026/",
+      "pdf": "publicacoes/noticia-natal-de-luz-acopiara-2026-justificado-20261227.pdf",
+      "pages": 25,
+      "bytes": 5522275,
+      "sha256": "0a8452fa7cb2685ddf404ec275f8b477493ea0837d0be1e37572b868cf5ce4f8",
+      "exported": "2026-12-27",
+      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações.",
+      "archiveNote": "Edição anterior preservada, substituída por revisão documental de 28/12/2026."
     }
   ]
 }

@@ -6054,7 +6054,7 @@
   {
     "id": "natal-de-luz-acopiara-2026",
     "data": "2026-12-08",
-    "fonte_data": "2026-12-24",
+    "fonte_data": "2026-12-28",
     "veiculo": "Portal Nacional de Contratações Públicas",
     "url": "https://pncp.gov.br/app/contratos/07847379000119/2026/219",
     "cena": "Panorama",
@@ -6318,7 +6318,8 @@
       "Quando a iluminação foi entregue e instalada?",
       "Qual a memória de somatório anual e ramo de atividade?",
       "Qual conta efetivamente custeou o Natal Social e como se vincula ao PROCAD-SUAS?",
-      "Quais atestes, empenhos, liquidações e pagamentos comprovam a execução?"
+      "Quais atestes, empenhos, liquidações e pagamentos comprovam a execução?",
+      "Quais materiais estavam incluídos no preço global do serviço e quais foram entregues pela Prefeitura? Quem assinou o recebimento definitivo?"
     ],
     "casos": [],
     "agentes": [
@@ -6515,6 +6516,38 @@
       {
         "t": "Jucás, registro oficial publicado em 09/12",
         "u": "https://www.instagram.com/prefeituradejucas/reel/DguZFSeBDLB/"
+      },
+      {
+        "t": "DE-028, aviso e TR integral, pp. 10, 13, 17",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/114/arquivos/1"
+      },
+      {
+        "t": "DE-028, instrumento assinado, pp. 1–3",
+        "u": "https://www.acopiara.ce.gov.br/contratos/3479/2026.12.07.001_2026_0000001.PDF"
+      },
+      {
+        "t": "DE-029, instrumento assinado, pp. 1–3",
+        "u": "https://www.acopiara.ce.gov.br/contratos/3480/2026.12.07.002_2026_0000001.PDF"
+      },
+      {
+        "t": "TCU — fiscalização e atesto, Acórdão 2250/2013-Plenário, seção 6.1.7",
+        "u": "https://licitacoesecontratos.tcu.gov.br/6-1-7-pagamento/"
+      },
+      {
+        "t": "Lei 4.320/1964, arts. 62 e 63",
+        "u": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+      },
+      {
+        "t": "Portal municipal, empenhos Golden Energia",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?ANO=2026&credor=GOLDEN+ENERGIA"
+      },
+      {
+        "t": "Portal municipal, liquidações Golden Energia",
+        "u": "https://www.acopiara.ce.gov.br/lcliquidacoes.php?ANO=2026&credor=GOLDEN+ENERGIA"
+      },
+      {
+        "t": "Portal municipal, pagamentos Golden Energia",
+        "u": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2026&credor=GOLDEN+ENERGIA"
       }
     ],
     "recortes": [
@@ -6582,53 +6615,102 @@
         "apos": 6
       },
       {
+        "img": "/img/recortes/natal-2026/contrato28-dotacao-20261228.webp",
+        "doc": "DE-028, contrato assinado, p. 2, cláusula 4.1",
+        "legenda": "Unidade 11.02, mesma ação e fonte de impostos; material de consumo.",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3479/2026.12.07.001_2026_0000001.PDF",
+        "apos": 9
+      },
+      {
+        "img": "/img/recortes/natal-2026/contrato29-dotacao-20261228.webp",
+        "doc": "DE-029, contrato assinado, p. 2, cláusula 4.1",
+        "legenda": "Unidade, ação e fonte iguais; elemento de serviços.",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3480/2026.12.07.002_2026_0000001.PDF",
+        "apos": 9
+      },
+      {
+        "img": "/img/recortes/natal-2026/edital-servico-materiais-20261228.webp",
+        "doc": "DE-029, aviso, p. 5, item 3.7",
+        "legenda": "O aviso prevê fornecimento de materiais e equipamentos necessários à execução.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/112/arquivos/1",
+        "apos": 10
+      },
+      {
+        "img": "/img/recortes/natal-2026/projeto-servico-materiais-20261228.webp",
+        "doc": "DE-029, projeto básico, p. 25, item 7.1.23",
+        "legenda": "Dever de fornecer materiais à equipe técnica.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/112/arquivos/1",
+        "apos": 10
+      },
+      {
+        "img": "/img/recortes/natal-2026/projeto-servico-recursos-20261228.webp",
+        "doc": "DE-029, projeto básico, p. 23, itens 6.1.9 e 6.1.10",
+        "legenda": "Contraponto: recursos e indicação de locais pela contratante.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/112/arquivos/1",
+        "apos": 11
+      },
+      {
+        "img": "/img/recortes/natal-2026/tr-compra-materiais-20261228.webp",
+        "doc": "DE-028, termo de referência, p. 17, item 7.1.23",
+        "legenda": "Cláusula genérica repetida no termo de compra.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/114/arquivos/1",
+        "apos": 11
+      },
+      {
+        "img": "/img/recortes/natal-2026/projeto-recebimento-20261228.webp",
+        "doc": "DE-029, projeto básico, p. 22, itens 5.1.2.1 e 5.1.2.2",
+        "legenda": "Recebimento provisório referencia Cultura; definitivo referencia Trabalho e Desenvolvimento Social.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/compras/2026/112/arquivos/1",
+        "apos": 14
+      },
+      {
         "img": "/img/recortes/natal-2026/natal-social-fnas.webp",
         "doc": "Contrato 2026.12.08.001, p.2",
         "legenda": "Objeto, R$ 30 mil e indicação expressa de PROCAD SUAS e fonte FNAS.",
         "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07847379000119/contratos/2026/227/arquivos/1",
-        "apos": 10
+        "apos": 21
       },
       {
         "img": "/img/recortes/natal-2026/natal-palco.webp",
         "doc": "Quadro do vídeo de divulgação institucional encaminhado à reportagem",
         "legenda": "Apresentação natalina com personagens em palco. Cópia sem data original preservada; não prova inauguração das ruas.",
         "url": "https://www.instagram.com/prefeituraacopiara/",
-        "apos": 13
+        "apos": 24
       },
       {
         "img": "/img/recortes/natal-2026/natal-post.webp",
         "doc": "Quadro do vídeo encaminhado à reportagem",
         "legenda": "Cartão comemorativo com perfil institucional identificado, sem data original de postagem na cópia.",
         "url": "https://www.instagram.com/prefeituraacopiara/",
-        "apos": 14
+        "apos": 25
       },
       {
         "img": "/img/recortes/natal-2026/jucas-abertura.webp",
         "doc": "Prefeitura de Jucás, anúncio da abertura",
         "legenda": "Programação oficial anuncia início em 08/12, às 19h, na Praça Getúlio Vargas; registro posterior confirma a realização.",
         "url": "https://www.instagram.com/prefeituradejucas/p/DgsLMRrBKEw/",
-        "apos": 16
+        "apos": 27
       },
       {
         "img": "/img/recortes/natal-2026/senador-21dez.webp",
         "doc": "Prefeitura de Senador Pompeu, card de 18/12",
         "legenda": "Chegada do Papai Noel marcada para 21/12, Praça Marcone Borges; reel de 22/12 registra a festa.",
         "url": "https://www.instagram.com/prefeituradesenadorpompeu_/p/DhGY2eeR4lp/",
-        "apos": 18
+        "apos": 29
       },
       {
         "img": "/img/recortes/natal-2026/catarina-14dez.webp",
         "doc": "Prefeitura de Catarina, Instagram, publicação de 14/12/2026",
         "legenda": "Registro oficial de árvore, estrelas e presépio luminosos, nove dias antes do acendimento de Acopiara; não estabelece data inicial de instalação.",
         "url": "https://www.instagram.com/prefeituracatarina/p/Dg8bqVnoGc8/?img_index=2",
-        "apos": 21
+        "apos": 32
       },
       {
         "img": "/img/recortes/natal-2026/quixelo-15dez.webp",
         "doc": "Prefeitura de Quixelô, reel de 15/12",
         "legenda": "Capa do registro institucional apresenta árvore, estrelas e arcos iluminados nas vias em 15/12; não é prova da data inicial de montagem.",
         "url": "https://www.instagram.com/quixelo.prefeitura/reel/Dg_BnjPBOSI/",
-        "apos": 21
+        "apos": 32
       }
     ],
     "formato_editorial": "explicativo",
@@ -6655,10 +6737,24 @@
           ]
         },
         {
+          "id": "materiais-responsabilidade",
+          "titulo": "O serviço prevê materiais: quem forneceu os LEDs e quem atestou a entrega?",
+          "de": 9,
+          "ate": 14,
+          "quadros": []
+        },
+        {
+          "id": "regra-legal",
+          "titulo": "O que a lei e o Tribunal de Contas exigem para dividir uma contratação",
+          "de": 15,
+          "ate": 19,
+          "quadros": []
+        },
+        {
           "id": "social",
           "titulo": "O contrato de R$ 30 mil do Natal Social indica verba do Cadastro Único",
-          "de": 9,
-          "ate": 12,
+          "de": 20,
+          "ate": 23,
           "quadros": [
             3
           ]
@@ -6666,15 +6762,15 @@
         {
           "id": "registros",
           "titulo": "O que os registros da festa mostram — e o que não mostram",
-          "de": 13,
-          "ate": 15,
+          "de": 24,
+          "ate": 26,
           "quadros": []
         },
         {
           "id": "comparacao",
           "titulo": "Como o calendário de outros municípios ajuda a entender o problema",
-          "de": 16,
-          "ate": 23,
+          "de": 27,
+          "ate": 34,
           "quadros": [
             4,
             5
@@ -6683,22 +6779,22 @@
         {
           "id": "quem",
           "titulo": "Quem está envolvido",
-          "de": 24,
-          "ate": 26,
+          "de": 35,
+          "ate": 37,
           "quadros": []
         },
         {
           "id": "destino",
           "titulo": "Para onde deveria ir o dinheiro?",
-          "de": 27,
-          "ate": 29,
+          "de": 38,
+          "ate": 40,
           "quadros": []
         },
         {
           "id": "cobrar",
           "titulo": "O que a população precisa saber",
-          "de": 30,
-          "ate": 33,
+          "de": 41,
+          "ate": 44,
           "quadros": []
         }
       ]
@@ -6716,6 +6812,17 @@
         "Os dois contratos foram celebrados no mesmo dia, pela Secretaria Municipal da Cultura, Esporte, Juventude e Turismo, com a Golden Energia Ltda. Ambos usam a unidade orçamentária 11.02, a ação 13.122.0402.2.098 e a fonte 1.500.0000.00 (impostos não vinculados). O primeiro foi classificado como material de consumo (3.3.90.30) e o segundo como serviço de pessoa jurídica (3.3.90.39). A distinção contábil corresponde aos objetos declarados, mas não substitui o exame de natureza e planejamento das despesas.",
         "Separar compras e serviços pode ser legítimo, inclusive para ampliar a concorrência. O problema surge quando demandas previsíveis do mesmo ramo são repartidas apenas para contratar diretamente. Em 2026, o teto do art. 75, II, da Lei nº 14.133/2021, atualizado pelo Decreto nº 12.807/2025, é R$ 65.492,11. Cada contrato fica abaixo desse limite; juntos somam R$ 126.424,17, ou R$ 60.932,06 acima. Se os objetos se enquadrarem no mesmo ramo de atividade para o somatório anual do art. 75, § 1º, as duas dispensas por valor não resolveriam o requisito legal.",
         "O projeto básico da DE-029, item 4.1, fundamenta a dispensa em estimativa individual de R$ 64.923,33. A compra tinha estimativa de R$ 64.745,98. Somadas, as estimativas alcançam R$ 129.669,31. A justificativa individual não demonstra, sozinha, avaliação do conjunto da demanda. Por que uma licitação planejada com lotes de fornecimento e instalação não foi considerada? A coincidência de data, fornecedor, unidade, finalidade geral e proximidade dos valores ao teto merece apuração específica. Não prova, isoladamente, fraude, dolo, sobrepreço ou fracionamento indevido.",
+        "Uma nova leitura dos instrumentos assinados confirma que as duas contratações usaram expressamente o art. 75, II, da Lei 14.133/2021. Não se trata apenas de uma coincidência no cadastro. As cláusulas 4.1 de ambos identificam o mesmo Fundo Municipal da Cultura, a mesma ação orçamentária e a mesma fonte de impostos não vinculados, diferenciando material de consumo de serviço terceirizado. É preciso ainda apurar a unidade gestora contábil e o gasto anual efetivo por natureza. A rubrica contábil, por si, não define o mercado de fornecimento.",
+        "O ponto decisivo está no aviso da DE-029 publicado no PNCP, página 5, item 3.7: ao ofertar o serviço, o proponente assume também a obrigação de disponibilizar os materiais e equipamentos necessários à execução. O projeto básico, página 25, item 7.1.23, reforça o dever de fornecer materiais à própria equipe técnica. Na página 20, o item 3.1 descreve a composição e instalação de elementos decorativos e luminosos. O contrato assinado, cláusulas 1.2 e 10.1, incorpora a proposta vencedora e as obrigações desse projeto.",
+        "Há, porém, dois contrapontos no próprio processo: o item 6.1.9 do projeto básico (p. 23) atribui à Prefeitura a disponibilização de recursos necessários à equipe; e o item 7.1.23 também aparece, com a mesma redação genérica sobre serviços, no termo de referência de compra DE-028 (p. 17). Isso limita a leitura da cláusula como prova específica de que os milhares de metros de LED estavam incluídos no preço do serviço. O texto padronizado não resolve a fronteira entre os dois objetos.",
+        "Na compra, o termo de referência lista 14 rolos de mangueira e 1.500 cordões luminosos (p. 10). Já a DE-029 contém um único item global de serviço, estimado em R$ 64.923,33 (p. 19), sem decompor esse valor em quantidades de LED, horas de montagem, ferramentas, transporte ou manutenção. O documento que permitiria distinguir as hipóteses é a proposta vencedora com composição de custos, acompanhada do inventário do material entregue à Prefeitura e das ordens de serviço por local. A ficha do TCE lista a proposta e o ETP; na consulta de 27/12 os respectivos downloads retornaram restrição de acesso. O aviso e o projeto básico foram obtidos pelo PNCP. Não afirmamos que as peças restantes inexistam.",
+        "Se a Prefeitura recebeu e disponibilizou os enfeites adquiridos, e o segundo contrato remunerou apenas a instalação, com outros insumos e equipamentos próprios, a separação pode ser tecnicamente justificável. Se a proposta de serviço incluiu os mesmos cordões e mangueiras já remunerados na compra, será necessário verificar possível sobreposição de custos. Também é possível que a empreitada tenha abrangido outros espaços ou materiais distintos. Nenhuma dessas hipóteses está definitivamente demonstrada; o que o documento comprova é uma obrigação ampla de fornecimento sem discriminação suficiente para resolver a dúvida.",
+        "Uma inconsistência de fiscalização reforça a necessidade de identificar o responsável pelo aceite. O item 5.1.2.1 do projeto da DE-029 (p. 22) atribui o recebimento provisório à Cultura, mas o item 5.1.2.2 menciona a Secretaria do Trabalho e Desenvolvimento Social para o recebimento definitivo. As cláusulas 8.1 e 9.1 do contrato assinado (p. 3) remetem as condições de recebimento e acompanhamento ao projeto e a representante designado pela contratante. Não há, nessa redação, identificação nominal do fiscal ou correção expressa da referência ao Trabalho. Um erro textual não prova que a fiscalização tenha sido exercida por agente incompetente; o ato de designação e os termos assinados esclarecem a execução.",
+        "Licitação é a regra constitucional (art. 37, XXI); dispensa em função do valor é uma exceção legal, não uma escolha livre do gestor. Na doutrina, Alexandre Mazza, Manual de Direito Administrativo, 13ª edição, SaraivaJur, 2023, capítulo extra sobre a Lei 14.133/2021, seção Dispensa, distingue a hipótese de competição possível em que o legislador autoriza a contratação direta de situações de inviabilidade de competição. Aqui os avisos invocam baixo valor, e não impossibilidade de concorrência. Portanto a análise se concentra nas condições concretas do art. 75, § 1º: exercício financeiro, unidade gestora e despesas da mesma natureza.",
+        "O TCU, no Acórdão 2195/2008, Primeira Câmara, relacionou a prevenção do fracionamento ao levantamento antecipado das necessidades e ao agrupamento por natureza; no Acórdão 2157/2011, Plenário, advertiu contra a divisão indevida de despesas equivalentes para uso da dispensa. São precedentes do regime anterior, reunidos no quadro 320 do manual atual do Tribunal, seção 5.10.2.1, e não julgamentos de Acopiara. A Lei 14.133 hoje explicita a avaliação anual. Seu art. 18, § 1º, VIII e XI, prevê análise do parcelamento e das contratações correlatas ou interdependentes no estudo preliminar, quando cabível. Uma licitação dividida em lotes constitui alternativa legal quando tecnicamente viável e economicamente vantajosa (arts. 40 e 47). Não se confunde com dividir artificialmente para dispensar.",
+        "Para o cidadão, essa distinção tem consequência concreta. Uma seleção planejada poderia permitir que fornecedores exclusivamente de materiais e empresas exclusivamente de montagem disputassem os seus respectivos lotes, ou que propostas integradas fossem comparadas por custo total quando justificadas. Sem a demonstração de escopo e preços, não se sabe qual solução ofereceria melhor resultado. O valor nominal de R$ 60.932,06 acima do limite, condicionado à agregação jurídica dos contratos no mesmo exercício, não é valor de prejuízo e não equivale ao gasto efetivamente pago.",
+        "Se uma irregularidade for reconhecida, as consequências não são automáticas nem idênticas. A Administração e os órgãos de controle podem exigir saneamento, apuração e medidas preventivas; a decisão sobre suspensão ou nulidade deve avaliar as consequências práticas e o interesse público (arts. 147 a 149 da Lei 14.133). Mazza trata dessa avaliação na seção Modulação de efeitos da anulação contratual, na mesma obra. O art. 73 prevê responsabilidade solidária do contratado e do agente público responsável pelo dano causado ao erário na contratação direta indevida ocorrida com dolo, fraude ou erro grosseiro. Exige-se demonstração dos pressupostos e do dano, não basta a soma nominal dos contratos.",
+        "Já a comprovação de entrega segue regra independente do modo de seleção. Nos arts. 117 e 140 da Lei 14.133 e arts. 62 e 63 da Lei 4.320/1964, fiscalização, recebimento e liquidação servem para verificar a execução e o direito do credor antes de pagar. O Acórdão 2250/2013 do Plenário do TCU (manual, seção 6.1.7) recomenda que o atesto seja detalhado e assinado por fiscal identificado, especialmente em objetos complexos. Na prática, cabe conferir a quantidade recebida de cada item, o que foi repassado para instalação, os locais efetivamente atendidos e os valores medidos. Ambos os instrumentos preveem pagamento após nota fiscal atestada. As consultas municipais de empenhos, liquidações e pagamentos por Golden Energia e T A França em 28/12 retornaram zero registros com esses filtros; isso não confirma a inexistência de movimentação financeira.",
         "Além dos R$ 126.424,17 da Cultura, identificamos o contrato nº 2026.12.08.001, DE-030/2026-STDS, de R$ 30 mil, assinado em 08/12 com T A França Serviços e Empreendimentos Ltda., publicado no PNCP em 16/12, vigente até 08/03/2027. O valor é de outro projeto e outra secretaria: Natal Social. Os três contratos totalizam R$ 156.424,17 nominais, e não se deve atribuir os R$ 30 mil à decoração de rua.",
         "A cláusula 1.3 do contrato do Natal Social abrange materiais de decoração e ambientação, figurinos, acessórios para personagens, materiais de oficinas, apresentação musical, som, iluminação, montagem e apoio operacional. Na mesma página 2, a cláusula 4.1 indica a ação 08.122.0402.2.039, PROCAD SUAS, fonte 1.660.0000.00, transferências do Fundo Nacional de Assistência Social (FNAS). Essa destinação orçamentária consta do instrumento, não é confirmação de qual conta bancária foi debitada.",
         "O Programa de Fortalecimento do Cadastro Único no Sistema Único de Assistência Social (PROCAD-SUAS) recebe recursos federais vinculados à finalidade do programa. O Informe Cadastro Único nº 94/2026, do Ministério do Desenvolvimento e Assistência Social, explica que o financiamento de 2026 busca estruturar o atendimento às famílias, a atualização dos cadastros e ações específicas, inclusive entrevistas em domicílio. A Resolução CNAS/MDS nº 233/2026 disciplina a partilha. A orientação de 2026 requer ação orçamentária própria do Cadastro Único, distinta das despesas de serviços socioassistenciais.",
@@ -6750,9 +6857,13 @@
         {
           "t": "Finalidade dos recursos federais",
           "d": "Resolução CNAS/MDS nº 233/2026 e Informe Cadastro Único nº 94/2026; verificar a dotação efetiva e a prestação de contas do PROCAD-SUAS."
+        },
+        {
+          "t": "Doutrina e jurisprudência de controle",
+          "d": "Alexandre Mazza, Manual de Direito Administrativo, 13ª ed., SaraivaJur, 2023, capítulo extra sobre a Lei 14.133/2021, seções Dispensa e Modulação de efeitos da anulação contratual; TCU, acórdãos 2195/2008 (1ª Câmara), 2157/2011 e 2250/2013 (Plenário), conforme manual oficial, seções 5.10.2.1 e 6.1.7. Precedentes do regime anterior, usados como orientação, não decisão sobre os contratos locais."
         }
       ],
-      "conclusao": "Atualização de 24/12/2026. O acendimento das luzes ocorreu em 23/12 no Polo de Lazer. Os três instrumentos contratuais foram conferidos; os desembolsos permanecem em verificação. O possível fracionamento depende do enquadramento por natureza e ramo; a destinação FNAS depende da execução financeira comprovada."
+      "conclusao": "Atualização de 28/12/2026. O acendimento ocorreu em 23/12. Os dois contratos da Cultura invocam o art. 75, II; a prestação de serviço inclui cláusulas genéricas de fornecimento de materiais, enquanto a compra discrimina os LEDs. A proposta vencedora, a distribuição dos insumos, a memória de somatório anual e os atestes são necessários para verificar possíveis sobreposições e a execução. Não foi comprovado pagamento em duplicidade, fracionamento ilícito ou dano. A destinação federal do Natal Social deve ser verificada separadamente."
     },
     "leitura_editorial": {
       "titulo": "A festa não dispensa o controle",
