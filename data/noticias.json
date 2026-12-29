@@ -1831,6 +1831,13 @@
           "de": 42,
           "ate": 46,
           "quadros": []
+        },
+        {
+          "id": "rodrigues-execucao-dezembro",
+          "titulo": "R$ 85 mil integralmente pagos em dezembro: o que os dois projetos exigiam",
+          "de": 47,
+          "ate": 53,
+          "quadros": []
         }
       ]
     },
@@ -2122,6 +2129,46 @@
       {
         "t": "TCE-CE, SIM, pagamentos da Câmara, 2026/11",
         "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202611"
+      },
+      {
+        "t": "Extrato contratual 202511180001, gestão por competências",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/extrato-de-contrato_pV389cX.pdf"
+      },
+      {
+        "t": "Extrato contratual 202511180002, Plano de Integridade",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/extrato-de-contrato_JLcsHSH.pdf"
+      },
+      {
+        "t": "Contrato assinado 202511180001",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/contrato-servicos-de_o02piFS.pdf"
+      },
+      {
+        "t": "Contrato assinado 202511180002",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/contrato-servicos-de_KMEtV7G.pdf"
+      },
+      {
+        "t": "Projeto básico competências, itens 1, 4, 5 e 11",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/anexo-i-projeto-basico_wJqFYnB.pdf"
+      },
+      {
+        "t": "Projeto básico integridade, itens 1, 4, 5 e 11",
+        "u": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/anexo-i-projeto-basico_dUUK2vn.pdf"
+      },
+      {
+        "t": "Câmara: liquidações de 22/12/2025",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2025&mes=12&tab=liquidacoes&page=1"
+      },
+      {
+        "t": "Câmara: liquidações de 15/12/2025 e pagamentos de 16/12",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?exercicio=2025&mes=12&tab=liquidacoes&page=2"
+      },
+      {
+        "t": "TCE-CE SIM: pagamentos dezembro de 2025",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202512"
+      },
+      {
+        "t": "Matriz de conciliação: quatro liquidações e pagamentos",
+        "u": "https://acopiaratransparente.com.br/data/rodrigues-liquidacoes-pagamentos-20261229.csv"
       }
     ],
     "materia": {
@@ -2173,7 +2220,14 @@
         "Alexandre Mazza, Manual de Direito Administrativo, 13ª edição, SaraivaJur, 2023, capítulo extra sobre a nova lei de licitações, ao tratar das três linhas de defesa do art. 169, apresenta a fiscalização como sistema que envolve quem atua na gestão e contratação, assessoria jurídica e controle interno, e órgãos de controle central e tribunais de contas. Essa distribuição não permite atribuir automaticamente toda decisão a um fiscal nominal. Cada agente deve responder por sua conduta e competência efetiva. As duas nomeações de fiscalização já registradas no portal identificam a pessoa designada; não substituem o termo circunstanciado ou a verificação do produto.",
         "O Acórdão 2250/2013 do Plenário do TCU, registrado na seção 6.1.7 do manual Licitações e Contratos, recomendou o detalhamento documental do aceite ou atesto em objetos complexos, de modo a demonstrar a correspondência entre o que foi recebido, seus requisitos e o valor pago. É um precedente de controle do regime anterior que ajuda a interpretar a finalidade do atesto, não julgamento sobre Acopiara; o fundamento vigente aqui são os arts. 117 e 140 e as cláusulas específicas dos projetos. Uma nota de pagamento que cita uma NF comprova o registro do desembolso e aponta a trilha probatória, mas não revela por si o conteúdo da nota, o parecer de conformidade nem o produto entregue.",
         "Se a apuração identificar inexecução parcial, pagamento indevido ou dano individualizado, poderão caber correção, glosa, restituição e sanções contratuais, conforme os arts. 119, 140 e 155–156 da Lei 14.133/2021 e o instrumento, com devido processo e proporcionalidade. Improbidade exige os requisitos próprios, inclusive dolo e, na hipótese de lesão ao erário do art. 10 da Lei 8.429/1992, perda patrimonial efetiva. Não se presume dano nem autoria a partir da indisponibilidade pública de arquivos. A transparência ativa de licitações, contratos e despesas prevista no art. 8 da LAI e o direito de acesso aos registros existentes permitem ao cidadão conferir a relação entre o que foi adquirido, o que a Administração aceitou e as mudanças institucionais que recebeu. Informações legalmente protegidas devem ser resguardadas; a publicação de um resumo útil do resultado não exige expor dados pessoais.",
-        "Em termos concretos, a verificação ainda depende de ligar as notas 418, 444, 12 e 25 aos respectivos termos de recebimento e a uma descrição verificável de cada etapa: diagnóstico e minuta de política de governança, registros de reuniões/capacitação ou monitoramento; levantamento de necessidades da LAI, minuta, fluxos, suporte e relatório final. A vigência, o valor e as fases financeiras foram identificados; a autoria e o aceite de cada entrega continuam como diligência documental, não como acusação de falta de trabalho."
+        "Em termos concretos, a verificação ainda depende de ligar as notas 418, 444, 12 e 25 aos respectivos termos de recebimento e a uma descrição verificável de cada etapa: diagnóstico e minuta de política de governança, registros de reuniões/capacitação ou monitoramento; levantamento de necessidades da LAI, minuta, fluxos, suporte e relatório final. A vigência, o valor e as fases financeiras foram identificados; a autoria e o aceite de cada entrega continuam como diligência documental, não como acusação de falta de trabalho.",
+        "Os dois contratos assinados de Rodrigues & Rocha foram confrontados com os respectivos extratos, projetos básicos e dados de execução financeira. Os instrumentos 202511180001 (R$ 36 mil, gestão por competências) e 202511180002 (R$ 49 mil, integridade) têm vigência de 18/11/2025 a 17/01/2026. Os extratos identificam a mesma programação 0101.01.031.0101.2.001 e o mesmo elemento 33903900, relativo a serviços de pessoa jurídica. Isso reforça a necessidade de examinar a unidade gestora e a natureza dos serviços, mas a classificação orçamentária por si só não demonstra que sejam do mesmo ramo.",
+        "A consulta às liquidações da Câmara identifica R$ 19 mil para competências (20259576) e R$ 26 mil para integridade (20259577) em 15/12; em 22/12, R$ 17 mil (20259851) e R$ 23 mil (20259852), respectivamente. O SIM do TCE-CE confirma quatro pagamentos sem estorno: em 16/12, notas 16120001 e 16120002, e em 23/12, notas 23120013 e 23120012, vinculadas aos empenhos 18110002 e 18110001. Os quatro registros totalizam exatamente R$ 85 mil, já incluídos nos R$ 235 mil pagos ao CNPJ em 2025–2026; não são valores adicionais.",
+        "Assim, 25 dias antes do término de vigência previsto, todo o valor dos dois contratos já havia sido pago. O contrato não obriga a esperar o último dia para pagar uma entrega efetivamente recebida. O dado não prova antecipação irregular nem serviço inexistente. Ele fixa, contudo, uma questão verificável: quais produtos e quais etapas foram recebidos antes de cada liquidação? A Câmara identifica as notas fiscais 89 e 88 nos pagamentos de 16/12; não confundimos a referência contábil à nota com a própria nota fiscal, o termo de recebimento ou a comprovação da entrega.",
+        "O item 5 dos dois projetos básicos prevê dois meses de execução contados do recebimento do instrumento, termos circunstanciados de recebimento provisório e definitivo e possibilidade de correção ou rejeição de produtos. No item 11, o pagamento depende de verificação de conformidade e atesto. Uma comprovação adequada poderia demonstrar execução mais rápida que o prazo máximo. Para a gestão por competências, devem ser identificáveis o diagnóstico do pessoal e a minuta normativa com regras de mapeamento e avaliação; para integridade, o diagnóstico organizacional, a análise de riscos, o plano, metas, cronograma e suporte inicial à implantação.",
+        "A Resolução 004/2025 de proteção de dados é de 7 de agosto de 2025, com errata integral publicada em 22/08/2025. Ela antecede em quase três meses os contratos de novembro. Embora seja um documento concreto de atuação institucional, não pode, pela cronologia e sem outra prova, ser usado como entrega desses dois instrumentos. Também não se atribui automaticamente sua autoria ao contratado de uma consultoria anterior. As minutas, programas e termos de recebimento dos dois contratos continuam como diligência específica; a pesquisa em páginas públicas não comprova sua inexistência.",
+        "Nos termos dos arts. 62 e 63 da Lei 4.320/1964, a liquidação deve verificar o direito do credor com documentação comprobatória; os arts. 117, 119 e 140 da Lei 14.133/2021 conectam fiscalização, correção e recebimento do objeto. A doutrina de Alexandre Mazza (Manual de Direito Administrativo, 13ª ed., SaraivaJur, 2023, capítulo extra sobre a Lei 14.133 e as linhas de defesa) situa o acompanhamento da execução dentro do controle preventivo. O TCU, no Acórdão 2250/2013-Plenário, sintetizado no manual Licitações e Contratos, seção 6.1.7, ressalta a exigência de suporte documental do pagamento. O precedente pertence a regime legal anterior e orienta a análise; não constitui julgamento dos fatos de Acopiara.",
+        "Se a prova demonstrar pagamento por parcela não executada ou recebimento sem conformidade, caberá apurar e quantificar eventual dano efetivo, identificar os deveres de cada agente e examinar as medidas de correção, glosa, restituição ou sanção pertinentes, com contraditório. Não se identifica dano pelo simples fato de o valor ter sido recebido antes do fim do prazo. Para o morador, a diferença é concreta: em vez de apenas conhecer a despesa, poder verificar as políticas implantadas, os indicadores e a melhoria efetiva da gestão legislativa."
       ]
     },
     "quadros_dados": [
@@ -2600,6 +2654,27 @@
         "legenda": "Itens 11.1 e 11.2 vinculam pagamento à nota atestada e conformidade.",
         "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/18/arquivos/2#page=8",
         "apos": 39
+      },
+      {
+        "img": "/img/recortes/rodrigues-20261229/competencias-extrato.webp",
+        "doc": "Extrato contratual — competencias, p. 1",
+        "legenda": "Objeto, valor, mesma programação orçamentária e assinatura em 18/11/2025.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/extrato-de-contrato_pV389cX.pdf#page=1",
+        "apos": 47
+      },
+      {
+        "img": "/img/recortes/rodrigues-20261229/integridade-extrato.webp",
+        "doc": "Extrato contratual — integridade, p. 1",
+        "legenda": "Objeto, valor, mesma programação orçamentária e assinatura em 18/11/2025.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/contratos/extrato-de-contrato_JLcsHSH.pdf#page=1",
+        "apos": 48
+      },
+      {
+        "img": "/img/recortes/rodrigues-20261229/competencias-pb.webp",
+        "doc": "Projeto básico competências, p. 8",
+        "legenda": "O item 11.2 condiciona o pagamento ao atesto; conferir o texto integral.",
+        "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/anexo-i-projeto-basico_wJqFYnB.pdf#page=8",
+        "apos": 50
       }
     ]
   },

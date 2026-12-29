@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "publications": [
     {
       "id": "selecao-educacao-acopiara-entrevistas-2026",
@@ -71,24 +71,24 @@
       "kind": "caso",
       "title": "Dispensas de licitação da Câmara levantam suspeita de fracionamento indevido",
       "url": "https://acopiaratransparente.com.br/caso/fracionamento-dispensas-camara-acopiara/",
-      "pdf": "publicacoes/caso-fracionamento-dispensas-camara-acopiara-juridica-20261227.pdf",
-      "pages": 28,
-      "bytes": 2920787,
-      "sha256": "7055a5f47a31f23a63f7e754376c10a8f299d1c37e49dae4f19114461ed903a3",
-      "exported": "2026-12-27",
-      "editionNote": "Edição ampliada com doutrina, jurisprudência, consequências jurídicas e práticas e parágrafos justificados; preservadas as versões anteriores."
+      "pdf": "publicacoes/caso-fracionamento-dispensas-camara-acopiara-execucao-20261229.pdf",
+      "pages": 30,
+      "bytes": 3464901,
+      "sha256": "8de8d09cd48210e98e9c4e0dc349da5d79c46a8276c8652b2fda845db540f642",
+      "exported": "2026-12-29",
+      "editionNote": "Edição ampliada com contratos, liquidações, pagamentos, entregáveis e fundamentação jurídica de Rodrigues & Rocha; parágrafos justificados."
     },
     {
       "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
       "kind": "noticia",
       "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
       "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-execucao-20261227.pdf",
-      "pages": 24,
-      "bytes": 2200267,
-      "sha256": "de0b3509d7ddc75bd2dab92314b81317360a488048cf152b99d998851735cf7a",
-      "exported": "2026-12-27",
-      "editionNote": "Edição aprofundada: contratos de governança e LAI, etapas de despesa, falha documental, requisitos de fiscalização, doutrina e precedente do TCU."
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-execucao-20261229.pdf",
+      "pages": 26,
+      "bytes": 2742970,
+      "sha256": "5eab36b7697f149afe379899aec1cf9e02914acc0ac7488489c0085f77f586fb",
+      "exported": "2026-12-29",
+      "editionNote": "Edição ampliada com contratos, liquidações, pagamentos, entregáveis e fundamentação jurídica de Rodrigues & Rocha; parágrafos justificados."
     },
     {
       "id": "consultorias-camara-acopiara",
@@ -4515,6 +4515,30 @@
       "exported": "2026-12-27",
       "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações.",
       "archiveNote": "Edição anterior preservada, substituída por revisão documental de 28/12/2026."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Edição anterior — Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-execucao-20261227.pdf",
+      "pages": 24,
+      "bytes": 2200267,
+      "sha256": "de0b3509d7ddc75bd2dab92314b81317360a488048cf152b99d998851735cf7a",
+      "exported": "2026-12-27",
+      "editionNote": "Edição aprofundada: contratos de governança e LAI, etapas de despesa, falha documental, requisitos de fiscalização, doutrina e precedente do TCU."
+    },
+    {
+      "id": "fracionamento-dispensas-camara-acopiara",
+      "kind": "caso",
+      "title": "Edição anterior — Dispensas de licitação da Câmara levantam suspeita de fracionamento indevido",
+      "url": "https://acopiaratransparente.com.br/caso/fracionamento-dispensas-camara-acopiara/",
+      "pdf": "publicacoes/caso-fracionamento-dispensas-camara-acopiara-juridica-20261227.pdf",
+      "pages": 28,
+      "bytes": 2920787,
+      "sha256": "7055a5f47a31f23a63f7e754376c10a8f299d1c37e49dae4f19114461ed903a3",
+      "exported": "2026-12-27",
+      "editionNote": "Edição ampliada com doutrina, jurisprudência, consequências jurídicas e práticas e parágrafos justificados; preservadas as versões anteriores."
     }
   ]
 }

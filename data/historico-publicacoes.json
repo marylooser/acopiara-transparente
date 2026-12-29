@@ -2773,8 +2773,8 @@
     },
     "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2026-12-27T08:48:58-03:00",
-      "contentHash": "75c867bd3ef579d268d86cc41cf3bf3aad766877e8814f81c96eb5311a84184a",
+      "updatedAt": "2026-12-29T08:22:28-03:00",
+      "contentHash": "2b098da80f67b63832340400e6c66dbf7906777738d120445861ae673533ae2f",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2815,13 +2815,21 @@
             "tipo": "documento",
             "texto": "Instrumento de governança fixa vigência anual, embora o extrato registre zero meses. Individualizadas quatro liquidações e quatro pagamentos de R$ 105 mil; identificada inconsistência nos anexos da LAI. Acrescentada análise de fiscalização e atesto com referências legais, doutrinárias e do TCU. Sem alteração do total conciliado ou conclusão de inexecução."
           }
+        },
+        {
+          "at": "2026-12-29T08:22:28-03:00",
+          "description": "Conciliação de quatro pagamentos de R$ 85 mil em dezembro de 2025 com os dois contratos e as liquidações. Comparação dos entregáveis, prazos, atesto e cronologia da LGPD; os valores agregados não mudaram.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Conciliação de quatro pagamentos de R$ 85 mil em dezembro de 2025 com os dois contratos e as liquidações. Comparação dos entregáveis, prazos, atesto e cronologia da LGPD; os valores agregados não mudaram."
+          }
         }
       ]
     },
     "caso/fracionamento-dispensas-camara-acopiara": {
       "registeredAt": "2026-12-24T00:11:28-03:00",
-      "updatedAt": "2026-12-27T00:47:43-03:00",
-      "contentHash": "54762c70f2b067914561ba47401b96c967d199608d5e31a0f29ae6165dcc732b",
+      "updatedAt": "2026-12-29T08:22:28-03:00",
+      "contentHash": "a2b445a77c4ecd44d6536f0626867291ccb4a792114d160e6579ba7631632ae1",
       "events": [
         {
           "at": "2026-12-24T00:11:28-03:00",
@@ -2833,6 +2841,14 @@
           "nota": {
             "tipo": "novidade",
             "texto": "Acrescentados capítulos sobre a doutrina administrativa, precedentes do TCU e do STF, distinção de parcelamento lícito, responsabilidades e consequências práticas. O cruzamento permanece como hipótese documental a apurar, sem imputação automática de fraude, dano ou crime."
+          }
+        },
+        {
+          "at": "2026-12-29T08:22:28-03:00",
+          "description": "Conciliação de quatro pagamentos de R$ 85 mil em dezembro de 2025 com os dois contratos e as liquidações. Comparação dos entregáveis, prazos, atesto e cronologia da LGPD; os valores agregados não mudaram.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Conciliação de quatro pagamentos de R$ 85 mil em dezembro de 2025 com os dois contratos e as liquidações. Comparação dos entregáveis, prazos, atesto e cronologia da LGPD; os valores agregados não mudaram."
           }
         }
       ]
