@@ -9,6 +9,8 @@
   const ic = n => `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`;
   const SITE = 'acopiaratransparente.com.br';
   const articleRoute = /^(?:caso|noticia)\/[a-z0-9-]+$/;
+  // Seções que também têm página própria, para os buscadores.
+  const pageRoute = /^(?:casos|noticias|sobre|editorial)$/;
   const mq = matchMedia('(max-width: 760px)'); let M = mq.matches;
   let updates;
   let CASOS = [], X = {}, NOT = [], PERF = [], DIN = {}, PROC = [], HISTORICO = {};
@@ -56,7 +58,7 @@
       const [name, ...query] = route.split('?');
       return articleRoute.test(name) ? '/' + name + '/' + (query.length ? '?' + query.join('?') : '') : '/#/' + route;
     }
-    if (articleRoute.test(path)) return '/' + path + '/' + search + hash;
+    if (articleRoute.test(path) || pageRoute.test(path)) return '/' + path + '/' + search + hash;
     return null;
   }
   document.addEventListener('click', event => {
@@ -81,7 +83,7 @@
   function route(keep) {
     if (!loaded) return;
     const publishedPath = location.pathname.replace(/^\/|\/(?:index\.html)?$/g, '');
-    const directArticle = articleRoute.test(publishedPath);
+    const directArticle = articleRoute.test(publishedPath) || pageRoute.test(publishedPath);
     const fromHash = location.hash.startsWith('#/') ||
       (/^#(?:caso|noticia)\//.test(location.hash)) ||
       (!directArticle && location.hash !== '#main' && Boolean(location.hash));
@@ -652,6 +654,12 @@
     const body = r.paragrafos.map(p => '<p>' + esc(p) + '</p>').join('');
     return tematica ? '<section class="guia-capitulo"><h2 id="guia-entenda-regra">' + esc(titulo) + '</h2>' + body + '</section>' : secao(null, titulo, body);
   }
+  // Assinatura institucional e datas do histórico, exigidas pelos serviços de notícias.
+  function assinatura(key) {
+    const h = HISTORICO[key] || {}, dia = v => window.UPDATES?.date(v) || '';
+    const quando = (rotulo, v) => dia(v) ? ` ${rotulo} em <time datetime="${esc(v)}">${dia(v)}</time>.` : '';
+    return `<p class="muted">Por <a href="/sobre/">Redação Acopiara Transparente</a>.${quando('Publicado', h.registeredAt)}${dia(h.updatedAt) !== dia(h.registeredAt) ? quando('Atualizado', h.updatedAt) : ''}</p>`;
+  }
   function caso(id, qs) {
     const c = CASOS.find(x => x.id === id); if (!c) return `<section class="block"><div class="wrap"><h1>Caso não encontrado</h1><a href="#/casos">Voltar aos casos</a></div></section>`;
     const i = CASOS.indexOf(c), prev = CASOS[i - 1], next = CASOS[i + 1], E = engage('caso/' + id);
@@ -697,7 +705,7 @@
         <div class="pager">${prev ? `<a href="/caso/${prev.id}/"><small>Caso anterior</small>${esc(prev.titulo)}</a>` : '<span></span>'}${next ? `<a href="/caso/${next.id}/"><small>Próximo caso</small>${esc(next.titulo)}</a>` : ''}</div></div>`;
     return `<header class="casehead"><div class="wrap">${M ? `<div class="heroimg">${SCENES.item(c, true)}</div>` : ''}<div class="row"><div class="c8">
       <div class="chips"><a class="chip" href="#/casos">← Casos</a><span class="chip">${esc(c.area)}</span>${M ? '' : `<span class="chip">${esc(c.secretaria || '')}</span>`}<span class="chip">${esc(per(c.periodo))}</span>${stChip(c.status)}</div>
-      <h1>${esc(c.titulo)}</h1><p class="lead">${esc(c.resumo)}</p>${updates?.notes('caso/' + c.id, qs) || ''}${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(c, true)}</div>`}</div></div></header>
+      <h1>${esc(c.titulo)}</h1><p class="lead">${esc(c.resumo)}</p>${assinatura('caso/' + c.id)}${updates?.notes('caso/' + c.id, qs) || ''}${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(c, true)}</div>`}</div></div></header>
       <div class="wrap casebody"><div class="row"><article class="c8">${art}</article>
       ${M ? '' : `<aside class="c4 aside">${nums}${E.box}<div class="box toc"><h4>Nesta página</h4><div id="toc"></div></div>${ps ? `<div class="box"><h4>Pessoas citadas</h4><div class="people">${ps}</div></div>` : ''}<div class="box"><h4>Fiscalize</h4><p style="font-size:15px">Confira os documentos e as fontes você mesmo.</p><a class="btn ghost block" href="#/fiscalize">Como fiscalizar</a></div></aside>`}
       </div></div>${M ? E.bar : ''}`;
@@ -824,7 +832,7 @@
       <p class="note">Esta página separa o fato, atribuído à fonte, da nossa opinião. Se você é citado e quer se manifestar, veja <a href="#/sobre">como pedir correção</a>.</p></div>`;
     return `<header class="casehead"><div class="wrap">${M ? `<div class="heroimg">${SCENES.item(n, true)}</div>` : ''}<div class="row"><div class="c8">
       <div class="chips"><a class="chip" href="#/noticias">← Notícias</a><span class="chip">${esc(fmtData(n.data))}</span><span class="chip">${esc(n.veiculo)}</span></div>
-      <h1>${esc(n.titulo)}</h1>${n.subtitulo ? `<p class="lead">${esc(n.subtitulo)}</p>` : ''}${updates?.notes('noticia/' + n.id, qs) || ''}${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(n, true)}</div>`}</div></div></header>
+      <h1>${esc(n.titulo)}</h1>${n.subtitulo ? `<p class="lead">${esc(n.subtitulo)}</p>` : ''}${assinatura('noticia/' + n.id)}${updates?.notes('noticia/' + n.id, qs) || ''}${M ? E.line : ''}</div>${M ? '' : `<div class="c4 heroimg" style="margin-top:0">${SCENES.item(n, true)}</div>`}</div></div></header>
       <div class="wrap casebody"><div class="row"><article class="c8">${art}</article>${M ? '' : `<aside class="c4 aside">${E.box}<div class="box toc"><h4>Nesta página</h4><div id="toc"></div></div><div class="box"><h4>Fonte original</h4><a class="btn ghost block" href="${esc(n.url)}" target="_blank" rel="noopener">Abrir ${esc(n.veiculo)} ↗</a></div></aside>`}</div></div>${M ? E.bar : ''}`;
   }
 
@@ -1060,7 +1068,7 @@
   function sobre() {
     return `<section class="block"><div class="wrap"><div class="row"><div class="c8"><div class="kicker">Sobre o projeto</div><h1>${esc(X.sobre?.titulo)}</h1>
       <div class="prose">${(X.sobre?.secoes || []).map(s => `<h2${s.id ? ` id="${esc(s.id)}"` : ''}>${esc(s.titulo)}</h2>${s.paragrafos.map(p => `<p>${esc(p)}</p>`).join('')}`).join('')}
-      <h2>Linha editorial</h2><p>Nossos princípios, metas e a estrutura que toda matéria segue estão em <a href="#/editorial">Linha editorial</a>.</p><h2>Correções e direito de resposta</h2><p>Se você é citado, encontrou um erro ou tem um documento que muda a leitura de um caso, envie pelo <a href="#/denuncie">formulário</a>, escolhendo "Pedido de correção". A manifestação é analisada e, quando procedente, o caso é corrigido com registro da data.</p></div></div></div></div></section>`;
+      <h2>Linha editorial</h2><p>Nossos princípios, metas e a estrutura que toda matéria segue estão em <a href="#/editorial">Linha editorial</a>.</p><h2>Correções e direito de resposta</h2><p>Se você é citado, encontrou um erro ou tem um documento que muda a leitura de um caso, envie pelo <a href="#/denuncie">formulário</a>, escolhendo "Pedido de correção". A manifestação é analisada e, quando procedente, o caso é corrigido com registro da data.</p><h2>Contato</h2><p>Fale com a redação pelo <a href="https://www.instagram.com/siteacopiaratransparente" target="_blank" rel="noopener noreferrer">Instagram do portal</a>, inclusive para pedir correção ou direito de resposta.</p></div></div></div></div></section>`;
   }
 
   /* ---------- BUSCA ---------- */
