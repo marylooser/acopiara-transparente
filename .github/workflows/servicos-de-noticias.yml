@@ -38,7 +38,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A caso noticia casos noticias sobre editorial img/busca sitemap.xml sitemap-noticias.xml feed.xml robots.txt
+          git add -A caso noticia casos noticias sobre editorial img/busca sitemap.xml sitemap-noticias.xml feed.xml
+          # O .gitignore exclui *.txt; o robots.txt precisa ser publicado.
+          git add -f robots.txt
           if git diff --cached --quiet; then echo 'Nada mudou.'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
