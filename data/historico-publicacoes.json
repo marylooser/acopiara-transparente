@@ -1770,8 +1770,8 @@
     },
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
-      "updatedAt": "2026-12-27T08:48:58-03:00",
-      "contentHash": "cf607b6516a45f66a6b4e3bb62b7caa914f77a170104f8224ae15123416aa1f8",
+      "updatedAt": "2026-12-30T08:28:00-03:00",
+      "contentHash": "6b8251b92d8c322a90389919229d710bfc030e91af61c258c50eba0f7406b5d9",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
@@ -1823,6 +1823,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Instrumento de governança fixa vigência anual, embora o extrato registre zero meses. Individualizadas quatro liquidações e quatro pagamentos de R$ 105 mil; identificada inconsistência nos anexos da LAI. Acrescentada análise de fiscalização e atesto com referências legais, doutrinárias e do TCU. Sem alteração do total conciliado ou conclusão de inexecução."
+          }
+        },
+        {
+          "at": "2026-12-30T08:28:00-03:00",
+          "description": "Confronto de dois itens homologados à Alencar em 2025 com a contratação de LAI de 2026; identificação dos registros de terceiro e quarto aditivos à Amplius e conciliação de 24 pagamentos. Valores agregados preservados; análise legal e lacunas documentais explicitadas.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Confronto de dois itens homologados à Alencar em 2025 com a contratação de LAI de 2026; identificação dos registros de terceiro e quarto aditivos à Amplius e conciliação de 24 pagamentos. Valores agregados preservados; análise legal e lacunas documentais explicitadas."
           }
         }
       ]
@@ -2773,8 +2781,8 @@
     },
     "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2026-12-29T08:22:28-03:00",
-      "contentHash": "2b098da80f67b63832340400e6c66dbf7906777738d120445861ae673533ae2f",
+      "updatedAt": "2026-12-30T08:28:00-03:00",
+      "contentHash": "2b33308ff23f4186af40e88d43f5be9cab687ce44ffce4d03b64d4ae4efd609a",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2822,6 +2830,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Conciliação de quatro pagamentos de R$ 85 mil em dezembro de 2025 com os dois contratos e as liquidações. Comparação dos entregáveis, prazos, atesto e cronologia da LGPD; os valores agregados não mudaram."
+          }
+        },
+        {
+          "at": "2026-12-30T08:28:00-03:00",
+          "description": "Confronto de dois itens homologados à Alencar em 2025 com a contratação de LAI de 2026; identificação dos registros de terceiro e quarto aditivos à Amplius e conciliação de 24 pagamentos. Valores agregados preservados; análise legal e lacunas documentais explicitadas.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Confronto de dois itens homologados à Alencar em 2025 com a contratação de LAI de 2026; identificação dos registros de terceiro e quarto aditivos à Amplius e conciliação de 24 pagamentos. Valores agregados preservados; análise legal e lacunas documentais explicitadas."
           }
         }
       ]

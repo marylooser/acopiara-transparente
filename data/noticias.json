@@ -1838,6 +1838,20 @@
           "de": 47,
           "ate": 53,
           "quadros": []
+        },
+        {
+          "id": "alencar-lai-governo-digital",
+          "titulo": "Uma seleção de R$ 45 mil em 2025, antes da nova consultoria da LAI",
+          "de": 54,
+          "ate": 57,
+          "quadros": []
+        },
+        {
+          "id": "amplius-aditivos-execucao",
+          "titulo": "R$ 195.840 em gestão pública e aditivos que aparecem nas despesas, mas não no cadastro",
+          "de": 58,
+          "ate": 61,
+          "quadros": []
         }
       ]
     },
@@ -2169,6 +2183,98 @@
       {
         "t": "Matriz de conciliação: quatro liquidações e pagamentos",
         "u": "https://acopiaratransparente.com.br/data/rodrigues-liquidacoes-pagamentos-20261229.csv"
+      },
+      {
+        "t": "Projeto básico da Dispensa 10.16.2025.01, pp. 2–3 — seis produtos e aceite",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/12/arquivos/2"
+      },
+      {
+        "t": "PNCP — resultado homologado item 1 (LAI), 11/11/2025",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/12/itens/1/resultados"
+      },
+      {
+        "t": "PNCP — resultado homologado item 2 (serviços digitais), 11/11/2025",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/12/itens/2/resultados"
+      },
+      {
+        "t": "Ficha da licitação 10.16.2025.01 na Câmara",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/e6689052-fe0d-49c4-a5c2-7297efa98cdf/detalhe/"
+      },
+      {
+        "t": "Página oficial — regulamentação local da Lei de Governo Digital",
+        "u": "https://camaraacopiara.ce.gov.br/lei-governo-digital/"
+      },
+      {
+        "t": "Lei 14.129/2021, art. 2º, III e § 2º",
+        "u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm"
+      },
+      {
+        "t": "Câmara — contratos, exportação, ficha cadastral Amplius",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/export/?export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — Amplius, empenhos 2025",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2025&tab=empenhos&credor=AMPLIUS&export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — Amplius, liquidações 2025",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2025&tab=liquidacoes&credor=AMPLIUS&export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — Amplius, pagamentos 2025",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2025&tab=pagamentos&credor=AMPLIUS&export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — Amplius, empenhos 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=empenhos&credor=AMPLIUS&export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — Amplius, liquidações 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=liquidacoes&credor=AMPLIUS&export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — Amplius, pagamentos 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=pagamentos&credor=AMPLIUS&export_parts=1&format=json"
+      },
+      {
+        "t": "TCE-CE SIM, empenhos de março de 2025",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202500&codigo_orgao=01&data_referencia_doc=202503"
+      },
+      {
+        "t": "TCE-CE SIM, empenhos de março de 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&data_referencia_doc=202603"
+      },
+      {
+        "t": "Lei 8.666/1993, arts. 57, 61, 67 e 73 (regime anterior)",
+        "u": "https://www.planalto.gov.br/ccivil_03/leis/l8666cons.htm"
+      },
+      {
+        "t": "Matriz das notas de empenho, liquidação e pagamento Amplius",
+        "u": "https://acopiaratransparente.com.br/data/amplius-execucao-20261230.csv"
+      },
+      {
+        "t": "Consulta da Câmara por Alencar, empenhos de 2025",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2025&tab=empenhos&credor=ALENCAR&export_parts=1&format=json"
+      },
+      {
+        "t": "Consulta da Câmara por Alencar, liquidacoes de 2025",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2025&tab=liquidacoes&credor=ALENCAR&export_parts=1&format=json"
+      },
+      {
+        "t": "Consulta da Câmara por Alencar, pagamentos de 2025",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2025&tab=pagamentos&credor=ALENCAR&export_parts=1&format=json"
+      },
+      {
+        "t": "Consulta da Câmara por Alencar, empenhos de 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=empenhos&credor=ALENCAR&export_parts=1&format=json"
+      },
+      {
+        "t": "Consulta da Câmara por Alencar, liquidacoes de 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=liquidacoes&credor=ALENCAR&export_parts=1&format=json"
+      },
+      {
+        "t": "Consulta da Câmara por Alencar, pagamentos de 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=pagamentos&credor=ALENCAR&export_parts=1&format=json"
       }
     ],
     "materia": {
@@ -2227,7 +2333,15 @@
         "O item 5 dos dois projetos básicos prevê dois meses de execução contados do recebimento do instrumento, termos circunstanciados de recebimento provisório e definitivo e possibilidade de correção ou rejeição de produtos. No item 11, o pagamento depende de verificação de conformidade e atesto. Uma comprovação adequada poderia demonstrar execução mais rápida que o prazo máximo. Para a gestão por competências, devem ser identificáveis o diagnóstico do pessoal e a minuta normativa com regras de mapeamento e avaliação; para integridade, o diagnóstico organizacional, a análise de riscos, o plano, metas, cronograma e suporte inicial à implantação.",
         "A Resolução 004/2025 de proteção de dados é de 7 de agosto de 2025, com errata integral publicada em 22/08/2025. Ela antecede em quase três meses os contratos de novembro. Embora seja um documento concreto de atuação institucional, não pode, pela cronologia e sem outra prova, ser usado como entrega desses dois instrumentos. Também não se atribui automaticamente sua autoria ao contratado de uma consultoria anterior. As minutas, programas e termos de recebimento dos dois contratos continuam como diligência específica; a pesquisa em páginas públicas não comprova sua inexistência.",
         "Nos termos dos arts. 62 e 63 da Lei 4.320/1964, a liquidação deve verificar o direito do credor com documentação comprobatória; os arts. 117, 119 e 140 da Lei 14.133/2021 conectam fiscalização, correção e recebimento do objeto. A doutrina de Alexandre Mazza (Manual de Direito Administrativo, 13ª ed., SaraivaJur, 2023, capítulo extra sobre a Lei 14.133 e as linhas de defesa) situa o acompanhamento da execução dentro do controle preventivo. O TCU, no Acórdão 2250/2013-Plenário, sintetizado no manual Licitações e Contratos, seção 6.1.7, ressalta a exigência de suporte documental do pagamento. O precedente pertence a regime legal anterior e orienta a análise; não constitui julgamento dos fatos de Acopiara.",
-        "Se a prova demonstrar pagamento por parcela não executada ou recebimento sem conformidade, caberá apurar e quantificar eventual dano efetivo, identificar os deveres de cada agente e examinar as medidas de correção, glosa, restituição ou sanção pertinentes, com contraditório. Não se identifica dano pelo simples fato de o valor ter sido recebido antes do fim do prazo. Para o morador, a diferença é concreta: em vez de apenas conhecer a despesa, poder verificar as políticas implantadas, os indicadores e a melhoria efetiva da gestão legislativa."
+        "Se a prova demonstrar pagamento por parcela não executada ou recebimento sem conformidade, caberá apurar e quantificar eventual dano efetivo, identificar os deveres de cada agente e examinar as medidas de correção, glosa, restituição ou sanção pertinentes, com contraditório. Não se identifica dano pelo simples fato de o valor ter sido recebido antes do fim do prazo. Para o morador, a diferença é concreta: em vez de apenas conhecer a despesa, poder verificar as políticas implantadas, os indicadores e a melhoria efetiva da gestão legislativa.",
+        "A comparação dos objetos contratados deve começar no exercício anterior. Em 11/11/2025, o PNCP registrou o resultado da Dispensa Eletrônica 10.16.2025.01 (processo 00001.20251002/0001-84): Alencar Segundo Sociedade Individual de Advocacia, CNPJ 24.572.382/0001-96, homologada em dois itens de R$ 22.500, total de R$ 45 mil. O projeto básico exigia seis produtos, não uma consultoria abstrata: diagnóstico, minuta normativa e plano de ação para a LAI; e diagnóstico, minutas e plano para governo digital. Era um lote único, com justificativa expressa de integração entre os dois temas. O prazo total previsto era de 45 dias contados do recebimento do instrumento, não da homologação.",
+        "O resultado de seleção não equivale a contrato executado. Na ficha da licitação, consultada em 30/12, a Câmara informa não haver contratos vinculados. Na exportação de 84 registros de contratos, não aparece esse CNPJ. As seis consultas à base de despesas por nome (empenhos, liquidações e pagamentos, 2025 e 2026) retornaram listas vazias; a consulta mensal aos empenhos do SIM/TCE-CE de 2025 e 2026 também não identificou o escritório pelo nome. A série do SIM não trouxe registros da Câmara em dezembro de 2026. Esses limites impedem afirmar que os R$ 45 mil foram pagos ou que houve execução. O valor homologado não integra a soma de R$ 2.579.440.",
+        "A própria página oficial da Lei de Governo Digital informa, na seção Regulamentação da Câmara, que ainda não disponibiliza regulamentação local. O texto federal ali apresentado é uma referência geral, não a prova de um ato normativo local nem de sua autoria. A distinção jurídica importa: a Lei de Acesso à Informação já disciplina os municípios e seu art. 45 remete à legislação própria para regras específicas; a Lei 14.129/2021, art. 2º, III e § 2º, condiciona sua aplicação aos demais entes à adoção por ato próprio. A modernização é legítima, mas o projeto básico não deve tratar todos os comandos da Lei de Governo Digital como automaticamente obrigatórios para o Legislativo de Acopiara, sem identificar a norma local de adoção.",
+        "Em 2026, o contrato LAI atribuído a Yuri Oliveira por R$ 54 mil, já conciliado financeiramente, volta a prever minuta, fluxos, orientação, suporte e relatório. Há proximidade objetiva com o item 1 homologado em 2025; a diferença de preço ou repetição temática isoladas não provam duplicidade. Para saber se houve retrabalho remunerado, é preciso localizar a contratação efetiva de 2025, o diagnóstico e as minutas versionados, o aceite e as diferenças de escopo de 2026. As regras de medição do projeto de 2025 exigem termos provisório e definitivo, e pagamento por item após aceite definitivo. Se ambos os encargos tivessem sido efetivamente pagos pela mesma entrega sem justificativa, a apuração deveria individualizar a parcela indevida e eventual dano; não há essa comprovação neste recorte.",
+        "A auditoria da Amplius, CNPJ 41.824.462/0001-00, mostrou outra dificuldade: o cadastro de contratos exportado em 30/12 identifica dois instrumentos com o número 01.26.01/2023-02, um de 2023 (R$ 84 mil) e outro de 28/02/2024 (R$ 81.600), este com fim de vigência em 28/02/2025; ambos exibem zero aditivos. Entretanto, os históricos oficiais de empenho citam expressamente o terceiro e o quarto aditivos ao mesmo contrato, oriundo de tomada de preços de 2023. O empenho 03030003 de 03/03/2025 registra R$ 97.920 vinculados ao terceiro; o de 05/01/2026, 05010015, R$ 16.320 ao terceiro; e o 02030001 de 02/03/2026, R$ 81.600 ao quarto. Os dois portais confirmam esses registros. Não se pode confundir a contagem zerada no cadastro com inexistência material dos aditamentos.",
+        "Os dados de execução fecham a conta sem inflá-la. Em 2025, a Câmara registra os empenhos de R$ 16.320 e R$ 97.920 e a anulação ANU-2025688 de R$ 16.320 em 01/12; saldo líquido de R$ 97.920. Em 2026, os dois empenhos somam R$ 97.920. Em cada exercício, 12 liquidações e 12 pagamentos de R$ 8.160 correspondem a R$ 97.920, perfazendo R$ 195.840 já incluídos no levantamento. O SIM confirma 12 pagamentos em 2025 (R$ 97.920) e 11 até novembro de 2026 (R$ 89.760). O de dezembro de 2026, R$ 8.160, consta da Câmara: liquidação 202612373 de 16/12 e pagamento 22120004 de 22/12, com referência à NF 11. Não há nova despesa para somar.",
+        "A divergência exige os instrumentos assinados de prorrogação, suas datas, publicação, eventual reajuste, justificativa de vantagem e atividades efetivamente realizadas. O processo é descrito como tomada de preços, modalidade do regime anterior. A Lei 14.133/2021, art. 191, preserva o regime escolhido nas licitações de transição durante a vigência do contrato; é indispensável conferir o edital e os instrumentos antes de aplicar automaticamente as regras de prorrogação da nova lei. Se confirmado o regime da Lei 8.666/1993, seus arts. 57 e 61 disciplinam, respectivamente, a duração/prorrogação justificada dos contratos e a publicação resumida dos aditamentos; os arts. 67 e 73 tratam do acompanhamento e recebimento. Não se conclui ausência de cobertura contratual apenas pelo cadastro incompleto.",
+        "A doutrina de Alexandre Mazza (Manual de Direito Administrativo, 13ª ed., SaraivaJur, 2023, capítulo extra sobre a nova lei de licitações, seção sobre as linhas de defesa) explica o papel complementar da gestão, fiscalização e controle. O Acórdão 2250/2013-TCU-Plenário, reproduzido no manual oficial do TCU, seção 6.1.7, recomendou documentar o aceite de produtos e serviços complexos com descrição dos requisitos satisfeitos e do valor a pagar. É orientação do regime anterior, não julgamento deste Município. Os arts. 62 e 63 da Lei 4.320/1964 condicionam o pagamento à regular liquidação e à comprovação do direito do credor. O cidadão precisa conseguir ligar a consultoria mensal, seus relatórios ou atividades comprovadas e o aceite correspondente. A existência de notas e liquidações não prova por si toda a execução; uma inconsistência cadastral tampouco demonstra dano, dolo ou fraude. Se houver prova de pagamento sem entrega, correção, ressarcimento ou sanção dependem da apuração individualizada, do regime contratual aplicável e do devido processo."
       ]
     },
     "quadros_dados": [
@@ -2675,6 +2789,27 @@
         "legenda": "O item 11.2 condiciona o pagamento ao atesto; conferir o texto integral.",
         "url": "https://intellgest-sigl-media.s3.amazonaws.com/media/arquivos/licitacoes/anexo-i-projeto-basico_wJqFYnB.pdf#page=8",
         "apos": 50
+      },
+      {
+        "img": "/img/recortes/alencar-amplius-20261230/alencar-produtos.webp",
+        "doc": "Projeto básico 10.16.2025.01, p. 2 (recorte)",
+        "legenda": "Item 3.1: seis produtos previstos, separados por LAI e governo digital.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/12/arquivos/2#page=2",
+        "apos": 54
+      },
+      {
+        "img": "/img/recortes/alencar-amplius-20261230/alencar-aceite.webp",
+        "doc": "Projeto básico 10.16.2025.01, p. 3 (recorte)",
+        "legenda": "Recebimento definitivo precede a regular liquidação e o pagamento por item.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2025/12/arquivos/2#page=3",
+        "apos": 57
+      },
+      {
+        "img": "/img/recortes/alencar-amplius-20261230/amplius-cadastro-empenhos.webp",
+        "doc": "Câmara e SIM/TCE-CE — síntese de campos selecionados",
+        "legenda": "Cadastro informa zero aditivos; os históricos de empenhos mencionam terceiro e quarto. Conferir os registros originais.",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=empenhos&credor=AMPLIUS&export_parts=1&format=json",
+        "apos": 58
       }
     ]
   },
