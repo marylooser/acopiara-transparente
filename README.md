@@ -16,6 +16,14 @@ Cada caso e notícia tem um endereço próprio com título, nome do portal, desc
 
 `assets/reading-motion.js` aplica entradas de leitura, barras de gráficos e contagem progressiva de valores. A preferência de movimento reduzido e a navegação por teclado finalizam ou dispensam esses efeitos.
 
+## Google Notícias e outros serviços de notícias
+
+`npm run atualizar-previas` também grava o texto de cada publicação no HTML, os dados `NewsArticle`, as páginas `/noticias/`, `/casos/`, `/sobre/` e `/editorial/`, `robots.txt`, `sitemap.xml`, `sitemap-noticias.xml` e `feed.xml`. A assinatura é institucional: Redação Acopiara Transparente. A data de publicação vem de `data/historico-publicacoes.json`, que precisa ter registro para toda matéria nova.
+
+O resumo usa a linha fina quando ela tem de 90 a 200 caracteres. Fora dessa faixa, escreva um resumo em `data/resumos-busca.json`, com a chave `caso/id` ou `noticia/id` e somente fatos já presentes na publicação. As imagens 16:9, 4:3 e 1:1 saem de `scripts/gerar-imagens-busca.py`, a partir das ilustrações do catálogo.
+
+A automação `.github/workflows/servicos-de-noticias.yml` executa os dois geradores a cada publicação e uma vez por dia.
+
 ## Audiência: Stats4U
 
 O serviço ativo é Stats4U. O código público do contador fica em `data/services.json` e `contador.html`. O endereço de administração e o acesso aos relatórios privados são credenciais e não pertencem aos arquivos publicados.
