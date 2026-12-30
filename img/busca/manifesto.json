@@ -1,0 +1,514 @@
+{
+ "img/cenas/administracao.jpg": {
+  "sha256": "2444d2c1df1545c309f048b67aa988097309487288d9a787d94cc3750c1da37e",
+  "arquivos": {
+   "16x9": "img/busca/cenas-administracao-16x9.jpg",
+   "4x3": "img/busca/cenas-administracao-4x3.jpg",
+   "1x1": "img/busca/cenas-administracao-1x1.jpg"
+  }
+ },
+ "img/cenas/cultura.jpg": {
+  "sha256": "846918de0e0bd301e71f9d8736bc213b921ac6aaf6e5d038837c05a8d0b6d39a",
+  "arquivos": {
+   "16x9": "img/busca/cenas-cultura-16x9.jpg",
+   "4x3": "img/busca/cenas-cultura-4x3.jpg",
+   "1x1": "img/busca/cenas-cultura-1x1.jpg"
+  }
+ },
+ "img/cenas/direitos.jpg": {
+  "sha256": "c1d1697e5641b8b50cfb491ed1047b2ea9cc364204136e7f2934f9416abe1c43",
+  "arquivos": {
+   "16x9": "img/busca/cenas-direitos-16x9.jpg",
+   "4x3": "img/busca/cenas-direitos-4x3.jpg",
+   "1x1": "img/busca/cenas-direitos-1x1.jpg"
+  }
+ },
+ "img/cenas/educacao.jpg": {
+  "sha256": "5eae45abb7115fbdc6a704f22049b277b44c17482aa6f6919161a8e132ab4a56",
+  "arquivos": {
+   "16x9": "img/busca/cenas-educacao-16x9.jpg",
+   "4x3": "img/busca/cenas-educacao-4x3.jpg",
+   "1x1": "img/busca/cenas-educacao-1x1.jpg"
+  }
+ },
+ "img/cenas/familia.jpg": {
+  "sha256": "377e74550ae96ec5bd4fd56ba9cb4f3510cd0ba83957d2a141029023bd1d2ea0",
+  "arquivos": {
+   "16x9": "img/busca/cenas-familia-16x9.jpg",
+   "4x3": "img/busca/cenas-familia-4x3.jpg",
+   "1x1": "img/busca/cenas-familia-1x1.jpg"
+  }
+ },
+ "img/cenas/habitacao.jpg": {
+  "sha256": "5de3e8cebc92c14343974c438d30cfffd442303fd627e720698d0732f1e2e46d",
+  "arquivos": {
+   "16x9": "img/busca/cenas-habitacao-16x9.jpg",
+   "4x3": "img/busca/cenas-habitacao-4x3.jpg",
+   "1x1": "img/busca/cenas-habitacao-1x1.jpg"
+  }
+ },
+ "img/cenas/jornadas.jpg": {
+  "sha256": "bb18aba75a50dc29c04eeea35f7c550bb488b561101f2c8438606dbd924b0da7",
+  "arquivos": {
+   "16x9": "img/busca/cenas-jornadas-16x9.jpg",
+   "4x3": "img/busca/cenas-jornadas-4x3.jpg",
+   "1x1": "img/busca/cenas-jornadas-1x1.jpg"
+  }
+ },
+ "img/cenas/obras.jpg": {
+  "sha256": "459986317cbeadb8ffd0d974082888b1c4203b29b896d219ce2645d553d3d9e9",
+  "arquivos": {
+   "16x9": "img/busca/cenas-obras-16x9.jpg",
+   "4x3": "img/busca/cenas-obras-4x3.jpg",
+   "1x1": "img/busca/cenas-obras-1x1.jpg"
+  }
+ },
+ "img/editorial/area-dinheiro.webp": {
+  "sha256": "f8193b7a8cb1ba186cf6ff5aba0876d890828fde254d986a7e27b9f71ee20207",
+  "arquivos": {
+   "16x9": "img/busca/editorial-area-dinheiro-16x9.jpg",
+   "4x3": "img/busca/editorial-area-dinheiro-4x3.jpg",
+   "1x1": "img/busca/editorial-area-dinheiro-1x1.jpg"
+  }
+ },
+ "img/editorial/area-panorama.webp": {
+  "sha256": "2a95a218ceaea607edb6cd409e2cf8efded009f865afef6d044be7b34875aa2d",
+  "arquivos": {
+   "16x9": "img/busca/editorial-area-panorama-16x9.jpg",
+   "4x3": "img/busca/editorial-area-panorama-4x3.jpg",
+   "1x1": "img/busca/editorial-area-panorama-1x1.jpg"
+  }
+ },
+ "img/editorial/area-saude.webp": {
+  "sha256": "ac8f9e56b92ab7120de82a7d98acc886f67470c90a918ebe174d2d3e8a9f488f",
+  "arquivos": {
+   "16x9": "img/busca/editorial-area-saude-16x9.jpg",
+   "4x3": "img/busca/editorial-area-saude-4x3.jpg",
+   "1x1": "img/busca/editorial-area-saude-1x1.jpg"
+  }
+ },
+ "img/editorial/area-turismo.webp": {
+  "sha256": "c40a09dbed196118d1314402ab8b458915a37d8e746828c8cc8856a9890f8e4c",
+  "arquivos": {
+   "16x9": "img/busca/editorial-area-turismo-16x9.jpg",
+   "4x3": "img/busca/editorial-area-turismo-4x3.jpg",
+   "1x1": "img/busca/editorial-area-turismo-1x1.jpg"
+  }
+ },
+ "img/editorial/assessorias-camara-acopiara-pagamentos-2025-2026.webp": {
+  "sha256": "21fb1062cbe557390c848c982afd09a4b280e7b1c5657f4ef60b52981d26abd2",
+  "arquivos": {
+   "16x9": "img/busca/editorial-assessorias-camara-acopiara-pagamentos-2025-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-assessorias-camara-acopiara-pagamentos-2025-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-assessorias-camara-acopiara-pagamentos-2025-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/camara-apuracao.webp": {
+  "sha256": "b006422b6f31da199ef543d27ae8033d33c2d65029a39b2b284e5d387e64f766",
+  "arquivos": {
+   "16x9": "img/busca/editorial-camara-apuracao-16x9.jpg",
+   "4x3": "img/busca/editorial-camara-apuracao-4x3.jpg",
+   "1x1": "img/busca/editorial-camara-apuracao-1x1.jpg"
+  }
+ },
+ "img/editorial/capa-acopiara.webp": {
+  "sha256": "e06188753d39a813be23b1c1fdc4f099884d716e05e25b462dc9146993d80ea6",
+  "arquivos": {
+   "16x9": "img/busca/editorial-capa-acopiara-16x9.jpg",
+   "4x3": "img/busca/editorial-capa-acopiara-4x3.jpg",
+   "1x1": "img/busca/editorial-capa-acopiara-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-afirmacoes-confrontadas.webp": {
+  "sha256": "364cf040d6f793904c43e6533c24768ae57c9e1785429786114d23ecddbe2b0b",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-afirmacoes-confrontadas-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-afirmacoes-confrontadas-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-afirmacoes-confrontadas-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-agentes-comunitarios-saude.webp": {
+  "sha256": "2b4e56db1526a28b91da2d14c0342d88b7006aa250501899e3903dbd98890905",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-agentes-comunitarios-saude-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-agentes-comunitarios-saude-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-agentes-comunitarios-saude-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-contabilidade-meritus-metodo.webp": {
+  "sha256": "7b98e6a65bdec45ad496b8576abcaf80f3d9efaddfc1757e539f84cfca1259d5",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-contabilidade-meritus-metodo-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-contabilidade-meritus-metodo-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-contabilidade-meritus-metodo-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-creches-pro-infancia.webp": {
+  "sha256": "b0879c70358c25981004d3d1c108ae71b59c9405187ac1a9864b7092d13d5341",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-creches-pro-infancia-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-creches-pro-infancia-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-creches-pro-infancia-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-desacato.webp": {
+  "sha256": "0842c837ecad2add918d5c6abc8ae6eafd78c401877677989c4709842e5b68ef",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-desacato-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-desacato-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-desacato-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-diesel-acima-do-mercado.webp": {
+  "sha256": "83aca077d86b1c53b908029bcabbc1694a0b72d69448eb94f0e741e4395b2a8c",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-diesel-acima-do-mercado-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-diesel-acima-do-mercado-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-diesel-acima-do-mercado-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-dispensas-fracionadas.webp": {
+  "sha256": "9ed8384d4dffc22e2b69cd5fc79c8c682f961b4785d47114eea37b997f0ebf2c",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-dispensas-fracionadas-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-dispensas-fracionadas-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-dispensas-fracionadas-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-donos-das-clinicas.webp": {
+  "sha256": "d1e908b6222b49c4bf99ec9cd314e08c79c83c6b404f9061c60407c5dc819fb2",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-donos-das-clinicas-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-donos-das-clinicas-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-donos-das-clinicas-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-ex-diretor-concorrencia.webp": {
+  "sha256": "41a529a116a005bb3689267b086135372182f8d7358fd9012d8b5d84f3080f15",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-ex-diretor-concorrencia-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-ex-diretor-concorrencia-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-ex-diretor-concorrencia-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-exames-do-estado.webp": {
+  "sha256": "f739ea78e5946175d5a940b9bd54a12e6e0ea07cab1ed8072af75b0d0f9cfde2",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-exames-do-estado-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-exames-do-estado-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-exames-do-estado-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-familia-no-poder.webp": {
+  "sha256": "2d856b90e74edc3a1c68ba45272f960c295eba34e556474125b0a3c5f9938b62",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-familia-no-poder-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-familia-no-poder-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-familia-no-poder-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-fantasmas-mp-sem-resposta.webp": {
+  "sha256": "cd4c4d4735bc681546496aadf76284252dbbe2816d241d7ac79ba0627e0ea033",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-fantasmas-mp-sem-resposta-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-fantasmas-mp-sem-resposta-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-fantasmas-mp-sem-resposta-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-festeja-2025.webp": {
+  "sha256": "c81d41497d4b52abf89ad79b3d8badfdd25cfbc5792bf55d713530beb1f3e0e2",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-festeja-2025-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-festeja-2025-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-festeja-2025-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-festeja-2026-pop-som.webp": {
+  "sha256": "1cd4a6a70195c9c59704565f95dbbba41f4e330438eeeff86bdb52e2f71fc563",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-festeja-2026-pop-som-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-festeja-2026-pop-som-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-festeja-2026-pop-som-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-jornadas-impossiveis.webp": {
+  "sha256": "21baf53ec25415e3f60bc44b5bcdd84afe918476245fd4a227f360799e7c2c4a",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-jornadas-impossiveis-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-jornadas-impossiveis-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-jornadas-impossiveis-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-limpeza-urbana.webp": {
+  "sha256": "355171dd2b34e5058806aa4f69e47a587d4c7ecbe8cc88501d2ba7a7251fe117",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-limpeza-urbana-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-limpeza-urbana-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-limpeza-urbana-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-material-didatico-multiplus.webp": {
+  "sha256": "cc52065fe049a7190b7dae11bb978d27180eb908e050a224fec4f60b6d569a9a",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-material-didatico-multiplus-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-material-didatico-multiplus-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-material-didatico-multiplus-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-mcmv-40-familias.webp": {
+  "sha256": "db7eaf1438a1a67768ccf4844a9d0631bcdde868a255d718968ef7934fbd708b",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-mcmv-40-familias-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-mcmv-40-familias-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-mcmv-40-familias-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-modo-de-operar.webp": {
+  "sha256": "4c59cda35aeb04cd7128f9ca6cb314da3f03841097591af5015c971e0a1fd4ea",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-modo-de-operar-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-modo-de-operar-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-modo-de-operar-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-outros-fatos.webp": {
+  "sha256": "e5cee90b81a4754a3865b3c66c8addbcc81e55f21c643ceac84e3af538d8f831",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-outros-fatos-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-outros-fatos-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-outros-fatos-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-padroes-processos-judiciais.webp": {
+  "sha256": "e6900b6c60ed7324aede21d1ec37e28f5f0a2d0245bdcf15869cab8c4e3b9d85",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-padroes-processos-judiciais-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-padroes-processos-judiciais-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-padroes-processos-judiciais-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-plantoes-integra-med.webp": {
+  "sha256": "f8c9f40a20e36881cc5341581347a88ca2d958a7bf44d0c15d2366299b1e0545",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-plantoes-integra-med-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-plantoes-integra-med-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-plantoes-integra-med-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-pncp-publicidade.webp": {
+  "sha256": "4e810751dba7d68abdaf797e52ac6ea9862617d7e1244317d052d72e4cf74e72",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-pncp-publicidade-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-pncp-publicidade-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-pncp-publicidade-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-quanto-veio-para-onde-foi.webp": {
+  "sha256": "ab425b2f63b8053323a7ee098f475969216631c28984ab4bd701065f4089d1c0",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-quanto-veio-para-onde-foi-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-quanto-veio-para-onde-foi-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-quanto-veio-para-onde-foi-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-redes-sociais-oficiais.webp": {
+  "sha256": "f96cfe70ac5b837e01b7930a421f867603abeec81f8ddc5ac9108c61a4d801f0",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-redes-sociais-oficiais-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-redes-sociais-oficiais-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-redes-sociais-oficiais-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-servidor-credenciado-veterinaria.webp": {
+  "sha256": "1d86590d1347b4a7b91f899ffba8bafec91f7883482bc7786b66dba986a16cf7",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-servidor-credenciado-veterinaria-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-servidor-credenciado-veterinaria-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-servidor-credenciado-veterinaria-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-so-no-papel.webp": {
+  "sha256": "e1377c439c222d757260204861ba193f2a878065b9d4f4bc23137f57c09f5f30",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-so-no-papel-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-so-no-papel-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-so-no-papel-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-terreno-alugado-duas-vezes.webp": {
+  "sha256": "6b36824202ad837b160e85fa79873985150cda18d169076709b88bd3d931f67d",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-terreno-alugado-duas-vezes-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-terreno-alugado-duas-vezes-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-terreno-alugado-duas-vezes-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-transporte-escolar-aditivos.webp": {
+  "sha256": "82ff25d85dd0b507b4f1629518bbb42018146147246cb6ef6af84ccfd89eef52",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-transporte-escolar-aditivos-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-transporte-escolar-aditivos-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-transporte-escolar-aditivos-1x1.jpg"
+  }
+ },
+ "img/editorial/caso-turismo.webp": {
+  "sha256": "342165f739fd5d3d791ff26b492a28adfc3a871416707ec64dddf0a72766eca2",
+  "arquivos": {
+   "16x9": "img/busca/editorial-caso-turismo-16x9.jpg",
+   "4x3": "img/busca/editorial-caso-turismo-4x3.jpg",
+   "1x1": "img/busca/editorial-caso-turismo-1x1.jpg"
+  }
+ },
+ "img/editorial/cpi/quorum-cpi-claro.webp": {
+  "sha256": "f0b7090c07e706251fb48a1864664e76adfcb2e4c62faedd7292ae4711218d5a",
+  "arquivos": {
+   "16x9": "img/busca/editorial-cpi-quorum-cpi-claro-16x9.jpg",
+   "4x3": "img/busca/editorial-cpi-quorum-cpi-claro-4x3.jpg",
+   "1x1": "img/busca/editorial-cpi-quorum-cpi-claro-1x1.jpg"
+  }
+ },
+ "img/editorial/dispensas-camara-acopiara-fracionamento-2025-2026.webp": {
+  "sha256": "048e4c2275bf6263489eec5d544c3552c2d8e1633223f109e2331ed81658b241",
+  "arquivos": {
+   "16x9": "img/busca/editorial-dispensas-camara-acopiara-fracionamento-2025-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-dispensas-camara-acopiara-fracionamento-2025-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-dispensas-camara-acopiara-fracionamento-2025-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/fracionamento-dispensas-camara-acopiara.webp": {
+  "sha256": "b8cb132739d3a2cf82bea99f9993c540fef36e0eeca0edb11ecbd52a99f76073",
+  "arquivos": {
+   "16x9": "img/busca/editorial-fracionamento-dispensas-camara-acopiara-16x9.jpg",
+   "4x3": "img/busca/editorial-fracionamento-dispensas-camara-acopiara-4x3.jpg",
+   "1x1": "img/busca/editorial-fracionamento-dispensas-camara-acopiara-1x1.jpg"
+  }
+ },
+ "img/editorial/imperius-camara-acopiara-contratos-planejamento-2026.webp": {
+  "sha256": "66e9ffc07e1e55a64ed4201a7194dead7f5031885813218469177bf5725903c8",
+  "arquivos": {
+   "16x9": "img/busca/editorial-imperius-camara-acopiara-contratos-planejamento-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-imperius-camara-acopiara-contratos-planejamento-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-imperius-camara-acopiara-contratos-planejamento-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/livros/livros-camara-claro.webp": {
+  "sha256": "52d9cd0b0c714876dc38d9761750522d10fa27b9071b3c4f8cf8e7bac640ef3b",
+  "arquivos": {
+   "16x9": "img/busca/editorial-livros-livros-camara-claro-16x9.jpg",
+   "4x3": "img/busca/editorial-livros-livros-camara-claro-4x3.jpg",
+   "1x1": "img/busca/editorial-livros-livros-camara-claro-1x1.jpg"
+  }
+ },
+ "img/editorial/natal-acopiara-2026.webp": {
+  "sha256": "ff388df9d37c4f78283e9ff800d78680f47d330398d7923a6ce9436d80283237",
+  "arquivos": {
+   "16x9": "img/busca/editorial-natal-acopiara-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-natal-acopiara-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-natal-acopiara-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-agora-tem-especialistas-2026.webp": {
+  "sha256": "2e8cddb177bf7c53ec7bb4bd205f1a9d53ddd7e06436b809c6e811a1ac6cbb2b",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-agora-tem-especialistas-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-agora-tem-especialistas-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-agora-tem-especialistas-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-diesel-acima-da-bomba.webp": {
+  "sha256": "780263bdedf75e394c209a295fa6bd33e65b5ae6eaae016dcc1bd7c6781e64e1",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-diesel-acima-da-bomba-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-diesel-acima-da-bomba-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-diesel-acima-da-bomba-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-estado-saude-1-2mi-2026.webp": {
+  "sha256": "7b77c40d00769f533cdfb18bda9f46d432ab4496f9deffa03a4692e7f88de6d6",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-estado-saude-1-2mi-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-estado-saude-1-2mi-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-estado-saude-1-2mi-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-mcmv-agendamento-2026.webp": {
+  "sha256": "2a4d8fbee2a6bd6e3c259625d9e62b0fad88bcdb98bc7ea78e1a79c969804e81",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-mcmv-agendamento-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-mcmv-agendamento-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-mcmv-agendamento-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-mp-anula-selecao-professores-2025.webp": {
+  "sha256": "4869f215bb2e71ff9916c54f05a308d5b7653e21a098551921af3751035b3fb7",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-mp-anula-selecao-professores-2025-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-mp-anula-selecao-professores-2025-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-mp-anula-selecao-professores-2025-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-oncologia-cariri-2026.webp": {
+  "sha256": "fa25f418d0843f97bf89a62af4899b8a5c228b7d80862d8195ec96be5d4731f2",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-oncologia-cariri-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-oncologia-cariri-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-oncologia-cariri-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-repasses-estradas-vicinais-2026.webp": {
+  "sha256": "0e46fdb097ada9b3bee9f3832966c5c6a91f143854b1f3333c9a1c3c163f8941",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-repasses-estradas-vicinais-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-repasses-estradas-vicinais-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-repasses-estradas-vicinais-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-servidores-efetivos-folha-acopiara-2025-2026.webp": {
+  "sha256": "743031d8716591ac30b0bae9e64e61d249402c1a674f477f80943dfb89aedd5d",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-servidores-efetivos-folha-acopiara-2025-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-servidores-efetivos-folha-acopiara-2025-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-servidores-efetivos-folha-acopiara-2025-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-sessao-camara-mcmv-2026.webp": {
+  "sha256": "15874c95aaa0e19a4d4c65b0d9072bde958de21ac1fe057c423ee64fd6b84221",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-sessao-camara-mcmv-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-sessao-camara-mcmv-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-sessao-camara-mcmv-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/noticia-vice-exonerada-2026.webp": {
+  "sha256": "2e82b40f7a4a56c2c30d59b331dc1f87dcd48dedc2a445519cdbdd757dbc8186",
+  "arquivos": {
+   "16x9": "img/busca/editorial-noticia-vice-exonerada-2026-16x9.jpg",
+   "4x3": "img/busca/editorial-noticia-vice-exonerada-2026-4x3.jpg",
+   "1x1": "img/busca/editorial-noticia-vice-exonerada-2026-1x1.jpg"
+  }
+ },
+ "img/editorial/reforma/dossie-reforma-claro.webp": {
+  "sha256": "47b8322606be9406624d11ba14e4f1f82711beaf3328a7c3c8938a4b524980cd",
+  "arquivos": {
+   "16x9": "img/busca/editorial-reforma-dossie-reforma-claro-16x9.jpg",
+   "4x3": "img/busca/editorial-reforma-dossie-reforma-claro-4x3.jpg",
+   "1x1": "img/busca/editorial-reforma-dossie-reforma-claro-1x1.jpg"
+  }
+ },
+ "img/editorial/reforma/lei-organica-regimento-claro.webp": {
+  "sha256": "b974bcf29b7925ab1859b491fa242b0d709be0d95836b27737cc00f9bc6945a4",
+  "arquivos": {
+   "16x9": "img/busca/editorial-reforma-lei-organica-regimento-claro-16x9.jpg",
+   "4x3": "img/busca/editorial-reforma-lei-organica-regimento-claro-4x3.jpg",
+   "1x1": "img/busca/editorial-reforma-lei-organica-regimento-claro-1x1.jpg"
+  }
+ },
+ "img/editorial/solenidade/solenidade-camara-claro.webp": {
+  "sha256": "81dc359952925348409925895fa7bc0706c820f355ffb6d1d7ad1cb910677419",
+  "arquivos": {
+   "16x9": "img/busca/editorial-solenidade-solenidade-camara-claro-16x9.jpg",
+   "4x3": "img/busca/editorial-solenidade-solenidade-camara-claro-4x3.jpg",
+   "1x1": "img/busca/editorial-solenidade-solenidade-camara-claro-1x1.jpg"
+  }
+ }
+}
