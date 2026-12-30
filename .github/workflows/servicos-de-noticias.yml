@@ -1,0 +1,49 @@
+# Mantém resumos, imagens, mapas do site e feed em dia após cada publicação.
+# A execução diária retira a marcação de notícia das matérias com mais de dois dias.
+name: Serviços de notícias
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'img/editorial/**'
+      - 'img/cenas/**'
+      - 'assets/illustrations.js'
+      - 'index.html'
+      - 'scripts/gerar-*'
+      - '.github/workflows/servicos-de-noticias.yml'
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: servicos-de-noticias
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python3 -m pip install --quiet --user --break-system-packages pillow
+      - run: python3 scripts/gerar-imagens-busca.py
+      - run: node scripts/gerar-previas.mjs
+      - name: Publicar se algo mudou
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A caso noticia casos noticias sobre editorial img/busca sitemap.xml sitemap-noticias.xml feed.xml robots.txt
+          if git diff --cached --quiet; then echo 'Nada mudou.'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Atualiza páginas, mapas do site e feed para serviços de notícias'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # Envios feitos pela automação não disparam sozinhos a publicação do GitHub Pages.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo 'Publicação do Pages não solicitada; conferir nas configurações.'
