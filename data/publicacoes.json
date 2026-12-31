@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "publications": [
     {
       "id": "selecao-educacao-acopiara-entrevistas-2026",
@@ -83,24 +83,24 @@
       "kind": "noticia",
       "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
       "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-alencar-amplius-20261230.pdf",
-      "pages": 31,
-      "bytes": 3262794,
-      "sha256": "17d42be3caadcf296ec5c85b10563947c41996a9d08b62dab9056bd4ec0cda2f",
-      "exported": "2026-12-30",
-      "editionNote": "Edição aprofundada com confronto de objetos LAI e Governo Digital, registros de aditivos e conciliação de despesas Amplius, fontes e análise jurídica."
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-millenium-solutions-20261231.pdf",
+      "pages": 36,
+      "bytes": 3631690,
+      "sha256": "50f6706e286d4de03afdca7ebdce7899463981cdf77be8d0a525fcc1503dc2e5",
+      "exported": "2026-12-31",
+      "editionNote": "Edição aprofundada com conciliação de controle interno, gestão documental, gestão de contratos, transição e comparação separada de cinco instrumentos da Prefeitura."
     },
     {
       "id": "consultorias-camara-acopiara",
       "kind": "caso",
       "title": "Câmara de Acopiara empenhou R$ 1,97 milhão em assessorias. Como verificar as entregas?",
       "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
-      "pdf": "publicacoes/caso-consultorias-camara-acopiara-alencar-amplius-20261230.pdf",
-      "pages": 21,
-      "bytes": 1615749,
-      "sha256": "c9d33dabac09f27013cc3378b1b58672eee1b18c8e067c6c03383085cf94479b",
-      "exported": "2026-12-30",
-      "editionNote": "Edição aprofundada com confronto de objetos LAI e Governo Digital, registros de aditivos e conciliação de despesas Amplius, fontes e análise jurídica."
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-millenium-solutions-20261231.pdf",
+      "pages": 26,
+      "bytes": 1984403,
+      "sha256": "4f12f3f53027cef6afe528c9172262bba98120443986938514d64a290e8ae424",
+      "exported": "2026-12-31",
+      "editionNote": "Edição aprofundada com conciliação de controle interno, gestão documental, gestão de contratos, transição e comparação separada de cinco instrumentos da Prefeitura."
     },
     {
       "id": "assessorias-juridicas-camara-acopiara",
@@ -4565,6 +4565,32 @@
       "exported": "2026-12-27",
       "editionNote": "Edição aprofundada: contratos de governança e LAI, etapas de despesa, falha documental, requisitos de fiscalização, doutrina e precedente do TCU.",
       "archiveNote": "Edição anterior preservada, substituída por revisão documental de 30/12/2026."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Edição anterior — Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-alencar-amplius-20261230.pdf",
+      "pages": 31,
+      "bytes": 3262794,
+      "sha256": "17d42be3caadcf296ec5c85b10563947c41996a9d08b62dab9056bd4ec0cda2f",
+      "exported": "2026-12-30",
+      "editionNote": "Edição aprofundada com confronto de objetos LAI e Governo Digital, registros de aditivos e conciliação de despesas Amplius, fontes e análise jurídica.",
+      "archiveNote": "Edição anterior preservada, substituída por revisão documental de 31/12/2026."
+    },
+    {
+      "id": "consultorias-camara-acopiara",
+      "kind": "caso",
+      "title": "Edição anterior — Câmara de Acopiara empenhou R$ 1,97 milhão em assessorias. Como verificar as entregas?",
+      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-alencar-amplius-20261230.pdf",
+      "pages": 21,
+      "bytes": 1615749,
+      "sha256": "c9d33dabac09f27013cc3378b1b58672eee1b18c8e067c6c03383085cf94479b",
+      "exported": "2026-12-30",
+      "editionNote": "Edição aprofundada com confronto de objetos LAI e Governo Digital, registros de aditivos e conciliação de despesas Amplius, fontes e análise jurídica.",
+      "archiveNote": "Edição anterior preservada, substituída por revisão documental de 31/12/2026."
     }
   ]
 }

@@ -1852,6 +1852,27 @@
           "de": 58,
           "ate": 61,
           "quadros": []
+        },
+        {
+          "id": "millenium-controle-gestao-documental",
+          "titulo": "Controle interno, recursos humanos e gestão documental: três objetos, duas trilhas de despesa",
+          "de": 62,
+          "ate": 65,
+          "quadros": []
+        },
+        {
+          "id": "solutions-execucao-transicao",
+          "titulo": "A transição de gestão custou R$ 58,5 mil: qual relatório foi recebido?",
+          "de": 66,
+          "ate": 70,
+          "quadros": []
+        },
+        {
+          "id": "amplius-executivo-comparador",
+          "titulo": "Comparação separada: a Amplius tem cinco contratos de R$ 112.800 na Prefeitura",
+          "de": 71,
+          "ate": 74,
+          "quadros": []
         }
       ]
     },
@@ -2275,6 +2296,102 @@
       {
         "t": "Consulta da Câmara por Alencar, pagamentos de 2026",
         "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=pagamentos&credor=ALENCAR&export_parts=1&format=json"
+      },
+      {
+        "t": "TCE-CE — tomada de preços dos lotes I e II da Millenium, 2023",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/209386/licit/154325"
+      },
+      {
+        "t": "Câmara — cadastro contrato Millenium (2023)",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/33/resumo/"
+      },
+      {
+        "t": "Câmara — cadastro contrato Millenium (2024)",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/50/resumo/"
+      },
+      {
+        "t": "PNCP — instrumento gestão documental",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/12/arquivos/1"
+      },
+      {
+        "t": "PNCP — primeiro aditivo Millenium",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/12/arquivos/3"
+      },
+      {
+        "t": "PNCP — segundo aditivo Millenium",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/12/arquivos/4"
+      },
+      {
+        "t": "Câmara — pagamentos Millenium 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=pagamentos&format=csv&credor_cpf_cnpj=28184951000187"
+      },
+      {
+        "t": "PNCP — Projeto Básico autêntico da transição, itens 5 e 11",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/15/arquivos/2"
+      },
+      {
+        "t": "Câmara — contrato Solutions transição",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/89/resumo/"
+      },
+      {
+        "t": "Câmara — pagamentos Solutions 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/portal-transparencia-despesas/?tab=pagamentos&exercicio=2026&credor=SOLUTIONS"
+      },
+      {
+        "t": "TCE — inventário 2025",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/259043/licit/182195"
+      },
+      {
+        "t": "Câmara — revisão de inventário 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/licitacoes/d1163f8b-db46-4e82-87f0-45e736e1e556/detalhe/"
+      },
+      {
+        "t": "Prefeitura — homologação CE-003/2026, DOM 3947, p. 2",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/95D8C6AC#page=2"
+      },
+      {
+        "t": "TCE — CE-003/2026, lote IV Amplius",
+        "u": "https://municipios-licitacoes.tce.ce.gov.br/index.php/licitacao/detalhes/proc/266237/licit/185704"
+      },
+      {
+        "t": "PNCP — concorrência CE-003/2026",
+        "u": "https://pncp.gov.br/app/editais/07847379000119/2026/19"
+      },
+      {
+        "t": "Prefeitura — Amplius contrato 20260414007",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?id=3044"
+      },
+      {
+        "t": "Prefeitura — Amplius contrato 20260414008",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?id=3045"
+      },
+      {
+        "t": "Prefeitura — Amplius contrato 20260414009",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?id=3046"
+      },
+      {
+        "t": "Prefeitura — Amplius contrato 20260414010",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?id=3047"
+      },
+      {
+        "t": "Prefeitura — Amplius contrato 20260414011",
+        "u": "https://www.acopiara.ce.gov.br/contratos.php?id=3048"
+      },
+      {
+        "t": "Prefeitura — pagamentos Amplius 2026",
+        "u": "https://www.acopiara.ce.gov.br/lcpagamentos.php?ANO=2026&credor=AMPLIUS"
+      },
+      {
+        "t": "Prefeitura — empenho Educação 14040031, notas de liquidação e pagamentos",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=14040031&org=08&uni=01"
+      },
+      {
+        "t": "TCE — SIM dados abertos",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/"
+      },
+      {
+        "t": "TCU — Modelo de gestão do contrato",
+        "u": "https://licitacoesecontratos.tcu.gov.br/4-3-6-modelo-de-gestao-do-contrato/"
       }
     ],
     "materia": {
@@ -2341,7 +2458,20 @@
         "A auditoria da Amplius, CNPJ 41.824.462/0001-00, mostrou outra dificuldade: o cadastro de contratos exportado em 30/12 identifica dois instrumentos com o número 01.26.01/2023-02, um de 2023 (R$ 84 mil) e outro de 28/02/2024 (R$ 81.600), este com fim de vigência em 28/02/2025; ambos exibem zero aditivos. Entretanto, os históricos oficiais de empenho citam expressamente o terceiro e o quarto aditivos ao mesmo contrato, oriundo de tomada de preços de 2023. O empenho 03030003 de 03/03/2025 registra R$ 97.920 vinculados ao terceiro; o de 05/01/2026, 05010015, R$ 16.320 ao terceiro; e o 02030001 de 02/03/2026, R$ 81.600 ao quarto. Os dois portais confirmam esses registros. Não se pode confundir a contagem zerada no cadastro com inexistência material dos aditamentos.",
         "Os dados de execução fecham a conta sem inflá-la. Em 2025, a Câmara registra os empenhos de R$ 16.320 e R$ 97.920 e a anulação ANU-2025688 de R$ 16.320 em 01/12; saldo líquido de R$ 97.920. Em 2026, os dois empenhos somam R$ 97.920. Em cada exercício, 12 liquidações e 12 pagamentos de R$ 8.160 correspondem a R$ 97.920, perfazendo R$ 195.840 já incluídos no levantamento. O SIM confirma 12 pagamentos em 2025 (R$ 97.920) e 11 até novembro de 2026 (R$ 89.760). O de dezembro de 2026, R$ 8.160, consta da Câmara: liquidação 202612373 de 16/12 e pagamento 22120004 de 22/12, com referência à NF 11. Não há nova despesa para somar.",
         "A divergência exige os instrumentos assinados de prorrogação, suas datas, publicação, eventual reajuste, justificativa de vantagem e atividades efetivamente realizadas. O processo é descrito como tomada de preços, modalidade do regime anterior. A Lei 14.133/2021, art. 191, preserva o regime escolhido nas licitações de transição durante a vigência do contrato; é indispensável conferir o edital e os instrumentos antes de aplicar automaticamente as regras de prorrogação da nova lei. Se confirmado o regime da Lei 8.666/1993, seus arts. 57 e 61 disciplinam, respectivamente, a duração/prorrogação justificada dos contratos e a publicação resumida dos aditamentos; os arts. 67 e 73 tratam do acompanhamento e recebimento. Não se conclui ausência de cobertura contratual apenas pelo cadastro incompleto.",
-        "A doutrina de Alexandre Mazza (Manual de Direito Administrativo, 13ª ed., SaraivaJur, 2023, capítulo extra sobre a nova lei de licitações, seção sobre as linhas de defesa) explica o papel complementar da gestão, fiscalização e controle. O Acórdão 2250/2013-TCU-Plenário, reproduzido no manual oficial do TCU, seção 6.1.7, recomendou documentar o aceite de produtos e serviços complexos com descrição dos requisitos satisfeitos e do valor a pagar. É orientação do regime anterior, não julgamento deste Município. Os arts. 62 e 63 da Lei 4.320/1964 condicionam o pagamento à regular liquidação e à comprovação do direito do credor. O cidadão precisa conseguir ligar a consultoria mensal, seus relatórios ou atividades comprovadas e o aceite correspondente. A existência de notas e liquidações não prova por si toda a execução; uma inconsistência cadastral tampouco demonstra dano, dolo ou fraude. Se houver prova de pagamento sem entrega, correção, ressarcimento ou sanção dependem da apuração individualizada, do regime contratual aplicável e do devido processo."
+        "A doutrina de Alexandre Mazza (Manual de Direito Administrativo, 13ª ed., SaraivaJur, 2023, capítulo extra sobre a nova lei de licitações, seção sobre as linhas de defesa) explica o papel complementar da gestão, fiscalização e controle. O Acórdão 2250/2013-TCU-Plenário, reproduzido no manual oficial do TCU, seção 6.1.7, recomendou documentar o aceite de produtos e serviços complexos com descrição dos requisitos satisfeitos e do valor a pagar. É orientação do regime anterior, não julgamento deste Município. Os arts. 62 e 63 da Lei 4.320/1964 condicionam o pagamento à regular liquidação e à comprovação do direito do credor. O cidadão precisa conseguir ligar a consultoria mensal, seus relatórios ou atividades comprovadas e o aceite correspondente. A existência de notas e liquidações não prova por si toda a execução; uma inconsistência cadastral tampouco demonstra dano, dolo ou fraude. Se houver prova de pagamento sem entrega, correção, ressarcimento ou sanção dependem da apuração individualizada, do regime contratual aplicável e do devido processo.",
+        "A conciliação de 31/12/2026 da Millenium (CNPJ 28.184.951/0001-87) confirma R$ 391.440 líquidos de controle interno e recursos humanos em 2025–2026, já computados no recorte original. São 12 pares anuais de parcelas de R$ 8.050 e R$ 8.260, totalizando R$ 195.720 por exercício. Os pagamentos de 2025 coincidem com o SIM/TCE-CE. Em 2026, o SIM confirma R$ 179.410 até novembro; o Portal da Câmara demonstra R$ 195.720 líquidos no ano, após considerar dois estornos de novembro e seus relançamentos de 3 e 4 de dezembro, mais as duas parcelas de dezembro. Contar o saldo bruto dos relançamentos como novos serviços inflaria a despesa.",
+        "O processo de tomada de preços de 2023, TCE 209386/154325, registra a mesma vencedora nos lotes I e II, cada um de R$ 84 mil. As fichas 33 e 50 da Câmara, para os números 01.26.01/2023-01 e 01.2601/2023-01, por sua vez, descrevem apenas recursos humanos, cada uma com R$ 84 mil, e exibem zero aditivos. O segundo registro termina em fevereiro de 2025. Os históricos dos empenhos identificam o terceiro e o quarto aditivos e descrevem controle interno e recursos humanos. A existência de dois lotes é uma explicação parcial que impede comparar toda a despesa de R$ 195.720 com o valor isolado de R$ 84 mil. Ainda é necessário identificar os instrumentos assinados, o valor e a vigência de cada lote e reajuste, os termos de aceite e as atribuições de cada frente de serviço.",
+        "A mesma pessoa jurídica também recebeu R$ 370 mil pelo tratamento do acervo (expurgo, higienização, acondicionamento e recuperação) no Pregão 10.29.2025-05, contrato 11.21.2025-01. Trata-se de objeto autônomo, não incorporado ao levantamento histórico de assessorias, assim como outras despesas de digitalização. Cinco notas de pagamento no SIM totalizam R$ 145 mil em 2025 (30120001, R$ 70 mil; 30120006, R$ 75 mil, ambas de 30/12) e R$ 225 mil em 2026 (18050001, R$ 45 mil; 18050002, R$ 75 mil; 31080001, R$ 105 mil). O primeiro aditivo, de 20/03/2026, prorrogou o prazo de 22/03 a 20/07; o segundo, de 20/07, de 21/07 a 18/11. O valor global de R$ 370 mil permanece nos dois instrumentos. As etapas financeiras são conciliáveis, mas a identificação das etapas de pagamento não substitui a verificação do acervo tratado, dos arquivos efetivamente entregues, da qualidade e dos termos de recebimento.",
+        "A Lei 14.133/2021, arts. 92, 117 e 140, exige definição do objeto, fiscalização e recebimento; os arts. 62 e 63 da Lei 4.320/1964 distinguem a emissão contábil da comprovação do direito do credor. No contrato de origem de 2023, é preciso conferir o regime de transição (art. 191 da nova lei) antes de aplicar as disposições sobre vigência e alteração. O manual do TCU, seção 4.3.6, orienta a explicitar procedimentos de fiscalização e aceitação. A doutrina já examinada de Alexandre Mazza sobre as linhas de defesa reforça que assessoria não equivale à substituição da fiscalização institucional. O resultado esperado para o cidadão é controle que detecte falhas e documentação utilizável; a mera série de pagamentos não permite medir esses resultados. Não se afirma ausência de serviço nem dano sem apurar a prestação.",
+        "A Solutions Contabilidade (CNPJ 21.276.541/0001-17) recebeu da Câmara R$ 201.600 pela assessoria em gestão de contratos em 2025–2026, divididos em 24 parcelas mensais de R$ 8.400; e R$ 58.500 pelo relatório de transição, pagos em 21/12/2026. O contrato de transição 202610140001, firmado em 14/10/2026 com vigência até 12/01/2027, prevê um serviço, com mapeamento de atividades, identificação de setores essenciais, sistematização de informações e continuidade da gestão. A nota de pagamento 21120009, NF 175, e a liquidação 202612462, ambas de 21/12, identificam o desembolso. O pagamento sucedeu antes do fim da vigência; isso não é, por si só, irregular, desde que o objeto já tivesse sido integralmente entregue e aceito.",
+        "O total da assessoria no recorte original de 23/12 era R$ 251.700; na consulta atual, a nota 23120001 de 23/12/2026, R$ 8.400, NF 131, liquidação 202612265 de 15/12, fecha as 12 mensalidades de 2026. O novo total deste CNPJ nos mesmos objetos é R$ 260.100. A tabela e a planilha global de R$ 2.579.440 permanecem como fotografia histórica de 23/12, e não incluem este acréscimo de R$ 8.400 identificado posteriormente. A reconciliação integral dos outros credores deve preceder uma nova consolidação geral. Separadamente, três pagamentos de 16, 23 e 29/12/2025 (R$ 58 mil, R$ 49 mil, R$ 73 mil) somaram R$ 180 mil em inventário, um objeto excluído do recorte histórico, confirmado no TCE e no portal. A despesa global com esses três objetos da empresa, R$ 440.100, não pode ser confundida com o total de assessorias.",
+        "O contrato de transição remete as condições de pagamento e recebimento ao Projeto Básico da Dispensa 10.06.2026-15. Na consulta à página da licitação, o link identificado como Anexo I - Projeto Básico retornou um extrato de contrato de uma página, não o projeto básico. Isso é uma inconsistência concreta da disponibilização de documentos. O Projeto Básico autêntico, recuperado no PNCP (compra 2026/15, arquivo 2, 11 páginas), resolve a dúvida: itens 5.1.1 e 5.1.2 fixam três meses desde o recebimento da nota de empenho ou contrato, recebimento provisório em até dez dias úteis após prestação e definitivo em até quinze dias úteis após o provisório, mediante termo circunstanciado; itens 11.1 e 11.2 condicionam o pagamento à nota fiscal atestada, após verificar sua correspondência ao serviço efetivamente prestado. Esses documentos de recebimento e o relatório não foram identificados na consulta. Os registros de gestão de contratos remetem ao contrato 04.12.01/2023; o empenho de maio de 2026 diverge entre sufixos -01 no histórico e -2 no campo estruturado. Sem o aditivo assinado, a grafia não resolve qual instrumento estava vigente. A gestão de contratos é um serviço anterior; é preciso demonstrar que o relatório de transição é um produto distinto e se as informações já mantidas no sistema foram aproveitadas, em vez de contratadas novamente sem necessidade.",
+        "Há outro ponto para cotejo: em 18/11/2026, a Câmara homologou a contratação de E. F. de Carvalho por R$ 55 mil para atualização, revisão e validação do inventário patrimonial. Não há duplicidade demonstrada: inventário de 2025 e revisão de 2026 podem ser complementares e até necessários. O dado relevante é a sequência de objetos; confrontar a base do inventário anterior com as novas conferências físicas, conciliações, ajustes e relatórios permitirá distinguir manutenção necessária de retrabalho remunerado. Os instrumentos, valores, notas e pagamentos não identificam sozinhos a autoria e aceitação de cada produto.",
+        "O art. 18 da Lei 14.133 exige planejamento e caracterização da necessidade; os arts. 117, 119 e 140 tratam de fiscalização, correção e recebimento. Os arts. 62 e 63 da Lei 4.320 exigem suporte documental para liquidar. A orientação do TCU no Acórdão 2250/2013-Plenário, sintetizada no manual, seção 6.1.7, sobre aceite documentado de serviços complexos é pertinente como referência, não como julgamento local. A eventual recuperação de valores depende da comprovação de parcelas sem contraprestação, dano, responsabilidade individual e contraditório. A providência imediata que favorece o controle social é disponibilizar o termo correto, o relatório de transição, os registros de uso do sistema e os termos circunstanciados de recebimento, sem expor material legalmente protegido.",
+        "Uma comparação institucional ajuda a avaliar a clareza dos objetos, sem confundir Executivo e Legislativo. Na concorrência CE-003/2026 da Prefeitura, lote IV, a Amplius (mesmo CNPJ 41.824.462/0001-00) foi homologada por R$ 564 mil em 14/04/2026, conforme DOM 3947, p. 2, e TCE 266237/185704. O portal municipal disponibiliza cinco instrumentos, 20260414007 a 20260414011, para Administração e Finanças, Educação, Saúde, Trabalho e Desenvolvimento Social, e Infraestrutura. Cada um indica 12 mensalidades de R$ 9.400, R$ 112.800 de valor global e período de 14/04/2026 a 14/04/2027. A cláusula 2.1 individualiza estudo de caso, diagnóstico e orientação das contratações; a 3.1 condiciona o pagamento à execução, ordem de serviço e documentação atestada. Não são os contratos antigos da Câmara.",
+        "A consulta ao Executivo de 31/12 identifica cinco empenhos de 14/04/2026, 14040030 a 14040034, cada qual de R$ 84.600, total R$ 423 mil. No portal municipal, 32 notas de pagamento de R$ 9.400 somam R$ 300.800: R$ 75.200 para Educação e R$ 56.400 em cada uma das demais quatro secretarias. Os 30 pagamentos até novembro (R$ 282 mil) foram também identificados no SIM/TCE-CE, cruzados com os empenhos por órgão e número; os dois pagamentos de 18/12 da Educação, 18120012 e 18120013, constam do portal municipal, enquanto a consulta de dezembro do SIM não trouxe registros. São identificadores diferentes e históricos que indicam competências de novembro e outubro, respectivamente; o detalhe de liquidação, contudo, lista duas entradas da NF 8 com mesma data e valor. A divergência precisa ser confrontada com as notas efetivas e os atestos. Não é prova de pagamento duplicado. Os R$ 300.800 não integram o levantamento de pagamentos da Câmara.",
+        "A transparência nacional também exige atenção. O PNCP, compra 07847379000119-1-000019/2026, apresenta os itens 16 a 20 relativos às cinco secretarias ainda com situação em andamento e sem resultados por item na consulta, embora DOM e TCE confirmem adjudicação e homologação. Em consulta de contratos publicada entre 14/04 e 15/05, 18 registros vinculados à mesma compra trazem campos de valor inicial, global e parcela iguais a zero e repetem genericamente o objeto de recursos humanos da Administração e Finanças, inclusive quatro dos cinco instrumentos da Amplius. Os PDFs oficiais do Município mostram objetos e valores diferentes. A pesquisa limitada de contratos não identificou o de Saúde, que está disponível no portal local; não constitui prova de que não tenha sido publicado em outra data. É uma discrepância documental, não demonstração de desembolso zero ou contrato fictício.",
+        "Os arts. 91, 94 e 174 da Lei 14.133/2021 tratam da disponibilidade pública dos contratos e da divulgação no PNCP, condição de eficácia nos termos legais. A inconsistência dos metadados compromete a comparação e demanda correção, mas não basta para declarar nulidade: é preciso verificar publicação dos instrumentos completos e datas, a integração do sistema e os requisitos do caso concreto. A concorrência da Prefeitura é distinta da tomada de preços mais antiga da Câmara; a identidade do fornecedor não demonstra que as mesmas atividades tenham sido cobradas duas vezes. O contraste serve para formular perguntas concretas sobre os diagnósticos, orientações, relatórios e seus aceites em cada unidade, preservando as fases e valores separadamente."
       ]
     },
     "quadros_dados": [
@@ -2810,6 +2940,27 @@
         "legenda": "Cadastro informa zero aditivos; os históricos de empenhos mencionam terceiro e quarto. Conferir os registros originais.",
         "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=empenhos&credor=AMPLIUS&export_parts=1&format=json",
         "apos": 58
+      },
+      {
+        "img": "/img/recortes/millenium-solutions-20261231/millenium-aditivo.webp",
+        "doc": "Primeiro aditivo 11.21.2025-01, p. 1",
+        "legenda": "O aditivo prorroga o prazo e repete o valor global original; não é uma nova despesa de R$ 370 mil.",
+        "url": "https://pncp.gov.br/api/pncp/v1/orgaos/06748321000155/contratos/2025/12/arquivos/3",
+        "apos": 64
+      },
+      {
+        "img": "/img/recortes/millenium-solutions-20261231/solutions-transicao.webp",
+        "doc": "Contrato 202610140001, p. 2",
+        "legenda": "O prazo e o valor estão no instrumento; o relatório deve ser confrontado com as regras de recebimento.",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/contratos/89/resumo/",
+        "apos": 66
+      },
+      {
+        "img": "/img/recortes/millenium-solutions-20261231/amplius-executivo.webp",
+        "doc": "Prefeitura, contrato 20260414007, p. 2",
+        "legenda": "O pagamento mensal contratual exige execução e documentos atestados; o instrumento não comprova por si cada entrega.",
+        "url": "https://www.acopiara.ce.gov.br/contratos/3044/20260414007_2026_0000001.PDF#page=2",
+        "apos": 71
       }
     ]
   },

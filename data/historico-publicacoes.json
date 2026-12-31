@@ -1770,8 +1770,8 @@
     },
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
-      "updatedAt": "2026-12-30T08:28:00-03:00",
-      "contentHash": "6b8251b92d8c322a90389919229d710bfc030e91af61c258c50eba0f7406b5d9",
+      "updatedAt": "2026-12-31T08:13:00-03:00",
+      "contentHash": "d3f539a67a6f7d957ec69c7059a99466c559f7778123c6292f9c7e95dc5e80e7",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
@@ -1831,6 +1831,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Confronto de dois itens homologados à Alencar em 2025 com a contratação de LAI de 2026; identificação dos registros de terceiro e quarto aditivos à Amplius e conciliação de 24 pagamentos. Valores agregados preservados; análise legal e lacunas documentais explicitadas."
+          }
+        },
+        {
+          "at": "2026-12-31T08:13:00-03:00",
+          "description": "Conciliação da Millenium e Solutions: separação de objetos, estornos, pagamentos e aditivos, relatório de transição e link do projeto básico inconsistente; comparação documental com cinco contratos e despesas da Amplius na Prefeitura, sem misturar os totais. Registro posterior de R$ 8.400 da Solutions fora da fotografia de 23/12.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Conciliação da Millenium e Solutions: separação de objetos, estornos, pagamentos e aditivos, relatório de transição e link do projeto básico inconsistente; comparação documental com cinco contratos e despesas da Amplius na Prefeitura, sem misturar os totais. Registro posterior de R$ 8.400 da Solutions fora da fotografia de 23/12."
           }
         }
       ]
@@ -2781,8 +2789,8 @@
     },
     "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2026-12-30T08:28:00-03:00",
-      "contentHash": "2b33308ff23f4186af40e88d43f5be9cab687ce44ffce4d03b64d4ae4efd609a",
+      "updatedAt": "2026-12-31T08:13:00-03:00",
+      "contentHash": "48638f596036bd0e461e55f7e1c3aa4cf71c49f184b99663531e30bf32cefc2c",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2838,6 +2846,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Confronto de dois itens homologados à Alencar em 2025 com a contratação de LAI de 2026; identificação dos registros de terceiro e quarto aditivos à Amplius e conciliação de 24 pagamentos. Valores agregados preservados; análise legal e lacunas documentais explicitadas."
+          }
+        },
+        {
+          "at": "2026-12-31T08:13:00-03:00",
+          "description": "Conciliação da Millenium e Solutions: separação de objetos, estornos, pagamentos e aditivos, relatório de transição e link do projeto básico inconsistente; comparação documental com cinco contratos e despesas da Amplius na Prefeitura, sem misturar os totais. Registro posterior de R$ 8.400 da Solutions fora da fotografia de 23/12.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Conciliação da Millenium e Solutions: separação de objetos, estornos, pagamentos e aditivos, relatório de transição e link do projeto básico inconsistente; comparação documental com cinco contratos e despesas da Amplius na Prefeitura, sem misturar os totais. Registro posterior de R$ 8.400 da Solutions fora da fotografia de 23/12."
           }
         }
       ]
