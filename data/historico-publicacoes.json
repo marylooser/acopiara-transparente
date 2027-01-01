@@ -1770,8 +1770,8 @@
     },
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
-      "updatedAt": "2026-12-31T08:13:00-03:00",
-      "contentHash": "d3f539a67a6f7d957ec69c7059a99466c559f7778123c6292f9c7e95dc5e80e7",
+      "updatedAt": "2027-01-01T08:29:00-03:00",
+      "contentHash": "61f3ace4c30bc4f9cbb6334f721b4751d4e4e7b5944cfbe118d0d2baa0ae3bd5",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
@@ -1839,6 +1839,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Conciliação da Millenium e Solutions: separação de objetos, estornos, pagamentos e aditivos, relatório de transição e link do projeto básico inconsistente; comparação documental com cinco contratos e despesas da Amplius na Prefeitura, sem misturar os totais. Registro posterior de R$ 8.400 da Solutions fora da fotografia de 23/12."
+          }
+        },
+        {
+          "at": "2027-01-01T08:29:00-03:00",
+          "description": "Conferência de três fornecedores: o projeto básico e contrato A3 mencionam Itaitinga, três contratos totalizam R$ 153.350 já conciliados, o Código de Ética foi publicado e a política de riscos do Executivo não demonstra execução do Legislativo. Confronto com cronologia PNTP, termos de recebimento e limites vigentes por exercício.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Conferência de três fornecedores: o projeto básico e contrato A3 mencionam Itaitinga, três contratos totalizam R$ 153.350 já conciliados, o Código de Ética foi publicado e a política de riscos do Executivo não demonstra execução do Legislativo. Confronto com cronologia PNTP, termos de recebimento e limites vigentes por exercício."
           }
         }
       ]
@@ -2789,8 +2797,8 @@
     },
     "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2026-12-31T08:13:00-03:00",
-      "contentHash": "48638f596036bd0e461e55f7e1c3aa4cf71c49f184b99663531e30bf32cefc2c",
+      "updatedAt": "2027-01-01T08:29:00-03:00",
+      "contentHash": "7b6fea638f72239faed8b71c625f50b16ce81b3f330f2af7bed9c4ea1776b611",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2854,6 +2862,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Conciliação da Millenium e Solutions: separação de objetos, estornos, pagamentos e aditivos, relatório de transição e link do projeto básico inconsistente; comparação documental com cinco contratos e despesas da Amplius na Prefeitura, sem misturar os totais. Registro posterior de R$ 8.400 da Solutions fora da fotografia de 23/12."
+          }
+        },
+        {
+          "at": "2027-01-01T08:29:00-03:00",
+          "description": "Conferência de três fornecedores: o projeto básico e contrato A3 mencionam Itaitinga, três contratos totalizam R$ 153.350 já conciliados, o Código de Ética foi publicado e a política de riscos do Executivo não demonstra execução do Legislativo. Confronto com cronologia PNTP, termos de recebimento e limites vigentes por exercício.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Conferência de três fornecedores: o projeto básico e contrato A3 mencionam Itaitinga, três contratos totalizam R$ 153.350 já conciliados, o Código de Ética foi publicado e a política de riscos do Executivo não demonstra execução do Legislativo. Confronto com cronologia PNTP, termos de recebimento e limites vigentes por exercício."
           }
         }
       ]
