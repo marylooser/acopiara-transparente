@@ -562,14 +562,14 @@
     {
       "id": "terreno-alugado-duas-vezes",
       "kind": "caso",
-      "title": "Dois aluguéis, mesmo endereço e mesmo dono. Qual área cada secretaria alugou?",
+      "title": "Aluguel do terreno do lixo trocou de secretaria. Qual é o tamanho da área e cadê a licença?",
       "url": "https://acopiaratransparente.com.br/caso/terreno-alugado-duas-vezes/",
-      "pdf": "publicacoes/caso-terreno-alugado-duas-vezes-justificado-20261227.pdf",
-      "pages": 5,
-      "bytes": 170063,
-      "sha256": "914282d303429c4fb9b3289c074f2c557ebb3cc57d3e9a13f5d2e9c0f43ffceb",
-      "exported": "2026-12-27",
-      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+      "pdf": "publicacoes/caso-terreno-alugado-duas-vezes-correcao-20270102.pdf",
+      "pages": 4,
+      "bytes": 167098,
+      "sha256": "4d63dfabcbc581ad39c64371092f550c72a4ec86fd2559e4733b2d696778f1ce",
+      "exported": "2027-01-02",
+      "editionNote": "Edição com correção do título e do texto: os dois aluguéis não foram pagos ao mesmo tempo. Consulte as fontes originais e as atualizações."
     },
     {
       "id": "material-didatico-multiplus",
@@ -4658,6 +4658,19 @@
       "pages": 8,
       "bytes": 440103,
       "sha256": "1ccdd9ff7bc6f845c5145c2ca3d17f1d5540abfbc15c993e18b8c2856d7fd7c3",
+      "exported": "2026-12-27",
+      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações.",
+      "archiveNote": "Edição anterior preservada, substituída pela correção de 02/01/2027."
+    },
+    {
+      "id": "terreno-alugado-duas-vezes",
+      "kind": "caso",
+      "title": "Dois aluguéis, mesmo endereço e mesmo dono. Qual área cada secretaria alugou?",
+      "url": "https://acopiaratransparente.com.br/caso/terreno-alugado-duas-vezes/",
+      "pdf": "publicacoes/caso-terreno-alugado-duas-vezes-justificado-20261227.pdf",
+      "pages": 5,
+      "bytes": 170063,
+      "sha256": "914282d303429c4fb9b3289c074f2c557ebb3cc57d3e9a13f5d2e9c0f43ffceb",
       "exported": "2026-12-27",
       "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações.",
       "archiveNote": "Edição anterior preservada, substituída pela correção de 02/01/2027."

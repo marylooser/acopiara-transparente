@@ -12543,8 +12543,8 @@
   {
     "id": "terreno-alugado-duas-vezes",
     "secao": "6.10",
-    "titulo": "Dois aluguéis, mesmo endereço e mesmo dono. Qual área cada secretaria alugou?",
-    "subtitulo": "O mesmo terreno alugado duas vezes",
+    "titulo": "Aluguel do terreno do lixo trocou de secretaria. Qual é o tamanho da área e cadê a licença?",
+    "subtitulo": "Um terreno, duas secretarias e perguntas sem resposta",
     "area": "Obras e infraestrutura",
     "secretaria": "Secretaria de Infraestrutura e Secretaria do Meio Ambiente",
     "periodo": {
@@ -12555,15 +12555,17 @@
     "valor_rotulo": "primeiro aluguel, por 12 meses, sem licitação",
     "status": "indício a apurar",
     "pessoas": [],
-    "resumo": "Infraestrutura e Meio Ambiente registraram locações com o mesmo proprietário, endereço e finalidade. A coincidência exige confrontar as áreas e os períodos de uso pagos por cada secretaria. Contratos, matrículas e eventuais rescisões devem demonstrar se houve sobreposição de despesa ou contratações distintas.",
+    "resumo": "A Infraestrutura alugou um terreno para depósito temporário de lixo por R$ 15 mil por mês. Em agosto de 2026, encerrou o contrato, e o Meio Ambiente assumiu o aluguel no dia seguinte, com o mesmo dono e o mesmo preço. Não localizamos mês pago em dobro. Nem o estudo da primeira locação nem o novo contrato informam o tamanho da área ou citam licença ambiental.",
     "o_que_aconteceu": [
-      "Em 06/01/2026, a Secretaria de Infraestrutura alugou por inexigibilidade (IN 001/2026), por 12 meses e R$ 180.000,00, um imóvel rural às margens da CE-371, no Sítio Cacimbas, Distrito de Luna, de Luis Ribeiro de Sousa Neto (grafado \"Souza\" no SIM), \"destinado exclusivamente ao depósito temporário e operacional de resíduos sólidos\". Em 30/07/2026, com o primeiro contrato em vigor, a Secretaria do Meio Ambiente autuou a INX 023/2026 para alugar o mesmo imóvel, do mesmo proprietário, para o mesmo fim, por mais R$ 180.000,00; o ato foi publicado no PNCP em 14/09/2026. Foram empenhados R$ 255.000,00 (um dos empenhos parcialmente anulado) e pagos R$ 120.000,00: R$ 105.000,00 pela Infraestrutura e R$ 15.000,00 pelo Meio Ambiente. O empenho da segunda locação (06/08/2026) é 39 dias anterior à publicação no PNCP (14/09/2026), o que deve ser confrontado com a data de assinatura do contrato e da sua divulgação, condição de eficácia (Lei 14.133/2021, art. 94). As autorizações coincidem no locador, na localização, na finalidade, no prazo e no preço. A identidade física da área e os períodos efetivamente sobrepostos devem ser confirmados pelos contratos e pela matrícula, porque a defesa poderá alegar transferência entre secretarias, rescisão do primeiro contrato ou locação de parcelas distintas.",
+      "Em 06/01/2026, a Secretaria de Infraestrutura alugou por inexigibilidade (IN 001/2026), por 12 meses e R$ 180.000,00, um imóvel rural às margens da CE-371, no Sítio Cacimbas, Distrito de Luna, de Luis Ribeiro de Sousa Neto (grafado \"Souza\" no SIM), \"destinado exclusivamente ao depósito temporário e operacional de resíduos sólidos\". Em 30/07/2026, com esse contrato ainda em vigor, a Secretaria do Meio Ambiente abriu a INX 023/2026 para uma locação com o mesmo dono, endereço, finalidade, prazo e preço.",
+      "O contrato da Infraestrutura foi rescindido por acordo em 05/08/2026. O do Meio Ambiente começou em 06/08/2026 e vai até 06/08/2027. O termo de rescisão informa que a Infraestrutura pediu o encerramento, mas não explica o motivo.",
+      "Não localizamos mês pago pelas duas secretarias. A Infraestrutura pagou de janeiro a julho, num total de R$ 105.000,00 segundo os dados do TCE-CE. O portal da Prefeitura mostra R$ 90.000,00, sem a parcela de março. O Meio Ambiente pagou de agosto a novembro, num total de R$ 60.000,00. O segundo contrato foi assinado em 06/08/2026 e só saiu no PNCP 39 dias depois, em 14/09/2026. Ele não informa o tamanho da área nem cita licença ambiental. A lei trata essa divulgação como condição de eficácia do contrato (Lei 14.133/2021, art. 94).",
       "O estudo técnico preliminar da primeira locação não informa a área do imóvel, não menciona licença ambiental, afirma ter consultado o \"Painel de Preços e Comprasnet\" sem citar nenhum valor e discute parcelamento do objeto como se fosse uma compra. O SIM registra, para a segunda locação, o fundamento do art. 75, III, \"a\" (licitação deserta), enquanto o PNCP a trata como inexigibilidade. No mesmo período, o Município paga à DFL a disposição final em aterro licenciado (R$ 1,56 milhão empenhado)."
     ],
     "tabelas": [],
     "por_que_importa": [],
     "o_que_diz_a_lei": "A motivação e a avaliação do imóvel, quando aplicáveis à locação direta, devem constar dos autos. A cobrança de indenização ou devolução exigiria prova de desembolso indevido e seu valor.",
-    "avaliacao": "O Município pode explicar a coincidência mostrando o mapa das áreas, a vigência e o que efetivamente pagou.",
+    "avaliacao": "A suspeita de pagamento em dobro não se confirmou nos registros consultados. O Município ainda precisa mostrar a área, a avaliação do preço, a licença e o motivo da troca.",
     "o_que_falta_explicar": [],
     "datas": [
       {
@@ -12572,13 +12574,36 @@
       },
       {
         "data": "2026-07-30",
-        "evento": "Meio Ambiente autua novo aluguel do mesmo terreno"
+        "evento": "Meio Ambiente abre processo para assumir o aluguel"
+      },
+      {
+        "data": "2026-08-05",
+        "evento": "Rescisão do contrato da Infraestrutura"
+      },
+      {
+        "data": "2026-08-06",
+        "evento": "Início do contrato do Meio Ambiente"
       }
     ],
     "fontes": [
       {
         "titulo": "Anexo 09 (autorizações, estudo técnico e justificativa publicados no PNCP); Anexo 11 (empenhos, quadro C.1; PNCP, quadro E.1).",
         "tipo": "documentos do dossiê"
+      },
+      {
+        "titulo": "Contrato da Infraestrutura (20260160001), portal da Prefeitura",
+        "tipo": "documento oficial",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=2863"
+      },
+      {
+        "titulo": "Termo de rescisão de 05/08/2026, portal da Prefeitura",
+        "tipo": "documento oficial",
+        "url": "https://www.acopiara.ce.gov.br/contratos/2863/recisao_2863.pdf"
+      },
+      {
+        "titulo": "Contrato do Meio Ambiente (202608066002), portal da Prefeitura",
+        "tipo": "documento oficial",
+        "url": "https://www.acopiara.ce.gov.br/contratos.php?id=3405"
       },
       {
         "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
@@ -12596,8 +12621,8 @@
     "na_pratica": [
       {
         "n": "2",
-        "t": "aluguéis do mesmo terreno",
-        "d": "É como pagar duas vezes o aluguel da mesma casa, para duas pessoas da mesma família morarem nela ao mesmo tempo. O dono recebe em dobro; a cidade paga em dobro."
+        "t": "contratos do mesmo terreno",
+        "d": "É como trocar o nome do inquilino no contrato e continuar sem dizer o tamanho da casa. O aluguel segue em R$ 15 mil por mês, e quem paga é a cidade."
       }
     ],
     "cena": null,
@@ -12606,47 +12631,46 @@
       "ex-diretor-concorrencia"
     ],
     "materia": {
-      "intro": "Dois processos descrevem um imóvel rural destinado a resíduos com os mesmos dados de endereço e proprietário. O caso coloca os contratos e as despesas lado a lado para verificar como cada área foi utilizada.",
-      "problema": "O mesmo endereço, proprietário e objeto aparecem em duas locações. A coincidência deve ser confrontada com matrícula, área de uso, vigência, eventual rescisão e pagamentos de cada Secretaria.",
+      "intro": "O aluguel de um terreno para resíduos passou de uma secretaria para outra em agosto de 2026. O caso mostra as datas, os pagamentos e o que os documentos ainda não explicam.",
+      "problema": "Nem o estudo da primeira locação nem o novo contrato informam o tamanho da área ou citam licença ambiental. A troca de secretaria não veio com motivo explicado no termo de rescisão.",
       "direitos": [
         {
           "t": "Proteção ambiental e informação local",
           "d": "O uso do imóvel para resíduos exige identificar área, responsáveis e condições de operação."
         }
       ],
-      "efeitos_coletivos": "Os moradores da região precisam saber onde o lixo fica temporariamente, quem responde pelo local e quais controles evitam que resíduos atinjam vias ou áreas vizinhas. A existência de dois contratos dificulta encontrar o responsável por uma reclamação.",
-      "efeitos_bem_publico": "Cada procedimento registra R$ 180 mil. O exame do patrimônio deve apurar meses pagos por cada Secretaria e comparar o polígono efetivo da área locada. Sobreposição, se comprovada, pode ser medida pelos períodos e parcelas coincidentes.",
+      "efeitos_coletivos": "Os moradores da região precisam saber onde o lixo fica temporariamente, quem responde pelo local e quais controles evitam que resíduos atinjam vias ou áreas vizinhas. Com a troca, a pergunta sobre o responsável passa ao Meio Ambiente.",
+      "efeitos_bem_publico": "Cada contrato prevê R$ 180 mil por 12 meses, mas o primeiro foi encerrado antes do prazo. Os dois valores não devem ser somados como gasto. O que se confere é o preço de R$ 15 mil por mês, a área entregue e a parcela de março, que não aparece no portal da Prefeitura.",
       "consequencias": "A motivação e a avaliação do imóvel, quando aplicáveis à locação direta, devem constar dos autos. A cobrança de indenização ou devolução exigiria prova de desembolso indevido e seu valor.",
       "tomadas": [],
       "cabiveis": [
-        "Pedir contratos, matrículas ou plantas das áreas e eventuais rescisões",
+        "Pedir a planta, a matrícula, a avaliação do aluguel e o pedido de rescisão feito pela Infraestrutura",
         "Cruzar períodos, empenhos, liquidações e ordens bancárias",
         "Obter licenças e identificação do responsável operacional"
       ],
-      "conclusao": "O Município pode explicar a coincidência mostrando o mapa das áreas, a vigência e o que efetivamente pagou.",
+      "conclusao": "A suspeita de pagamento em dobro não se confirmou nos registros consultados. O Município ainda precisa mostrar a área, a avaliação do preço, a licença e o motivo da troca.",
       "leitura_editorial": {
-        "titulo": "Dois registros para um endereço exigem uma resposta verificável",
+        "titulo": "A conta não dobrou, mas a explicação continua faltando",
         "paragrafos": [
-          "O Município pode explicar a coincidência mostrando o mapa das áreas, a vigência e o que efetivamente pagou.",
+          "A suspeita de pagamento em dobro não se confirmou nos registros consultados. O Município ainda precisa mostrar a área, a avaliação do preço, a licença e o motivo da troca.",
           "O caso da limpeza urbana ajuda a identificar a cadeia dos resíduos, desde a rota de coleta até o destino temporário."
         ]
       },
       "impactos_editoriais": {
         "populacao": [
-          "Os moradores da região precisam saber onde o lixo fica temporariamente, quem responde pelo local e quais controles evitam que resíduos atinjam vias ou áreas vizinhas. A existência de dois contratos dificulta encontrar o responsável por uma reclamação.",
+          "Os moradores da região precisam saber onde o lixo fica temporariamente, quem responde pelo local e quais controles evitam que resíduos atinjam vias ou áreas vizinhas. Com a troca, a pergunta sobre o responsável passa ao Meio Ambiente.",
           "O endereço contratual ainda não demonstra perturbação ou dano ambiental. Vistoria e licenças permitem verificar a forma de uso e as condições do local."
         ],
         "patrimonio": [
-          "Cada procedimento registra R$ 180 mil. O exame do patrimônio deve apurar meses pagos por cada Secretaria e comparar o polígono efetivo da área locada. Sobreposição, se comprovada, pode ser medida pelos períodos e parcelas coincidentes.",
-          "Se a segunda locação substituiu a primeira ou utiliza outro espaço, termo de rescisão, mapa e medições devem resolver a dúvida. Essa conferência evita somar contratos como se todo o valor tivesse sido desembolsado."
+          "Cada contrato prevê R$ 180 mil por 12 meses, mas o primeiro foi encerrado antes do prazo. Os dois valores não devem ser somados como gasto. O que se confere é o preço de R$ 15 mil por mês, a área entregue e a parcela de março, que não aparece no portal da Prefeitura."
         ]
       },
-      "responsabilidade": "Infraestrutura e Meio Ambiente aparecem como locatárias em seus respectivos processos. O proprietário é o mesmo cadastrado nos atos. Cada Secretaria precisa apresentar o seu contrato, o fiscal designado e a área entregue.",
-      "leitura_dos_registros": "Compare as descrições e datas nos dois processos e, depois, o que saiu do Tesouro para o proprietário. A identificação rural pode abranger áreas distintas. O ponto decisivo é saber se o mesmo espaço e os mesmos meses foram cobrados duas vezes.",
-      "situacao_das_medidas": "As duas locações constam dos registros consultados. A eventual substituição depende do termo e da conferência de pagamentos de cada Secretaria.",
+      "responsabilidade": "A Infraestrutura foi a locatária até 05/08/2026, e o Meio Ambiente assumiu no dia seguinte. Cada secretaria responde pelo período que pagou, pelo fiscal designado e pela área recebida.",
+      "leitura_dos_registros": "Compare as datas dos dois contratos e o mês de referência de cada pagamento. Nos registros consultados, um aluguel termina quando o outro começa.",
+      "situacao_das_medidas": "O primeiro contrato está rescindido, e o segundo está vigente até 06/08/2027.",
       "destino_recursos": {
-        "previsto": "Os contratos de locação identificam o depósito ou a destinação de resíduos como finalidade e devem pagar pelo uso da área efetivamente disponibilizada no período contratado. O primeiro aluguel foi de R$ 180 mil por 12 meses.",
-        "usos": "As matrículas, a delimitação da área ocupada e os comprovantes de uso mostram se o dinheiro pagou estruturas distintas ou se os dois contratos cobriram parte da mesma área e do mesmo período. Se for comprovado pagamento em duplicidade, é essa parcela que precisa ser apurada para restituição. Recursos municipais que deixem de ser comprometidos podem voltar ao planejamento conforme sua fonte.",
+        "previsto": "Os contratos pagam pelo uso do terreno como depósito temporário de resíduos, a R$ 15 mil por mês.",
+        "usos": "Planta, matrícula, avaliação e licença mostram se o preço corresponde à área entregue.",
         "fontes": [
           {
             "titulo": "Lei 14.133/2021, licitações e contratos administrativos",
@@ -12666,7 +12690,7 @@
     "entenda_regra": {
       "titulo": "Entenda por que isso pode ser errado",
       "paragrafos": [
-        "Cada aluguel público deve corresponder a uma área, uso e preço justificados. Se duas secretarias pagarem pelo mesmo espaço e período sem necessidade ou base válida, o contribuinte pode arcar duas vezes pelo mesmo imóvel. Endereço e proprietário iguais podem corresponder a áreas distintas; contratos e plantas esclarecem."
+        "Cada aluguel público deve corresponder a uma área, um uso e um preço justificados. Sem o tamanho do terreno e a avaliação, o cidadão não consegue saber se R$ 15 mil por mês é um preço justo."
       ]
     }
   },

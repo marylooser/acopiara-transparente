@@ -364,8 +364,8 @@
     },
     "caso/terreno-alugado-duas-vezes": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "7557de7048ef2a85a01cc9dc713325575239acca446fbf80389d0c74561aea41",
+      "updatedAt": "2027-01-02T16:12:41-03:00",
+      "contentHash": "c6c577713ac68c2dda40f80d1da155bc326fc81e40bc85ff50f4149bddb6abd0",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -390,6 +390,14 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2027-01-02T16:12:41-03:00",
+          "description": "Corrige o título e o texto: os dois aluguéis não foram pagos ao mesmo tempo.",
+          "nota": {
+            "tipo": "correcao",
+            "texto": "Corrigimos o título e o texto deste caso. A publicação sugeria que duas secretarias poderiam pagar o mesmo aluguel ao mesmo tempo e comparava a situação a um aluguel em dobro. O contrato da Infraestrutura foi rescindido em 05/08/2026, e o do Meio Ambiente começou no dia seguinte. Não localizamos mês pago pelas duas. Seguem sem resposta o tamanho da área, a licença ambiental e o motivo da troca."
+          }
         }
       ]
     },
