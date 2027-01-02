@@ -5,9 +5,20 @@
 <link>https://acopiaratransparente.com.br/</link>
 <description>Casos, valores e documentos públicos sobre a gestão de Acopiara (CE), explicados para todo mundo.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 02 Jan 2027 15:55:01 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 18:57:47 GMT</lastBuildDate>
 <atom:link href="https://acopiaratransparente.com.br/feed.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://acopiaratransparente.com.br/img/social-avatar-1024.png</url><title>Acopiara Transparente</title><link>https://acopiaratransparente.com.br/</link></image>
+<item>
+<title>Acopiara já pagou R$ 81,7 mil para equipar a Casa do Autista. Quando começa o atendimento?</title>
+<link>https://acopiaratransparente.com.br/noticia/casa-do-autista-acopiara-pagamentos-2026/</link>
+<guid isPermaLink="true">https://acopiaratransparente.com.br/noticia/casa-do-autista-acopiara-pagamentos-2026/</guid>
+<pubDate>Sat, 02 Jan 2027 18:57:47 GMT</pubDate>
+<dc:creator>Redação Acopiara Transparente</dc:creator>
+<category>Saúde</category>
+<description>O contrato de equipamentos foi pago em três parcelas. A previsão divulgada na Câmara era abrir no início de 2027.</description>
+<enclosure url="https://acopiaratransparente.com.br/img/busca/editorial-area-saude-16x9.jpg" length="131480" type="image/jpeg"/>
+<media:content url="https://acopiaratransparente.com.br/img/busca/editorial-area-saude-16x9.jpg" medium="image" type="image/jpeg" width="1200" height="675"><media:description>Hospital Municipal Padre Crisares Sampaio Couto, em Acopiara</media:description></media:content>
+</item>
 <item>
 <title>Após alerta do MP sobre entrevistas, Acopiara contrata por R$ 54,5 mil nova seleção da Educação. O que mudou?</title>
 <link>https://acopiaratransparente.com.br/noticia/selecao-educacao-acopiara-entrevistas-2026/</link>
@@ -326,17 +337,6 @@
 <description>44 pagamentos a 11 pessoas foram localizados. Em 2026, até novembro, a despesa já superava a de todo 2025.</description>
 <enclosure url="https://acopiaratransparente.com.br/img/busca/editorial-caso-turismo-16x9.jpg" length="163645" type="image/jpeg"/>
 <media:content url="https://acopiaratransparente.com.br/img/busca/editorial-caso-turismo-16x9.jpg" medium="image" type="image/jpeg" width="1200" height="675"><media:description>Polo de Lazer de Acopiara e caderno de planejamento turístico</media:description></media:content>
-</item>
-<item>
-<title>Ata de R$ 28,3 milhões para eficiência energética: registros não demonstram quanto Acopiara economizará</title>
-<link>https://acopiaratransparente.com.br/noticia/eficiencia-energetica-ata-r2a-2026/</link>
-<guid isPermaLink="true">https://acopiaratransparente.com.br/noticia/eficiencia-energetica-ata-r2a-2026/</guid>
-<pubDate>Thu, 03 Dec 2026 03:00:00 GMT</pubDate>
-<dc:creator>Redação Acopiara Transparente</dc:creator>
-<category>Obras e infraestrutura</category>
-<description>A R2A Construções venceu o lote único. A ata prevê serviços de geração distribuída e redução de consumo; a economia efetiva e os contratos derivados precisam ser demonstrados.</description>
-<enclosure url="https://acopiaratransparente.com.br/img/busca/editorial-capa-acopiara-16x9.jpg" length="72349" type="image/jpeg"/>
-<media:content url="https://acopiaratransparente.com.br/img/busca/editorial-capa-acopiara-16x9.jpg" medium="image" type="image/jpeg" width="1200" height="675"><media:description>Ilustração editorial do Arco da Santa na entrada de Acopiara</media:description></media:content>
 </item>
 </channel>
 </rss>

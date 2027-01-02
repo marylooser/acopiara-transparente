@@ -2,6 +2,17 @@
   "updated": "2027-01-02",
   "publications": [
     {
+      "id": "casa-do-autista-acopiara-pagamentos-2026",
+      "kind": "noticia",
+      "title": "Acopiara já pagou R$ 81,7 mil para equipar a Casa do Autista. Quando começa o atendimento?",
+      "url": "https://acopiaratransparente.com.br/noticia/casa-do-autista-acopiara-pagamentos-2026/",
+      "pdf": "publicacoes/noticia-casa-do-autista-acopiara-pagamentos-2026-20270102.pdf",
+      "pages": 6,
+      "bytes": 3329392,
+      "sha256": "9be2b5ca00c8aa315834a0cfb03bf633c612303c2d51f91072aca0b0c47df486",
+      "exported": "2027-01-02"
+    },
+    {
       "id": "selecao-educacao-acopiara-entrevistas-2026",
       "kind": "noticia",
       "title": "Após alerta do MP sobre entrevistas, Acopiara contrata por R$ 54,5 mil nova seleção da Educação. O que mudou?",
@@ -1137,24 +1148,22 @@
       "kind": "noticia",
       "title": "Câmara aumenta salários de assessores em 50%; acréscimo pode superar R$ 500 mil anuais com 39 cargos",
       "url": "https://acopiaratransparente.com.br/noticia/aumento-assessores-camara-acopiara-2027/",
-      "pdf": "publicacoes/noticia-aumento-assessores-camara-acopiara-2027-justificado-20261227.pdf",
+      "pdf": "publicacoes/noticia-aumento-assessores-camara-acopiara-2027-20270102.pdf",
       "pages": 12,
-      "bytes": 1227050,
-      "sha256": "99df6f3014b4b6bbecc6d6549012ef09c8bafcbe790aacdfd1d513319cb8d6eb",
-      "exported": "2026-12-27",
-      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+      "bytes": 4028112,
+      "sha256": "04d09cedc3e157f9d2d929353dd518eddefaffb86ee95bf9ac280767b5ecfa5b",
+      "exported": "2027-01-02"
     },
     {
       "id": "eleicao-mesa-camara-acopiara-2027-2028",
       "kind": "noticia",
       "title": "Câmara mudou regra da eleição da Mesa e, oito dias depois, elegeu Maninho em chapa única",
       "url": "https://acopiaratransparente.com.br/noticia/eleicao-mesa-camara-acopiara-2027-2028/",
-      "pdf": "publicacoes/noticia-eleicao-mesa-camara-acopiara-2027-2028-justificado-20261227.pdf",
+      "pdf": "publicacoes/noticia-eleicao-mesa-camara-acopiara-2027-2028-20270102.pdf",
       "pages": 8,
-      "bytes": 503004,
-      "sha256": "3cd22d14e09ea21f678cb039d427a02a16ba155d7925d33df4db56dfe7346b89",
-      "exported": "2026-12-27",
-      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+      "bytes": 1979763,
+      "sha256": "bc47e9e60b1c0c0ebacd6ef428bfeeda6f5389b1e26a208c6143c34576d4e537",
+      "exported": "2027-01-02"
     },
     {
       "id": "diarias-camara-acopiara",

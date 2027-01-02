@@ -2,6 +2,17 @@
   "timezone": "America/Fortaleza",
   "basis": "Registro corresponde à primeira versão preservada no histórico verificável do portal; pode ser posterior à elaboração do dossiê. Datas de notícias e atos citados são informadas separadamente.",
   "entries": {
+    "noticia/casa-do-autista-acopiara-pagamentos-2026": {
+      "registeredAt": "2027-01-02T15:57:47-03:00",
+      "updatedAt": "2027-01-02T15:57:47-03:00",
+      "contentHash": "12a955973504eafe3375dd65637ecc121352a868c5fadab106702fb0bc09a40a",
+      "events": [
+        {
+          "at": "2027-01-02T15:57:47-03:00",
+          "description": "Primeira publicação com o empenho, os pagamentos e o registro da previsão de abertura na Câmara."
+        }
+      ]
+    },
     "caso/mcmv-40-familias": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
       "updatedAt": "2026-12-13T17:05:30-03:00",
@@ -1463,8 +1474,8 @@
     },
     "noticia/aumento-assessores-camara-acopiara-2027": {
       "registeredAt": "2026-11-29T12:29:31-03:00",
-      "updatedAt": "2026-12-23T23:52:11-03:00",
-      "contentHash": "d37191539417b2a30191d2acb363c720507e06839519e0d469ced79d85b004b2",
+      "updatedAt": "2027-01-02T15:57:47-03:00",
+      "contentHash": "cc872f28110c6c64ea6d4df52f62f29cec554a7b4385d645dcb3fa133ba16983",
       "events": [
         {
           "at": "2026-11-29T12:29:31-03:00",
@@ -1481,13 +1492,21 @@
         {
           "at": "2026-12-23T23:52:11-03:00",
           "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Câmara de Acopiara dá 50% de aumento a assessores. A conta passa de meio milhão por ano com 39 cargos; título atual: Câmara aumenta salários de assessores em 50%; acréscimo pode superar R$ 500 mil anuais com 39 cargos."
+        },
+        {
+          "at": "2027-01-02T15:57:47-03:00",
+          "description": "A Portaria 021/2026 registra 60 exonerações de cargos em comissão, 41 de assessor parlamentar. A projeção segue condicionada à ocupação dos cargos.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "A Portaria 021/2026 registra 60 exonerações de cargos em comissão, 41 de assessor parlamentar. A projeção segue condicionada à ocupação dos cargos."
+          }
         }
       ]
     },
     "noticia/eleicao-mesa-camara-acopiara-2027-2028": {
       "registeredAt": "2026-11-29T13:35:39-03:00",
-      "updatedAt": "2026-12-23T23:52:11-03:00",
-      "contentHash": "e38b6f030f3ff53a462d8911cb416c352ac586d56c5833eb88400dc2ab71f470",
+      "updatedAt": "2027-01-02T15:57:47-03:00",
+      "contentHash": "7a1cd1106531d4e20ee8c6403d74b65fa34295fb29941e1df2a3cfff42341742",
       "events": [
         {
           "at": "2026-11-29T13:35:39-03:00",
@@ -1500,6 +1519,14 @@
         {
           "at": "2026-12-23T23:52:11-03:00",
           "description": "Revisão editorial exclusivamente da manchete. Endereço, corpo, fontes e documentos preservados. Título anterior: Câmara de Acopiara mudou a regra. Oito dias depois, Maninho foi eleito presidente; título atual: Câmara mudou regra da eleição da Mesa e, oito dias depois, elegeu Maninho em chapa única."
+        },
+        {
+          "at": "2027-01-02T15:57:47-03:00",
+          "description": "A Portaria 020/2026 distingue a posse automática de 1º de janeiro da cerimônia convocada para 5 de janeiro, às 8h.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "A Portaria 020/2026 distingue a posse automática de 1º de janeiro da cerimônia convocada para 5 de janeiro, às 8h."
+          }
         }
       ]
     },

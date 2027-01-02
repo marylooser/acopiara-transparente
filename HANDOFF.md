@@ -1,5 +1,11 @@
 # Handoff da publicação da Câmara de Acopiara
 
+## Cobertura da virada de 2026 para 2027
+
+- Consulta de 2/01. Nenhuma sessão municipal de 29/12 localizada. A Portaria 020/2026 distingue a posse automática de 1º/01 da solenidade de 5/01 às 8h. A Portaria 021 registra 60 exonerações, 41 na assessoria parlamentar. Foram atualizadas as notícias da Mesa e do reajuste, com documentos e PDFs. As quantidades da portaria e da folha de setembro/outubro têm recortes diferentes. O impacto efetivo depende das nomeações e da folha de janeiro.
+- Publica notícia e CSV da Casa do Autista. Os três pagamentos do empenho 05050001 totalizam R$ 81.697,85 na Prefeitura. O SIM confirma R$ 37.399,68 em setembro e R$ 4.732,27 em novembro. A terceira nota, de R$ 39.565,90, consta no Município em dezembro. Equipamentos, equipe e atendimento requerem comprovação própria. O contrato e a sessão solene de 14/12 aparecem em recortes.
+- Conciliação dos indicadores: 51 casos, 45 notícias e 15 processos. O quadro financeiro tem 897 empenhos de 18 casos, até 30/09/2026. O dinheiro já inclui a parcela de setembro da Casa do Autista no seu recorte. A notícia cobre as notas até dezembro. A base consolidada segue o recorte publicado e não soma novamente o empenho nem as parcelas.
+
 ## Cobertura de 22 de dezembro de 2026
 
 - Consulta em 23/12. O catálogo e o canal da Câmara não exibiam sessão de 22/12, data posterior ao encerramento do período ordinário previsto no Regimento. Mantidos os registros da última ordinária em 7/12 e da solenidade em 14/12.

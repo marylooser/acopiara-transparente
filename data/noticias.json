@@ -1,5 +1,184 @@
 [
   {
+    "id": "casa-do-autista-acopiara-pagamentos-2026",
+    "data": "2027-01-02",
+    "fonte_data": "2026-12-17",
+    "titulo": "Acopiara já pagou R$ 81,7 mil para equipar a Casa do Autista. Quando começa o atendimento?",
+    "subtitulo": "O contrato de equipamentos foi pago em três parcelas. A previsão divulgada na Câmara era abrir no início de 2027.",
+    "veiculo": "Portal da Transparência de Acopiara, Diário Oficial e TV Câmara",
+    "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=05050001&org=06&uni=02",
+    "cena": "Saúde",
+    "tags": [
+      "Saúde",
+      "Casa do Autista",
+      "Compras públicas",
+      "Câmara Municipal"
+    ],
+    "fato": "A Prefeitura de Acopiara pagou R$ 81.697,85 à Pro Commerce Ltda. para equipar a Casa do Autista. Os três pagamentos do contrato aparecem no portal municipal, o último em 17 de dezembro. Na sessão solene de 14 de dezembro, a primeira-dama falou em abrir a unidade no início de 2027. Até 2 de janeiro, a apuração não localizou data de início do atendimento, endereço divulgado para as famílias ou instruções para agendar.",
+    "agentes": [
+      "Antônia Norma Teclane Marques Lima"
+    ],
+    "orgao_cobrado": "a Secretaria Municipal de Saúde",
+    "perguntas": [
+      "Em qual endereço, a partir de que data e em quais horários as famílias poderão procurar a unidade?",
+      "Quais profissionais estarão em atendimento e como será feito o encaminhamento?",
+      "Qual unidade recebeu os equipamentos e onde estão o ateste, o inventário e a lotação dos bens?"
+    ],
+    "materia": {
+      "intro": "A Prefeitura de Acopiara pagou R$ 81.697,85 à Pro Commerce Ltda. para equipar a Casa do Autista. Os três pagamentos do contrato aparecem no portal municipal, o último em 17 de dezembro. Na sessão solene de 14 de dezembro, a primeira-dama falou em abrir a unidade no início de 2027. Até 2 de janeiro, a apuração não localizou data de início do atendimento, endereço divulgado para as famílias ou instruções para agendar.",
+      "problema": "A lei prevê um serviço que depende de equipamentos, equipe e acesso para as famílias. A Secretaria publicou a compra e registrou o pagamento. Nas fontes consultadas, ainda faltam as orientações necessárias para que uma família saiba onde ir e como conseguir a primeira avaliação.",
+      "fatos_editoriais": [
+        "a) Da lei de 2025 aos pagamentos de 2026",
+        "A Lei 2.243/2025 autorizou um núcleo municipal para atendimento multidisciplinar a crianças e adolescentes autistas e suas famílias. A Lei 2.300/2026 deu ao Núcleo da Família Atípica o nome de Professora Maria de Fátima Silva. Entre os serviços previstos estão fonoaudiologia, psicologia e terapia ocupacional.",
+        "A Secretaria de Saúde licitou a compra em fevereiro de 2026. O Portal Nacional de Contratações Públicas registra estimativa de R$ 115.913,17. Após o pregão, a Secretaria contratou a Pro Commerce Ltda. por R$ 81.697,85 em 29 de abril. Antônia Norma Teclane Marques Lima assinou pela pasta. A lista do edital prevê, entre outros itens, mesas, armários e cadeiras de espera. Para conferir quais itens chegaram e em que quantidade, é necessário o ateste de recebimento de cada nota.",
+        "b) Quanto foi pago e quando",
+        "O empenho 05050001 reservou R$ 81.697,85. A Prefeitura registrou três liquidações entre maio e julho e três pagamentos entre setembro e dezembro, todos no mesmo empenho. Somadas, as notas de pagamento chegam ao valor do contrato. O Tribunal de Contas reproduz as duas primeiras notas. A terceira consta do portal municipal. A consulta ao Tribunal para dezembro retornou sem registros nessa unidade.",
+        "c) O que foi anunciado para as famílias",
+        "Na solenidade de 14 de dezembro, a primeira-dama de Acopiara citou a Casa do Autista entre as iniciativas e falou em abrir no início de 2027, sem apontar um dia. A busca pelos nomes Casa do Autista e Núcleo da Família Atípica não identificou a unidade com esses nomes no cadastro federal consultado. Ela pode constar com outra denominação ou vinculada a um serviço existente. A Secretaria pode indicar o cadastro, confirmar a equipe e divulgar a porta de entrada."
+      ],
+      "destino_recursos": {
+        "previsto": "A compra tinha destinação específica. O contrato aponta a ação orçamentária de manutenção do Núcleo da Família Atípica e prevê fontes de impostos e transferências para Saúde, além de recursos federais do SUS. São R$ 81.697,85 pagos para material permanente, sob o empenho 05050001. A divisão efetiva por fonte deve ser conferida no empenho e nas ordens de pagamento.",
+        "usos": "O material deveria estruturar o serviço de atendimento. Mesas, armários e cadeiras de espera são exemplos do edital. O contrato de equipamentos não cobre a contratação da equipe, e a compra, por si só, não informa quais serviços já estão disponíveis.",
+        "fontes": [
+          {
+            "titulo": "Extrato do contrato, Diário Oficial de 7/05, p. 6",
+            "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/2DC1ED8C#page=6"
+          },
+          {
+            "titulo": "Empenho, liquidações e pagamentos",
+            "url": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=05050001&org=06&uni=02"
+          },
+          {
+            "titulo": "Relação de itens do pregão no PNCP",
+            "url": "https://pncp.gov.br/api/pncp/v1/orgaos/07847379000119/compras/2026/13/itens"
+          }
+        ]
+      },
+      "impactos_editoriais": {
+        "populacao": "Sem orientação oficial, as famílias ainda precisam descobrir por qual unidade pedir avaliação, se é necessário encaminhamento e como a fila vai funcionar. Informação completa evita deslocamento perdido e permite acompanhar o início do serviço.",
+        "patrimonio": "O Município já registrou o pagamento integral do contrato. O ateste por nota e o inventário permitem verificar onde os móveis e equipamentos foram instalados e se estão disponíveis para o atendimento."
+      },
+      "conclusao": "A despesa com equipamentos tem data, credor e valor verificáveis. O próximo marco para as famílias é a divulgação de endereço, data de atendimento, equipe e encaminhamento. A Prefeitura também pode publicar o recebimento dos bens para demonstrar o que foi entregue."
+    },
+    "quadros_dados": [
+      {
+        "titulo": "Os três pagamentos do contrato de equipamentos",
+        "linhas": [
+          [
+            "Data",
+            "Nota",
+            "Valor",
+            "Fonte"
+          ],
+          [
+            "10/09/2026",
+            "10090030",
+            "R$ 37.399,68",
+            "Prefeitura e TCE-CE"
+          ],
+          [
+            "25/11/2026",
+            "25110011",
+            "R$ 4.732,27",
+            "Prefeitura e TCE-CE"
+          ],
+          [
+            "17/12/2026",
+            "17120003",
+            "R$ 39.565,90",
+            "Prefeitura"
+          ],
+          [
+            "Total",
+            "Três notas",
+            "R$ 81.697,85",
+            "Empenho 05050001"
+          ]
+        ]
+      }
+    ],
+    "recortes": [
+      {
+        "img": "/img/recortes/casa-autista-acopiara-contrato-2026.webp",
+        "legenda": "Extrato do contrato para aquisição do material permanente. A dotação faz referência ao Núcleo da Família Atípica.",
+        "doc": "Diário Oficial dos Municípios, edição 3960, p. 6",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/2DC1ED8C#page=6",
+        "apos": 2
+      },
+      {
+        "img": "/img/recortes/casa-autista-sessao-solene-2026-12-14.webp",
+        "legenda": "Na sessão solene de 14 de dezembro, a primeira-dama mencionou que a expectativa era abrir a Casa do Autista no início de 2027.",
+        "doc": "TV Câmara de Acopiara, sessão solene de 14/12/2026, 2h32min06s",
+        "url": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=9123s",
+        "apos": 6
+      }
+    ],
+    "videos": [
+      {
+        "video": "gc3P4Ssxn6w",
+        "data": "14/12/2026",
+        "apos": 6,
+        "inicio": 9123,
+        "fim": 9132,
+        "titulo": "Fala sobre a abertura da Casa do Autista",
+        "tempo": "2:32:03–2:32:12"
+      }
+    ],
+    "casos": [
+      "afirmacoes-confrontadas"
+    ],
+    "documentos": [
+      {
+        "t": "Lei 2.243/2025, autorização do Núcleo da Família Atípica",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/963E9D3B"
+      },
+      {
+        "t": "Lei 2.300/2026, denominação do Núcleo, p. 4",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/EFD2664B#page=4"
+      },
+      {
+        "t": "Pregão PE-005/2026, consulta no PNCP",
+        "u": "https://pncp.gov.br/app/editais/07847379000119/2026/13"
+      },
+      {
+        "t": "Estimativa do pregão, consulta à base do PNCP",
+        "u": "https://pncp.gov.br/api/consulta/v1/orgaos/07847379000119/compras/2026/13"
+      },
+      {
+        "t": "Itens do pregão, consulta à base do PNCP",
+        "u": "https://pncp.gov.br/api/pncp/v1/orgaos/07847379000119/compras/2026/13/itens"
+      },
+      {
+        "t": "Contrato 2026.04.29.01, Diário Oficial, p. 6",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/2DC1ED8C#page=6"
+      },
+      {
+        "t": "Portal da Prefeitura, empenho, liquidações e três pagamentos",
+        "u": "https://www.acopiara.ce.gov.br/lcempenhos.php?exe=2026&emp=05050001&org=06&uni=02"
+      },
+      {
+        "t": "SIM/TCE-CE, pagamentos da Saúde em setembro de 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&codigo_unidade_orcamentaria=02&data_referencia_doc=202609&%24count=1000"
+      },
+      {
+        "t": "SIM/TCE-CE, pagamentos da Saúde em novembro de 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=06&codigo_unidade_orcamentaria=02&data_referencia_doc=202611&%24count=1000"
+      },
+      {
+        "t": "Gravação da sessão solene, a partir de 2h32min03s",
+        "u": "https://www.youtube.com/watch?v=gc3P4Ssxn6w&t=9123s"
+      },
+      {
+        "t": "Ministério da Saúde, cadastro de estabelecimentos de Acopiara, primeira página",
+        "u": "https://apidadosabertos.saude.gov.br/cnes/estabelecimentos?codigo_municipio=230030&limit=20&offset=0"
+      },
+      {
+        "t": "Planilha das notas identificadas, formato CSV",
+        "u": "https://acopiaratransparente.com.br/data/pagamentos-casa-do-autista-acopiara.csv"
+      }
+    ]
+  },
+  {
     "id": "selecao-educacao-acopiara-entrevistas-2026",
     "data": "2026-12-26",
     "titulo": "Após alerta do MP sobre entrevistas, Acopiara contrata por R$ 54,5 mil nova seleção da Educação. O que mudou?",
@@ -12070,6 +12249,7 @@
         "A resolução de 2025 fixou a base de R$ 2.200 para os cargos de assessor parlamentar que criou e estendeu o valor aos cargos criados em 2011 e 2022. A nova resolução alcança esses três grupos de cargos comissionados. O art. 233 do Regimento Interno atribui ao vereador que pediu a nomeação o controle das atividades de seu assessor.",
         "A folha mensal de setembro no portal da Câmara registra 39 matrículas de assessor parlamentar. Para cada matrícula, o bruto registrado era de R$ 2.200 e o líquido, após R$ 173,68 em descontos, era de R$ 2.026,32. O grupo somava R$ 85.800 brutos e R$ 79.026,48 líquidos naquele mês.",
         "No Sistema de Informações Municipais do Tribunal de Contas do Ceará, a conferência da mesma rubrica de R$ 2.200 e das chaves dos vínculos encontrou os mesmos 39 registros em setembro e em outubro. Novembro ficou sem dados no recorte consultado. O novo valor de R$ 3.300 é bruto e a folha de janeiro mostrará quanto foi calculado para cada vínculo.",
+        "Em 31 de dezembro, a Portaria 021/2026 formalizou 60 exonerações de cargos em comissão. A lista contém 41 registros de assessor parlamentar, incluindo duas ocorrências com a grafia do cargo aglutinada ou incorreta. Os 39 vínculos usados na projeção vêm da folha de setembro e outubro, meses anteriores às exonerações. É preciso cruzar a lista com as matrículas de dezembro, os novos atos de nomeação e a folha de janeiro antes de calcular o efeito real do reajuste.",
         "Votaram a favor Charles Moreira, Dannila, Dênis Bastos, Maninho dos Frangos, Marilak Teixeira, Mundoca, Ricardo Costa, Robério Leite, Sheila, Tiago do Umari e Zé Estênio. Jeffim se absteve. A presidente Simone Félix consta como autora no cadastro, presidiu a votação e aparece como “não votou” no relatório. O placar foi de 11 a favor, zero contra e uma abstenção.",
         "A Mesa Diretora assinou a resolução do reajuste. Era composta por Simone Félix, Antônia Rodrigues da Silva Teixeira, Robervaldo Vieira de Freitas e Dannila Pinheiro Nascimento. Para o reajuste, a pauta previa votação única.",
         "A regra original previa a eleição na última sessão ordinária do segundo ano da legislatura. A Resolução 004/2026 abriu a possibilidade de realizar a eleição a partir de 1º de outubro, mediante requerimento da Presidência aprovado pelo plenário por maioria simples. As duas resoluções foram publicadas em 12 de novembro. A 2ª extraordinária, de 18 de novembro, foi transmitida no canal oficial como a sessão de eleição da Mesa para 2027–2028. Na gravação, a presidência da sessão anuncia 12 votos para a chapa União e Compromisso com o Legislativo e a proclama eleita. A nova Mesa terá Maninho dos Frangos na presidência, Simone Félix na vice-presidência, Sheila Diniz na primeira secretaria e Zé Estênio na segunda secretaria.",
@@ -12099,7 +12279,8 @@
       ],
       "cabiveis": [
         "Consultar o processo completo para obter a justificativa, os pareceres, a estimativa fiscal e a declaração de adequação ao orçamento.",
-        "Acompanhar as folhas a partir de janeiro, a lotação por gabinete, as contribuições patronais e a evolução da despesa de pessoal."
+        "Acompanhar as folhas a partir de janeiro, a lotação por gabinete, as contribuições patronais e a evolução da despesa de pessoal.",
+        "Publicar as nomeações e a folha de janeiro de 2027 para permitir a conciliação com as exonerações de 31 de dezembro."
       ],
       "conclusao": "O reajuste e o placar estão documentados. Para a Câmara prestar contas da decisão, falta mostrar a justificativa do valor e a conta que embasou a votação. A partir de janeiro, a folha e os demonstrativos fiscais vão permitir conferir o custo efetivo e o número de cargos alcançados mês a mês.",
       "leitura_editorial": {
@@ -12222,6 +12403,12 @@
         "legenda": "O anexo orçamentário indica R$ 8.127.548,06 para a Câmara Municipal em 2027.",
         "doc": "Diário Oficial dos Municípios · edição 4100 · p. 138",
         "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/192AFC3E#page=138"
+      },
+      {
+        "img": "/img/recortes/camara-acopiara-exoneracoes-portaria-021.webp",
+        "legenda": "A portaria de exoneração entrou em vigor na data da publicação, 31 de dezembro. O ato determina o registro funcional e o pagamento das verbas devidas.",
+        "doc": "Diário Oficial dos Municípios, edição 4125, p. 3",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/45325B4D#page=3"
       }
     ],
     "registros_camara": [
@@ -12345,6 +12532,18 @@
       {
         "t": "Leia também a matéria sobre a eleição da Mesa e os 12 votos proclamados",
         "u": "https://acopiaratransparente.com.br/#/noticia/eleicao-mesa-camara-acopiara-2027-2028"
+      },
+      {
+        "t": "Portaria 021/2026, lista de exonerações de cargos em comissão",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/45325B4D"
+      },
+      {
+        "t": "Diário Oficial 4125, p. 3, vigência da portaria",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/45325B4D#page=3"
+      },
+      {
+        "t": "Convocação da posse solene da nova Mesa para 5/01/2027",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/CF6D26DC"
       }
     ],
     "entenda_regra": {
@@ -12359,11 +12558,11 @@
     "data": "2026-11-29",
     "fonte_data": "2026-11-18",
     "titulo": "Câmara mudou regra da eleição da Mesa e, oito dias depois, elegeu Maninho em chapa única",
-    "subtitulo": "A chapa única teve 12 votos. Simone Félix vai para a vice-presidência, Sheila Diniz para a primeira secretaria e Zé Estênio para a segunda.",
+    "subtitulo": "A chapa única teve 12 votos e a posse automática é de 1º de janeiro. A cerimônia foi convocada para 5 de janeiro, às 8h.",
     "cena": "Administração",
     "veiculo": "Câmara Municipal de Acopiara",
     "url": "https://www.youtube.com/watch?v=0b66_1aUcRk&t=3385s",
-    "fato": "A Câmara de Acopiara elegeu Maninho dos Frangos para presidir o Legislativo no biênio 2027–2028. A sessão extraordinária ocorreu em 18 de novembro de 2026 e a chapa única União e Compromisso com o Legislativo recebeu 12 votos, conforme o resultado proclamado no plenário. A posse está prevista para 1º de janeiro de 2027.",
+    "fato": "A Câmara de Acopiara elegeu Maninho dos Frangos para presidir o Legislativo no biênio 2027–2028. A sessão extraordinária ocorreu em 18 de novembro de 2026 e a chapa única União e Compromisso com o Legislativo recebeu 12 votos, conforme o resultado proclamado no plenário. A Portaria 020/2026, publicada em 31 de dezembro, indica posse automática em 1º de janeiro de 2027 e convoca a solenidade para terça-feira, 5 de janeiro, às 8h, na sede da Câmara.",
     "tags": [
       "Câmara",
       "Mesa Diretora",
@@ -12395,14 +12594,15 @@
       "Em oito dias, o plenário alterou a regra e escolheu a nova direção. Os dois placares de 10 de novembro mostram que os vereadores fizeram escolhas diferentes a depender da matéria. A Câmara pode completar o registro público disponibilizando a documentação que autorizou a antecipação e a ata da eleição de 18 de novembro."
     ],
     "materia": {
-      "intro": "A Câmara de Acopiara elegeu Maninho dos Frangos para presidir o Legislativo no biênio 2027–2028. A sessão extraordinária ocorreu em 18 de novembro de 2026 e a chapa única União e Compromisso com o Legislativo recebeu 12 votos, conforme o resultado proclamado no plenário. A posse está prevista para 1º de janeiro de 2027.",
+      "intro": "A Câmara de Acopiara elegeu Maninho dos Frangos para presidir o Legislativo no biênio 2027–2028. A sessão extraordinária ocorreu em 18 de novembro de 2026 e a chapa única União e Compromisso com o Legislativo recebeu 12 votos, conforme o resultado proclamado no plenário. A Portaria 020/2026, publicada em 31 de dezembro, indica posse automática em 1º de janeiro de 2027 e convoca a solenidade para terça-feira, 5 de janeiro, às 8h, na sede da Câmara.",
       "problema": "A Câmara mudou o calendário que ela própria havia aprovado em setembro. O regimento previa a eleição na última sessão ordinária do segundo ano da legislatura. Em 10 de novembro, o plenário abriu a possibilidade de antecipar a data. A transmissão permite reconstituir a eleição. O requerimento que levou à escolha da data e a ata eleitoral ainda precisam ser disponibilizados para que o público confira todo o procedimento.",
       "fatos_editoriais": [
         "Em 10 de novembro, a 1ª sessão extraordinária aprovou, por nove votos a favor, dois contra e uma abstenção, o Projeto de Resolução 1/2026, de Sheila Diniz. O texto permitiu antecipar a eleição para uma data a partir de 1º de outubro, mediante requerimento da Presidência aprovado por maioria simples.",
         "A mesma sessão aprovou, por 11 votos a favor, zero contra e uma abstenção, o Projeto de Resolução 2/2026, com o reajuste de R$ 2.200 para R$ 3.300 no vencimento-base dos assessores parlamentares. Dannila e Marilak Teixeira votaram a favor do reajuste e contra a mudança na regra da eleição. As duas resoluções foram publicadas em 12 de novembro.",
         "No dia 18, depois do expediente, Simone Félix passou a condução dos trabalhos à vice-presidente Marilak Teixeira. A Secretaria leu o registro da chapa única. A votação foi aberta, por chamada nominal e em ordem alfabética. Durante a chamada para votar, Dannila foi indicada como ausente.",
         "Na proclamação, Marilak anunciou 12 votos para a chapa União e Compromisso com o Legislativo. A composição apresentada na sessão foi Robervaldo Vieira de Freitas, o Maninho dos Frangos, na presidência, Maria Simone Félix Gurgel Vieira na vice-presidência, Sheila Regina Albuquerque Diniz na primeira secretaria e José Estênio Costa na segunda secretaria.",
-        "Após a proclamação, a palavra foi passada aos integrantes da Mesa eleita. Simone Félix falou da despedida da presidência. No encerramento, os quatro cargos da nova Mesa voltaram a ser mencionados. A transmissão é a fonte do resultado. O painel de votações da 2ª extraordinária exibe o registro de uma ata de sessão anterior, e a página de ata da própria extraordinária ainda indicava ausência de publicação na consulta de 29 de novembro."
+        "Após a proclamação, a palavra foi passada aos integrantes da Mesa eleita. Simone Félix falou da despedida da presidência. No encerramento, os quatro cargos da nova Mesa voltaram a ser mencionados. A transmissão é a fonte do resultado. O painel de votações da 2ª extraordinária exibe o registro de uma ata de sessão anterior, e a página de ata da própria extraordinária ainda indicava ausência de publicação na consulta de 29 de novembro.",
+        "A Portaria 020/2026, publicada em 31 de dezembro, indica posse automática em 1º de janeiro de 2027 e convoca a solenidade para terça-feira, 5 de janeiro, às 8h, na sede da Câmara. Em 2 de janeiro, a página da Mesa Diretora ainda exibia Simone Félix na presidência. O termo de posse previsto para o primeiro dia do ano e a cópia da ata da eleição ainda não foram localizados."
       ],
       "direitos": [
         {
@@ -12418,7 +12618,8 @@
       "tomadas": [
         "O plenário aprovou a mudança regimental e o reajuste em 10 de novembro.",
         "As duas resoluções saíram no Diário Oficial em 12 de novembro.",
-        "A Câmara transmitiu a votação e proclamou o resultado em 18 de novembro."
+        "A Câmara transmitiu a votação e proclamou o resultado em 18 de novembro.",
+        "A Portaria 020/2026 confirmou a composição eleita e divulgou a data e o local da cerimônia."
       ],
       "cabiveis": [
         "Conferir o requerimento de antecipação, a íntegra do edital, o protocolo da chapa, a ata assinada e o termo de posse."
@@ -12466,8 +12667,8 @@
       },
       {
         "t": "18 de novembro, a escolha",
-        "d": "A chapa única de Maninho recebeu 12 votos e foi proclamada eleita. A posse da direção está prevista para 1º de janeiro de 2027.",
-        "fonte": "Transmissão oficial, proclamação a partir de 56min25s, e Regimento Interno."
+        "d": "A chapa única de Maninho recebeu 12 votos e foi proclamada eleita. A Portaria 020/2026 distingue a posse automática em 1º de janeiro da cerimônia convocada para 5 de janeiro.",
+        "fonte": "Gravação oficial, a partir de 56min25s, e Portaria 020/2026."
       }
     ],
     "registros_camara": [
@@ -12498,6 +12699,12 @@
         "legenda": "A votação do Projeto de Resolução 1/2026 teve nove votos a favor, dois contra e uma abstenção.",
         "doc": "Câmara de Acopiara · Relatório de votação · p. 1",
         "url": "https://camaraacopiara.ce.gov.br/atividade-legislativa/sessoes/304/resultados/pdf/?tipo=ordem&id=1431"
+      },
+      {
+        "img": "/img/recortes/camara-acopiara-posse-2027-portaria-020.webp",
+        "legenda": "A convocação marca a solenidade de 5 de janeiro e distingue a cerimônia da posse automática de 1º de janeiro.",
+        "doc": "Diário Oficial dos Municípios, edição 4125, p. 2",
+        "url": "https://www.diariomunicipal.com.br/aprece/download/edicao/CF6D26DC#page=2"
       }
     ],
     "documentos": [
@@ -12556,6 +12763,18 @@
       {
         "t": "Leia também a matéria sobre o aumento de 50% dos assessores",
         "u": "https://acopiaratransparente.com.br/#/noticia/aumento-assessores-camara-acopiara-2027"
+      },
+      {
+        "t": "Portaria 020/2026, convocação e posse automática",
+        "u": "https://www.diariomunicipal.com.br/aprece/materia/CF6D26DC"
+      },
+      {
+        "t": "Diário Oficial 4125, p. 2",
+        "u": "https://www.diariomunicipal.com.br/aprece/download/edicao/CF6D26DC#page=2"
+      },
+      {
+        "t": "Página da Mesa Diretora consultada em 2/01/2027",
+        "u": "https://camaraacopiara.ce.gov.br/parlamentares/mesa-diretora/"
       }
     ],
     "entenda_regra": {
