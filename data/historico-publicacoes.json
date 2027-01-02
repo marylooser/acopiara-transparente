@@ -1474,8 +1474,8 @@
     },
     "noticia/aumento-assessores-camara-acopiara-2027": {
       "registeredAt": "2026-11-29T12:29:31-03:00",
-      "updatedAt": "2027-01-02T15:57:47-03:00",
-      "contentHash": "cc872f28110c6c64ea6d4df52f62f29cec554a7b4385d645dcb3fa133ba16983",
+      "updatedAt": "2027-01-02T16:03:37-03:00",
+      "contentHash": "30189bf4fe6550c9f385fda2ac6e80d207e107d621a32dd6b57cf4b31241d848",
       "events": [
         {
           "at": "2026-11-29T12:29:31-03:00",
@@ -1495,10 +1495,18 @@
         },
         {
           "at": "2027-01-02T15:57:47-03:00",
-          "description": "A Portaria 021/2026 registra 60 exonerações de cargos em comissão, 41 de assessor parlamentar. A projeção segue condicionada à ocupação dos cargos.",
+          "description": "A Portaria 021/2026 lista 60 registros de exoneração. A projeção segue condicionada à ocupação dos cargos.",
           "nota": {
             "tipo": "documento",
-            "texto": "A Portaria 021/2026 registra 60 exonerações de cargos em comissão, 41 de assessor parlamentar. A projeção segue condicionada à ocupação dos cargos."
+            "texto": "A Portaria 021/2026 lista 60 registros de exoneração. A projeção segue condicionada à ocupação dos cargos."
+          }
+        },
+        {
+          "at": "2027-01-02T16:03:37-03:00",
+          "description": "A conferência da Portaria 021/2026 identificou 60 registros para 59 nomes. Na assessoria, são 41 registros para 40 nomes, com o nome de um assessor repetido nos incisos XII e LIX.",
+          "nota": {
+            "tipo": "correcao",
+            "texto": "A conferência da Portaria 021/2026 identificou 60 registros para 59 nomes. Na assessoria, são 41 registros para 40 nomes, com o nome de um assessor repetido nos incisos XII e LIX."
           }
         }
       ]
