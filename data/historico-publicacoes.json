@@ -314,8 +314,8 @@
     },
     "caso/servidor-credenciado-veterinaria": {
       "registeredAt": "2026-11-27T11:49:52-03:00",
-      "updatedAt": "2026-11-30T12:52:40-03:00",
-      "contentHash": "25c7e10bae0f202e644618e04f7287669de0fff8fb3abcffe7be00255007acaa",
+      "updatedAt": "2027-01-02T12:55:01-03:00",
+      "contentHash": "edfe8af4565cf49c514955c6f018b69564a9abb78786725bd9cd8b8e56b8fb2c",
       "events": [
         {
           "at": "2026-11-27T11:49:52-03:00",
@@ -340,6 +340,14 @@
         {
           "at": "2026-11-30T12:52:40-03:00",
           "description": "Explica a finalidade do dinheiro, os usos possíveis e a comprovação da entrega, com referências."
+        },
+        {
+          "at": "2027-01-02T12:55:01-03:00",
+          "description": "Corrige o período em que o sócio da clínica aparece na folha de pagamento.",
+          "nota": {
+            "tipo": "correcao",
+            "texto": "Corrigimos o período em que o sócio da clínica aparece na folha da Secretaria do Meio Ambiente. O texto dizia que ele permanecia na folha em outubro de 2026. Ele consta na folha de setembro, mês da contratação da clínica, e não aparece nas folhas de outubro e novembro. A data do desligamento não foi localizada."
+          }
         }
       ]
     },

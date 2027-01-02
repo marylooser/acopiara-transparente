@@ -541,12 +541,12 @@
       "kind": "caso",
       "title": "Temporário do Meio Ambiente abriu clínica. A própria secretaria credenciou a empresa para castrações",
       "url": "https://acopiaratransparente.com.br/caso/servidor-credenciado-veterinaria/",
-      "pdf": "publicacoes/caso-servidor-credenciado-veterinaria-justificado-20261227.pdf",
+      "pdf": "publicacoes/caso-servidor-credenciado-veterinaria-correcao-20270102.pdf",
       "pages": 8,
-      "bytes": 440103,
-      "sha256": "1ccdd9ff7bc6f845c5145c2ca3d17f1d5540abfbc15c993e18b8c2856d7fd7c3",
-      "exported": "2026-12-27",
-      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações."
+      "bytes": 439350,
+      "sha256": "377f7b5e8391a4176ea9f2120fc8245e44125399d9f5228921721bd91b473337",
+      "exported": "2027-01-02",
+      "editionNote": "Edição com correção do período em que o sócio da clínica aparece na folha de pagamento. Consulte as fontes originais e as atualizações."
     },
     {
       "id": "terreno-alugado-duas-vezes",
@@ -4639,6 +4639,19 @@
       "sha256": "680efdfcb8e747d6418e51f2eacbce413db73c952483be6b34262b372e7070a9",
       "exported": "2027-01-01",
       "editionNote": "Edição ampliada com análise documental de A3, Renato e D S, conciliação de execução, cronologia da certificação e limites legais de 2025 a 2027."
+    },
+    {
+      "id": "servidor-credenciado-veterinaria",
+      "kind": "caso",
+      "title": "Temporário do Meio Ambiente abriu clínica. A própria secretaria credenciou a empresa para castrações",
+      "url": "https://acopiaratransparente.com.br/caso/servidor-credenciado-veterinaria/",
+      "pdf": "publicacoes/caso-servidor-credenciado-veterinaria-justificado-20261227.pdf",
+      "pages": 8,
+      "bytes": 440103,
+      "sha256": "1ccdd9ff7bc6f845c5145c2ca3d17f1d5540abfbc15c993e18b8c2856d7fd7c3",
+      "exported": "2026-12-27",
+      "editionNote": "Edição com parágrafos justificados e identidade editorial preservada. Revisão jurídica e documental em andamento; consulte as fontes originais e as atualizações.",
+      "archiveNote": "Edição anterior preservada, substituída pela correção de 02/01/2027."
     }
   ]
 }
