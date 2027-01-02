@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "publications": [
     {
       "id": "selecao-educacao-acopiara-entrevistas-2026",
@@ -83,24 +83,24 @@
       "kind": "noticia",
       "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
       "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
-      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-a3-renato-ds-20270101.pdf",
-      "pages": 41,
-      "bytes": 4666918,
-      "sha256": "6b057a0ecbc338ca3ec7735932a817fcc64e29b220f9a50e3ccf47b36e9d178e",
-      "exported": "2027-01-01",
-      "editionNote": "Edição ampliada com análise documental de A3, Renato e D S, conciliação de execução, cronologia da certificação e limites legais de 2025 a 2027."
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-carvalho-itaitinga-20270102.pdf",
+      "pages": 47,
+      "bytes": 6439924,
+      "sha256": "5c0809f4fdbb21b7a8af941a35038e44b2f2e7f3f9e36e767c518f086da6f85a",
+      "exported": "2027-01-02",
+      "editionNote": "Edição aprofundada com comparação documental Itaitinga/Acopiara e conciliação de dois contratos de E. F. de Carvalho; originais e edições anteriores preservados."
     },
     {
       "id": "consultorias-camara-acopiara",
       "kind": "caso",
       "title": "Câmara de Acopiara empenhou R$ 1,97 milhão em assessorias. Como verificar as entregas?",
       "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
-      "pdf": "publicacoes/caso-consultorias-camara-acopiara-a3-renato-ds-20270101.pdf",
-      "pages": 32,
-      "bytes": 3020928,
-      "sha256": "680efdfcb8e747d6418e51f2eacbce413db73c952483be6b34262b372e7070a9",
-      "exported": "2027-01-01",
-      "editionNote": "Edição ampliada com análise documental de A3, Renato e D S, conciliação de execução, cronologia da certificação e limites legais de 2025 a 2027."
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-carvalho-itaitinga-20270102.pdf",
+      "pages": 37,
+      "bytes": 4792591,
+      "sha256": "53dc87c41db20a98496bf583432096c65b38719af4002ca29ae47790430710c3",
+      "exported": "2027-01-02",
+      "editionNote": "Edição aprofundada com comparação documental Itaitinga/Acopiara e conciliação de dois contratos de E. F. de Carvalho; originais e edições anteriores preservados."
     },
     {
       "id": "assessorias-juridicas-camara-acopiara",
@@ -4615,6 +4615,30 @@
       "sha256": "4f12f3f53027cef6afe528c9172262bba98120443986938514d64a290e8ae424",
       "exported": "2026-12-31",
       "editionNote": "Edição aprofundada com conciliação de controle interno, gestão documental, gestão de contratos, transição e comparação separada de cinco instrumentos da Prefeitura."
+    },
+    {
+      "id": "assessorias-camara-acopiara-pagamentos-2025-2026",
+      "kind": "noticia",
+      "title": "Câmara gasta mais de R$ 2,5 milhões com assessorias, mas aprova regras que dificultam a fiscalização",
+      "url": "https://acopiaratransparente.com.br/noticia/assessorias-camara-acopiara-pagamentos-2025-2026/",
+      "pdf": "publicacoes/noticia-assessorias-camara-acopiara-pagamentos-2025-2026-a3-renato-ds-20270101.pdf",
+      "pages": 41,
+      "bytes": 4666918,
+      "sha256": "6b057a0ecbc338ca3ec7735932a817fcc64e29b220f9a50e3ccf47b36e9d178e",
+      "exported": "2027-01-01",
+      "editionNote": "Edição ampliada com análise documental de A3, Renato e D S, conciliação de execução, cronologia da certificação e limites legais de 2025 a 2027."
+    },
+    {
+      "id": "consultorias-camara-acopiara",
+      "kind": "caso",
+      "title": "Câmara de Acopiara empenhou R$ 1,97 milhão em assessorias. Como verificar as entregas?",
+      "url": "https://acopiaratransparente.com.br/caso/consultorias-camara-acopiara/",
+      "pdf": "publicacoes/caso-consultorias-camara-acopiara-a3-renato-ds-20270101.pdf",
+      "pages": 32,
+      "bytes": 3020928,
+      "sha256": "680efdfcb8e747d6418e51f2eacbce413db73c952483be6b34262b372e7070a9",
+      "exported": "2027-01-01",
+      "editionNote": "Edição ampliada com análise documental de A3, Renato e D S, conciliação de execução, cronologia da certificação e limites legais de 2025 a 2027."
     }
   ]
 }

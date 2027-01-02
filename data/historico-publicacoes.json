@@ -1770,8 +1770,8 @@
     },
     "caso/consultorias-camara-acopiara": {
       "registeredAt": "2026-11-30T23:18:54-03:00",
-      "updatedAt": "2027-01-01T08:29:00-03:00",
-      "contentHash": "61f3ace4c30bc4f9cbb6334f721b4751d4e4e7b5944cfbe118d0d2baa0ae3bd5",
+      "updatedAt": "2027-01-02T08:14:16-03:00",
+      "contentHash": "cb75449d202a4be48d41ac702de2f7f2a4038ce3fe780398d1220b0138ecf4cc",
       "events": [
         {
           "at": "2026-11-30T23:18:54-03:00",
@@ -1847,6 +1847,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Conferência de três fornecedores: o projeto básico e contrato A3 mencionam Itaitinga, três contratos totalizam R$ 153.350 já conciliados, o Código de Ética foi publicado e a política de riscos do Executivo não demonstra execução do Legislativo. Confronto com cronologia PNTP, termos de recebimento e limites vigentes por exercício."
+          }
+        },
+        {
+          "at": "2027-01-02T08:14:16-03:00",
+          "description": "Confronto direto com projeto anterior de Itaitinga: seis itens de serviço idênticos. Confirmados R$ 41 mil de PLS e R$ 55 mil de revisão patrimonial da E. F. de Carvalho, em trilhas distintas; R$ 55 mil não integram o recorte histórico de assessorias. Produtos, aceites e ramo econômico seguem em apuração.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Confronto direto com projeto anterior de Itaitinga: seis itens de serviço idênticos. Confirmados R$ 41 mil de PLS e R$ 55 mil de revisão patrimonial da E. F. de Carvalho, em trilhas distintas; R$ 55 mil não integram o recorte histórico de assessorias. Produtos, aceites e ramo econômico seguem em apuração."
           }
         }
       ]
@@ -2797,8 +2805,8 @@
     },
     "noticia/assessorias-camara-acopiara-pagamentos-2025-2026": {
       "registeredAt": "2026-12-23T23:41:10-03:00",
-      "updatedAt": "2027-01-01T08:29:00-03:00",
-      "contentHash": "7b6fea638f72239faed8b71c625f50b16ce81b3f330f2af7bed9c4ea1776b611",
+      "updatedAt": "2027-01-02T08:14:16-03:00",
+      "contentHash": "5117b63187831fad8368b8ad1a17fe670389c741e841278e123260b5e72b20c1",
       "events": [
         {
           "at": "2026-12-23T23:41:10-03:00",
@@ -2870,6 +2878,14 @@
           "nota": {
             "tipo": "documento",
             "texto": "Conferência de três fornecedores: o projeto básico e contrato A3 mencionam Itaitinga, três contratos totalizam R$ 153.350 já conciliados, o Código de Ética foi publicado e a política de riscos do Executivo não demonstra execução do Legislativo. Confronto com cronologia PNTP, termos de recebimento e limites vigentes por exercício."
+          }
+        },
+        {
+          "at": "2027-01-02T08:14:16-03:00",
+          "description": "Confronto direto com projeto anterior de Itaitinga: seis itens de serviço idênticos. Confirmados R$ 41 mil de PLS e R$ 55 mil de revisão patrimonial da E. F. de Carvalho, em trilhas distintas; R$ 55 mil não integram o recorte histórico de assessorias. Produtos, aceites e ramo econômico seguem em apuração.",
+          "nota": {
+            "tipo": "documento",
+            "texto": "Confronto direto com projeto anterior de Itaitinga: seis itens de serviço idênticos. Confirmados R$ 41 mil de PLS e R$ 55 mil de revisão patrimonial da E. F. de Carvalho, em trilhas distintas; R$ 55 mil não integram o recorte histórico de assessorias. Produtos, aceites e ramo econômico seguem em apuração."
           }
         }
       ]

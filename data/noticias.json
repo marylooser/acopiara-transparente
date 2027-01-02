@@ -1901,6 +1901,20 @@
           "de": 88,
           "ate": 90,
           "quadros": []
+        },
+        {
+          "id": "cap-itaitinga-comparador",
+          "titulo": "A origem documental da referência a Itaitinga: seis itens iguais",
+          "de": 91,
+          "ate": 94,
+          "quadros": []
+        },
+        {
+          "id": "cap-carvalho-entregas",
+          "titulo": "R$ 96 mil em dois objetos: onde estão o plano de logística e a revisão patrimonial?",
+          "de": 95,
+          "ate": 100,
+          "quadros": []
         }
       ]
     },
@@ -2476,6 +2490,70 @@
       {
         "t": "PNCP — contrato Renato assinado",
         "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/13/arquivos/2"
+      },
+      {
+        "t": "PNCP Itaitinga — projeto básico 2025/17, p. 1",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/41545112000105/compras/2025/17/arquivos/2"
+      },
+      {
+        "t": "PNCP Itaitinga — contrato Amplius 2025/19",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/41545112000105/contratos/2025/19/arquivos/2"
+      },
+      {
+        "t": "TCE-CE — divulgação da validação PNTP",
+        "u": "https://www.tce.ce.gov.br/corregedoria-noticias/7154-tce-ceara-comunica-os-resultados-da-validacao-das-autoavaliacoes-do-programa-nacional-de-transparencia-publica"
+      },
+      {
+        "t": "Atricon — cronograma provisório PNTP 2026, p. 2",
+        "u": "https://cdn.atricon.org.br/uploads/2026/02/Cronograma-PNTP-2026.pdf#page=2"
+      },
+      {
+        "t": "PNCP — projeto básico PLS 2026/5",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/5/arquivos/2"
+      },
+      {
+        "t": "PNCP — contrato PLS 2026/6",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/6/arquivos/2"
+      },
+      {
+        "t": "PNCP — projeto básico inventário 2026/19",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/19/arquivos/2"
+      },
+      {
+        "t": "PNCP — contrato inventário 2026/19",
+        "u": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/19/arquivos/2"
+      },
+      {
+        "t": "Câmara — Planos Estratégicos, exportação sem filtros",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia-administrativa/transparencia-planos-estrategicos/export/?export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — pagamentos 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=pagamentos&export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — liquidações 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=liquidacoes&export_parts=1&format=json"
+      },
+      {
+        "t": "Câmara — empenhos 2026",
+        "u": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=empenhos&export_parts=1&format=json"
+      },
+      {
+        "t": "SIM/TCE-CE — pagamentos julho 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&codigo_unidade_orcamentaria=01&data_referencia_doc=202607"
+      },
+      {
+        "t": "SIM/TCE-CE — pagamentos agosto 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_pagamentos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&codigo_unidade_orcamentaria=01&data_referencia_doc=202608"
+      },
+      {
+        "t": "SIM/TCE-CE — empenhos novembro 2026",
+        "u": "https://api-dados-abertos.tce.ce.gov.br/sim/notas_empenhos?codigo_municipio=005&exercicio_orcamento=202600&codigo_orgao=01&codigo_unidade_orcamentaria=01&data_referencia_doc=202611"
+      },
+      {
+        "t": "Portal de Compras Federal — conceito e objetivo do PLS",
+        "u": "https://www.gov.br/compras/pt-br/acesso-a-informacao/perguntas-frequentes/logistica-publica-sustentavel/caderno-pls/parte-1-introducao/conceito-e-objetivo"
       }
     ],
     "materia": {
@@ -2571,7 +2649,17 @@
         "Nos arts. 11, parágrafo único, e 169 da Lei 14.133/2021, a responsabilidade pela estrutura e pelas práticas de gestão de riscos das contratações permanece com a alta administração. O manual oficial Licitações e Contratos do TCU, 5ª edição (2024), seção 2.2, pp. 23–24, diferencia identificar, avaliar e tratar riscos de simplesmente instituir uma política formal. A consultoria pode apoiar tais tarefas, mas não transfere a responsabilidade pelo controle institucional. O cidadão deve poder verificar os riscos mapeados, medidas corretivas e responsáveis, observados os limites legais de publicidade.",
         "Os três contratos representam R$ 153.350 já integrantes do levantamento histórico, e não um acréscimo a ele. Os arts. 62 e 63 da Lei 4.320/1964 estabelecem a verificação do direito do credor na liquidação; os arts. 117, 119 e 140 da Lei 14.133/2021 exigem fiscalização, correção do objeto e recebimento. Conforme Alexandre Mazza, Manual de Direito Administrativo, 13ª ed., SaraivaJur, 2023, capítulo extra sobre a Lei 14.133, as linhas de defesa complementares distribuem o dever de controle, sem excluir a responsabilidade de cada agente pelo que efetivamente lhe compete. O Acórdão 2250/2013-TCU-Plenário, citado na seção 6.1.7 do manual oficial, orienta a documentação específica de atestos de objetos complexos. É precedente de regime anterior, não uma decisão contra os agentes ou empresas locais.",
         "Os três projetos envolvem produtos verificáveis, mas com finalidades distintas. A eventual coincidência de consultorias voltadas à governança e controle exige comparar ramo de atividade, os objetos, planejamento e unidade gestora no exercício, conforme art. 75, § 1º, sem concluir fracionamento por somatório isolado. Para 2025 os limites dos incisos I e II eram R$ 125.451,15 e R$ 62.725,59 (Decreto 12.343/2024); para 2026, R$ 130.984,20 e R$ 65.492,11 (Decreto 12.807/2025). Desde 01/01/2027 a Portaria MGI 10.379/2026 fixa R$ 137.634,36 e R$ 68.817,19, respectivamente. Os valores novos não reclassificam retroativamente os contratos de 2026.",
-        "Se a análise dos processos mostrar simples erro formal, a correção e os controles preventivos são o primeiro caminho (art. 169, § 3º, I). Havendo prova de parcela sem entrega, cabe apurar extensão do dano, eventual correção ou restituição, responsabilidade individual e contraditório. A Lei de Improbidade, por exemplo, exige os elementos próprios da conduta tipificada, não apenas registro falho. A divulgação dos termos de recebimento e dos produtos públicos, resguardados dados legalmente protegidos, permite separar adequação do objeto, execução e qualidade real do resultado. Nenhum dos três contratos é tratado aqui como comprovadamente inexecutado."
+        "Se a análise dos processos mostrar simples erro formal, a correção e os controles preventivos são o primeiro caminho (art. 169, § 3º, I). Havendo prova de parcela sem entrega, cabe apurar extensão do dano, eventual correção ou restituição, responsabilidade individual e contraditório. A Lei de Improbidade, por exemplo, exige os elementos próprios da conduta tipificada, não apenas registro falho. A divulgação dos termos de recebimento e dos produtos públicos, resguardados dados legalmente protegidos, permite separar adequação do objeto, execução e qualidade real do resultado. Nenhum dos três contratos é tratado aqui como comprovadamente inexecutado.",
+        "Agora a referência a Itaitinga tem antecedente documental identificável. No PNCP, a Câmara de Itaitinga contratou a Amplius Assessoria e Consultoria Ltda. (CNPJ 41.824.462/0001-00) por R$ 40.380, no instrumento 202512040001, publicado em 04/12/2025, com vigência indicada até 03/01/2026. Seu projeto básico (compra 2025/17, arquivo 2, p. 1) e contrato (2025/19, arquivo 2, p. 2) antecedem a dispensa 10.07.2026-17 de Acopiara em mais de dez meses. Na contratação de Acopiara, em 15/10/2026, a A3 recebeu um contrato de R$ 53.450, por três meses, para o diagnóstico de transparência.",
+        "Confrontamos os seis itens de serviço (alíneas a a f) dos dois projetos básicos: da coleta de normas internas às recomendações de conformidade, os textos são literalmente idênticos após normalizar espaços, quebras de linha e marcadores de lista. A menção à Câmara de Itaitinga no relatório conclusivo, alínea e, permaneceu inclusive no contrato assinado de Acopiara. Isso demonstra a correspondência textual de parte delimitada dos documentos, e não a identidade de todo o processo. As estimativas, justificativas e prazos diferem; a diferença nominal de R$ 13.070 entre os valores contratados não comprova sobrepreço. O contrato anterior era de outro órgão e outra empresa; não é prova de quem escreveu a matriz, de favorecimento, de cópia ilícita ou de serviço não prestado.",
+        "O uso de modelos administrativos não é irregular por si só. O art. 18 da Lei 14.133/2021 exige que o planejamento reflita a necessidade concreta, e o art. 92, I, exige a definição do objeto no contrato. A menção ao órgão errado é relevante porque a Administração deve verificar qual objeto foi efetivamente entregue e recebido. Os dois projetos também preveem recebimento provisório e definitivo, com prazos de dez e quinze dias úteis, respectivamente. O pagamento integral da A3, já reconciliado em R$ 53.450, não demonstra que o relatório examinou a Câmara de Acopiara, mas tampouco demonstra o oposto. A prova apropriada é identificar o relatório final, a matriz de achados, as recomendações específicas de Acopiara e o aceite.",
+        "A cronologia do programa requer uma distinção. O TCE anunciou para 24/08/2026 a divulgação dos resultados individuais da validação, prevendo prazo posterior de manifestação; o cronograma provisório da Atricon previa controle de qualidade até 09/10 e consolidação entre 10/10 e 10/11. Os resultados nacionais foram divulgados em 10/11. A assinatura da A3 em 15/10 ocorreu após a fase ordinária prevista de qualidade, mas antes do anúncio. A ausência da Câmara de Acopiara na relação dos 99 premiados não mede o desempenho após a entrega do contrato: é possível que o diagnóstico vise os ciclos seguintes. Não foi comprovada reavaliação individual específica. O que importa é conhecer as medidas propostas e implementadas, e não imputar à consultoria a ausência de selo daquele ciclo.",
+        "A E. F. de Carvalho (CNPJ 46.770.352/0001-27) aparece agora em duas trilhas financeiras de 2026. O contrato 202606020001, dispensa 05.26.2026-06, assinado em 02/06, previa R$ 41 mil para elaborar o Plano de Logística Sustentável (PLS), vigência até 01/08 e estimativa de R$ 41.366,67. O projeto básico, p. 1, não prevê apenas produzir um texto: prevê diagnóstico institucional, análise de processos e recursos, metas, responsáveis, prazos, indicadores e planos de ação. O representante contratual é Emanuel Ferreira de Carvalho. O pagamento de R$ 22 mil (14/07, nota 14070003, NF 522) e o de R$ 19 mil (05/08, nota 05080002, NF 541, segunda etapa) estão confirmados nos registros da Câmara e do SIM/TCE-CE, sem estorno. São os R$ 41 mil já integrantes do recorte histórico.",
+        "Na exportação pública da seção Planos Estratégicos, feita em 02/01/2027, a Câmara retornou uma lista vazia. A consulta não localizou o plano naquela seção, não prova que o produto inexista ou não tenha sido entregue. Um PLS permite ao cidadão acompanhar consumo de água, energia, papel e meios de reduzir despesas. O art. 11 da Lei 14.133 inclui o desenvolvimento sustentável entre os objetivos das contratações. Na esfera federal, a Portaria Seges/ME 8.678/2021 e o Caderno de Logística de 2023 oferecem modelo de planejamento, metas e monitoramento; não se transfere automaticamente a obrigatoriedade infralegal federal à Câmara municipal. A relevância local é a necessidade que ela própria declarou e as obrigações que assumiu no contrato.",
+        "Em 18/11 a Câmara empenhou mais R$ 55 mil (18110001), agora para revisão e validação de inventário patrimonial, contrato 202611180001, dispensa 11.13.2026-19, estimativa R$ 58.500 e vigência nominal 18/11 a 31/12. O PNCP foi alimentado em 30/11. O instrumento tem data de 18/11; a assinatura digital da empresa registra 25/11 em suas revisões, ao passo que a assinatura da Câmara registra 18/11. A verificação de integridade é positiva, mas não valida toda a cadeia de certificação nem estabelece quando começou a execução. O projeto básico exige conferência física de móveis e imóveis, revisão de valores, termos de responsabilidade, conciliação físico-contábil, correção da base e relatório anual. O portal da Câmara confirma liquidação 202612363 em 18/12 e pagamento integral 22120001 em 22/12, NF 37, nove dias antes do fim nominal. O SIM confirma o empenho de novembro, mas o retorno de dezembro ainda está vazio; o registro de pagamento de R$ 55 mil vem da Câmara.",
+        "Este é um desembolso distinto dos R$ 41 mil de logística e não estava no recorte histórico de assessorias. Os pagamentos dos dois contratos da empresa somam R$ 96 mil em 2026, não R$ 151 mil: empenho e liquidação não são novos desembolsos. A atualização não altera a planilha de R$ 2.579.440, que possui recorte e metodologia delimitados. Também não se adicionam os R$ 180 mil do inventário de 2025 da Solutions ao mesmo serviço ou ao total de assessorias. A revisão anual pode ser complementar ao levantamento anterior: a Lei 4.320/1964, arts. 94 a 96, exige registros e inventário que fundamentem a contabilidade patrimonial. A questão é se o levantamento anterior foi aproveitado, o que foi revisto, se a nova contratação estava planejada e quanto foi efetivamente entregue.",
+        "Embora a mesma empresa tenha sido contratada duas vezes por dispensa (R$ 96 mil), e mesmo com os dois empenhos registrados no mesmo órgão, na natureza serviços de terceiros PJ e com fonte de impostos não vinculados, isso não basta para reunir os objetos no mesmo ramo de atividade. A comparação exigida pelo art. 75, § 1º da Lei 14.133/2021 envolve unidade gestora, exercício e natureza dos objetos; o limite de 2026 de R$ 65.492,11 seria ultrapassado em R$ 30.507,89 somente se os requisitos de agregação alcançassem esses dois ajustes. A elaboração de PLS é planejamento logístico e a revisão patrimonial é trabalho de inventário, avaliação e conciliação contábil. O exame de mercado, propostas, ETP e plano anual deve confirmar se os serviços são ofertados no mesmo ramo e se a contratação separada se justifica. O somatório, isoladamente, não prova fracionamento, pagamento indevido ou dano.",
+        "A fiscalização não termina com a nota fiscal. Os arts. 62 e 63 da Lei 4.320/1964 e 117 e 140 da Lei 14.133/2021 exigem documentação da entrega e verificação da conformidade. A doutrina de Alexandre Mazza (Manual de Direito Administrativo, 13ª ed., SaraivaJur, 2023, capítulo extra sobre a nova lei de licitações, seção das linhas de defesa) situa o controle como responsabilidade compartilhada e diferenciada entre administração contratante e instâncias fiscalizadoras. O Acórdão 2250/2013 do Plenário do TCU, no manual oficial, orienta detalhar os requisitos satisfeitos e a base de cálculo do pagamento nos objetos complexos; foi proferido no regime anterior, não contra Acopiara. No PLS, isso significa demonstrar diagnóstico, indicadores e plano de ação; no inventário, demonstrar posição patrimonial inicial e final, divergências tratadas, termos de responsabilidade e aceite. Se houver inexecução demonstrada, podem caber correção, glosa ou restituição de parcela indevida e sanções, conforme o caso, com contraditório e prova individualizada; ausência de documentação publicada não autoriza presumir dano nem culpa."
       ]
     },
     "quadros_dados": [
@@ -3089,6 +3177,48 @@
         "legenda": "O instrumento exige diagnóstico, implantação, minuta e acompanhamento, além de indicar a vigência.",
         "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/5/arquivos/2#page=2",
         "apos": 84
+      },
+      {
+        "img": "/img/recortes/carvalho-itaitinga-20270102/projetos-itaitinga-acopiara.webp",
+        "doc": "Projetos básicos, Itaitinga 2025 e Acopiara 2026, p. 1",
+        "legenda": "A menção a Itaitinga aparece nos dois projetos, no mesmo item do relatório conclusivo.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/41545112000105/compras/2025/17/arquivos/2",
+        "apos": 92
+      },
+      {
+        "img": "/img/recortes/carvalho-itaitinga-20270102/contratos-itaitinga-acopiara.webp",
+        "doc": "Contratos, Itaitinga 2025 e Acopiara 2026, p. 2",
+        "legenda": "A referência ao outro Legislativo também consta dos instrumentos.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/16/arquivos/2",
+        "apos": 93
+      },
+      {
+        "img": "/img/recortes/carvalho-itaitinga-20270102/logistica-indicadores.webp",
+        "doc": "Projeto básico PLS, p. 1",
+        "legenda": "O plano deve conter ações, responsáveis, prazos e indicadores verificáveis.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/5/arquivos/2",
+        "apos": 95
+      },
+      {
+        "img": "/img/recortes/carvalho-itaitinga-20270102/inventario-conciliacao.webp",
+        "doc": "Projeto básico inventário, p. 1",
+        "legenda": "A revisão prevê conciliação, reavaliação e relatório conclusivo.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/compras/2026/19/arquivos/2",
+        "apos": 97
+      },
+      {
+        "img": "/img/recortes/carvalho-itaitinga-20270102/inventario-preco-prazo.webp",
+        "doc": "Contrato 202611180001, p. 2",
+        "legenda": "Valor de R$ 55 mil e vigência nominal estão definidos no instrumento.",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06748321000155/contratos/2026/19/arquivos/2",
+        "apos": 97
+      },
+      {
+        "img": "/img/recortes/carvalho-itaitinga-20270102/pagamentos-carvalho.webp",
+        "doc": "Portal da Câmara, exportação de pagamentos 02/01/2027",
+        "legenda": "Seleção de campos oficiais; duas parcelas de PLS e uma de inventário, total R$ 96 mil.",
+        "url": "https://camaraacopiara.ce.gov.br/transparencia/transparencia/imap-despesa/export/?exercicio=2026&tab=pagamentos&export_parts=1&format=json",
+        "apos": 98
       }
     ]
   },
